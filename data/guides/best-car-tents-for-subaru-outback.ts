@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The Outback has the widest choice of named listings of any car here, from an Outback Wilderness tailgate tent to a universal drape-over design and a free-standing dome that lists the Outback. Whether you sleep in the car or beside it changes which one fits.",
   "Five picks made the list, ordered by how clearly the listing names the Outback and what kind of space it creates. One electric-model awning was left out because the Outback it names is a different vehicle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

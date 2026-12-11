@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred dollars reaches both the 500Wh class and the first 1,000Wh stations, and the six picks here run from about $170 to $500. The big decision is whether you want a cheaper half-kilowatt-hour unit or a full 1,000Wh model that runs a fridge overnight.",
   "At the low end you get LiFePO4 cells and 500W AC at a fraction of the price, and at the cap you get 1,800W output and 45 minute charging. The notes explain what that jump is worth and which pick offers the best use of the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

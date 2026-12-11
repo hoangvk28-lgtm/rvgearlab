@@ -9,7 +9,7 @@ export const introParagraphs = [
   "Four picks are covered. The Tru Lux Cool 12 inch hybrid and the Lux Black Cool Hybrid are both RV-specific 36 by 84 split Cali king sizes. The Renanim hybrid and the Renanim foam are residential split king sets, one with steel coils at 10 inches and one all-foam at 12 inches. The prices run from $395.00 to $580.00 for the set, and all four list cooling features, so the decision comes down to size, support style and thickness.",
   "We evaluated each mattress on size match, construction, cooling, edge support, trial and warranty terms and price, using published specs, warranty terms and owner feedback. This ranking rests on the spec sheets and the pattern in owner reports. Before ordering any of them, measure your platform length and width, check the clearance above the mattress to the cabinets or ceiling and confirm the path through the RV door and bedroom entry. Also check how the bed is raised, since many RV platforms lift on hydraulic struts and a heavier mattress can make the lift stiffer than it was with the factory foam."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417smfmkXdL._SL500_.jpg";
 

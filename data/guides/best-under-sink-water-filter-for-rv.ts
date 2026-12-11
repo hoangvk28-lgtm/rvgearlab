@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An under-sink filter treats only the water you drink and cook with, so you are not running every shower through a cartridge. In an RV the real constraints are cabinet space, cold-water hookups and how easily you can swap cartridges.",
   "These picks are ordered by installation friendliness and stated cartridge life, since a filter you cannot easily service gets ignored. All are sold for household sinks, so check fit and your RV's water source before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410j8qTKJpL._SL500_.jpg";
 

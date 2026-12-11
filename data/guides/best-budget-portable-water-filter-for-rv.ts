@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three kinds of product show up here. A carbon and sediment system improves taste and chlorine and protects your plumbing from grit. A resin softener tackles hard water scale, which is a different problem altogether. A reverse osmosis machine reduces dissolved solids and needs power and a drain hose. All three are portable, none replaces another, and each is aimed at a different complaint, so a buyer who matches the wrong machine to the wrong problem ends up disappointed. A softener will not fix chlorine taste, and a carbon block will not fix scale or a salty tap.",
   "That makes the first question not which is best but what is wrong with your water. Pick the recipe for the problem, then compare the details. Look at the listing for stated flow, hose sizes, power sources and the exact numbers behind each claim, and be wary of any unit that promises to fix everything at once, whether it runs on pressure, a battery or a wall outlet. Portable gear is easiest to live with over many trips and many campgrounds when it does one job well and does not ask much of the campsite."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413JegQlAaL._SL500_.jpg";
 

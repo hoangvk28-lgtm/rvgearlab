@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 40W portable panel works best as a phone, tablet and power bank charger, with some models able to trickle into a small power station. Few listings are priced under $50, and the premium pick runs more than twice that.",
   "Four panels were compared on build, ports, IP rating and DC output. Two share a model line with the 40W foldable guide but each stands on its own here."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

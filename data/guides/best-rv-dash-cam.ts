@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six systems below split into two families. Large-vehicle kits come with a 4.5 inch to 10 inch monitor and several wired cameras, and slim consumer dash cams offer sharper front video with GPS and app control. Which family suits you depends on rig size and how much cabling you are willing to route.",
   "Picks are ordered by how complete a view each gives of a long vehicle. Channel count, parking mode and recording storage matter as much as video resolution, because an unrecorded side or a full memory card is the usual reason footage goes missing. Where a listing gives a number, such as a 256GB card limit or a 2 to 24 hour parking window, the write-up repeats it so you can compare like with like."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51U46kxALNL._SL500_.jpg";
 

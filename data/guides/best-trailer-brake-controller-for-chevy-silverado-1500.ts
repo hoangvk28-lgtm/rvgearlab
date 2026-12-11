@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Silverado 1500 owners usually face one of two jobs: replacing a worn factory trailer brake switch, or wiring a separate controller to the under-dash connector. These six picks cover both, and none of them is a complete controller, so decide which job you have before shopping.",
   "Start by checking whether your truck already has an integrated controller and locating the under-dash harness port. Model years matter a lot here, because the harnesses and the switch listings cover very different year ranges."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NG+3aohEL._SL500_.jpg";
 

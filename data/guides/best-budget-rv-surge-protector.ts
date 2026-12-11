@@ -6,7 +6,7 @@ export const mainKeyword = "best budget rv surge protector";
 export const introParagraphs = [
   "A cheap RV surge protector is only a bargain if it still does the jobs a pedestal fault demands: absorb a spike, flag a miswired outlet, and survive rain. Joules are the easy number, but weather rating and warranty are what separate these six listings. We ranked them by what each states for those three, then by price, from $29.99 to $86.44."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fBnA5+r8L._SL500_.jpg";
 

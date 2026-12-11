@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A city water inlet with a built-in regulator replaces the plastic fitting on the side of your coach, so protection lives permanently at the wall instead of in a bin. That is a different job from buying an inline regulator, because it means cutting into the plumbing run behind the panel.",
   "Four picks here are true wall-mount inlets, and two are inline options included for owners who decide the swap is more work than it is worth. The ranking weighs how much each listing says about the regulator inside, since an inlet is only worth replacing if it protects."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41YaYfsUk2L._SL500_.jpg";
 

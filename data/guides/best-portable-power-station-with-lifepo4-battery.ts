@@ -6,7 +6,7 @@ export const mainKeyword = "best portable power station with lifepo4 battery";
 export const introParagraphs = [
   "LiFePO4 is not just a label, it changes how long a power station lasts and how it behaves in an RV that bakes in summer and freezes in winter. Cycle ratings in these listings run from 3,000 to 4,000, with very different capacity left at the end. We compared five LiFePO4 units by cycles, output, charging window and weight, and noted where the listing leaves out a cold-charging limit, since that matters for a winter storage bay."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Bklv+8yZL._SL500_.jpg";
 

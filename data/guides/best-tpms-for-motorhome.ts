@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A motorhome with a toad can have ten or more tires, so wheel count and signal range matter more than on a trailer. This shortlist runs from a six-sensor Hieha to ten- and twelve-sensor kits with large displays and boosters.",
   "One entry is a set of GM truck sensors that is not a complete RV system, and it is labeled that way. Pressure ranges are quoted only where listings give them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Xb7gg6fwL._SL500_.jpg";
 

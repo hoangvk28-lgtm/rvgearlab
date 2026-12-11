@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V inverter converts a battery's DC power to the 110V AC that wall plugs expect, and for camping it comes in two types: heavy units that clamp straight onto a battery and small ones that plug into the vehicle's accessory socket. Which type you can use depends on the load far more than on the brand.",
   "Four 12V inverters make the list, spanning 200W to 3000W. They were compared on listed continuous and surge watts, outlets and ports, fuse and protection details, and the load limits each listing warns about."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

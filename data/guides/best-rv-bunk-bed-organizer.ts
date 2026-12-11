@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are two families of bunk organizers. Fabric caddies hang on a rail or headboard and carry bulky things like books and bottles, while small plastic shelves stick to the wall and give phones, remotes and glasses a ledge. The picks here cover both, with attention to whether the attachment is secure enough for a moving bed.",
   "Each option was evaluated by the rail or surface it attaches to, the stated dimensions and weight limit, how its pockets are arranged and what keeps it from swinging as the coach rolls. Bunk rails are slim, and slipping hooks or loose straps were treated as real defects rather than details."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41XmoGg4szL._SL500_.jpg";
 

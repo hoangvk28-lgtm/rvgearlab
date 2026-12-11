@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five pots here range from a 9 cup polished aluminum pot to a 12 cup mirror-finish stainless model, with enameled and 304 stainless options in between. Capacity is counted in small 5 to 6 ounce cups on camp percolators, so a 9 cup pot yields roughly 45 to 54 ounces of coffee. Body material, handle design and the clear knob on the lid are the details that separate one pot from the next once you are standing next to a fire.",
   "We evaluated each listing for material, cup capacity, filter basket, handle style and how easily the pot comes apart for cleaning. We sorted the picks by how they fit different camp setups, from a grill grate over coals to a small stove in a camper kitchen."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vfdqBmfkL._SL500_.jpg";
 

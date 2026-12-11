@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Powering a CPAP off-grid starts with the device itself: its voltage, whether it runs a heated humidifier and whether it takes a DC cable. The listings here state compatibility, but only your device maker can confirm yours.",
   "Four batteries made the list, three built for CPAP and one general power station that names CPAP among its uses. They were compared on watt-hours, cable sets, output ports and travel limits, with no runtime promised."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

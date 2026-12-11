@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A double liner is a washable sheet that sits inside a shared sleeping bag, keeps the bag clean and can add a little warmth. This guide compares five liners built for two on listed size, fabric, weight and how easily two people get in and out.",
   "Warmth claims on liners are small, usually 10 degrees or less, so use them as a boost rather than a replacement for a colder bag. Check each listing for the double size before ordering, since some are sold in several sizes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

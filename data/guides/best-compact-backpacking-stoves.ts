@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Compact is about volume as much as weight: a stove that packs to the size of a deck of cards leaves room for a pot, a canister and lunch. The five picks here range from a single burner to full nesting kits, so packed dimensions get as much attention as ounces.",
   "They are ranked by how little pack space each takes for what it does. Every one is for outdoor cooking only, with the canister threaded on carefully and the stove kept away from tent fabric."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

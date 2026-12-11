@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Travel trailers usually carry a 6 or 10 gallon propane tank heater in an exterior cutout, and the choice is between a like-for-like tank and a tankless swap. The details that matter are the cutout size, the burner and the gas parts that wear out.",
   "The six picks include two tanks, two tankless units and two upkeep parts, a gas valve kit and a pair of vent screens. Do not read a flow rate without its temperature rise, and follow the maker's install rules."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31GnFHt-i+L._SL500_.jpg";
 

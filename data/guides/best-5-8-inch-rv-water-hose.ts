@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5/8 inch bore is the standard for RV hookups, but the short hoses in this guide do a different job: they are jumpers and leaders that connect a spigot, regulator or filter without straining the fittings. All six picks are 5/8 inch hoses between 1 and 5 feet.",
   "The ranking weighs material, certification wording, temperature range and how each protects fittings. Several listings are garden hoses, so each pick is labeled by what its own text claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41j56Pbr36L._SL500_.jpg";
 

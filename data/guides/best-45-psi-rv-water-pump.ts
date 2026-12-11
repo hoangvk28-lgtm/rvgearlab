@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Forty-five PSI is the gentle shut-off that older RV plumbing was built around, and it is the standard for 2088-series pumps. Five 12V pumps here share that rating with flows from 3.3 to 4.0 GPM.",
   "Picks were ordered by what each listing documents on noise, protection, fittings and part-number fit. Flow and PSI are separate ratings, so the ranking looks past a bigger GPM."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41c6tMSHUBL._SL500_.jpg";
 

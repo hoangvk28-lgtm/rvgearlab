@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Duck down costs less than goose down and still gives a strong warmth-to-weight ratio, which is why most budget down bags use it. The catch is that listings vary a lot in what they print, so the useful comparison is fill power, fill weight and the temperature figures each maker gives.",
   "All six picks name duck down in the listing. They run from a 1.59 lb summer-to-fall QEZER up to a 90 inch rectangular bag, so the list covers ultralight hikers, tall sleepers and anyone who wants a down bed for cool nights."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

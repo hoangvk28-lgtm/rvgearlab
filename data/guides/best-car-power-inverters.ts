@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A car power inverter can be a pocket-size plug for a laptop or a 1000W box wired to a battery, and the two are not interchangeable. This list covers both ends, so the first job is matching the connection style to what you need to run.",
   "Five inverters were compared on continuous watts, waveform claims, outlets, displays and the protections each listing names. The range runs from a 300W plug-in to a pure sine 1000W unit, which keeps the picks distinct rather than five near-identical adapters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

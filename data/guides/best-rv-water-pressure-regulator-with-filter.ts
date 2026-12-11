@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Buying a regulator and a filter separately means matching threads, hoses and elbows yourself. Kits bundle the lot, but they vary a lot in what is actually inside: some give a real carbon filter and a gauge, others give a hose and a basket.",
   "The five kits here are ranked by what the box contains and how clearly the listing describes the filter and the regulator. Every one pairs a regulator with a filter, so the real question is which bundle matches the way you hook up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51jheiXVh7L._SL500_.jpg";
 

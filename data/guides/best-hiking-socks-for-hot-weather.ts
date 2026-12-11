@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot-weather hiking socks have one job, which is to keep moisture moving so sweat does not pool and rub. Thickness and cushion matter less than airflow, weight and how fast the fabric dries.",
   "Five pairs are compared, led by a lightweight merino and nylon sock and followed by ventilated synthetics, a cotton option and one midweight sock that works only at the warm edge of its listed range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

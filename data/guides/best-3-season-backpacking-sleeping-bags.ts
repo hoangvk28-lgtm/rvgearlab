@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3 season bag covers spring, summer and fall, so the stated temperature range matters more than the label. The four bags here are all budget options, and their ranges run from 50 to 77 degrees F at the warm end to 30 to 70 degrees F at the cool end.",
   "Duplicate listings of the same bag were collapsed, which leaves four distinct picks. They are ranked on printed temperature ranges, weight and packed-size details, size and extras like a foot vent or a guarantee."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

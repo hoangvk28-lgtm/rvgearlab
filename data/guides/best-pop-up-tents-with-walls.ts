@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pop-up tent with walls turns an open canopy into a windbreak and a private room, which changes how you use it on a cold camp morning or a vendor day. Danny Walker compared these five on how many sidewalls they ship with and how those walls attach, because wall count is the feature that separates them most.",
   "All five are 10 ft pop-up canopies with removable sidewalls, from one 10 x 20 ft model to four 10 x 10 ft models. Picks were judged on listed wall counts, fabric details and what the listing says about anchoring."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

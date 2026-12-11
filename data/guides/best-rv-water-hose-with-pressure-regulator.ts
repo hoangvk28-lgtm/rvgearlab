@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Campground water pressure varies, and an unregulated hookup can stress RV plumbing, so a regulator is a basic protection. These five picks are kits that bundle a regulator with a hose or accessories, rather than a single hose with a built-in regulator.",
   "The listings do not state regulator set points, so the comparison is about what each kit contains: gauge, filter, hose, splitter, blowout adapter and storage. The ranking favors complete, clearly described kits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ArDnmRqPL._SL500_.jpg";
 

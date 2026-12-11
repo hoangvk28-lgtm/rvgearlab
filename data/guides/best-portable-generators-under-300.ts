@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred dollars gets you a gas inverter generator with real running watts, in sizes from 1200W to 3400W. That is enough for a fridge, a few lights and a laptop, or a small RV air conditioner on the biggest unit.",
   "Four of the five picks burn gasoline and must run outdoors, and the fifth is a battery station for buyers who need silence. The notes below say which suits a tailgate, an RV pad and a power cut."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred dollars opens up inflatable air tents and 16 foot bells with stove jacks, alongside the best of the budget tipis. That makes the key question about setup effort and fabric rather than raw price.",
   "Five tents made the list, ranked by size, stove readiness and the value they add over a basic tipi. Few options sit near the cap, so expect a wide gap between the cheapest and priciest."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

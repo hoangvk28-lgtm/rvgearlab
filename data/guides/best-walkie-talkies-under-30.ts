@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $30 you are buying a pair or trio of short-range radios for a campsite, a trailhead or a convoy, not long-range communication gear. Five packs here run from about $19 to $30, and the first thing to sort is which radios are license-free FRS and which are UHF models that may need an FCC license.",
   "Each pack was compared on license status, channels, battery capacity, charging and extras like earpieces and scanning. Range claims of 3 to 5 miles apply to open ground, and campsites with trees and hills see a fraction of that."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

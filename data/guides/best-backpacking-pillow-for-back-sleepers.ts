@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Back sleepers need a pillow that fills the gap under the neck and lets the head rest level. Too flat and the chin tips back, too tall and it pushes the chin to the chest.",
   "The four picks below split between contoured air pillows that you tune with a few breaths and one shredded foam pillow that compresses. Neck shaping, pack size and slip resistance decided the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

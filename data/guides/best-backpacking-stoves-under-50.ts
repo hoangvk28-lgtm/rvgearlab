@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Between $30 and $50 backpacking stoves gain titanium bodies, regulators and igniters. Six stoves clear the bar, and they split into canister stoves, a wood stove and an alcohol stove.",
   "The list runs from a regulated stainless stove near $30 to titanium stoves under 3 oz. Moving up the price ladder trims weight and adds an igniter, while the cheaper picks give up grams."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

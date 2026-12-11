@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A waterproof bivy sack comes in two real types. One is a breathable shell that wraps a sleeping bag and pad, and the other is a reflective emergency bag that blocks rain but does not breathe. The right choice depends on whether you sleep in it every night or carry it as backup.",
   "Five bivies are compared here on stated membrane or fabric, weight, packed size and fit. Waterproof claims were read as written on each listing, and a numeric rating counted for more than an adjective."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

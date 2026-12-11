@@ -7,7 +7,7 @@ export const introParagraphs = [
   "24V is an unusual voltage for camping, so this guide separates one full-size 24V 100Ah LiFePO4 deep-cycle battery from five small packs meant for low-power 24V devices and DIY builds. Match the pack to your device voltage before anything else.",
   "Each was compared on chemistry, capacity, protection circuits, included charger and listed limits. None of the small packs is sold as a camping house battery, so the guide notes what each listing actually targets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5 gallon jug weighs roughly 40 pounds when full, so the spigot, handle and base matter more than the label on the bag. Four of these listings sell as two-packs of about 5.3 gallons, and one is a single true 5 gallon jug.",
   "Picks are ordered by how well each design handles the real job: carrying, pouring and storing flat. Material (LDPE or PVC), spigot style and cold-weather behavior carry the most weight in the ranking."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

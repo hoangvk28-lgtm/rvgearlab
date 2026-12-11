@@ -7,7 +7,7 @@ export const introParagraphs = [
   "In real heat, shorts are judged by how fast they dry, how little they cling and where the phone goes. Weight, fabric and inseam matter more than pocket count.",
   "These six men's shorts run from a 6-pocket tactical cargo to a bare-bones 7 inch athletic short with no liner. They are ordered by how complete the hot-weather package is, with price and simplicity noted along the way."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

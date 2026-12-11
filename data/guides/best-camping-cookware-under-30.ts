@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $30 camping cookware grows from a basic pot and pan into a full mess kit with kettle, plates and cups. Six options sit between $22 and $30, and they range from a single 4.4 oz titanium pot to a 21-piece kit for two.",
   "Moving toward the cap adds piece count and pot size, and the titanium pot trades everything else for weight. Pick based on whether you cook for one, two or a small group."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

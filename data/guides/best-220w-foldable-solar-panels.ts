@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 220W foldable panel gives larger stations enough input to recover in a day, and listings now span 9 to 19 lbs. The big separators are weight, bifacial cells and whether the panel carries a USB hub or controller.",
   "Six panels were compared on stated weight, folded size, voltage, waterproof rating, ports and connectors. Prices run from about $130 to $220."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

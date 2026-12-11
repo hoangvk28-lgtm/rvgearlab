@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable 45W panels are mostly phone-and-power-bank chargers, so the useful comparison is not how many watts they claim but which ports they have and how they cope with weather. Few listings state exactly 45W, and the list says so where a panel is a 60W model in a 45W port.",
   "Three panels made the list. They were compared on stated wattage, USB-C power, extra ports, waterproof rating, included cables and the warranty each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

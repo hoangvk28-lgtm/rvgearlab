@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 foot hose run is a long unsupported span, and most single supports top out at 20 feet. These five picks show how owners cover 30 feet: a telescoping 30 foot Sidewinder, section kits that link together, and shorter supports that cover part of the run.",
   "Each pick is compared by stated length or number of sections, height settings and how it nests for storage. A nominal 30 foot rating still loses length to bends and connections."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413BjbCwNkL._SL500_.jpg";
 

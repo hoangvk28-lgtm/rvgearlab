@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Steel poles are the cheap, tough end of the tent pole market: heavier than aluminum or carbon, but they take rough handling and cost very little per pair. They fit tarps, awnings, beach shelters and door canopies, and they are not meant to hold up a full-size dome tent.",
   "The five picks here are steel or stainless steel, sorted by how long they extend, how thick the tube wall is and how each one adjusts, whether by push-button sections, telescoping segments or threaded ends. One listing sold under two ASINs was collapsed into a single entry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

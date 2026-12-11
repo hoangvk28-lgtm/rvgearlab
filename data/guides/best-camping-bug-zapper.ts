@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here include two solar lamps from one brand, a solar pair with three panels, a cordless 2-in-1 lamp, a more compact indoor-leaning zapper and a handheld racket two-pack. It helps to be realistic about what zappers do. They mostly kill non-biting insects such as moths and flies, so treat one as a supplement to a repellent or a screen, not a replacement.",
   "We evaluated each listing for charging method, runtime, grid voltage, weather rating and the extra functions such as a lamp. Place a hanging unit away from where you sit and eat, and check campground rules about lights and generator or solar equipment."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51hgMyMBNtL._SL500_.jpg";
 

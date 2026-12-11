@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Roof sealant caulk comes in two basic forms: self-leveling for flat seams that flows into place, and non-sag for vertical edges that must hold its shape. Using the wrong one is the most common mistake, so this guide labels each pick by form.",
   "Four self-leveling lap sealants, one non-sag Kohree and the Dicor Ultra sealant fill the list, each with a note on membranes, primer and paint compatibility from its listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KuM52fCCL._SL500_.jpg";
 

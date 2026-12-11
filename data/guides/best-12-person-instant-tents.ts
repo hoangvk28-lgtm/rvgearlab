@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twelve-person instant tents are the largest pop-up frames most campers will ever pitch, and the sales claim hides a lot. Floor area, how the room is split and how the poles are built matter far more than the headline number.",
   "Four tents made this list: three CORE designs that share an 18 by 10 ft footprint and one Bushnell from a 6, 9 and 12 person size family. Each is judged on floor plan, light, cooling and what is in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

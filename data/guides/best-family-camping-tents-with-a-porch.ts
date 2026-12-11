@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For a family, a porch is the room where wet boots, camp chairs and the cooler live, so the tent stays clean and the kids have somewhere to be when it rains. The three tents here pair a sleeping area with a real porch, from a 19 ft tunnel to a 14 ft two-room cabin.",
   "They were compared on stated porch dimensions, whether the porch has a floor, center height and how many airbeds fit. The capacities on these listings are generous, so each pick's comfortable number is spelled out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot-weather hiking is about managing sun and sweat at the same time. A light, long-sleeve UPF shirt often keeps you cooler than a tank top because it shades skin and holds moisture away from it.",
   "The six picks here range from a vented button-up with chest pockets to hoodies and a simple short-sleeve tee. Each was compared on sun rating, ventilation, sleeve options and how well it suits long sweaty days."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

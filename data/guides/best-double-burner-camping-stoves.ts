@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A double burner stove lets you run a pot and a pan together, which is what turns a camp meal from an ordeal into dinner. Most are propane, one is a butane kit, and they range from a suitcase-style cooktop to a high-pressure outdoor burner.",
   "The five picks are placed by how well they handle two real pans: space between burners, how much heat each can put out and how much gear you need to run them. Use any of them outdoors only, on a flat surface, with the propane tank well away from heat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

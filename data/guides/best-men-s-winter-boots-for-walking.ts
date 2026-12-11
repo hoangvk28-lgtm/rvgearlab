@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Walking in winter asks different things of a boot than shoveling or arctic work. You want light weight, a flexible sole and traction that holds on icy pavement, with enough warmth for an hour or two outside.",
   "These picks were compared on sole flex, traction wording, lining and how easily each boot goes on and off for short daily trips. Listings that name a waterproof or insulation claim ranked higher than those that only say fur lined."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

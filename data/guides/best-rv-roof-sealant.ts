@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Self-leveling lap sealant flows into a flat joint and cures into a seal, which is why it belongs on horizontal roof surfaces and not on vertical joints. Dicor 501LSW-1, Lippert Alpha 1021 and the multi-pack options all target that single job around vents, skylights, AC bases and seams.",
   "This hub explains the real subtypes: bulk packs for several details, single tubes from established brands, and sealants that offer color matching. Verify your roof membrane compatibility, because no sealant is universal and some chemistries block later coatings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KuM52fCCL._SL500_.jpg";
 

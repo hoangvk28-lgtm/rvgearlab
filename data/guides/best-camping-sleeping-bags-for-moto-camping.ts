@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Moto camping is a packing puzzle, because every liter in a saddlebag or dry bag matters. Few Amazon sleeping bags state a pack size aimed at riders, so this short list leans on bags that print a compressed dimension or ship with a compression sack.",
   "Only two bags fit that need honestly: a 4 lb splicable rectangle and a budget bag with a hood and compression sack. A third result, a 90 by 40 inch cold-weather bag, was left out because its bulk works against a bike."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

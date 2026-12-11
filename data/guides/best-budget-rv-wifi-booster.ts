@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide sorts the budget end of both types and says plainly which is which. Three picks are cell boosters, namely the weBoost Drive X RV, the HiBoost Travel 3.0 RV Max and the weBoost Drive Reach RV, plus an entry cell booster from PRACOA. Two Winegard roof units handle campground WiFi, and one of them adds its own LTE modem and SIM slot. The choice starts with how you camp, not which brand looks best. Reading the picks in that order keeps the comparison fair, because a router and a booster should never be judged on the same scorecard.",
   "We read the six listings for specs, grouping them by the problem they fix and placing each against a named sibling. A booster of either kind amplifies something that already exists, so none of these can conjure a signal where nothing reaches the rig. Prices are described by position in the shortlist, and each step up is tied to a mechanism such as range, certification or a built-in modem. The aim is a shortlist where every pick has a clear job, and where the reader can tell from the first line which problem it solves."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412X7BbRSbL._SL500_.jpg";
 

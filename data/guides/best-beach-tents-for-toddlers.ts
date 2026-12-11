@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A toddler beach tent has a different job than an adult shelter. It needs room to crawl and play, mesh so you can see in, a floor or pool that keeps sand under control, and anchoring that holds when a small body bumps the walls.",
   "Six pop-up tents sold for babies and toddlers were compared on listed dimensions, sun protection, ventilation, stakes and extras like a splash pool or fan. Two are playpen-style, three are shade tents with a pool or sandbags, and one has a solar fan."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

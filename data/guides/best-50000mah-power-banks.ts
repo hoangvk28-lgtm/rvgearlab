@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50000mAh power bank is a shared-camp battery that charges a phone around ten times or more, so the question is less about capacity and more about cables, ports and how well it is built. A big pack that tangles with cords or dies in a year is a poor trade.",
   "Six 50000mAh banks made the shortlist, from a 25W PD pack with six outputs to a wall-plug model with a 3-year warranty. They were compared on stated wattage, built-in cables, ports, weight and warranty."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

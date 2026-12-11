@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pop-up and instant tents are the fastest way to get six people under cover, and the five picks here use three different mechanisms. Some throw open, some use pre-attached poles and one uses a telescoping frame.",
   "They were ordered by floor size and headroom first, then weather build and setup speed. Each listing was read for the exact dimensions and ratings it gives."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

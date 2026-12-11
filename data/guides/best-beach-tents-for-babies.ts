@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A baby beach tent is a small pop-up shade for an infant or toddler, not a family cabana, so the details that matter are the UPF rating, the airflow, how well it anchors in sand and how quickly it opens. A cramped, unvented tent on a hot beach is worse than none, so ventilation deserves as much attention as sun protection.",
   "Six baby tents are compared here, ranging from a plain pop-up shade to one with a built-in solar fan. They were compared on listed UPF 50+ claims, fabric, mesh, anchoring and interior dimensions, with attention to what suits a baby who is lying or sitting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

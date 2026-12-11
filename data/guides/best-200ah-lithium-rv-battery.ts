@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V 200Ah lithium battery holds about 2,560 watt-hours on paper, which is the same energy as two 100Ah batteries wired together in one box. For an RV that means roughly a day or two of lights, a compressor fridge, water pump and phone charging without shore power, and that is why it is the most popular single-battery size for travel trailers. The catch is that identical capacity numbers hide very different cold-weather behavior, current limits and prices.",
   "We compared six 200Ah LiFePO4 batteries priced from $318 to $783 on cost per nominal kilowatt-hour, low-temperature protection, the continuous current the battery management system allows, physical size, and the warranty. The price spread is about 2.5 times for the same nominal capacity, and the picks below explain what the extra money actually buys."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ibXJtnEIL._SL500_.jpg";
 

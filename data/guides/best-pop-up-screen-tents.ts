@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pop-up screen tent is a gazebo that arrives folded in a bag and opens in a single motion. The best ones add detachable wind cloths, so one structure serves as a bug screen on a calm day and a shelter on a breezy one.",
   "Six models are compared on stated footprint, fabric, wind cloth count and anchoring kit. They run from a 6 by 6 ft shelter to 12 by 12 ft gazebos, so each pick notes who it fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

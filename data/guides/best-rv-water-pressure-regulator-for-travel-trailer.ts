@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A travel trailer spends most of its life being hooked up and unhooked, often by one person, often at a pedestal spigot that sits low to the ground. That makes the regulator a piece of kit you handle constantly, so ease of reading and adjusting it matters as much as the psi range.",
   "These six all carry a gauge and adjust from a 45 psi preset, and they differ in dial style, support and how they cope with being tossed back in a bin. Picks are ordered by how well they suit a weekend setup routine."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/515rZgeOoDL._SL500_.jpg";
 

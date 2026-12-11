@@ -10,7 +10,7 @@ export const introParagraphs = [
   "One practical note about the listings. The soft shell's description text mentions a different model number, and the hard shell's bullet text mentions space for two to three people while the title says five. Treat both as reasons to confirm the sleeping capacity and dimensions with the seller before you order, and to compare the interior floor area with the number of sleepers you actually plan to fit. A rooftop tent rated for five people usually means five people sleeping close together, not five people with room to roll over.",
   "A ground dome tent is a different product class and is left out of this guide. If you need to sleep five people and your vehicle cannot carry a heavy tent on the roof, a large family dome is often the more practical answer, and it costs far less. The two tents here make sense only for owners with a rack and roof strong enough to carry them, and a real need for the elevated platform."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 you can buy a car inverter that runs a laptop, a camera charger or, at the top, a small blender. All six picks here are modified or pure sine wave units that plug into a vehicle, and they run from about $30 to $50.",
   "The real limit is the power source: a cigarette lighter socket gives about 150W, and more needs battery clamps. The notes below explain how to size one and what the cheapest units skip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

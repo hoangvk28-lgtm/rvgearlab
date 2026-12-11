@@ -6,7 +6,7 @@ export const mainKeyword = "best portable power station for cpap";
 export const introParagraphs = [
   "A CPAP is a small, steady load, so capacity and clean output matter more than raw wattage. Many machines draw roughly 30 to 60W without a heated humidifier, and a humidifier can raise that sharply, so check your own power label. We compared five compact stations by watt-hours, outlet types, weight and price, and we mark every spec a listing leaves out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rbYcOdzaL._SL500_.jpg";
 

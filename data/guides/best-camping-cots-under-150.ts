@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping cot budget of $150 buys width, weight capacity and padding that the $50 cots skip. The six here run from about $48 to just under $150, and the spread shows exactly what each step adds: a wider deck, a bigger load rating, a mattress pad or a side table.",
   "The ranking asks which step is worth taking. The top spot goes to the cot with the most usable space and strength per dollar, the Coleman cots are placed by their padding and height limits, and the cheapest cot is the convertible for small spaces."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That split drives almost every decision here. A lay-flat tent gives you a flatter sleeping surface and room to sleep on your side or stomach, while a gathered-end design packs smaller and costs far less. Weights run from under 3 lbs for the lightest to about 6 lbs for the complete kit, and capacity claims range from 440 to 660 lbs.",
   "We evaluated each listing for how the net and fly attach, whether the net is removable, the stated fly coverage and waterproofing, capacity, kit weight and what is included in the box. We also noted which tents can be pitched on the ground, since that matters above the tree line or at a site with no good anchor points."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31-4VFFw4VL._SL500_.jpg";
 

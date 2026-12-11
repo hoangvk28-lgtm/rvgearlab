@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only two truck tents here list the Tacoma, and they suit different setups. One is a bed tent for 5 to 5.2 foot beds, and the other slips over a camper-shell opening.",
   "Measure your bed and check your cab and bed configuration, because Tacomas are sold with more than one bed and the cap tent depends on model year."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

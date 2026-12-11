@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Size and storage matter far more than the number of plates a rack can hold. A rack that spans a tiny sink has to be adjustable or foldable, and a rack that lives on the counter needs a spout that sends water to the drain. Collapsible silicone and rubberized plastic racks win on storage, while stainless steel racks win on stability.",
   "The six picks here cover roll-up, collapsible and compact counter styles. We compared listings on stated dimensions, folded height, drainage, material and utensil storage, always with a small RV sink in mind. The sections below match each rack to a sink size and a travel style."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410b095RKvL._SL500_.jpg";
 

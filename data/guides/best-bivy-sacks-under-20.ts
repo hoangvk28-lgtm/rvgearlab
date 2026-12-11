@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $20 a bivy sack means one of two things: a thin waterproof cover for your sleeping bag, or a reflective emergency bag meant to be stuffed in a kit. Both are real bivy sacks, and knowing which job you want matters more than any spec on the label.",
   "Five options sit under the cap. They are ordered by how useful each is on an actual camping trip, with the reusable cover first and the pure emergency bags after it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

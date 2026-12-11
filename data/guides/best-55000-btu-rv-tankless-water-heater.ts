@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 55,000 BTU propane tankless heater steps up from entry units to cover two showers or a shower with the kitchen tap running. This shortlist compares four 55,000 BTU models on door fit, outlets, safety wording and minimum flow.",
   "Each listing was read for its stated BTU, door and opening sizes, connections, temperature range and safety claims. Flow figures are never quoted without the temperature rise they depend on."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41h1U-jfJIL._SL500_.jpg";
 

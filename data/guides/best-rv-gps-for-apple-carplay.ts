@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Apple CarPlay puts your iPhone's navigation app on a screen, so it adds a display, not RV routing. Four picks list wireless CarPlay and Android Auto, three of those are motorcycle displays, and two portable car screens suit a dash better, so this guide is careful about fit.",
   "RV-specific routing depends on the app on your phone, which the listings do not describe. One standalone GPS is included for owners who want RV and truck modes without CarPlay, and every route should still be checked against road signs and clearances."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KM-hpfy1L._SL500_.jpg";
 

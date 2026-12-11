@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20 degree mummy is the workhorse of cool-weather camping, and this list keeps to budget-friendly bags that print a number near 20F. Three carry a label at or around 20F, and the Coleman North Rim sits colder at 0F for campers who want a margin.",
   "We compared the bags on stated rating, length, weight and the details each listing names. Prices stay low, so expect synthetic fill and trade-offs in packed size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof camping cords come in two kinds: a jacket that resists rain along the cord, and a design that protects the outlet itself. Four options are covered, including a weatherproof outlet hub on a stake and a three-way splitter.",
   "The cords were compared on stated IP rating, outlet covers, cord gauge, outlet count and length. The plug connection is always the weak point on any cord, so ground clearance matters as much as the jacket."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

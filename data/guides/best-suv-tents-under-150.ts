@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An SUV tent attaches to the open rear hatch and turns the cargo area into part of your sleeping space. Under $150 you get pole tents with porches and awnings rather than instant models, so the useful comparison is floor size against attachment type.",
   "Four tents made the list, from a $55 hatchback awning to a $150 waterproof family model. Few options sit under this price, and each is ranked by space, weather coating and how well it connects to the vehicle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

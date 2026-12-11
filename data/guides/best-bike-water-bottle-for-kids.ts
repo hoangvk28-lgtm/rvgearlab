@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A kid on a bike has a different hydration problem than an adult. Small hands, short reach to the frame and a tendency to drop things mean the bottle has to be easy to grab, easy to drink from and easy to mount on a small bike.",
   "This list mixes complete bottle-and-cage kits with kid-sized bottles and a cage-only add-on, ordered by how little a parent has to fiddle with before the first ride. Mounting method and drinking style break most ties."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

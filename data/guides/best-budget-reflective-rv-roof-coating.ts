@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide ranks six budget coatings on the reflectivity claim each listing makes, the chemistry that claim sits on, and how much roof a container actually covers. Acrylic, silicone and water-based rubber films age in different ways. Acrylics chalk and thin out, so they work as a recoat system, while silicones hold their film thickness longer on metal and TPO. Knowing which family you are buying matters more than the brand on the lid. The same logic applies to what goes over the film later, since a silicone skin blocks future recoats while an acrylic one welcomes them.",
   "We evaluated the listings from the cheapest gallon up to the large pail, and each price step is linked to something concrete, such as a stated reflectivity number, a larger container or a named roof compatibility. That framing shows where a modest spend already gets the heat-shedding job done and where it simply buys more volume for a longer rig. The result is a ladder you can read in order, with the thrifty gallons at one end, the whole-roof pail at the other and a clear reason for each step in between, so you can stop at the rung your roof actually needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51n9CzJuc+L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 a camping mattress can be a thick roll-up foam pad, a self-inflating hybrid or a classic air bed, and each wins on a different thing. Foam is warm and quiet, air beds are cheap and tall, and hybrids sit in between.",
   "The six picks run from foam rolls that never need pumping to Intex air beds that cost far less. They are ordered by comfort per dollar for campers who drive to the site."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

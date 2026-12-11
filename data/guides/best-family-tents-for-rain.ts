@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rain tests a family tent at every seam, zipper and floor corner. A big tent has more of each, so waterproof numbers and seam taping count more than floor size.",
   "Four tents made the list, ordered by how much rain detail each listing gives. They range from a 12-person three-room tent to a compact 4-6 person model with a very high floor rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

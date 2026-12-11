@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sandals marketed for plantar fasciitis share a few features: contoured arch support, a deep heel cup and thick cushioning. The listings here make their own claims about foot pain relief, and this guide reports them as listing claims rather than medical advice.",
   "Six women's styles were compared on arch shape, heel cup, midsole thickness, strap design and traction. Anyone with ongoing foot pain should ask a clinician."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

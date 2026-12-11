@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A good pair converts without taking your boots off, which depends on leg width and zipper length. It also places those zippers at the thigh so they do not rub, and it keeps the shorts length useful rather than awkward. Stretch, quick-dry fabric and a waistband that works under a pack hip belt do the rest of the job.",
   "The six pairs here include men's and women's cuts, joggers and cargo styles. We compared fabric descriptions, stretch, pocket counts and layouts, waistband design and zipper details against each listing, and we treat the water-resistance claims as maker figures."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/315oxoD5jsL._SL500_.jpg";
 

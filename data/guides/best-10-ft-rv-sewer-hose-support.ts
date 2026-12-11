@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10 foot sewer hose support holds a short hose in a continuous downhill slope so waste keeps moving. The six picks here are accordion-style plastic cradles that fold flat, and the main differences are height range, cradle depth and whether the box includes a strap or guy ropes.",
   "Each support is judged by what its listing states about adjustable height, stability and storage. Nominal length is only the starting point, because bends and end connections reduce the usable run."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/416qTk6WZ1L._SL500_.jpg";
 

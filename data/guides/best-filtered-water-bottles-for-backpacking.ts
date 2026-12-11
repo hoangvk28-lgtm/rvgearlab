@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings fit a filtered bottle built for the trail, so this guide is short and compares three very different designs. One is a rigid press purifier, one is a collapsible 1 liter bottle with a carbon stage, and one is a budget squeeze bottle.",
   "We ordered them by what each page documents about pathogens, capacity and cleaning. Only the GRAYL lists virus removal, so it leads for travel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

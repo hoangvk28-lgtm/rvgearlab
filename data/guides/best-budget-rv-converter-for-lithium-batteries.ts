@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five units here all say lithium in the listing, yet they get there differently. Some have a switch that selects a LiFePO4 mode, some offer a fixed-voltage setting you dial to the battery maker's figure, and one lists a preset lead-acid sequence with a manual lithium override. How the profile changes is the detail that separates them.",
   "Amperage matters less than usual in this guide, because the range runs from 55 to 100 amps and the right number follows the bank, not the rig. A bigger converter finishes a recharge sooner but wastes money on a small bank. Reading each listing for its voltage options is the fastest way to a sensible pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41c4PQc+S+L._SL500_.jpg";
 

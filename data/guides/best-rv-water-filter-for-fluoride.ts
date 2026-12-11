@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fluoride is not removed by ordinary sediment filters, so a buyer needs a product that names it. This list mixes one dedicated countertop system with hose filters that mention fluoride among their media.",
   "Each product was read for how it describes fluoride, the media used and how it connects, and the ranking separates a stated percentage from a general mention."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/419J9EToPQL._SL500_.jpg";
 

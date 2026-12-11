@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lithium batteries are less forgiving than lead-acid, so the right controller has to offer the right voltage and ideally some cold-weather protection. This guide compares five controllers whose listings name lithium, from a premium 40A MPPT with low-temperature protection to inexpensive PWM units that rely on your battery's own BMS.",
   "Rather than ranking only on amps, this guide looks at which listings mention cold behavior, which name lithium-ion versus LiFePO4 and which leave the temperature question to the battery. Listings that are silent on cold charging are flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31vARSSsdJL._SL500_.jpg";
 

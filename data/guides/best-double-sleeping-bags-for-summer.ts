@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few double sleeping bags are built for hot weather, and the two listings that come closest are sold for three-season use: the VENTURE 4TH Double with a 30 to 70F range, and the AGEMORE Flannel Double with a 41 to 59F design range. Neither is a hot-night bag by itself, but both can work in summer when nights are cool or the bag is used as a quilt.",
   "The guide explains how to use a three-season double in summer, since the trick is venting and unzipping rather than buying a thinner bag. Both open flat or split into two singles."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

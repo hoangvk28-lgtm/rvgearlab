@@ -6,7 +6,7 @@ export const mainKeyword = "best polyester rv cover";
 export const introParagraphs = [
   "Polyester covers sit between cheap tarp-like fabric and heavy Oxford, offering a lighter feel that is easier to lift onto a roof. This list covers four polyester picks split between Class C motorhomes and travel trailers, ordered by how much protection and kit each one brings. Sizes are the main decision, so each entry names the length range it fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31zGuYaxFoL._SL500_.jpg";
 

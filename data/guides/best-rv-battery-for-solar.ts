@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar panel and a battery are only as good as the handshake between them. A 400-watt array can push close to 28 amps into a 12V battery at 14.4 volts, but a battery that stops accepting charge below freezing, caps its charge current or needs a different voltage than your controller delivers will leave that sunshine unused. Nameplate watts tell you what the roof can make; the battery decides what it can store.",
   "We compared six 12V batteries, four LiFePO4 and two AGM, priced from $159.99 to $439.99, on the things that matter once panels are connected: the charge voltage the listing asks for, the temperatures where charging stops, how much solar a bank this size can absorb in one day, and what you give up in weight and cost. Where a listing leaves a number out, such as maximum charge current for the AGM batteries, we say so rather than guess."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41gOwWXBgML._SL500_.jpg";
 

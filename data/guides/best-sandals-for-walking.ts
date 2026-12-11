@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A walking sandal needs more than a pretty strap. Cushioning under the heel, a strap that holds the foot so it does not slide and traction on wet pavement decide whether a sandal survives a long day of sightseeing.",
   "Most of these are women's styles, with one unisex pair, and they range from sport sandals to dressy flats. They were compared on midsole cushioning, closure, outsole traction and arch features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

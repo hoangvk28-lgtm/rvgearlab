@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Dimming matters at night, when full brightness inside a tent or on a patio draws bugs and glares at a neighbor. Only a few camping string lights state adjustable brightness, so this guide groups the five that do or offer a clear low setting.",
   "Each was compared on how many brightness steps it lists, how the dimming is controlled, battery and charging, and string length. Picks that offer a low mode rather than true levels are marked as nearest fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

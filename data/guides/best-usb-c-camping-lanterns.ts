@@ -7,7 +7,7 @@ export const introParagraphs = [
   "USB-C has become the one cable most campers already carry, so a lantern that charges from it (and sometimes charges your phone back) simplifies the kit. Still, only some listings name the port plainly, and that matters when you are packing.",
   "Four lanterns made the cut because their listings name USB-C or a Type-C port: a 3000 lumen emergency unit, two Glocusent designs and a budget foldable. Each was read for lumens, battery size, charge time and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

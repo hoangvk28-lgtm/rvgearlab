@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five ovens here run from a 2 quart pot to a 10 quart oven that feeds a crowd, and all are pre-seasoned. Size is the main decision, since quarts decide how many people you can feed and how much iron you have to carry to the fire. Legs, lid lifters, tripod hooks and carry bags decide how easy the oven is to use once it is hot.",
   "We evaluated each listing for volume, legs, lid design, included tools and how the oven can be used on a stove, in coals or hung from a tripod. We then matched the picks to group sizes from a couple to a big family."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rjvPhmkDL._SL500_.jpg";
 

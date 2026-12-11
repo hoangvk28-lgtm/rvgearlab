@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No bivy sack makes winter safe by itself, and the useful question is what a listing actually states about cold. Some are full modular sleep systems with a stated comfort range, and others are reflective emergency bags that only say they work in snow and rain.",
   "Five options are compared here on stated temperature range, layers included, weight and bag size. Only three listings name an actual temperature range and only one uses the words 4 season, so the rest are marked as cold-weather emergency layers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

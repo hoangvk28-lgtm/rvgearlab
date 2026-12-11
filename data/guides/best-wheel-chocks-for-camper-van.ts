@@ -6,7 +6,7 @@ export const mainKeyword = "best wheel chocks for camper van";
 export const introParagraphs = [
   "A camper van needs chocks that grip a van-sized tire, store in a small cargo space and work on gravel, grass and pavement. This list compares rubber and hard-plastic chocks by their stated dimensions, weight and handling features like ropes and reflective strips. Pairs and four-packs are both included, because many van owners chock the front and rear of one wheel set or use them for a trailer too."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51WjFHVB+eL._SL500_.jpg";
 

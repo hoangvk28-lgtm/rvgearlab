@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Adults need a cot with real weight capacity, a long, wide surface and a frame that does not creak. Fit is the main issue, since a narrow cot makes sleep hard.",
   "These six range from an ultralight tent-pole cot to wide XXL steel cots. Width, capacity and packed weight set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

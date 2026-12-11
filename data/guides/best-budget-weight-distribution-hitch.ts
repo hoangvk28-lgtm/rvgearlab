@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The ball is the clearest example. Ball and sway control come first: the Eaz-Lift Elite-S includes a 2-5/16 inch ball, the Camco Eaz-Lift Elite arrives with the ball and sway-control ball pre-installed, and the HUSKY is packaged with a ball. Next comes sway control: the Elite-S builds it in, the Camco bundles a friction bar, the HUSKY includes sway control, the CUBELLIN includes a sway control ball, and the YATON's anti-sway claim is thin on detail. Treating the parts list as the price means comparing real value, and the table later in this guide lays that comparison out kit by kit.",
   "Stopping under $400 suits owners of mid-size travel trailers who want a complete kit without a pro installer, and first-time towers who would rather buy one box than assemble parts from three vendors. Owners of heavy fifth-wheel or large toy-hauler combinations, anyone who needs a published tongue weight rating on every part or buyers who want integrated sway control from an established maker should read the $500 guide linked below before deciding, since that tier is where integrated sway control becomes common and ratings are usually spelled out more fully."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31e-+qtmaRL._SL500_.jpg";
 

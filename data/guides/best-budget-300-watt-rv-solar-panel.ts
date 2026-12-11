@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Some picks here are a single rigid glass panel with nothing else, some are a folding suitcase with its own controller, and one is a two-panel kit that adds up to twice the headline wattage. A 300 watt label tells you the peak output under lab sunlight, not whether you also need to buy a charge controller, wire and mounting hardware to make it work.",
   "We evaluated each pick on what the listing includes, the cell technology behind the watt rating, and how the build is meant to be used. The cheapest option here is a long way below the rest on price, and that gap is explained in the entries below rather than hidden. Read the controller line first, because it decides your true cost."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51wcyyXklmL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot sand and direct sun are hard on dogs, so a shaded pop-up gives them a place to rest. The real questions are whether the tent is tall enough for your dog, how it stays put in wind and whether air can move through it.",
   "Four dog-specific shelters are compared here, from mini pop-ups to a raised cot with a canopy. All of them are shade aids and need your supervision."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

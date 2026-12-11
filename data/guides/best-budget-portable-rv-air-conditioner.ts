@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What the money buys moves with size. Around $276 to $360 you get compact bodies of 3,400 to 5,000 BTU, with a stated draw as low as 490W on the 5,000 BTU model Around $430 to $490 the listings add heating modes, quiet-operation figures and a carry bag. At $520 an inverter compressor and a dual-hose layout arrive, closing much of the gap to a rooftop unit. Every pick still needs a path for hot exhaust air out of the rig, and routing that hose through a window kit or a door flap is a few minutes of work. That venting setup is the true price of going portable.",
   "The right buyer to stop at this budget is the one whose main constraint is the roof, not the temperature. Tent campers, owners of rigs with a roof seal they refuse to disturb, and seasonal-site renters get immediate value. So does anyone who wants one cool bedroom in a big coach while a rooftop unit handles the rest, or a camper who needs a backup cooler for the hottest week of the summer. Whole-rig cooling in a 35-foot trailer is a rooftop job, and the rooftop guides linked at the bottom of this page cover it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41FU+A5qhZL._SL500_.jpg";
 

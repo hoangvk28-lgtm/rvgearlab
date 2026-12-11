@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Instant coffee makes iced coffee at camp with no stove, no filter and no cleanup. The challenge is picking a product that dissolves in cold liquid and still tastes like coffee over ice.",
   "These six cover jars, single-serve packets and Vietnamese-style sticks. We compared stated preparation, serving counts and how each is meant to be used cold, since a format that needs hot water is less useful for iced coffee."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

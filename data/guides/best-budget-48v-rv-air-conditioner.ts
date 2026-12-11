@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That native requirement trimmed the field. Plenty of 115 volt rooftop units show up for this search term and quietly ignore the voltage in the keyword, so we left those out, including a well-known 115 volt rooftop model that turned up in the results, because a misleading listing is worse than a short one. Five units genuinely accept 48 volt DC input. Three are rooftop or low-profile units with heat pumps, and two are hidden split systems built for trucks, campers and trailers. That split between bolt-on and build-it-yourself is the first choice to make.",
   "Budget is relative here, since a 48 volt unit costs more than a 12 volt split. The entry picks are the two hidden NEKPOKKA splits, the middle is the Gidrox heat pump, and the top is the TURBRO and the RecPro. The sections below tie each step up to a mechanism, such as inverter control, a supplied cable or a heat pump, so you can judge whether it is worth it for the rig you actually own, not the one in the brochure, and whether a hands-on install fits your skills."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hObg9Wm3L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lifted truck changes the geometry of every hitch, and a ball mount that fits a stock truck can leave the trailer nose-high. This guide looks at hitches and add-ons through that lens.",
   "The six picks range from full weight distribution systems to adapters. They are ordered by how clearly the listing states drop, receiver size, and weight ratings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31bjdJ8OuLS._SL500_.jpg";
 

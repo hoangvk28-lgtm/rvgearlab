@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A plug-and-play soft start skips the rooftop wiring: you connect it between the power source and the RV, so there is no cutting into the AC harness. That makes it the easiest route for owners who do not want to open the shroud, and it can move to another rig.",
   "Three ActiveStart models cover 20, 30 and 50 amp service. Two cheaper kits are included, and their listings do not describe a plug-and-play setup, so that is noted on each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31CPN8eiFtL._SL500_.jpg";
 

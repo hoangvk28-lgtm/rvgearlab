@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 8 gallon electric mini tank is a point-of-use heater for small RVs, conversions and extra sinks, not a gas heater replacement. This shortlist compares five 120V options on tank construction, certifications and size.",
   "Each listing was read for tank material, wattage, safety wording and stated dimensions, and the 120V amp draw is flagged for every pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31n-nqBmwmL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men's down bags differ from women's mostly in cut: more length, more shoulder room and less insulation at the hips. Only one listing here is labeled men's, so the rest are chosen for sizing that suits taller or broader men, with lengths and widths stated.",
   "Four down bags are compared, from a 15F men's NEMO to a wide-cut SYWSKW. Two non-down bags in the search results were left out, and several listings print no ISO figure, which is noted below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

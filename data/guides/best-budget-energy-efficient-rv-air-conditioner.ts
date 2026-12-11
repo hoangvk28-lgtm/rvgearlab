@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Not every efficient unit here is a conventional rooftop. Two picks run on 12 volt DC straight from a battery bank, one is a wall-mounted mini split with a published SEER2 figure, and two are 18,000 BTU rooftop units that still need 115 volt shore or generator power plus a 12 volt feed for the controls. Which design fits depends on whether your electricity comes from a campground pedestal or from batteries and solar, so that sorting happens before any ranking does, and a buyer with a pedestal can skip the battery-only picks.",
   "Budget changes the question, because efficiency features normally arrive with a price jump. The least expensive efficient options in this list get their savings from modest capacity or DC-only operation, while the large rooftop units spend more to deliver inverter control or a heat pump. When a listing quotes a saving, such as a percentage cut in consumption, read it as the seller's own figure and compare units on specs you can see yourself: BTU rating, airflow, noise level and supply voltage. Those are the numbers that stay true after the product page changes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31D6y4e5tuL._SL500_.jpg";
 

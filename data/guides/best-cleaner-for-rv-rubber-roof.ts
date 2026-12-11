@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rubber roof cleaner has two jobs that pull in different directions: lift dirt, chalking and black streaks, and leave the membrane supple instead of stripped. This guide focuses on cleaners that also condition or protect, so the main differences are container size, UV blockers and ingredient statements.",
   "The six picks are compared on what each listing says it removes, how much you get and whether it names protection claims. Every cleaner needs a rinse and a small test spot, and none replaces repairing cracks or failed seams."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RCldaoZgL._SL500_.jpg";
 

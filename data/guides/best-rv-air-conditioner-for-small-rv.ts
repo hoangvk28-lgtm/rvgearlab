@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A small RV needs less cooling than a big coach, and too much capacity is a real problem because an oversized unit cycles quickly and draws a heavy startup surge. Weight, roof height and the power your hookup can supply matter as much as BTU.",
   "The six picks include two Dometic rooftop units, a VEVOR rooftop unit, two portable or window units and a Coleman Mach fan motor. Each is compared on weight, power draw, noise and what the listing says about fit, with BTU and sound figures treated as manufacturer claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31CL-L4q20L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Brand-name sunglasses split into two camps. Designer labels like Versace and Armani Exchange sell frame shape, finish and a logo, while value brands sell polarized lenses and a spare pair for the price of lunch.",
   "This list puts three designer frames next to three value-brand polarized options. Each was compared on frame type, stated fit numbers, whether the lens is polarized, and what the listing says about use. The designer listings give limited detail, which is called out where it matters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

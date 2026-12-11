@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The picks here are water-based elastomerics sold for RV and low-slope roofs. They are described by their makers as acrylic latex or liquid rubber, and none of them is labelled polyurethane in its title. Reading the resin line on the label before you buy is the single habit that prevents a mismatch.",
   "We evaluated each coating on stated elongation, reflectivity, how it is applied and what size of container the money buys. Container size drives the ranking here: the 5 gallon Gardner pail sits at the top, with the one gallon cans bunched underneath, separated by small amounts and sizeable differences in what is in the kit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HDLaVYP6L._SL500_.jpg";
 

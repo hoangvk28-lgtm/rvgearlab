@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A motion-sensing lantern turns on when you walk past, which is handy for a 2 a.m. trip to the bathroom or a hands-full walk back to the tent. The differences are the sensing range, how long the light stays on and how much light you get.",
   "Five lanterns were compared on stated sensing range, brightness, battery type, auto-off timing and weather rating. Two near-identical BougeRV color listings were counted as one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

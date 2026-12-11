@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lead-free on a hose listing can mean very different things. Sometimes it names a standard such as NSF/ANSI 372 or CSA certification, and sometimes it is a plain material claim that covers only part of the hose.",
   "This list sorts hoses by how specifically each listing describes its lead-free status, then by length, fittings and flexibility. Even a certified hose is only one link in the chain, so the liner, couplings and any adapters all deserve a look."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51UnXnkVOrL._SL500_.jpg";
 

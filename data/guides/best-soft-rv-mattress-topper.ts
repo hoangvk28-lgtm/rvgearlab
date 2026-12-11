@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Soft comes in two very different forms. A fiber or bamboo-rayon pad feels fluffy and adds little height, while memory foam sinks and contours to your shoulders and hips for real pressure relief. Foam brings thickness, 2 or 3 inches in this guide, and thickness is the number to measure against your clearance. Then there is sizing: a regular queen is 80 inches long, and a short queen bed is about 75, so a queen topper can hang over the foot.",
   "The four picks here cover that range: a bamboo fiber pad made with RVs in mind, a plush gel foam from a known brand, and two budget foam options in 3 inch and 2 inch heights. They are organized by how soft you want the bed and how much height you can spare, and the sections below map each scenario to a named product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fiJ3oQMqL._SL500_.jpg";
 

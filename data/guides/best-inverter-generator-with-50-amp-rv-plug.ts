@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 amp plug on a generator tells you the socket shape, not the power behind it. A 50 amp RV service is two 120 volt legs, and the plug is rated up to 12,000 watts at 240 volts (50 amps times 240). The generators here run from 6,100 to 10,500 rated watts, so even the strongest cannot deliver a full 50 amps on both legs for long. Divide a unit's running watts by 240 and you get the amps available per leg: 25 amps at 6,100 watts, 37.5 amps at 9,000, and about 43.8 at 10,500, which are our arithmetic estimates, not manufacturer claims.",
   "We compared six units from $999.98 to $2,649.99 on the outlet layout their listings name, the running watts rather than the peak, tank and runtime, noise, weight and what ships in the box. Five of the six name a 120/240V 50A receptacle in their feature text; the sixth lists a 50A plug in its title only, and we flag that where it comes up. The picks differ most on how much of a 50 amp coach you can really run at once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "13 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51POF0PFgpL._SL500_.jpg";
 

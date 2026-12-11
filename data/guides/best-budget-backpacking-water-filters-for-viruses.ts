@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Four of these five picks are portable and two are built on 0.01 micron membranes, the size class where ultrafiltration reaches into virus territory. A third, the gravity bag, states bacteria and protozoa only. The fifth is a 0.2 micron RV cartridge that suits a base camp or rig, not a pack, and it is included because it is the one with a named bacteria and virus claim.",
   "Weight, flow and power all shape a real trip. A pocket filter weighs almost nothing, an electric unit saves effort but needs a charge, and a gravity bag fills while you set up camp. We sorted them by how much protection each states and how much hassle that protection brings in the field."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xXVFTCo9L._SL500_.jpg";
 

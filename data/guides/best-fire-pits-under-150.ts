@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 cap opens up stainless smokeless pits, grill-top steel pits and a propane burner, all within reach of one budget. The five picks run from about $72 to $150, so the question is less which pit burns and more which fuel and which extras suit your site.",
   "They were compared on construction, bowl or burner size, cooking surfaces, weight and fuel type. The ranking rewards the pit that does the most with wood, and the notes explain what the extra $75 over a $75 pit buys and what it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

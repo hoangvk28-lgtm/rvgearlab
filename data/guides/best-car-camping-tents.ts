@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping tents that attach to the back of an SUV, minivan or pickup give you a sleeping room you can walk into from the trunk. The big questions are how the sleeve seals to your vehicle and whether the tent also stands alone when you drive off.",
   "Six models are included, from an instant 6-person SUV tent to an 8 ft by 8 ft hatchback attachment. They are ranked by listed vehicle fit, floor size and rain rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Across these six picks the answer falls into three groups. Two Renogy Rover models bring a die-cast aluminum body, long-running software and proven lithium handling. Two mid-priced units add a phone app or a dedicated lithium mode. Two entry units keep a 50V input and a plain LCD.",
   "MPPT earns its keep in cold weather, when panel voltage rises and a tracking controller converts the surplus into charge current. That is why this guide skips PWM entirely and ranks the six on input ceiling, monitoring and chemistry support."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31JGXQpzPoL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping extension cord has to reach a power post across the site and survive rain, dew and being driven over by a bumper. Gauge, length and weather rating matter more than any extra feature, since a thin or soaked cord is a fire risk before it is an inconvenience.",
   "Five cords made the shortlist, from a 15 ft three-outlet cord to a 50 ft run and two cord reels. All are 16 gauge units rated 13 amps and 1625 watts, so this guide is about reach, handling and outlets, not heavy loads."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -6,7 +6,7 @@ export const mainKeyword = "best group 31 lithium rv battery";
 export const introParagraphs = [
   "Group 31 is the biggest common RV battery case, about 13 inches long, so lithium here can reach 165Ah in one box. The tradeoffs are cold handling, because a self heating model can charge in freezing weather while the rest stop, and weight, with 22 to 24 lb versus roughly a third of lead acid. These five were compared on capacity, cold behavior and price per battery."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/314ymYjL8yL._SL500_.jpg";
 

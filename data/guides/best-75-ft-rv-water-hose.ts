@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 75 foot hose is the longest most owners ever need, and at that length weight and pressure loss become real concerns. All six picks are 75 ft, 5/8 inch hoses, so the ranking follows certification wording, fittings and what comes in the box.",
   "A long hose is a purchase for specific sites, not a daily carry. This guide compares fittings, bags, thickness and cold range so you can pick one that will not frustrate you at the far end of a campground."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51SzjaZPyHL._SL500_.jpg";
 

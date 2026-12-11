@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Induction cooktops only heat magnetic cookware, and most lightweight camping sets are plain aluminum that will not work. If your RV or camp kitchen has an induction burner, you need pots with the right base.",
   "These five are home-style sets that suit RV and camp kitchens. We compared base wording, removable handles and set size, and flagged where the listing does not name induction compatibility."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

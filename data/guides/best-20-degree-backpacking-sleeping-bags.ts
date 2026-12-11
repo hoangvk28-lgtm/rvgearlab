@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few Amazon listings truly sell a 20 degree backpacking bag, and fewer print how that figure was measured. This guide has two genuine 20F bags and two nearby options, so read it as a short list built around an honest look at the ratings.",
   "A 20F label is usually closer to a lower limit than a comfort figure, so most sleepers will feel cool near that temperature. The ISO limit and extreme numbers on the Kelty are the only standardized figures in the group."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

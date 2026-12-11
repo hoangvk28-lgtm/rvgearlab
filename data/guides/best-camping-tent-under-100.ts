@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 you can buy a dry, easy-to-pitch camping tent for one to four people, as long as you accept simple fabrics and basic poles. The key is picking the right size and being honest about the weather.",
   "The five picks cover instant cabin, dome and solo bivy designs. Each is ordered by how well it matches a common camping style."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

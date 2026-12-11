@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy duty in a pop-up canopy comes down to the frame and the fabric, not the label. Danny Walker compared these five on listed tube thickness, fabric denier and any wind or rain claims, since those details separate a tent that survives a season from one that bends in the first gust.",
   "Every pick is a steel-frame commercial-style canopy from 10 x 10 to 10 x 20 ft. Picks were judged on stated frame details, fabric specs and anchoring kits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

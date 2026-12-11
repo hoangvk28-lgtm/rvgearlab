@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A battery box keeps a camping battery contained, held down and protected from splashes, but the right box depends on battery size and chemistry. Four boxes cover a small lithium battery, two group sizes of lead-acid and a double box for two golf-cart batteries.",
   "They were compared on which battery sizes they fit, ventilation, hold-down method and extras like ports. Always match the box to the exact battery you own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fiberglass poles flex and cost less than aluminum, which is why most dome tents ship with them, and why a cracked one is such a common repair. The four sets here cover diameters from 8.5mm to 11mm and lengths from 13.25 to 16 feet.",
   "I compared diameter, length, section count and what each set includes. Matching diameter and length to your old pole decides whether a set works."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

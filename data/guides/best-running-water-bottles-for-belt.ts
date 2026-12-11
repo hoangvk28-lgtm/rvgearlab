@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bottle on a running belt rides against your hip for miles, so it has to be small, stay put and not leak into your phone pocket. Size, clip design and valve type matter far more than capacity.",
   "These six cover complete belts with bottles, clip-on bottles that fit existing belts and refill sets. They are ordered by how well each solves the bounce and leak problem."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

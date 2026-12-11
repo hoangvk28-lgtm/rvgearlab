@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 600W solar generator sits one step above the phone-and-laptop class: it can run a fan, a car fridge or a small TV alongside the electronics. The catch is that panels are small and battery sizes range from 288Wh to 640Wh.",
   "Three LiFePO4 stations earned a place. Two ship with a foldable panel, and one is a bare station for those who already own solar, so panel wattage and battery size drive the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

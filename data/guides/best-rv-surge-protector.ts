@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Before you compare models, three decisions narrow an RV surge protector purchase more than any spec sheet. Is the rig 30 amp or 50 amp, since the plug decides which units fit. Should the protector be a plug-in that travels with the cord or a hardwired box bolted inside the rig. And do you want a protector that merely absorbs spikes or one that also disconnects at bad voltage. Each answer rules out most of the market.",
   "We compared six protectors from $17.59 to $399.99 that span those decisions: a hardwired 30 amp Power Watchdog, a WiFi 50 amp Power Watchdog, two GEARGO relay-and-app plug-ins, a plain 50 amp unit and a budget 30 amp unit. This is the hub guide, so each pick represents a type of buyer, and the sibling guides for 30 amp, 50 amp, EMS and travel trailers go deeper into each branch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ckfJZ9KAL._SL500_.jpg";
 

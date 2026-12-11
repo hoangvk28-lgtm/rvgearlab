@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The picks here span rectangular tarps around 11 by 9 feet, a hexagonal tarp sold in sizes up to 15 by 14 feet, a tarp with a small door at the head, and one hammock-and-fly combo. Waterproof ratings cluster at 3,000 mm, which is a typical level for a tarp, and weights run from just over a pound to about 26 oz. Two of the rectangular picks share the same 11 by 9 foot size, so the choice between them comes down to the kit and the waterproof detail.",
   "We evaluated each listing for stated size, shape, waterproof rating, seam treatment, guylines and stakes, weight and extras. We also noted how the fly attaches to the hammock trees, since a tarp that hangs on the same ridgeline as the hammock is simpler to pitch in the dark."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rhCofRVKL._SL500_.jpg";
 

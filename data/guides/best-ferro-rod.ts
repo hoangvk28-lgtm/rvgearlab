@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six rods here run from a slim 1/4 inch key-ring rod to a 1/2 inch by 6 inch bar, and the thickness is the first thing to compare, since a thicker rod has more material to shed and lasts for more strikes. The next thing is the striker, because a sharp 90 degree spine on the striker is what scrapes off the sparks cleanly. Handles, lanyards and extras like a whistle then decide how a rod rides in your kit.",
   "We evaluated each listing for rod diameter, stated strike count, striker design and what comes in the box. Strike counts and spark temperatures are maker figures, so treat them as upper bounds. Fire bans and campground rules apply to every fire you light, so check them before you strike a spark."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51FkCMmgYeL._SL500_.jpg";
 

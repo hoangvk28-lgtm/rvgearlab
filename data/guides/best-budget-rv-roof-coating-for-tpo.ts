@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That makes TPO the category where buying a coating alone is the riskiest move. Two of the six picks here are primers for exactly that reason, and the coatings are the ones whose listings name TPO directly rather than hoping it works.",
   "Judgment rested on whether each pick names TPO, whether a primer is part of the plan and how it describes adhesion. At the top of the price range sits the Liquid Rubber pail, the EZ On Coat and Vividye gallons are the cheapest ways in, and the primers sit between."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TkOeySV-L._SL500_.jpg";
 

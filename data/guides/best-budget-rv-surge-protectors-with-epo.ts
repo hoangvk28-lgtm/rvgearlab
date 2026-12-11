@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That makes EPO a simpler question than full EMS, which also covers delayed restarts and thermal shutoff. A budget buyer can ask one thing of each listing: does it say it cuts power, and under what conditions? In this guide, two units describe that behavior clearly, while four rely on analyzer lights and surge absorption. We sort them honestly so the difference is visible.",
   "Prices here run from the entry pick, an analyzer with a very large joule claim, up to a Bluetooth-equipped unit at the top. Use the comparison to decide whether automatic disconnect is worth the extra spend for your rig, or whether a clean analyzer and a long warranty fit how you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xdCwq7yOL._SL500_.jpg";
 

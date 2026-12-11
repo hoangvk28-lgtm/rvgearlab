@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Class V receivers are the big ones, and they usually take a 2.5 inch shank instead of the 2 inch shank on lighter hitches. The picks here all state a 2.5 inch shank, so the real questions are the drop you need, the rating you need, and whether the listing contradicts itself.",
   "Four are complete weight distribution hitches with anti-sway features, and one is a replacement shank. The entries say which is which, and flag where you should confirm the receiver size before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31HmXAfp5BL._SL500_.jpg";
 

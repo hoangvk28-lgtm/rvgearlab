@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hikers need a filter that fits a pack and treats the water they will actually meet, which is mostly streams and lakes. Six very different designs made the cut here: a squeeze bottle, two pumps, a group kit, a straw pack and a straw with a famous name.",
   "We ordered them by how well the listing documents flow, micron rating and test claims. None of these claims virus removal on its page, so add a purifier or tablets for international travel or low-flow sources."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

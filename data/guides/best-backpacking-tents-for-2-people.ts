@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person backpacking tent has to fit two sleepers, two packs and the weight of both. The sweet spot is a freestanding dome with two doors, which keeps each hiker's entry separate.",
   "These five are ordered by how well the listing proves weight, waterproofing and layout. Read the interior size, since some tents list room for two but leave little space for gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

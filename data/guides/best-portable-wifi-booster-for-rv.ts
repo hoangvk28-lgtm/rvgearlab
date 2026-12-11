@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable gear for RV internet falls into two groups: hotspots that bring cellular data and extenders that repeat a Wi-Fi signal. This list has three TravlFi-style hotspots plus a FREEBOT, one antenna and one extender.",
   "Picks were ordered by how clearly each listing states network type, battery and plan. Hotspots need a plan, and the extender needs an existing Wi-Fi source."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21M6L3qSD6L._SL500_.jpg";
 

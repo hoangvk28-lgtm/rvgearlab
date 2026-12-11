@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 300W power station handles a laptop, a small fan, camp lights and a phone or two at once, which is why it is the sweet spot for car camping. The numbers to watch are watt hours for runtime and whether the unit has an AC outlet at all.",
   "Six 300W-class stations are compared, from a Jackery Explorer 300 to budget lithium units around 250 to 290Wh. One Anker model is a DC-only design with no AC outlet on its listing, which the write-up flags."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

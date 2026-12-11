@@ -7,7 +7,7 @@ export const introParagraphs = [
   "TPO is a smooth thermoplastic roof membrane, and sealants that cling to rubber do not always cling to it. The label should name TPO, and the sealant type should match the joint, flat or vertical.",
   "The six picks cover self-leveling lap sealants, a non-sag sealant and a coating gallon. They are ranked by how plainly the listing names TPO, and none of them should be used on the wrong joint orientation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51d3vF6nweL._SL500_.jpg";
 

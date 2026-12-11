@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars gets you either an ultralight Tyvek sheet or a large family ground cloth, and the two jobs are very different. The cap also reaches tent-matched cuts for 4-person tents and the Naturehike Village.",
   "Five footprints fit, ordered by how many tents each suits. They range from a 5 ounce backpacking sheet to a 13 by 9 foot sheet with stakes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

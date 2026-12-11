@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A collapsible light shrinks to the size of a phone or a soda can and pops open into a 360 degree lantern. That makes it the easiest camp light to leave in a pack all year.",
   "Five distinct collapsible models are compared here on packed size, stated light output, power source and water rating. Listings that skip a spec are noted so you know what to check."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

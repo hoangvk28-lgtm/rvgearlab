@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sunlight breaks down roofing materials, so a UV resistant coating is a major part of protecting an RV roof. The choice comes down to chemistry, because silicone, acrylic and liquid rubber behave differently under ponding water and heat.",
   "Six coatings are compared here, from a 100 percent silicone formula to rubber-roof specific pails. The notes explain which product suits which roof and what primer step to expect."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41n+5NlNnEL._SL500_.jpg";
 

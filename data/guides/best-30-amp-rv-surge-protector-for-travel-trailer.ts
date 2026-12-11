@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A travel trailer spends its life plugging into whatever pedestal the campground has, and the surge protector hangs off the end of that cord, outside, in the weather, at an outlet you do not control. That makes the physical details matter as much as the electrical ones: how the unit sits against the pedestal, whether the cover keeps rain off the plug, whether anyone can walk off with it, and whether it simply passes bad power through or actually disconnects it.",
   "We compared six plug-in 30 amp units priced from $29.99 to $75.27 with a trailer owner's routine in mind: set up at a pedestal, leave for a day trip, come back to a storm. The picks below separate the ones that publish a voltage cutoff from the ones that only light up a fault chart, and flag the one that ships with a lock ring. Hardwired and Bluetooth models are covered in our sibling guides, so this one stays on simple, portable protection for 30 amp trailers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41FL6hH-izL._SL500_.jpg";
 

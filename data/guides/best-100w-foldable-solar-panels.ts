@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100W foldable panel is the sweet spot for keeping a small power station topped up on a weekend trip: light enough to carry, big enough to add meaningful charge by afternoon. Real output usually lands below the label, so efficiency and angle matter as much as the watt number.",
   "These six all state 100W and fold flat, and they were compared on weight and folded size, the connectors in the box, waterproofing and built-in USB ports. Prices run from under $70 to about $145."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

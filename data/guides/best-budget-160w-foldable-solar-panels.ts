@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That matters because a 160W panel is usually bought to refill a mid-sized portable power station, and the refill time decides whether a weekend works. A panel that reaches the station's input limit finishes the job sooner than one that cannot, and a panel whose voltage overshoots the input simply gets clipped or refused. Wattage is only half of the question, because voltage and connector decide whether the power reaches the battery at all. Plenty of buyers pick a bigger number and then discover their station never uses all of it.",
   "This guide ranks budget foldables near the 160W mark by what they can realistically feed a station in a day of camping, then by folded size, weight and the cable set in the box. The panels range from a 100W step-down to a 220W oversize option, so you can match the panel to the station rather than to a headline number. Each entry names the voltage, folded size and cable set that decide how it behaves in practice, and the ranking follows daily usefulness, not the biggest label on the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ep2MH1OaL._SL500_.jpg";
 

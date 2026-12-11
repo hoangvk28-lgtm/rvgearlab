@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 foot heated hose covers most pedestal and spigot layouts, from a trailer parked sideways to a site with the water post behind a tree. Every pick here is titled 30FT, so the real comparison is bore size, thermostat style and how each maker seals the fittings.",
   "Prices run from under 45 dollars to nearly 80, and the cheapest hoses carry the same -45°F headline as the dearest. The list shows what the extra money adds, from a 5/8 inch bore to a plug light and overheat protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414KSZbLg8L._SL500_.jpg";
 

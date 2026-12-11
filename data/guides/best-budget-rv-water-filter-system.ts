@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The budget end of this market sells stages, not brands. Two stages, such as the 0.5 micron carbon block paired with a 5 micron element on the OKBA, cost $53.99. That pairing splits the job into coarse and fine, which is the logic of every multi-stage design. A pair of two-stage hose filters costs $69.98. A 3 gpm unit with a stated 125 psi ceiling costs $93.01, and the ultrafiltration kit costs the most because it adds a membrane stage. A $19.99 pair of refill cartridges rounds out the list, and the order of the picks shows how each extra stage or part changes the bill.",
   "Stopping at $150 makes sense for owners who want real two-stage protection without a whole-house price. Seasonal campers who fill from varied sources, full-timers who move between regions and anyone who has watched a cheap hose filter clog in a single trip all fit here, because each of them gains a lot from a proper first stage. Owners who need a certified microbial standard should keep looking, because several listings here make claims without naming one, and the water-filter guides at higher prices are the better place to search for a named standard."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lywMyFAaL._SL500_.jpg";
 

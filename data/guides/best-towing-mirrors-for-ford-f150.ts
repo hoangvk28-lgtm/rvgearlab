@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks below come from different year ranges, as stated in each listing, from the 2004 to 2014 trucks through the 2015 to 2020 generation and the 2021 and newer clip-on. Two of them are single-side mirrors, so check the pack contents before you assume you are buying a pair.",
   "Telescoping reach, heated glass and LED signals are the features worth paying for if you tow often. If you tow now and then, a clip-on extension at a lower price may be enough. Each year range quoted here is taken from the listing for that pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41VdpqASQCL._SL500_.jpg";
 

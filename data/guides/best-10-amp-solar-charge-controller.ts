@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At 10A you can pass roughly 120W of panels on a 12V battery, so the PWM versus MPPT question is smaller than it is on big arrays: with one or two small panels, the watts MPPT can recover are modest. This guide covers six 10A controllers, three PWM and three listed as MPPT, so you can decide whether the extra tracking is worth it at this size.",
   "This guide keeps to the numbers each listing states, such as BougeRV's 150W at 12V, and flags which units are 12V only. Two VUICCI listings carry the same description, which is noted here rather than presented as a difference."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414CNzptfLL._SL500_.jpg";
 

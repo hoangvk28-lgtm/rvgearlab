@@ -6,7 +6,7 @@ export const mainKeyword = "best generator for 50 amp rv";
 export const introParagraphs = [
   "Running a 50 amp RV from a portable generator takes more than a 50A sticker. You need an outlet that matches your RV plug, and enough running watts that two air conditioners do not trip the unit. Of the picks here, three listings state a 50 amp socket and a size that makes sense for a big rig. Their listings do not name the receptacle model, so confirm 14-50R or L14-50R before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QozbxH6mL._SL500_.jpg";
 

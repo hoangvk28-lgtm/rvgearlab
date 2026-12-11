@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Vans have little space and little power, so the water heater has to be compact, simple and easy on the battery. A direct-fit 6 gallon tank saves cutting, while a small electric mini tank suits a sink and a shore plug.",
   "The six picks include four 6 gallon propane units, a tankless propane heater and a 2.5 gallon plug-in mini tank. Check the opening size before buying, since vans rarely have a standard cutout."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31C9-MLFxNL._SL500_.jpg";
 

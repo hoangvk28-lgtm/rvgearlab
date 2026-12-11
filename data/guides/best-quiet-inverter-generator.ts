@@ -6,7 +6,7 @@ export const mainKeyword = "best quiet inverter generator";
 export const introParagraphs = [
   "A decibel number means little without a distance and a load, and generator listings rarely give both. Westinghouse says as low as 52 dBA, while Champion states 64 dBA at 23 feet, and those are not the same kind of claim. Quiet also costs something real: smaller engines, less power, or a higher price. We ranked six inverter generators by how honestly each trades quiet for output."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51-m5Zc9kjL._SL500_.jpg";
 

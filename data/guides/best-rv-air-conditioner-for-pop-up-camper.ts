@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pop-up camper changes the air conditioning question completely. The roof folds, the walls are canvas, the weight limit is low and the electrical supply is often a single 15 or 30 amp hookup, so a standard rooftop RV unit is a poor default and a small plug-in unit is often the better answer.",
   "The six picks cover a window unit, two portable units, an 18,000 BTU rooftop unit for comparison and two Dometic parts. Each is compared on weight, power draw, noise and what the listing says about mounting, with BTU and sound figures treated as manufacturer claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31vy2mkmnzL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 you can protect a 50 amp coach with an analyzer, a display and an automatic shutoff, but not with a name-brand energy management system. All six picks are plug-in surge protectors that sit between the pedestal and your power cord.",
   "Matching your RV's amp service comes first, because a 30 amp unit cannot protect a 50 amp rig. The list then ranks the units by what you get for the money, from basic wiring lights up to a screen that shows live voltage and current."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

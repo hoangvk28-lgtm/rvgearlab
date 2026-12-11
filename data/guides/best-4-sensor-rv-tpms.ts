@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four sensors cover exactly four tires: a tandem-axle trailer, a pickup, or a small motorhome without duallies. That keeps the kit simple and cheaper, but it also means a truck and trailer together need a second kit or a bigger set.",
   "Only four sets made this list, so each gets a full look at pressure range, display style and sensor battery. Where a listing leaves out a spec, the entry says to confirm it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GMmECE5hL._SL500_.jpg";
 

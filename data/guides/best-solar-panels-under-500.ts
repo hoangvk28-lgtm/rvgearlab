@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred dollars is the array tier: 400W to 800W for a van roof, a cabin shed or a large power station. The five picks cost from about $230 to $490 and split into rigid sets and foldable portable panels.",
   "At this scale voltage, wiring and mounting matter as much as watts. The notes below explain what each pick needs from the rest of your system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this guide sorts the five picks by how they rock, how much weight each is rated for, and how easily you can stand up from a seat that moves. Capacity ranges from 250 to 400 lb, and the two ends of that range suit very different campers. Weight ratings, seat height and fold size are all stated plainly, so a camper can match a chair to body size and storage space before ordering.",
   "We compared the listings with campsite use in mind, including gravel pads, grass and the patch of sloped dirt beside an RV door. Seat height, armrest style, frame material and carry weight all weighed in alongside the rocker design itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wNRPSqkXL._SL500_.jpg";
 

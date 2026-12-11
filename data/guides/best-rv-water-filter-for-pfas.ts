@@ -7,7 +7,7 @@ export const introParagraphs = [
   "PFAS are persistent chemicals that standard sediment filters do not target, so a buyer needs a carbon-based product that names them. Only a couple of the listings here name PFAS, and the ranking says so.",
   "Each pick was read for PFAS wording, media, micron stages and capacity, and products that do not name PFAS are included as general RV filters with that gap noted."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51oVLgBb5RL._SL500_.jpg";
 

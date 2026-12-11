@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hiking watch for men at this price is a digital outdoor watch, not a GPS unit. The useful functions are a compass, a reliable backlight and water resistance, with an altimeter and barometer as a bonus on the best model.",
   "These four watches are ranked by how many hiking functions the listing actually names. None describes GPS tracking or satellite features, so they replace a wrist compass and timer, not a navigation device."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

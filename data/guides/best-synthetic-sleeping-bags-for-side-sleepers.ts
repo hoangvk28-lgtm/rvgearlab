@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleepers need a bag that lets the knees bend and the elbows move, which is where a snug mummy cut fails. Synthetic fill adds the benefit of staying warm when damp, so these bags suit wet-weather camping as well.",
   "Few listings target side sleepers directly, so this guide covers three bags whose shape descriptions fit the need: two spoon-cut NEMO lines and a tapered rectangular Sea to Summit. Each is described by its printed cut, rating and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

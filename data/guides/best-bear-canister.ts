@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here run from a small BearVault for overnight trips to a large BearVault for a week or more, two lighter UDAP canisters and a soft bear bag hanging kit. Capacity is measured in liters or cubic inches, so work out roughly how many days of food each holds before you choose. Weight also changes quickly once the can is full.",
   "We evaluated each listing for certification, capacity, weight, lid design and carry features. Interagency Grizzly Bear Committee (IGBC) certification is tested with captive grizzlies, but it is not approval everywhere, since some land agencies name the models they accept. Check the rules for your destination before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41XC4jR1stL._SL500_.jpg";
 

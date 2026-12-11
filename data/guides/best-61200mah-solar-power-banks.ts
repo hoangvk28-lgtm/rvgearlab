@@ -9,7 +9,7 @@ export const introParagraphs = [
   "Three products made this lineup. The ReeZar at $29.99 is the one that states the exact 61200mAh figure and adds three recharge routes. The 66800mAh bank at $49.99 is the largest cell and doubles as a lamp. The Luvknit 20000mAh at $16.99 is included as the lightweight alternative for buyers who find the big units too heavy. We evaluated them on stated capacity, output wattage, recharge options, built-in cables and weight, leaning on published specifications and owner comments, and we make no claim of personal bench trials.",
   "A practical way to think about these banks is as a pantry rather than a faucet. A big bank holds a lot, then hands it out at the speed its ports allow, and refilling it is a slow, planned event. In an RV that means topping it up while parked at home or plugged in at a campground, then drawing it down over days of dry camping. Used that way, a single bank can keep phones, a lantern and a small fan alive through a long weekend without ever touching the coach batteries, which is the real reason to buy one this large."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

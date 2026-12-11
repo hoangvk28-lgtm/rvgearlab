@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An eight-person cabin tent lives or dies by its floor plan. The label counts sleeping bags in a row, so the real test is how many air mattresses fit and whether a divider and a porch make the space livable.",
   "Three tents made it onto the list after the listings were checked for a stated 8-person rating, a measured floor and real weather details. Each takes a different approach to porch space, rooms and cost."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

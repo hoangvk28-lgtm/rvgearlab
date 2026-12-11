@@ -6,7 +6,7 @@ export const mainKeyword = "best group 31 rv battery";
 export const introParagraphs = [
   "Group 31 is a case size, not a promise. The same 13 inch box holds a lithium house battery, a dual purpose AGM that can also crank an engine, and a plain starting battery that will die in a few deep discharges. We sorted six listings by what they actually do, then compared stated cycles, cold amps, case dimensions and price, so you can match the label on the shelf to the job in your rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417+GZd8LKL._SL500_.jpg";
 

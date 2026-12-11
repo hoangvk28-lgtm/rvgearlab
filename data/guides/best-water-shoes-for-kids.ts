@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids go through water shoes fast, so the useful questions are practical: can a child pull them on alone, do they drain quickly, and do the soles grip wet pool decks and rocky shores. A wide toe box and a flexible sole matter too, since children's feet are still growing.",
   "Six pairs were compared on listed closure, outsole, toe protection and fit details. Prices are low across the board, so the real differences are in how the shoes are put on and what protection the listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

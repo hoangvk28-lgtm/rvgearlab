@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 you are buying a hatchet more than an axe, so the question is which one holds an edge and survives a season. Handle material, steel type and the sheath matter more than the brand.",
   "These four run from a hand-forged hatchet with a hickory handle to a 10 inch mini hatchet. They are ordered by build quality, then size and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

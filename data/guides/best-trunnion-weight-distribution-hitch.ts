@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Trunnion hitches slide the spring bars in from the side, which gives more ground clearance and higher capacities than most round bar designs. This shortlist has three Fastway e2 kits, a CURT TruTrack 2P, a Draw-Tite listing with almost no specs and a CURT replacement bar.",
   "Ratings are quoted from each listing, and the listings that state none are flagged. One entry is a part, not a hitch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ZjOf+aK6L._SL500_.jpg";
 

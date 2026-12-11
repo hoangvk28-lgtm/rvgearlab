@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The number 1000 on an inverter box can mean three different things: watts it can hold all day, watts it can hold for a few seconds, or a figure that is really the surge. Every product below calls itself a 1000W inverter, but the useful question is which of those the number describes and what it can run for an hour, not for a second.",
   "We compared six products priced from $55.98 to $682 and kept the boundary strict: the continuous rating is the number that counts, and short-lived boost modes are noted separately rather than credited. A 1000W inverter at 12V pulls roughly 83A before conversion losses, closer to 93A once those are included, so the battery side matters as much as the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41tS2VwPrZL._SL500_.jpg";
 

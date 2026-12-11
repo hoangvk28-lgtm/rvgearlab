@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this shortlist leans toward quick rain-safe times and coatings that bond to rubber, TPO and metal without a primer. A product built for a whole roof in a 5 gallon pail would sit mostly unused, so container size matters as much as chemistry here.",
   "Scoring looked at how each pick handles movement, how quickly the listing says it is rain-safe or recoatable, and what substrates it names. The most expensive picks are RV Roof Magic and the Gardner Turbo-Dri pail; the cheapest way in is the Tenee gallon."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ndaIxfcuL._SL500_.jpg";
 

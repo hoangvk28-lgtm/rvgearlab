@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Vest flasks look nearly identical, and the real differences are in the bite valve, cap width and what the box contains. A soft flask that shrinks as you drink keeps water from sloshing against your chest.",
   "These five are all 500 ml (17 oz) TPU flasks at about the same price, so the order comes from cap, valve and cleaning details. Each is a real fit for a vest front pocket."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

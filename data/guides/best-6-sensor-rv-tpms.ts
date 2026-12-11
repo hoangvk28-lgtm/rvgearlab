@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six sensors cover a tri-axle trailer, a dual-rear Class C or a pickup with a two-wheel trailer. This shortlist compares six-sensor kits on booster inclusion, sensor type and stated pressure range rather than on screen size alone.",
   "Two Tymate kits include a booster, one B-Qtech kit uses flow-through sensors with a repeater, and one Marcala kit uses a hub with a short range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51+7T-HYBiL._SL500_.jpg";
 

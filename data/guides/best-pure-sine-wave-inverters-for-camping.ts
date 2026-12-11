@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pure sine wave output copies household power, which matters at camp when you charge laptop bricks, run a CPAP-style electronics load or start a small motor. A stepped modified sine inverter can buzz or run hot with that gear, so the waveform is worth paying a little more for.",
   "Four pure sine models are compared, from a 300W plug-in unit to a 3000W battery-bank inverter. Each was judged on the wattage it states, how it connects to power, the outlets it offers and the protections it lists."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

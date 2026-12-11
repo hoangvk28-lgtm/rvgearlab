@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 degree bag is a summer tool, and for backpacking the number that matters next to the rating is what the bag weighs and how small it packs. Few listings pair a 50F figure with a backpacking use, so this guide covers three that do, and leaves out bulky big-and-tall car-camping bags.",
   "The picks are ordered by how well the listing documents weight, packed size and temperature. All three suit warm-weather trips; none replaces a warmer bag for cold nights."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

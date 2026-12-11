@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A replaceable sensor battery turns an end-of-life sensor into a coin-cell swap instead of a new sensor. Only the two TST 507 kits here state user-replaceable CR2032 batteries; the GUTA and EEZTire listings do not say.",
   "The picks are ranked by what each listing states about sensor batteries. A low-battery alert is not the same as a replaceable battery, so that difference is noted."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51UlBrtjzZL._SL500_.jpg";
 

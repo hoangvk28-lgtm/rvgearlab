@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $20, tent fans are almost all small ceiling-style units that hang from the tent roof and run on a built-in battery. Three of them are worth buying, and they are close cousins, so the differences come down to battery size, wind modes and how long a charge lasts.",
   "That is a short list on purpose. The three are ordered by how much runtime and control each adds for the money, with the best-equipped model first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

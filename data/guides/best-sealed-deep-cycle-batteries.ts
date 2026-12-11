@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sealed deep cycle battery has no caps to open and no water to top up, which makes it a sensible choice for a camper where the battery rides in a van, a truck bed or a tent-side box. The sealed case is spill-proof, though it still has pressure valves, so it needs some air space and a charger with the right profile.",
   "Five sealed AGM or SLA batteries are compared, from a 55Ah two-pack to a 150Ah unit. Each was judged on capacity, size, the temperature range its listing states, how it handles storage and what the warranty covers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

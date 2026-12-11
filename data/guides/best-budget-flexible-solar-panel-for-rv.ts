@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That freedom has a cost in lifespan and heat, which is where budget flexible panels get judged. Without an air gap, a panel stuck flat to a roof runs hotter, and heat reduces output. The shortlist below leans on what each listing says about cell type, build material and how the panel attaches, since those details decide how long the panel will still perform.",
   "We evaluated five panels and kits by comparing their stated bend limits, thickness, weight and controller options. Rather than quote prices, we describe each pick's position. The entry pick is a 100 watt panel at the low end, and the top is a two-panel 200 watt kit, with a clear mechanism behind every step between them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oo9cT1ZmL._SL500_.jpg";
 

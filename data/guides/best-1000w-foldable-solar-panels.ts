@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings offer a true single 1000W foldable panel, because that much solar normally comes as several panels wired together. This guide is honest about that, ranking the one foldable 1000W unit alongside the two flexible 1000W sets that buyers with a large battery bank actually shop.",
   "Three setups made the cut. They were compared on listed wattage, system voltage, connector types, how they mount or carry, and what the box includes, since a 1000W array only works when its voltage and controller match the rest of the system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

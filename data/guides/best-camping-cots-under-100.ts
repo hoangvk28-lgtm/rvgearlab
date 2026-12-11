@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cot lifts you off cold ground and gives a flat, firm sleeping surface, but cots under $100 mostly save money on weight capacity and padding. Knowing which corner is cut helps you pick well.",
   "The three cots here cover roomy, sturdy and plain budget options, and the two pads add cushion for a bare cot. Frame strength and setup effort set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

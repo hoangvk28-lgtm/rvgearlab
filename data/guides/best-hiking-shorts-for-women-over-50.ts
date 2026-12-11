@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women hiking after 50 usually want the same things at any age, only with less patience for pinching waistbands, thin coverage and pockets that spill. Comfort, sun cover and easy fit decide the best pair.",
   "No listing here targets an age group, so these picks were chosen on features that matter to comfort-first hikers: elastic adjustable waists, UPF 50+ fabric, longer inseam options and secure pockets. Ordering runs from the most versatile to the simplest."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

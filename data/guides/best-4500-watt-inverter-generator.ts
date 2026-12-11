@@ -6,7 +6,7 @@ export const mainKeyword = "best 4500 watt inverter generator";
 export const introParagraphs = [
   "The 4500 watt class is where an inverter generator starts to carry an RV air conditioner and a few extras, and also where prices stretch from $309 to $902.62 for what looks like the same label. The real differences are running watts of 3500 to 3700, whether you get electric start or dual fuel, and weight between 53 and 61 lbs. We ranked the five by what the listings actually document."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Q6Dab5ADL._SL500_.jpg";
 

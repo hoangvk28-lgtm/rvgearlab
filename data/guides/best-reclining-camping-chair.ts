@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover three styles. Several offer four positions from upright to about 150 degrees with a removable footrest, one is a zero gravity lounger on mesh, and one is a six-legged design that spreads weight for stability on soft ground.",
   "We evaluated each listing for the angles it states, how it holds a position, and what it adds for long lounging, including pillows, trays and cup holders. Capacity runs from 265 to 300 lb where stated, which suits most adults but not the heaviest frames, and we noted weights and folded sizes for transport. Where a listing leaves capacity unstated, confirm it before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+dT2pnvrL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "These picks are all aimed at trailer axles: one, two or three of them. We compared how many positions each kit tracks, how it handles the parked state and whether the display can follow you to a tow vehicle with more tires. Every sensor is an external screw-on type.",
   "Prices run on capacity. The entry picks cover a single axle pair with solar charging, the middle gives six sensors for a tandem plus spare, and the top pick brings twelve sensors and a copper-core build. Match the axle count before anything else."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51BVVxRSauL._SL500_.jpg";
 

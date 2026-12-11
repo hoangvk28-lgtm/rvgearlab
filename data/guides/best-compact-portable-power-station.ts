@@ -6,7 +6,7 @@ export const mainKeyword = "best compact portable power station";
 export const introParagraphs = [
   "Compact power stations are handy for laptops, CPAP machines and phones, but none of these four can run an RV air conditioner or list a TT-30 outlet. They range from 89.6Wh to 192Wh and from 2.54 lb to 5.84 lb. We ranked them by output, capacity, weight, and recharge flexibility, with prices from $69.99 to $199.99."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41afM-yvDTL._SL500_.jpg";
 

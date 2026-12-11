@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Every pick here is a 12V, 100Ah, 1280Wh LiFePO4 drop-in, and the six sit within a narrow price spread. That tight spread is the point of this shortlist: the choice comes down to the box it fits, the BMS amperage printed in the listing, the cold-weather behavior and the cycle claim, not to a large jump in capability.",
   "The budget case is easiest to make per year of use. A drop-in lithium battery costs more up front than lead-acid, yet it carries a cycle claim in the thousands, takes a charge faster and leaves the roof of a camper or the floor of a tent trailer carrying far less weight. Below, the group size and the cold-charge details do the sorting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41LrX9sBSgL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tankless RV water heater trades a stored tank for a gas burner and a fan, so the specs that matter are BTU, the GPM figure at a stated temperature rise, the opening it fits and the 12V power it needs. Headline GPM is a maximum, and a listing without the inlet and outlet temperatures is incomplete.",
   "This guide ranks five propane units on those numbers and leaves the tank-versus-tankless debate to the parent water heater guide. Every pick needs 12V for its controls, so confirm your battery and gas supply before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41UTi9wwvSL._SL500_.jpg";
 

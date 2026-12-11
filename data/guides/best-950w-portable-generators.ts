@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few small generators state a 950 watt rating, and only one listing here does. The second pick is a 900 rated watt unit that sits 50 watts below, shown as the nearest fit so buyers can compare a stated 950 with a tried-and-true 900.",
   "Both are 71cc two-stroke units that burn mixed fuel, so they suit lights, fans and chargers for a weekend rather than a camper's air conditioner. They were compared on rated watts, weight, tank, runtime, mix ratio and outlets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

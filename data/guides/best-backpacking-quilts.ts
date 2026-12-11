@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backpacking quilt drops the back insulation that your pad already provides, which saves weight and gives you room to move. The quilts here range from a 1 lb 11.2 oz down model to a 35 oz synthetic, and two cheaper down blankets are included as nearest fits.",
   "Each is ranked on printed comfort or limit ratings, fill and weight, and footbox and strap features. Listings that show no ISO figure are flagged so you can plan around them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

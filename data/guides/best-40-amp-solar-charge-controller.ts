@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 40A controller passes about 480W on a 12V battery or 960W on 24V, which fits a mid-size RV roof. Five of the six picks here are MPPT and one is PWM, so the question this guide answers is whether MPPT is worth the premium at 40A, and which listings back their claims.",
   "This guide quotes only the PV limits and efficiency figures each listing states, and this guide flags listings that leave them out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Q5-MTPdqL._SL500_.jpg";
 

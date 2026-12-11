@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Travel trailers get heavier with every trip, and their sway behavior changes as cargo shifts. This guide starts from tongue weight and campsite habits rather than from brand names.",
   "We evaluated listings for stated ratings, adjustability and out-of-box readiness, then ordered the picks from complete kits to accessory add-ons so you can see what each step costs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31BDM4HumbL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Four numbers matter most: flow rate in gallons per minute, how high and how far the pump can push, how much current it draws from a 12V source and how well it protects itself when it runs hot or runs dry. A 150 liter, 40 gallon tank at 12 GPM empties in a few minutes in theory, and real-world times run a little longer.",
   "We compared the six on stated flow, lift, blade design, power cables, thermal protection and what is included in the kit. The list runs from the most complete kit to the simplest pumps that share the same 12 GPM headline. Where a listing gives two different lift figures, we quote the more cautious one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51bLHltFIFL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred dollars is the top of the instant-tent range for casual campers. Floors reach fourteen feet, frames lock in a minute and some tents add air beams or a screen room.",
   "Six tents are ranked from the best overall balance down to specialist options. Each is judged on stated floor, frame style, rain rating and where the money goes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

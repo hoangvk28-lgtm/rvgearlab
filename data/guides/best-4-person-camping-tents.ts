@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A four-person camping tent is the default family size, and also the one where labels mislead most. A 9 by 7 ft floor fits four sleeping bags but not four people with packs, so the numbers behind the label matter.",
   "Six tents were kept, mixing dome tents, an instant pop-up and a tent with a built-in vestibule. They are ranked by floor measurements, rain protection and the small details that make a weekend easier."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

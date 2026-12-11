@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys a real heater, though not a safe tent heater by itself. Most picks here are small radiant propane units meant for open air, and one is an electric ceramic model for powered sites.",
   "Four heaters make the list, ordered by how much usable warmth and protection each offers. Every flame heater needs ventilation and a carbon monoxide alarm."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

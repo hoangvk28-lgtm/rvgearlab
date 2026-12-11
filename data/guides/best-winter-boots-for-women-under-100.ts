@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's winter boots under $100 range from true waterproof duck boots to soft fur-lined booties that are really cold-weather shoes. Knowing which is which matters, because a faux-fur lining is not insulation and a bootie is not a snow boot.",
   "Five pairs were compared on shell, lining, outsole and closure, with prices running from about $22 to $58. One is a bootie slipper and its entry says where it fits and where it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

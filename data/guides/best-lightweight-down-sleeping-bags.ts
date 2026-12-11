@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lightweight down bags promise the lowest carry weight, but listing details vary a lot, from bags with weight, pack size and ISO ratings printed to bags that print only a fill name. This guide favors the ones that put numbers on the page.",
   "Four down bags are compared, with the two Naturehike CW listings counted as one line. All of them sit near the 1.3 to 3.6 lb range depending on the version you choose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cold-weather camp blanket has to do more than cover you. It has to block wind, shrug off damp ground and keep working when dew or drizzle sets in, or it just becomes a heavy rag.",
   "These five span merino-lined and wool options, a waterproof stadium fleece, a puffy synthetic quilt and a foil emergency layer. Windproofing and insulation type set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

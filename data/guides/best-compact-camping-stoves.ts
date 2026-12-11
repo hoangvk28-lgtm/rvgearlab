@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A compact camping stove is the one that fits in a glove box or a bin without eating space for the cooler. Unlike backpacking burners, these are judged on stability for a real pan and ease of ignition as much as on size.",
   "The five picks cover a folding butane burner, a dual-fuel cooker, two mini stoves and an eleven-piece cook set. Each is for outdoor use only, and each fuel type has its own cold and wind limits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

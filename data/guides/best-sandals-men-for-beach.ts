@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach sandal gets wet, sandy and salty, so the usual comfort checklist changes. Water-friendly uppers, a footbed that does not soak up the ocean and a sole that grips when it is slick matter more than looks.",
   "Six men's pairs are grouped here by how they handle the shoreline: a strapped sport sandal, a slide, two arch-support styles and two budget flip-flops or slides. Each listing was read for materials, closure type, rinse-off advice and sizing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

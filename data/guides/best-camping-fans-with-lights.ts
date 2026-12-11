@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping fan with a light saves packing a separate lantern and hangs from the same hook. The trade-off is battery sharing, since the fan and the light draw from one pack.",
   "Six units made the list, from a 30,000mAh lantern fan down to a pocket fan with 500-lumen LEDs and a D-cell lantern fan. They were sorted by pack size, light output, runtime and mounting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

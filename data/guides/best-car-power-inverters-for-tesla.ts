@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Tesla's accessory outlet does not always behave like the 12V socket in a gas car, so inverter listings that name Tesla and an 11 to 17V or 16V range are the ones worth shortlisting. Plenty of cheap inverters only state a plain 12V range, which is the main trap for Tesla owners.",
   "Five plug-in inverters name Tesla in the listing, ranging from 150W to 300W. They were compared on stated voltage window, continuous watts, ports and the load warnings each listing carries."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

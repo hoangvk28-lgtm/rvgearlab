@@ -6,7 +6,7 @@ export const mainKeyword = "best brushless rv vent fan";
 export const introParagraphs = [
   "A brushless motor has no carbon brushes to wear out, so a roof vent fan that runs every night on a house battery tends to stay quieter and draw less current over its life. This list is limited to 14x14 fans whose listings actually name a brushless motor, and ranks them by the specs that matter when you sleep under them: stated noise, speed range and warranty. Each pick is compared against its neighbours rather than scored in isolation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31DFhRiLB3L._SL500_.jpg";
 

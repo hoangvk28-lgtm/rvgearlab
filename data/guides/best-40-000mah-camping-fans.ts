@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 40,000mAh camping fan is a big battery for multi-night trips with no hookup, and only one current listing names that exact size. This guide leads with it and adds two near-size alternates, which it labels clearly.",
   "Each pick was compared on listed pack size, runtime on low and high, swappable batteries, timers and lighting. The size claim is the first filter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

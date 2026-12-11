@@ -10,7 +10,7 @@ export const introParagraphs = [
   "The two are very different products. The Coleman is built for weather and sleeping, with pre-attached poles and a floor that fits four queen airbeds. The VEVOR is built for views and quick setup, with panoramic clear panels and roll-up windows. Choosing between them is mostly about whether you want a traditional sleeping tent or a clear gathering space, and the sections below spell out the tradeoffs with real numbers. In both cases the best choice depends less on the label and more on the dimensions, the weather and the people you are camping with.",
   "Because large tents are heavy and bulky, plan for storage and setup before you buy. A tent this size needs a flat, clear area at the campsite, a large bag or bin, and usually two people to set up. Check your campsite's pad size too, since some RV sites have limited space beside the coach and a tent this big may not fit at all. Pick a spot free of sharp stones and roots, because a tub-like floor only protects you if the ground beneath it is smooth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

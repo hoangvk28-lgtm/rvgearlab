@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic insulation keeps working when it gets damp, which is why cold-weather campers in wet climates choose it over down. Few listings pair a true synthetic fill with a 0 degree label, so this is a short list of three.",
   "Each bag is judged on what its listing names about fill, weight and size, and on any comfort figure it prints. A fourth 0 degree bag in the search results was dropped because its listing does not name a fill."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

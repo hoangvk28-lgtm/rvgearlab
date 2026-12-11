@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cheap brake controller is only a bargain if the wiring is sorted too, and most of the units below ship without a vehicle harness. This guide ranks four low-cost controllers by what the price actually buys, then lists two harnesses that fill the gap.",
   "Prices here run from under $30 for a basic time-delay unit to roughly $75 for a proportional model, with plug adapters under $20. The two harness entries are accessories, not controllers, and they sit last for that reason."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41un0z5zUYL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A plug kit is a get-home tool for a nail or screw in the tread, not a permanent repair and never a fix for a sidewall. It lets you seal a puncture on the shoulder, air the tire back up and drive carefully to a shop that can inspect it properly. A flat in a remote campground or on a long highway stretch can cost hours waiting for roadside help. A plug kit turns a tread puncture into a quick fix so you can drive to a shop on your own terms.",
   "The six kits below are ranked on how many plugs they hold, how sturdy the insert tools are, and whether the case fits an RV storage bay. Larger kits cover many repairs and valve work, while slim kits fit a glove box and handle a single puncture. Plugs only work in the tread, which means a kit is a limited tool by design. Keep expectations realistic, and pair the kit with a way to reinflate the tire."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412qSc5lgoL._SL500_.jpg";
 

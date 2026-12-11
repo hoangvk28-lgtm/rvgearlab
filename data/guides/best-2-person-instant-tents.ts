@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two people need less tent than the marketing suggests, which is good news for instant designs: fewer poles, a smaller pack and a quick pitch. The catch is that many two-person listings are really size families that also sell 3 and 4 person versions.",
   "Five tents were compared on stated interior dimensions, weight where given, waterproof numbers and door and window layout. Plain two-person models are ranked alongside the larger families so you can see exactly what extra room costs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

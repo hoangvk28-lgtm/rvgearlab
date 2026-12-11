@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Extra-large bags solve one problem, room, and create two more: weight and heat loss. The four bags here run from a 79 inch REDCAMP envelope to a 90 x 39 inch VENTURE 4TH, and the useful comparison is length, width, fill and the ratings each listing prints.",
   "All four are car-camping bags for people who find a standard 75 to 80 inch bag short. Ratings are maker labels, so each entry notes what the figures likely mean for a night out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

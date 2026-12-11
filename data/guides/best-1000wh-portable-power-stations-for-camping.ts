@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1000Wh power station is a weekend-camp battery: it can run a 12V fridge for a day or more, recharge phones and laptops many times, or keep a router and lights going through an outage. The number to watch is usable watt-hours against your daily use, not the marketing 1000W label alone.",
   "Only two stations state a capacity right at 1000Wh in a listing, so this guide is short. They were compared on stated capacity, weight, port layout, solar input and battery protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

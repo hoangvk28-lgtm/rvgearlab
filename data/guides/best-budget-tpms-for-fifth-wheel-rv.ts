@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fifth wheel tires also run hard. Heavy pin weight and a tall body mean tires rated for pressures well above what a passenger car sees, and a monitor has to read that high to be useful. A system that tops out near 87 psi cannot track a tire rated to 110, so it either misreads or never alarms. The pressure ceiling listed in each product description therefore sorts this shortlist before anything else does.",
   "Prices run from cheap sets of four or six sensors up to a larger system that handles a dozen tires. Spending more mostly buys signal repeaters, flow-through sensors and a wider display rather than a better sensor. We read every listing and product specs for range, repeater support and pressure ceiling, and ranked the six by how well they suit a fifth wheel rather than a small camper."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xCkECjetL._SL500_.jpg";
 

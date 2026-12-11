@@ -7,7 +7,7 @@ export const introParagraphs = [
   "With a TPMS, the sensors do the real work: they sit on the valve stem or inside the tire, measure pressure and temperature, and radio it to the display. This guide ranks six sets by what the sensors can read, how far they can transmit, and how you add air with them installed.",
   "Pressure range matters most for RVs, since heavy tires often run above what a car-style sensor can read. Each entry states the listed range and flags where the listing does not say what type of sensor you are getting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41R0u12Mf0L._SL500_.jpg";
 

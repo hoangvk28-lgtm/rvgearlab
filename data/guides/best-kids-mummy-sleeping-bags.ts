@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mummy cut wastes less air than a rectangle, which matters when a small body has little heat to spare. This guide compares five bags that taper for kids, from a toddler 3-season bag to a mummy that older kids and teens can grow into.",
   "Children's sizes vary by brand, so the fit height on each listing is the first thing to read. Temperature ranges here come from the makers, and a child often sleeps cooler than an adult, so lean toward the warmer end."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

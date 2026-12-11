@@ -6,7 +6,7 @@ export const mainKeyword = "best lockable rv surge protector";
 export const introParagraphs = [
   "A lockable surge protector only helps if the lock point, the cutoff behavior and your pedestal amperage all line up. Listings love to shout joules while skipping the theft details that decide whether the unit is still there tomorrow. This guide covers two genuine picks, one for 30A rigs and one for 50A, and explains what an anti-theft ring does and does not protect against, so you can decide before you spend."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414nv8rI75L._SL500_.jpg";
 

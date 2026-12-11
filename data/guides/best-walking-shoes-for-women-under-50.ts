@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under fifty dollars, walking shoes mostly come down to weight, cushioning and sole grip, since brand technology rarely fits the budget. All six picks sit comfortably below the cap, which means the real choice is between feather-light mesh, memory foam comfort and sturdier work-style soles.",
   "The lineup was compared on what each listing actually discloses: a shoe weight, a named foam, a described outsole or a stated use. Where a listing leans on marketing claims without a spec behind them, the guide keeps those claims out and notes the gap."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

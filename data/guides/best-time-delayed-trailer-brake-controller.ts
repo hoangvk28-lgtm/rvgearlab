@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Time-delay controllers ramp trailer braking up over a preset period after you press the pedal, which makes them simple, cheap and fine for light trailers hauled now and then. They feel less natural than proportional units on heavy loads, so the honest question is whether your towing is light enough for one.",
   "This list sticks to listings that say time-delay in the title or bullets, with a single proportional unit at the end for readers who decide to step up. Picks are ordered by how much each states about protection, warranty and mounting, and the 8507111 copies are treated as third-party listings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417xZUZD+AL._SL500_.jpg";
 

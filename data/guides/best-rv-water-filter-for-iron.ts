@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Iron shows up as orange staining, a metallic taste and rust-colored water, most often from well water and older campground plumbing. Plain carbon hose filters are not built for it, so this list leans on products whose own listings name iron.",
   "Picks are ordered by how explicitly iron is addressed and by how much water the media can handle, with a general-purpose pair at the bottom as a clearly labeled non-iron option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fYrNFBxYL._SL500_.jpg";
 

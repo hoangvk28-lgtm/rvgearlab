@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Weight rating matters as much as fit. The person climbing, plus whatever they carry up, should sit comfortably under the stated capacity, and the capacity is only as good as the way the ladder is mounted. Fiberglass shell walls and thin rear caps may need backing plates or blocking behind the mounting points, so the install is as much a part of safety as the ladder. Before buying, measure the rear wall height twice and write the numbers down.",
   "We compared the four by the length range, whether the ladder can be trimmed, the capacity, the step width and surface, the material and the mounting notes on each listing. The first three are fixed rear ladders and the fourth is a portable telescoping alternative for rigs with a receiver. Read the listing for the rated capacity, because some listings leave it out entirely."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/2120r7U894L._SL500_.jpg";
 

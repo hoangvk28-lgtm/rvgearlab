@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A battery powered camping fan only earns its pack space if it keeps moving air through a warm night away from any outlet. The big split is between built-in rechargeable packs and fans that run on disposable D cells.",
   "Five fans made the cut, covering a ceiling-style gazebo fan, three rechargeable fan-and-lantern combos and one D-cell desk fan. Each was read for battery size, stated runtime per speed, noise claims and how it mounts in a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 buys a soft cooler that does its job for a weekend, not a rotomolded ice chest. The picks here are insulated bags and backpacks, and every one of them costs well under the ceiling, so the real question is what each trades away to stay cheap.",
   "We compared capacity, stated hold times, liner material and how they carry. Soft coolers lose to hard coolers on multi-day ice retention, so these are best matched to weekend trips, day hikes and car camping with a pre-chilled load."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

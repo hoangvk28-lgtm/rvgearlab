@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50000mAh solar power bank is a multi-day reserve for phones, with a panel that adds an emergency trickle when no outlet is near. The size means the solar panel alone will not refill it, so the useful questions are about cables, wireless charging and how it is built.",
   "Only two listings clearly state both 50000mAh and a solar panel, so this guide has two picks, each from a different line. They were compared on stated capacity, ports, built-in cables, wireless pads and travel notes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

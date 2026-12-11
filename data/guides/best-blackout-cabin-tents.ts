@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A blackout cabin tent uses a dark-coated fabric that keeps the sun out and the inside cooler, so you can sleep past sunrise or nap in the afternoon. The difference between tents is how much of the tent is blacked out and what else you get.",
   "We compared four tents by blackout claims, floor size, setup time and ventilation. Three come from EVER ADVANCED and one from Night Cat, covering 4 to 8 people."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

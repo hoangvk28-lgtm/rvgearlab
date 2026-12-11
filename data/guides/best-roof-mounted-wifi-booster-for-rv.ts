@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A roof position clears metal walls and lifts the antenna above campground clutter. This list includes two purpose-built RV roof systems, two outdoor extenders that can be pole mounted and a roof-mount omni antenna.",
   "Picks were ordered by how clearly each listing describes roof mounting and what network it serves. These products repeat an existing Wi-Fi network and do not supply internet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31e8PGS6rvL._SL500_.jpg";
 

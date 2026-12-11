@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most RV tire work is a top-off in a campground: a trailer tire that sits 5 to 10 psi low after a cold night, with the tow vehicle or house battery as the only power source. A 12V inflator earns its space if it clears the tire's 50 to 80 psi cold pressure with room to spare and reaches the far axle. A trailer tire loses pressure slowly, and a rig that sat all winter can come out 10 psi low on every wheel. Being able to top off at the campsite, rather than driving to a gas station with a trailer in tow, is a real convenience.",
   "The five picks below are ordered by how comfortably they handle that job, looking at maximum psi, hose and cord length, duty cycle and protection against overheating. Two of them share a brand but differ in display and pressure control, so each is placed by what it adds for trailer owners. Power source matters as much as the pump itself, since a weak circuit can blow a fuse halfway through the second tire. Check how each unit connects before comparing airflow numbers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41znDOXwgpL._SL500_.jpg";
 

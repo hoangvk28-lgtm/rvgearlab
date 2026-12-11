@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred dollars buys a real gas generator that can run an RV air conditioner or a camp kitchen, and the differences come down to running watts, noise and safety shutoffs. The six here run from about $300 to $498 and span 1,000 to 3,400 running watts.",
   "The ranking asks what the top of the budget buys over a $300 unit: quieter inverter output, an RV outlet and protective shutoffs. The top spot goes to the best engineered generator under the cap, and the others are placed by wattage and portability."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

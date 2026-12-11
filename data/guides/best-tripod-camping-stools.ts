@@ -6,7 +6,7 @@ export const mainKeyword = "best tripod camping stools";
 export const introParagraphs = [
   "A tripod camping stool is the lightest seat you can toss in an RV storage bay, and the three-leg design stays steady on uneven ground. This guide compares five stools on seat height, weight, capacity, and carry options. We evaluated each listing for who it suits, from hunters and anglers to campers who want a quick seat by the fire."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ice retention comes from three things: thick closed-cell foam, a seal that stops air swapping, and how you pack. A claim without those details is just a number on a box.",
   "These five lean on stated foam thickness and gaskets where the listing gives them. We compared claimed hold times alongside wall thickness and lid design, and added slim reusable packs that stretch any cooler's cold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

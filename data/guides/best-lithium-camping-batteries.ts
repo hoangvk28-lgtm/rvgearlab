@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lithium AA and AAA cells earn a place in the camping kit because they keep their voltage in the cold and hold charge for years in a drawer. They are single-use cells, so the choice is about capacity, temperature range and how many you need per trip.",
   "Five lithium lines are compared here, from the Energizer AAA 24 pack to AA multipacks and a small 4-count AA pack. The two Energizer AAA listings in the batch are one product in different pack sizes, so they are counted as a single pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

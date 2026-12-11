@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Aluminum poles cost more than fiberglass and resist cracking and splintering, and the four here split into two jobs: telescoping props for tarps and awnings, and shock-corded rods that replace a tent's frame poles.",
   "I compared alloy, diameter, length and weight for each, and kept stainless-steel poles out since the guide is about aluminum. The picks note which job each one does."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

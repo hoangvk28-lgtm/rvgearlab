@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars buys a rain jacket that will see you through a drizzly hike or a wet walk to the bathhouse, and not much more. Six jackets here run from under $9 to just under $20, and what separates them is seam sealing, fabric weight and how well the hood and hem close.",
   "Each jacket was compared on waterproof claims, construction details, packed size and cut. The top spot goes to the best protection per dollar, and the cheapest jacket is placed where its limits belong, as a backup layer for light showers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

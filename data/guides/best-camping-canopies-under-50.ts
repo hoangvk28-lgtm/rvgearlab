@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is enough for a real 10 by 10 pop-up canopy, a 4-person screen house or a sand-anchored sun shelter, but not for walled, heavy-duty gazebos. The six here run from about $28 to $50 and offer 56 to 100 square feet of shade.",
   "The ranking asks what the last $15 buys: a steel frame, a larger footprint or bug mesh. The top spot goes to the best all-purpose canopy under the cap, and the shelters meant for sand or bugs are placed by that job. Every canopy needs to be staked down and taken down in wind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

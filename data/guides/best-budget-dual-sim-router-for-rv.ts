@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The phrase to understand is the difference between dual SIM and dual modem. With dual SIM, two plans sit in the box but one stays active, so a failover means the modem drops its connection, registers on the other network and starts new sessions. Dual modem hardware runs both radios at the same time and can shift traffic without breaking a call. The five routers below use the first design, so expect a short gap during a switch.",
   "That gap is easy to live with if you plan for it. A video call may redial, a download resumes and a streaming stick rebuffers. What matters more is the rule that triggers the switch, the bands each router supports and whether it can run from a 12V battery bank. We ordered the picks from the most expensive to the entry model, then explain what each step buys."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31rLW5XJcFL._SL500_.jpg";
 

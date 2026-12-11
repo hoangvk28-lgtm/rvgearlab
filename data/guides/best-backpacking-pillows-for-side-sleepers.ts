@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleeping needs height: enough loft to fill the gap between your ear and the pad so your neck stays straight. A thin or flat pillow leaves the head tilting and the shoulder compressed.",
   "The six below split into inflatable pillows that stand tall, memory foam pillows that cradle and a cinch-adjust foam hybrid. They are ordered by how well each delivers side-sleeper loft in a pack-friendly size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

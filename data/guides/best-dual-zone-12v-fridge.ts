@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here share a compressor design, a stated range of about minus 4 to 68 degrees Fahrenheit and a three-level battery protection system. What separates them is how the space is split, how big each zone is, whether they roll, and how well they handle power on the road. Every pick here lists some form of app or panel control, but the zone sizes are where the real differences appear.",
   "We evaluated each listing for total capacity, the split between zones, independent temperature control, fast pull-down claims and battery cutoffs. Noise, wheels, fixing holes and accessories like baskets were weighed too, since a fridge that rattles or cannot be moved is a poor camp companion."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lh7YfZNTL._SL500_.jpg";
 

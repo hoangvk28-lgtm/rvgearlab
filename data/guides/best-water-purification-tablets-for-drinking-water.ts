@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tablets are the lightest backup for questionable water, and six distinct products made this list: two Aquatabs strengths, a 100-count NaDCC bottle, two Potable Aqua packs and Coghlan's. They differ most in what the page says they kill and what paperwork backs it.",
   "We ordered them by documentation. Every tablet needs contact time before you drink, and tablets do not remove silt, so strain cloudy water first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

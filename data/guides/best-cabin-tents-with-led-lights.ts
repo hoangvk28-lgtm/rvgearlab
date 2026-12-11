@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cabin tent with built-in LED lights saves you a lantern and gives even light at night. CORE builds its lights into the ceiling poles and controls them from a wall switch, so the choice is mostly about size.",
   "Three CORE instant cabin tents with LED lighting qualify, in 9, 10 and 12 person sizes. We compared floor, height, rooms and lighting details on each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

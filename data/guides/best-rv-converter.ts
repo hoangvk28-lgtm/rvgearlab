@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The usual way to shop for an RV converter is by lowest price, and that is how people end up with a box whose real output sits far below its label. We took a different route for this roundup: every pick is a factory-brand part from WFCO or Progressive Dynamics, the two names that most RV builders install, so you are comparing real sizes (40, 45, 55, 60, 65 and 75 amps) rather than a mix of unknown boxes. If you want generic and lithium-first boxes, our amp-specific and lithium guides cover those.",
   "Prices run from $224.99 to $367.01, which is the cost of staying inside the original manufacturer's ecosystem. The question this guide answers is not which box is cheapest, it is which size and format actually fits your rig. A converter is a full power center, a deck-mount box or a replacement section, and buying the wrong one is the most expensive mistake in this category. Each pick below explains which of the three it is and what it takes to fit it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31rxlFDY7DL._SL500_.jpg";
 

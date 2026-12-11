@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Plenty of budget listings say reduces lead in their bullets. Fewer carry a certification that stands behind the sentence. In this shortlist, one hose filter names NSF 53 outright, one system describes NSF-approved filters, and the rest rely on construction claims or carbon blocks without a lead standard in the copy.",
   "So the guide sorts picks by evidence. A certified inline filter is the cheapest credible route, canister systems with a 0.5 micron carbon block give a sturdier base, and two-packs of unlisted filters sit at the bottom as taste-and-sediment tools rather than lead solutions. The sections below show which is which."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413JegQlAaL._SL500_.jpg";
 

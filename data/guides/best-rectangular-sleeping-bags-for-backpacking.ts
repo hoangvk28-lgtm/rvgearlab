@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular bags are rare in true backpacking gear, so this guide leans on the nearest fits: wide, hoodless-style bags that carry reasonably in a pack. Only the ECOOPRO uses the word envelope in its listing, and the others are identified by their wide dimensions.",
   "We ranked them on printed weight, width and the temperature range each page states. Expect three-season and warm-weather bags, and plan to carry extra width in your pack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

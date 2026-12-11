@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A personal straw is the simplest water treatment there is: you drink straight from the stream and carry nothing but a 1.5 to 2.5 ounce tube. The trade is that you filter one sip at a time, so it is a solo tool or a backup, not a camp kitchen system.",
   "Five straws are compared here on stated lifespan, pore size, flow and what the listing says about testing. Several claims are broader than a straw can reasonably support, and those are flagged so you can read the numbers with care."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

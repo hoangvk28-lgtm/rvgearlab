@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rain tests a cabin tent differently than a dome. Straight walls shed water well, yet every zipper, seam and corner becomes a place for it to get in, so the useful question is how the tent is sealed, not how tall it is.",
   "Only three instant cabins state their rain features clearly enough to be worth ranking: a full rainfly or rain cover, sealed or taped seams and a floor fabric. They are ordered by how much of the shell each listing documents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Towing a travel trailer changes what a GPS needs to know. The combined length, the trailer height and the tow vehicle's rating all matter, and a unit has to save a profile that fits the whole setup.",
   "This page covers a pair of the Garmin RV 795, one standalone and one bundle with extras. They share the same routing, so the choice comes down to what comes in the box and how you plan to mount and update the unit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51fDsjEbFNL._SL500_.jpg";
 

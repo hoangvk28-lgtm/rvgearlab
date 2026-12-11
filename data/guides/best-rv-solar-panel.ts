@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most RV solar shopping starts with a kit, but the panel is the part that lives on your roof for a decade or more, and it is the part that decides how much you can fit. Two panels with the same nameplate watts can differ by several square feet of roof, by how much power they keep when a vent or antenna throws a shadow, and by how they behave on a 100 degree roof. Buying the panel on its own gives you a clean way to compare those things.",
   "We compared six individual panels from $104.49 to $288.81 on what the listings publish: cell type, rated watts, physical size, shade handling, temperature behavior, warranty and cost per watt. They cover three technologies: rigid N-type panels with anti-shade features, a conventional 10BB monocrystalline panel, and one flexible panel for curved roofs. None of them includes a controller, so budget for that separately."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410Q6zprjTL._SL500_.jpg";
 

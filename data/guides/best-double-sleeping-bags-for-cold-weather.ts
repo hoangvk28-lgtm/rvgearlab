@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold-weather doubles are heavy car-camping beds, and their labels are often hopeful. This guide covers four with cold-leaning claims: the IFORREST with a 10 to 14F range, the AGEMORE and WKFAMOUT labeled 0 degree, and the Naturehike with three modes.",
   "The guide leans on printed details: fill weights, ranges, sizes and the gap between a 0 degree label and the comfort claim next to it. All four are vehicle-access bags."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

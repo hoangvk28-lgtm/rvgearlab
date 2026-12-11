@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Campground spigots can push well past 80 psi, while most RV plumbing is happiest around 40 to 60 psi. A regulator at the spigot is the cheapest insurance you can buy, but the style you pick changes how it feels in daily use.",
   "This roundup spans three styles: preset units, hand-adjustable units and models with a built-in gauge. We evaluated each listing's pressure setting, adjustment method, gauge details and lead-free claims so you can match the style to how you camp, not just grab the first one in the results."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51oz5qqJUPL._SL500_.jpg";
 

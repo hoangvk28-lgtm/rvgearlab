@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5000 watt inverter on a 12 volt battery bank is a different animal from the 2000 watt units most RVs carry. At full load it pulls about 417 amps from the battery before conversion losses, and closer to 460 amps once you assume a typical 90 percent efficiency. That is an estimate from simple division, but it explains why the cable, fuse and battery decide whether this inverter works, far more than the badge on the case.",
   "We compared five 12V inverters that list 5,000 watts of continuous output and 10,000 watts of surge, priced from $239.90 to $395.99. We ranked them on whether the listing states pure sine wave, the outlets and hardwire terminal, remote and display, and how clearly protections are named. Two listings do not state the waveform, and one is a modified sine unit, which is ranked last."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51FI8-VdBTL._SL500_.jpg";
 

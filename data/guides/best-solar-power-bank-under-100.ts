@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar power bank under $100 is mostly a big battery with a small panel on the back. The panel is a trickle backup, so the useful numbers are battery capacity, fast-charge output and how well the case handles trail abuse.",
   "These six cover the budget range, from a basic 38,800mAh bank to a 146Wh station with a real AC outlet. They are ordered by how much usable power and how many extras they give for the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

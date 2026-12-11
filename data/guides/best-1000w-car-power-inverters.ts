@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1000W inverter can run a small microwave, a blender or a laptop-and-lights load from a car or camp battery. At full load it pulls roughly 83A from a 12V source, so it needs battery clamps or bolted cable, not a cigarette-lighter plug.",
   "Five 1000W models are compared, one pure sine, two modified sine and two that do not name a type. Each was judged on the wave type it states, outlet and USB layout, cables included in the box and the protections the listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

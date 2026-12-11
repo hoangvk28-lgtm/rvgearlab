@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Dometic rooftop units are common, but soft start compatibility is brand and wiring dependent, so a listing that names Dometic is more useful than one that says universal. This guide ranks six kits by how directly they address a Dometic roof unit.",
   "Two kits name Dometic: the Polar Start lists over 70 models and the Matirron covers 13.5K to 15K BTU 120V units. The other four are generic or built for Coleman-Mach, so check wiring before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41p3TNr6YzL._SL500_.jpg";
 

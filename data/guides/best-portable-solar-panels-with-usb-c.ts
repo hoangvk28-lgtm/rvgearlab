@@ -7,7 +7,7 @@ export const introParagraphs = [
   "USB-C solar panels skip the power station and charge a phone, tablet or power bank directly from the sun. Few listings name a USB-C port, so this guide covers the three that do and says where each stops being useful.",
   "The picks run from a 15W flexible panel to a 40W foldable with a 24% cell claim. They were compared on USB-C wattage, weight, folded size and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

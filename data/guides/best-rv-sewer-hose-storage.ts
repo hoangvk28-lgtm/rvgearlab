@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sewer hose that works well at the dump station can still be a bad purchase if it will not fit where you keep it. This guide ranks gravity hoses by how they store: collapsed length, whether the kit includes a box, and how many caps and fittings travel with it.",
   "Each pick is compared on the dimensions the listing actually gives, such as a 57 inch compressed section or a 27 inch storage box, because bumper tubes, rear carriers and bin lids all have hard limits. These are gravity hoses only, not macerator discharge hoses, and each length is stated as one piece or as combined sections."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TCrWia1-L._SL500_.jpg";
 

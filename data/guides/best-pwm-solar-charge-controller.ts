@@ -7,7 +7,7 @@ export const introParagraphs = [
   "PWM controllers are the simple, durable option: they connect the panel straight to the battery and hold it at the right voltage, which works best when the panel voltage already sits close to the battery's. This guide covers six PWM units from 10A to 30A for owners with one to three 12V-class panels who would rather not pay for tracking.",
   "This guide looks at how each listing describes its charge stages, battery chemistry support, display and amp rating, and this guide ranks units that name a lithium profile above lead-acid-only ones for RV house banks. Where a spec is missing from a listing, this guide tells you to confirm it rather than guess."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41I-Q4YSrFL._SL500_.jpg";
 

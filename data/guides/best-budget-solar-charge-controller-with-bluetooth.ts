@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Every pick below is PWM, in the 20 to 30 amp class, so the sensible array is a couple of panels matched to a 12 or 24 volt bank. A 20 amp unit on a 12 volt battery supports roughly 240 watts of panels, and a 30 amp unit about 360 watts, which is a van or small trailer rather than a big fifth wheel roof. Bluetooth on an MPPT unit sits well above this shortlist on price, and it belongs to a bigger roof than any of these units can serve.",
   "We compared how each listing describes its app, battery support, panel voltage limit and load output, since those decide whether the Bluetooth link is useful day to day. Several share a similar phone app, so the ranking leans on what the hardware adds around it, such as a screen, a wider voltage range or a better load output. The entries also flag where a listing leaves a spec out, so you can ask before ordering instead of discovering the gap in the field after the panels are already up and the wiring is closed behind a cabinet panel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415I8KTKnXL._SL500_.jpg";
 

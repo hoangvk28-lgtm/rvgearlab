@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4000W inverter generator is the step up for campers who want to run a 13,500 BTU air conditioner or a fridge plus a microwave. The running figure sits near 3200 to 3400 watts, which is what matters for a trailer.",
   "Few listings state 4000W, so this guide is short: three inverter generators made the list. They were sorted by running watts, the 30A outlet, noise, weight and the runtime each listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

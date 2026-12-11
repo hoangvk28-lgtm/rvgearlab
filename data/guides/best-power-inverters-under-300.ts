@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Raising the cap from $200 to $300 does not make a common inverter much better. It mostly lets you buy the 4000W hardwired unit with a remote, or a full EGO battery kit with clean pure sine power. The rest of the lineup repeats the lower tiers.",
   "The list leads with the 4000W LVYUAN because it gives the most capability per dollar, then shows when a pure sine kit or a mid-power unit makes more sense. A cheaper 1000W unit is included to show what you can skip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

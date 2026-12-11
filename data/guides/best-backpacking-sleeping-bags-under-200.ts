@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $200 ceiling is generous for a backpacking bag, yet very few listings that match this need turn up on Amazon at the top of that budget. Only two bags qualify as genuine fits here, and both land far below the cap, so you can spend the leftover on a pad or a liner.",
   "Both are three-season bags rated for mild nights, not winter. Treat this page as a short list for spring-to-fall hiking, and read the temperature figures before you assume anything colder."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

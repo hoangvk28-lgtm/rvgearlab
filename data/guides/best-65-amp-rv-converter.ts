@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 65 amp size is almost entirely a replacement market. Nearly every listing here is written around the WF-9800 series deck-mount converter, so the real question is not which unit has the biggest number but which one matches your old model code, publishes its charge stages and stands behind the part. At 13.6 volts, 65 amps works out to about 884 watts of DC output, which is plenty for a mid-size trailer with a 100Ah to 200Ah bank.",
   "We compared six 65 amp converters from $74.49 to $129 on the specifics their listings actually state: charge voltages, protections, fan behavior, fitment model codes and warranty. Several look identical in photos, so the differences that remain are documentation, the warranty term and one clear outlier that costs far more for similar claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41I4oc7WQKL._SL500_.jpg";
 

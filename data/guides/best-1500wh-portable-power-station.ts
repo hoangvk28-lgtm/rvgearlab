@@ -6,7 +6,7 @@ export const mainKeyword = "best 1500wh portable power station";
 export const introParagraphs = [
   "Nameplate watt-hours are not what reaches your appliances, because inverter losses typically take a slice before the AC outlet. In a 1500Wh class RV setup, the practical question is how long a coffee maker, fridge and laptop run, and whether the unit accepts enough solar to refill. These four stations span 1024Wh to 2048Wh. We ranked them by closeness to the 1500Wh target, output rating and charging features listed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41PRLL3a88L._SL500_.jpg";
 

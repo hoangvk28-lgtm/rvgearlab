@@ -7,7 +7,7 @@ export const introParagraphs = [
   "BPA-free is a label worth checking, because collapsible containers hold drinking water for days and plastic smell or taste can ruin a camp. The four picks here all state BPA-free material in their listings, and most go further by naming PVC and DEHP too.",
   "They differ in size, pack count and spigot design, and each entry notes what is and is not stated. None of these containers purifies water, so treat the stored water as only as safe as what you put in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

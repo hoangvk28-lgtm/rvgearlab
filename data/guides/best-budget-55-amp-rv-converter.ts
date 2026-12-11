@@ -8,7 +8,7 @@ export const introParagraphs = [
   "It is also the cheapest tier in this series, because the WF-9800 series deck-mount swap is a commodity part. Several of these units are described by the 9855 model number they replace, and the price gap between them and a brand-name converter is wide. That makes this guide a study in how little of the budget you need to spend for sound amperage.",
   "Five picks passed the filter, and they fall into clear groups: WF-9855 replacements for lead-acid banks, a PM4 four-stage unit, and two newer boxes with named LiFePO4 modes. Each listing was judged on how plainly they state their voltages, what protections they list and what each step up in price actually adds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ha+s3pKEL._SL500_.jpg";
 

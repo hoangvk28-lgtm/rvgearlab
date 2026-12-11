@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Because every product in this category does the same basic thing, the differences come down to pack size, cure behavior and how clearly each listing names the surfaces it bonds to. A four-pack and a single tube are priced very differently per ounce, and a sealant that sets in 30 minutes behaves differently from one with a 10 minute working window. Those are the details this guide sorts. Those are the traits that separate a tube you will gladly reach for from one that skins over before you finish the second vent.",
   "We evaluated six tubes and multi-packs from the lowest-priced pair up to the multi-cartridge sets, reading cure times, bead coverage and bond claims on each. The ranking leans on how directly the listing speaks to RV roofs, and every step in price is tied to a real difference, so you can see whether a bulk pack or a single trusted tube is the smarter buy for your rig. Buying the right count of tubes matters as much as picking the right brand, since an opened cartridge rarely survives a full season sitting in a hot storage bay."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31km128m1zL._SL500_.jpg";
 

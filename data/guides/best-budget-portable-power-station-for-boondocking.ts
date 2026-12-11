@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this shortlist ranks off-grid usefulness, not headline watts. The CTOLITY AP1000 brings 1,024Wh and it recharges from the wall to 80 percent in about 45 minutes, which matters for a quick town stop. The Jackery arrives with a 40W solar panel in the bundle. The Bluetti accepts a very fast wall charge, and the WEN and the DaranEner 192Wh reward a lean, careful kit. A budget here buys honest storage and a way to refill it, and each section names the mechanism behind any step up. That keeps the comparison grounded in how camps really run.",
   "What gets dropped at this price is real: no expandable battery banks, no 12V hard-wired install and, on the lower units, almost no solar capacity worth building a system around. A stay of more than two or three days with a fridge usually needs a bigger system or a generator backup. We ordered the six by how many off-grid days of ordinary camp use each can plausibly carry, using only the specs the listings state. Where a listing is silent on a figure, the pick's section says what to ask a seller instead of guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41w6c1Xl83L._SL500_.jpg";
 

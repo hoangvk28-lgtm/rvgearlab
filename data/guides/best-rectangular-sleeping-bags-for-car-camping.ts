@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping is where a rectangular bag makes the most sense, since weight stops mattering once the trunk does the carrying. Only the PO PO BEAR calls itself rectangular in its listing, so the other three are chosen for their wide, roomy cuts of roughly 39 to 40 inches.",
   "We sorted them by stated temperature figures, length for tall sleepers, and how each lining feels. Expect heavy, bulky bags that earn their room on a cot or an air mattress."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

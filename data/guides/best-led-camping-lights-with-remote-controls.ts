@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A remote saves you climbing out of a sleeping bag to dim the tent light. Range, the mode choices and how the remote pairs matter more than the lumen headline.",
   "Five lights made the list, from a 4000 lumen tent light to a bug-friendly yellow lantern and a solar pair. They were sorted by remote range, listed lumens, color options, battery size and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

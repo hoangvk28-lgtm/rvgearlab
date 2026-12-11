@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A deep cycle battery is built to be drained and recharged repeatedly, unlike a starter battery that delivers short bursts. For camping the first question is capacity, which here runs from a 10Ah lithium pack that powers a router to a 200Ah AGM bank for a camper.",
   "Six batteries were compared across that ladder, covering AGM and LiFePO4 chemistry. The notes below say plainly which ones are made for camp use and which are mobility or backup batteries that happen to suit small camp loads."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

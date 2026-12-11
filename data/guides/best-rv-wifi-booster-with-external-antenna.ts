@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An external antenna improves what a router or extender can hear, but only if the connector and band match. This list has two Wi-Fi omni antennas, one 20 dBi Wi-Fi panel, one dual-band omni at 7 dBi, and two cellular antennas.",
   "Picks were ordered by how clearly each listing states gain, frequency and connector. A cellular antenna helps a cellular router, not a Wi-Fi extender, and the entries say which is which."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31BLYAFmxHL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six-person instant tents are where pitching speed starts to save real effort, since the same size in a poled design can take two people twenty minutes. The size claims still range widely, from a 9 by 9 ft floor to a 10 by 9 ft one.",
   "Four tents were compared on floor dimensions, packed size, light control and the waterproof or fabric details that each listing names. Order reflects how much each extra feature adds beyond a plain frame."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

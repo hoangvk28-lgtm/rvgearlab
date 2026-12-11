@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 48V bank cuts current to a quarter of what 12V needs, so even a 60A controller can handle 3000W of panels. The catch is the PV voltage window: a 48V MPPT needs panel voltage comfortably above the battery, and one listing states a 70 to 145V window for 48V.",
   "This guide covers six controllers that handle 48V, from a 30A PWM to a 140A MPPT with 500V input. This guide quotes only the limits each listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/319NCqGy8WL._SL500_.jpg";
 

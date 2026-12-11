@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Campers sway because of crosswinds, passing trucks and a tongue weight that is too light, and the hitch is only part of the fix. This guide covers four weight distribution hitches that list sway control, one chain-style hitch that does not, and one trailer-side part.",
   "Camper owners also face a practical choice: a hitch that includes a sway bar, or a plain weight distribution hitch with a bar added later. The entries say which is which and where a listing leaves out a rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41MjOXXzYwL._SL500_.jpg";
 

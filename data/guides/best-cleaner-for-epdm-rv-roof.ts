@@ -7,7 +7,7 @@ export const introParagraphs = [
   "EPDM is the black or white rubber membrane on most travel trailers and fifth wheels, and the wrong cleaner can leave streaks, dull the surface or interfere with a later coating. The right pick depends on whether you want a routine wash, a concentrate that stretches, or a prep cleaner for a recoat.",
   "The six picks are compared on what each listing states: dilution, coverage per container, surface compatibility and any ingredient notes. None of them removes the need to rinse well, test a small area and keep runoff off sensitive plants."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31lDp53w49L._SL500_.jpg";
 

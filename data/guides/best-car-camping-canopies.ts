@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping canopies fall into two families: shelters that clip onto your vehicle and canopy-style shades that stand beside it. The right one depends on whether you want a screened room off the tailgate or a big roof of shade.",
   "Five shelters stayed on the list, ordered by shade coverage, vehicle fit and how little pitching effort each listing describes. Two colours of one cube tent are counted once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

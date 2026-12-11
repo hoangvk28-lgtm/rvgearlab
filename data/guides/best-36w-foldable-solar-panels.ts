@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 36W foldable panel is a small step above a 30W unit, giving a bit more headroom for phones, tablets and a power bank. Few listings sell a clean 36W, so the shortlist is short and deliberately honest about it.",
   "Four panels were compared on efficiency claims, weight and folded size, ports and weatherproofing. The two FlexSolar 36W listings are the same product line, so one represents them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

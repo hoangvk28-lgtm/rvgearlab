@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30W foldable panel is a phone-and-power-bank charger, not a station recharger. At this size the useful details are weight, USB output wattage and how well the panel handles a cloud or a shadow across one segment.",
   "Six panels were compared on stated weight, folded size, USB-C and USB-A output, DC adapters and waterproof rating. Prices run from about $30 to $75."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

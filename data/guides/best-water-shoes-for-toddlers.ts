@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Toddlers need water shoes that go on quickly, stay on in a splash and give small, new walkers solid grip on wet tile and sand. Soft soles, easy closures and quick-dry fabric matter far more than technical features here.",
   "Five pairs were compared that name toddlers or infants in the listing, covering closure, sole, lining and drainage details. A sixth candidate sold as toddler rain boots was left out because rain boots do not drain or dry like water shoes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

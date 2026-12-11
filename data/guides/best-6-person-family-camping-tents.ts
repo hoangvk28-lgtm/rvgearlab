@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 6-person family tent is built for four or five people and their things, and it should feel like a room, not a bag. What separates models is how tall the walls are, whether a porch is included and how much time setup takes.",
   "Five tents made the list: a cabin with an instant frame, a porch tunnel tent, two plain budget cabins and a size-family dome. Each notes its floor, so you can see how much real room six people get."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Charging habits make a big difference to how useful a bank turns out. Topping it up weekly in the RV from a USB port or a wall adapter keeps it ready, while a bank that sits drained in a glove box for months can lose capacity. Both banks here are happiest when stored partly charged and refreshed every few months, and neither should live in a hot vehicle through a summer.",
   "Think about the cables you will use, too. Built in cables are convenient for phones, and the right connector matters: one cable might be USB C, another Lightning and a third micro USB. Check which connectors each bank offers and whether you will still need a spare cable for a camera, a headlamp or a handheld radio. A short backup cable in the same pouch costs a few dollars and saves a dead device."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

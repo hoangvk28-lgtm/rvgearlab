@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Truly sub-zero bags are heavy by nature, and few listings pair a below-zero rating with a trail-friendly weight. Two bags here print a sub-zero figure, and the other two are the nearest fit at a 0 degree class or label.",
   "Because so few listings target this exact need, each pick is described with its printed weight so you can decide how much warmth is worth carrying. Read the rating figures as labels from the seller, not as lab results."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

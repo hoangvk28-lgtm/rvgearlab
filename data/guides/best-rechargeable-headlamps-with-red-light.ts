@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable headlamp with red light saves you from carrying batteries and from ruining your night vision. The questions are how easily you reach red, whether the lamp keeps white for chores and how long the internal battery lasts on each.",
   "Six rechargeable lamps are compared here, from a Coast WPH10R with IP67 to budget two-packs and a red-only astronomy lamp. The DARKBEAM appears once as a single lamp, since the guide on red-light headlamps covers its two-pack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

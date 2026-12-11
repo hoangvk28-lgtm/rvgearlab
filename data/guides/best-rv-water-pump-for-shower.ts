@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A shower asks more of a pump than a sink does, because it needs steady flow for minutes at a time. A pump that cycles or pulses turns a shower into a series of cold and hot bursts.",
   "The picks include three pumps at about 3 GPM for a shower, two small 1.2 GPM pumps for faucets and a submersible pump for a microswitch faucet. Verify your plumbing limit before you pick a high-PSI pump."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51K4AFhGxdL._SL500_.jpg";
 

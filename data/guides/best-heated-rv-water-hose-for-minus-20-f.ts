@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A -20°F rating is the common middle ground for heated RV hoses, enough for most winters outside the far north. This guide compares hoses rated at or below -20°F and adds two heated sewer sleeves for the other freeze point on a winter rig.",
   "The Camco hoses state -20°F protection and NSF/ANSI 61 certification, while the RVMATE and WABUPD offer cheaper options. The sewer sleeves are not water hoses, so they are flagged as complements."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ZHPcHxF4L._SL500_.jpg";
 

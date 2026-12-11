@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Running is the hardest job a pair of sunglasses gets. They bounce with every stride, collect sweat and need to stay light enough that you forget they are there.",
   "These six polarized pairs were compared on weight claims, nose pad and temple grip, ventilation, lens width and what each listing says about running specifically. Straps and cases were counted too, since a run often ends with the glasses in a hand."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing here names the 80 Series, so this guide treats it as a universal crossbar fit. Every tent below mounts to a roof rack, and the number that decides compatibility is your rack's dynamic load rating, which the listings do not state.",
   "Check your rack and roof load rating before ordering, and measure the rack width against the tent. Four hard shells were compared on sleeping capacity, shell material, setup and what comes in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

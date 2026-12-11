@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A family of four needs different things from a tent than a couple does: a floor that fits a queen bed plus a kid, a roof you can change under and a setup that works after a long drive. The listed floor area and the setup method say more than the person count.",
   "Four tents made the list, from a $50 class dome to a name-brand instant tent. Each one lists a four-person rating or a size family that includes four, and the notes below say where each one runs tight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

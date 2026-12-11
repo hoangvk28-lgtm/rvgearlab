@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A travel-and-hiking daypack has two jobs that pull in opposite directions: pack down to almost nothing in a suitcase, then carry water, a jacket and snacks comfortably on a day trail. Packable designs that fold into their own pocket do both, if the fabric and straps are up to it.",
   "These five span 15L to 35L and weigh from a couple of ounces to about 10 ounces. They are ranked by how well each balances packed size, carrying comfort and organization."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

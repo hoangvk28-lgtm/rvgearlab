@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dual fuel generator lets a campsite run on gasoline or a propane bottle, which matters when fuel stores for years in one form and not the other. The catch is that propane output is lower, so the rated watts on each fuel need reading before a trip.",
   "Six dual fuel generators are ranked here, from inverter units near 3,500 watts to an open-frame 13,000-watt machine. Each was weighed on its listed gas and propane output, outlets for RV hookups, tank size and carbon monoxide protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

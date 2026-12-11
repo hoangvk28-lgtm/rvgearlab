@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 35 amp converter is the quiet middle of the RV market: big enough to run the pump, vent fans and lights while pushing real current into a single group 27 battery, and small enough to be passively cheap. It is also the size many older WFCO 8935 and Parallax 6336 sections were built to, so a lot of buyers are replacing a dead 35 amp part, not designing a new system. At 35 amps and roughly 13.6 volts the unit is moving close to 480 watts of DC, which is why fan behavior and fit matter more than the label.",
   "We compared six 35 amp units priced from $61.90 to $319.45, looking at what each listing really commits to: the charge stages, whether lithium is handled, the fixed voltages, and the named factory sections they replace. The spread is wide for a reason. Two are legacy-brand sections that name exact replacements, three are aftermarket boxes with modern charge modes, and one is a power supply whose listing is mostly about electronics, not RV setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41kJ6BiBa0L._SL500_.jpg";
 

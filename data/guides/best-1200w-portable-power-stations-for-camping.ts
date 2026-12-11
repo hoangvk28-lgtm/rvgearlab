@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1200W power station sits above the 1000W class: enough for a microwave, a coffee maker or a small air fryer, while still running on a single battery. Not every box sold at 1200W gives it continuously, so the first job is separating continuous output from surge figures.",
   "Three stations here carry a true 1200W rating, and two more are 600W units with a 1200W surge, included as nearest fits. They were compared on watt hours, number of AC outlets, recharge speed and the claims each listing makes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

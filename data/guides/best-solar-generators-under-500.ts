@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred dollars buys two different things: a big 1 kWh battery with no panel, or a smaller battery bundled with the panel to recharge it. This guide sorts the five best examples so you can pick the one that matches how you camp.",
   "The picks run from about $320 to $400. Moving up from the $300 tier mostly buys LiFePO4 cells, faster charging and a name-brand warranty, and the notes below say when that is worth paying for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

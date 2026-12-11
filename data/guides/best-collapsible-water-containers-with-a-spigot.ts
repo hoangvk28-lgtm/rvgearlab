@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A spigot turns a collapsible jug from a hauling bag into a camp tap, and it is the feature that decides whether you spill water or not. The four picks here all have a built-in valve, but they differ in how that valve is protected, vented and attached.",
   "They span a lighter 8 liter jug to 5.3 gallon two-packs. Each entry says what the listing prints about the valve and what it leaves out, so you can match the tap to how you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

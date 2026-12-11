@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 9 inch GPS gives a large map at a mid-size price, and most units here are generic brands that list truck and RV routing from entered dimensions. This guide ranks six 9 inch units by what each states about vehicle profiles, map updates and included accessories.",
   "These listings do not name RV-specific map data such as campground directories, so treat them as general navigators with vehicle routing. No route is guaranteed safe, so verify road signs, bridge clearances and legal restrictions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oWXkvptqL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solo tent is a weight game. Every pound you save is a pound you do not carry, and you do not need to share an interior with anyone, so the right solo tent is long enough, light enough and rain-tight enough.",
   "The five picks here are all one-person shelters. They are ordered by how well the listing proves weight, floor length and waterproof strength."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

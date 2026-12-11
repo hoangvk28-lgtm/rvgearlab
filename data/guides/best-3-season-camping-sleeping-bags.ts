@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three-season bags are built for spring, summer and fall nights, which means they run from cool to warm rather than cold. This guide compares six budget rectangular bags on the ranges their listings print and the size and weight details that separate them.",
   "Temperature numbers from budget brands are usually comfort ranges for mild nights, so none of these replaces a winter bag. Match the low end of each printed range to the coldest night you expect, then add layers below it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

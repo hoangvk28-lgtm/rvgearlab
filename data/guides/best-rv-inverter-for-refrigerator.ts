@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for refrigerator";
 export const introParagraphs = [
   "A refrigerator is a different load from a microwave. It is small while running but never really off: the compressor cycles on and off all day, spikes briefly at startup, and runs for hours in total. That makes idle draw and overnight battery drain the real cost of the inverter, not its peak rating. The three pure sine picks below all have the surge headroom a compressor needs, so the choice comes down to how much spare capacity you want and what you pay for it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rrhdI6ExL._SL500_.jpg";
 

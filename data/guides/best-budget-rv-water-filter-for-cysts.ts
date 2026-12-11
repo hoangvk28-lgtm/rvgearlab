@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That puts the dividing line near 1 micron. Cysts slip through a 5 micron sediment stage, get targeted by a 0.5 micron carbon block, and have no chance against a 0.2 or 0.01 micron element. Everything in this shortlist reaches at least that tight, which is why nothing here is a bare hose filter.",
   "The price of that protection is real, so this is where a budget guide has to be honest. These are systems, not two-packs. The cheapest sits at roughly a third of the top price, and the question is what each step buys: a hospital-grade 0.2 micron element, a lighter frame, or a 0.01 membrane at a gentler cost."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Wc4lHD6PS._SL500_.jpg";
 

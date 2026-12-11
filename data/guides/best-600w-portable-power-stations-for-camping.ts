@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 600W class station sits between a gadget charger and a heavy-duty power box: enough output for a mini fridge, a laptop and a fan together, in a body under 10 pounds. Capacity separates the lineup more than watts, with some boxes holding about 290Wh and one holding 640Wh.",
   "Six 600W stations are compared here. Two near-identical Daran listings stay separate because their weights and ports differ, and the guide points out where each pick leads on capacity, weight or recharge."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

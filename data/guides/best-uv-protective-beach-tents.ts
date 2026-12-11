@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A UV protective beach tent lives or dies by its fabric: a silver-coated, UPF 50+ canopy blocks most direct sun, while an uncoated shade only softens it. The numbers worth comparing are the UPF rating, the percentage of UV the listing claims to block and how much of the tent is covered by that fabric rather than open mesh.",
   "Six tents are compared, from a baby tent to a large 8 by 8 foot cabana. The comparison used listed UPF ratings, UV-block percentages, coating type, size and what each listing says about ventilation, which is the trade-off against full coverage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

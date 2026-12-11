@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter bags need a stated cold rating, thick synthetic fill and a hood that closes. Only two listings in our search fit, and they split into a heavy base-camp bag and a roomier backpacking-style mummy.",
   "We lead with the TETON Altos-S because it is the one you can imagine carrying, and keep the Browning for the deepest cold. Both are synthetic, which suits damp winter nights."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

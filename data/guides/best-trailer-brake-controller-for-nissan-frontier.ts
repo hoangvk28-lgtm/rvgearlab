@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Nissan Frontier that comes with a tow package usually has a factory connector tucked under the dash, and the part that joins that connector to a trailer brake controller is a vehicle-specific wiring harness. That harness is the Frontier-specific piece of the job, so this guide is built around it rather than around a controller.",
   "Every pick here is a harness or adapter, not a controller, so you still need a controller from a brand whose plug matches. Start by looking under the dash for the port, since a Frontier with a factory-integrated controller does not need an aftermarket unit at all, then compare harnesses by the model years and controller families each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41s2da8rU6L._SL500_.jpg";
 

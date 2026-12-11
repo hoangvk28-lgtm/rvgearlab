@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dry bag keeps your sleeping bag, spare clothes and phone dry when a river, a rainstorm or a leaky canoe tests your gear. Roll-top closures and welded seams do most of the work, so build quality matters more than color.",
   "At RV Gear Lab, we compared these five dry bags by fabric, seam construction, size mix and carry options. They cover kayak trips, hiking and day outings, so match the bag to how wet your trip gets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

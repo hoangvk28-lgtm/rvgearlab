@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $30 you can carry a real backpacking stove, but only a handful are worth the weight. Only four stoves clear the bar, from a 25 g titanium burner to a heavier stove with a remote hose, and they split between canister and alcohol.",
   "Moving toward the cap adds regulation and heavier-duty supports, while the lightest picks cost the least. Use any of them outdoors with the canister clear of the flame, never inside a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

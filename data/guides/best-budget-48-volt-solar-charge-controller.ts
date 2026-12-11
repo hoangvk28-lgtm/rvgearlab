@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six units below fall into three groups. Two 60A MPPT controllers bring metal housings and proper DSP tracking. A pair of 100A units offers huge headroom at a low outlay, and a PWM 60A model and a boost-type 30A model handle special cases such as high-voltage packs.",
   "Check three things in each listing: the maximum PV input, the list of supported system voltages and whether lithium is named. A 48V bank can be built from lithium or lead-acid, and the right controller depends on which cells sit behind it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31wD3gnh2RL._SL500_.jpg";
 

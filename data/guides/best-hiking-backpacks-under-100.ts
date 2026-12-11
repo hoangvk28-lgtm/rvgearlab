@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $100 the first internal-frame hiking packs appear, and that frame is what separates a pack you can carry 25 pounds in from one that sags on your shoulders. The five here run from about $36 to $100 and span 50L to 100L.",
   "The ranking asks what the extra money over a $50 frameless pack buys: a frame, torso adjustment and a real hip belt. The top spot goes to the best-supported pack under the cap, and the oversized frameless packs are placed by their volume."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

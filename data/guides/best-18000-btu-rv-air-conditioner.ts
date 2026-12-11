@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 18,000 BTU rooftop air conditioner is built for big fifth wheels, long motorhomes and rigs with a lot of sun-facing glass. At this capacity most units also need both 115V AC and 12V DC connections, which changes the install.",
   "The six picks include a Furrion with variable speed compressors, two KINGRVER cooling-only units and three heat pump units from Arsenda and Tusoma. Prices run from about 773 to 1,169 dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417L6lQRMoL._SL500_.jpg";
 

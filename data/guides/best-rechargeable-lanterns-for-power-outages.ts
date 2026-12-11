@@ -7,7 +7,7 @@ export const introParagraphs = [
   "When the grid goes down, a rechargeable lantern that also tops up a phone does double duty. Capacity in milliamp hours, hang options and low settings matter more than a big lumen number when the outage runs for days.",
   "The four lanterns here run on built-in batteries from 4400 to 5000 mAh and charge over USB-C. They were compared on stated runtime, power bank function, light modes and how they hang or stand during a storm."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

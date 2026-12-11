@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For camping, the inverter generator wins on noise, weight and clean power for phones and laptops. The real choice is how many running watts you need: a 1350 watt unit runs lights and chargers, while a 3500 watt unit handles an air conditioner.",
   "Four inverter generators made the list, ranging from 26.5 to 40 pounds. They were compared on running watts, stated noise, weight, CO protection and parallel capability, with a different best use for each. All are small units, so none of them runs an RV air conditioner."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

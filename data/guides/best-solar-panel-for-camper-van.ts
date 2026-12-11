@@ -6,7 +6,7 @@ export const mainKeyword = "best solar panel for camper van";
 export const introParagraphs = [
   "A camper van gives you maybe 12 to 20 square feet of usable roof once the fan, vent and rails take their share, so nameplate watts mean little until you check footprint. Panel size, weight and wiring decide whether a pick actually fits your van. Here you get four options from a 400W kit down to a 0.1 inch flexible panel, plus daily watt-hour math at 3, 5 and 7 sun hours, the limits of the included controllers, and which pick suits a vented roof, a curved roof or a full-time rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41CahWS3ohL._SL500_.jpg";
 

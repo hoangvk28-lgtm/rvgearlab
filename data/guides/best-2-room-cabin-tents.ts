@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-room cabin tent splits the family into separate sleeping zones without buying two tents. What matters is whether each room gets its own door, and how much floor each side keeps after the divider goes up.",
   "Five tents qualify because each listing names a two-room layout, with sizes that run from an 8-person porch cabin to a 16 ft by 11 ft family tent. They are ranked by how much usable floor and privacy each design delivers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

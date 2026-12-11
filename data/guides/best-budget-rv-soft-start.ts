@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five kits here span three kinds of buyer: the owner who wants the lowest outlay that still names a generator size, the owner with a broad non-inverter roof unit who wants wide voltage tolerance, and the owner whose air conditioner has a manufacturer-matched kit. Every maker's startup reduction figure is a claim, not a measurement, and we treat it that way. The prices below are placed by band against each other, and the reasoning for each step up is spelled out so you can decide where to stop on a roof you know.",
   "Read this guide with your air conditioner's data plate open. The Locked Rotor Amperage printed there decides which of these kits is right, and no listing that says it fits every RV air conditioner has told you anything you can act on. We evaluated listings and product specs; we did not bench-test any module. Where a listing leaves the sizing to you, we say so plainly and tell you how to close the gap yourself. That is the honest way to shop in a category full of universal-fit claims. Keep the data plate number handy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51os22rWmfL._SL500_.jpg";
 

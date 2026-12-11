@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable can mean a handheld that fits a pocket or a suction-mount navigator that moves between vehicles. This list covers both, so pick based on where the unit will actually be used.",
   "The five picks run from a trail-style handheld to compact 5 and 7 inch car navigators. Each note below sticks to what the listing says about maps, routing and size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51WFcCr+wyL._SL500_.jpg";
 

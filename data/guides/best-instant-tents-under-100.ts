@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars is the sweet spot for instant tents. You can find stated 3500mm waterproofing, hydraulic frames, blackout fabric and four-person floors, which used to cost twice as much.",
   "Five tents are ranked from the best overall value to the most specialized. Each is judged on stated waterproofing, frame design, floor size and how fast it really goes up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

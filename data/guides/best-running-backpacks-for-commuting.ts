@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Running to work means carrying more than a race does: a phone, keys, a transit card and maybe a thin shirt, without bounce or a soggy back. A hydration vest handles that load, but none of these is a full commuter pack, so keep expectations to light kit.",
   "The six listings below are all vests or chest-and-back packs, ordered by how much usable storage and stability each lists. Heavy items like laptops belong in a different bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

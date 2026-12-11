@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Plenty of people want one shoe that handles a morning trail run and a Saturday hike. That shoe needs real lugs for grip, enough cushion for impact and an upper that survives brush and rocks.",
   "This list leans toward runners who also hike. Picks were compared on outsole lugs, midsole cushioning, upper durability and how clearly the listing describes its trail features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

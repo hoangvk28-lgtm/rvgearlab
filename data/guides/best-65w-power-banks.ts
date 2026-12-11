@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 65W power bank is the entry point for charging a typical USB-C laptop, not just a phone. The number to watch is how much of that 65W survives when several ports are in use, along with capacity and whether the bank doubles as a wall charger.",
   "Five 65W banks made the shortlist, from a 9,600mAh pack with a folding AC plug to 20,000mAh banks with four ports. They were compared on stated wattage, capacity, ports, cables and displays."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

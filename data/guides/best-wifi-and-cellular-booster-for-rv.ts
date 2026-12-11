@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cellular signal booster amplifies a carrier signal you already have, while a WiFi extender repeats a local network and a hotspot supplies its own data plan. Mixing these up is the most common RV internet mistake, so this page labels each pick by what it actually does.",
   "Four picks are vehicle cell boosters or antennas, one is a prepaid hotspot with an eSIM and one is a tiny phone add-on that does not fit the category. Every one of them still needs a carrier plan or SIM."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51yfKTYjwnL._SL500_.jpg";
 

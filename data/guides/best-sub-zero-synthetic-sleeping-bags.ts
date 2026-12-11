@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill matters most when frost and condensation are part of the trip, because it keeps insulating when it picks up moisture. Only two bags on Amazon pair a synthetic fill with a true sub-zero label, so this guide adds two 0F-class bags as nearest fits and says so.",
   "The Browning pair carry the coldest labels and the most fill. The Big Agnes Echo Park and TETON Celsius trade depth of cold for comfort features, so a buyer can choose between a deep-freeze bag and a roomy 0F one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

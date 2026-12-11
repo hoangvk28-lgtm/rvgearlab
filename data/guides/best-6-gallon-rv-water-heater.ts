@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 6 gallon tank is the standard heater in many compact travel trailers and camper vans, so the shortlist is mostly about gas-only versus gas and electric and about whether the tank needs an anode. A 120V point-of-use tank is included for owners who want electric hot water at one sink.",
   "Each heater was compared on what its listing states: tank material, ignition, electric element, dimensions and warranty, with fit checked against the opening before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51rdk+UwrcL._SL500_.jpg";
 

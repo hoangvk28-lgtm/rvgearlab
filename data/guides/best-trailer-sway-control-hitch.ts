@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sway control is not just an RV problem, and the right hitch depends on how it is built and what it attaches to. This guide compares mechanisms, from spring and cam to simple friction.",
   "We evaluated listings for named sway hardware, stated ratings and frame attachment, and we kept parts clearly separate from full systems."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KfEUriqML._SL500_.jpg";
 

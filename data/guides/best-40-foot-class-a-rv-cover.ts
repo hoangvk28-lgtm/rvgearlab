@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Prices are close, from $279.99 to $329.99, so the better question is which features you will actually use. Owners who park in open sun country should weigh UV coating and vents, owners in windy regions should count straps and ropes, and owners who want to open a storage bay or grab something from a door mid season should look at the cover with roll-up zippered doors. The sections below walk through each of those cases with named picks.",
   "One more point worth settling before you shop is whether a cover is the right tool for your storage situation. Under a roof or in a covered bay, a cover mostly keeps dust off and is optional. In an open lot or driveway it becomes close to essential, because UV and rain work on the roof, sealant lines and front cap all year. Covers also need a little care of their own: a cover left strapped on through a wet spell with no airflow can hold moisture against the coach, which is why vents, a clean and dry coach before covering, and an occasional check all matter as much as the fabric itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-3c3+bxkL._SL500_.jpg";
 

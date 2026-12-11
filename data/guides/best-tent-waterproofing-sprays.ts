@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A waterproofing spray does not patch a leaking seam or a peeling floor coating. What it does is restore the water-repellent finish on a fly or wall, so rain beads and rolls off instead of soaking in and making the tent feel wet and heavy.",
   "Four sprays were compared on stated coverage, fabric compatibility, drying time and the chemistry each listing describes. Different size listings of the same product were collapsed into one pick, and clothing-only treatments that never mention tents were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

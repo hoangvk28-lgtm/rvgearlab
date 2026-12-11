@@ -6,7 +6,7 @@ export const mainKeyword = "best propane generator for rv";
 export const introParagraphs = [
   "Propane is attractive for RV owners because it stores for years and burns cleaner, but every unit here loses output compared with gasoline. The drop runs from roughly 5 to 10 percent, so the propane running figure, not the gas one, is what you size to. All five picks are dual-fuel generators with a 30A RV outlet. Check propane watts, tank connection and runtime before you pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51I4QodNEZL._SL500_.jpg";
 

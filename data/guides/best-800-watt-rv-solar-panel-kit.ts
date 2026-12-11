@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 800 watt label is easy to earn and hard to verify. Several kits sold as 800W use four 195W panels, which add up to 780W, and some listings quietly include only the panels or only an inverter with no charge controller. We required each pick to include enough panels to reach 800W and a charge controller, which removed an ECO-WORTHY 4x195W kit that totals 780W and several flexible 2x400W panel sets that contain no controller.",
   "That left six kits from $529.99 to $1,299.99. The decision that matters most is the controller against the battery voltage. On a 12 volt bank, 800W of panels makes about 57 amps at roughly 14 volts, which a 30A or 50A controller cannot pass, while on a 24 volt bank the current halves and the same controllers have room. The sections below show which kits suit 12V, which suit 24V, and what each price gap buys."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51YTWMqf9ZL._SL500_.jpg";
 

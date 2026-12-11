@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hanging organizer turns walls, frame bars and trees into storage, which matters most in a tent where every square foot of floor is spoken for. What differs between them is the hang point they need and whether they come with pockets or only hooks.",
   "Four hanging organizers are compared here, a canvas mesh pocket wall, a pocket and cup holder bag and two straps. The comparison used stated materials, hook ratings, dimensions and how each one attaches to a tent or tree."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

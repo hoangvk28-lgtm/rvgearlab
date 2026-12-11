@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Shock cord is the stretchy line running through a tent's pole sections, and when it goes slack the poles will not snap together. The fix is a few dollars of replacement cord, as long as the diameter matches the old line.",
   "We compared six cords by diameter, spool length, core and sheath material and whether wire and washers come in the pack. Diameters here are 3/32 and 1/8 inch, the two sizes tent pole kits usually use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

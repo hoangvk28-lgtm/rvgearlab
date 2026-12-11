@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar TPMS display charges from the dash and keeps going without a USB cable, which suits rigs where the monitor sits on the windshield. This shortlist covers solar kits from four to twelve sensors, with notes on how long each states it runs and whether it also charges by USB.",
   "One pick does not mention solar in its listing and is flagged. Stated ranges are quoted only where listings give them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51oZ9W-SBkL._SL500_.jpg";
 

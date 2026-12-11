@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable canister stoves trade the ultralight minimalism of pack burners for a stable body, a case and a bigger flame. Five qualify here: two Gas One cookers, a Chef Master, and two mini screw-on options.",
   "The choice mostly comes down to fuel. Butane-only stoves are compact and cheap but lose strength in the cold, while dual fuel adds propane. Listings give BTU and safety details, so the picks are ordered by output and safety features first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

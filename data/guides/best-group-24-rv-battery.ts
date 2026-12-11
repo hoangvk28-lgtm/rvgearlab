@@ -6,7 +6,7 @@ export const mainKeyword = "best group 24 rv battery";
 export const introParagraphs = [
   "Group 24 is a smaller battery case, around 10 inches long, so the question is what chemistry fits into it. A dual purpose AGM gives you engine cranking plus modest house power, while a lithium drop in gives far more usable energy but cannot crank an engine. These five were compared on real usable amp hours, case dimensions and whether the listing separates starting numbers from deep cycle capacity."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41iP1MGhE0L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 200W foldable panel is the usual jump for mid and large stations, where a smaller panel simply takes too long to refill them. The tradeoff is weight and size, and the listed numbers range from about 9 to 19 lbs.",
   "Six panels were compared on weight, folded dimensions, certification claims, built-in USB ports and the connectors and voltage they output. They run from about $120 to $215."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

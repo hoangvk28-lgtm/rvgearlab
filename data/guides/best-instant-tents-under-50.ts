@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Instant tents promise a pitch measured in seconds, and at this price the promise holds up better than you might expect. What suffers is the weather shell, so the real decision is how much rain and wind you plan to face.",
   "Five tents made the list, from a 60 second lift-the-pole dome to a 3-4 person pop-up that opens on its own. Only a few stated specs separate them, so the ranking leans on floor size, stated fabric rating and how each frame is built."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

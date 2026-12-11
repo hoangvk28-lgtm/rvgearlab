@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Hardwired units installed inside the coach have their place, but they cost far more in labor and tie you to a single vehicle. The six portable picks below span two 50 amp options from established makers, one newer 50 amp unit with a display, and three 30 amp budget units. We compared amperage match, theft deterrence, joule claims, shutoff behavior and where each sits on price.",
   "Because portable units spend their lives outside, you also give up some control. Anyone can unplug yours, rain hits it directly, and a cord drag can stress the pedestal receptacle. The sections below flag which units address those risks with locking rings, sealed covers and long warranties, and which simply hand you a small box and a promise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Vfoljnx8L._SL500_.jpg";
 

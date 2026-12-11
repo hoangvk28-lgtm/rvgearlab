@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Quality in a hot tent is not a brand name, it is what the listing actually says about fabric, floor, frame and fire safety. Poly-cotton canvas, thick Oxford floors, ripstop nylon, fireproof mats and airtight inflatable beams are all real signals worth paying for.",
   "Five tents are ranked here by those signals, from a large inflatable family shelter to a ripstop hammock tent. Cheap polyester tipis were left out, since the point is build over price, and every stove still needs the tent maker's approval."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

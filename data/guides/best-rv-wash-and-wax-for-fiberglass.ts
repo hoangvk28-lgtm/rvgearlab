@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fiberglass RV walls dull from sun, so the right product depends on how far gone the finish is. A wash and wax maintains a good surface, a cleaner wax removes light haze, a polish restores gloss, and a pure wax protects once the surface is clean.",
   "This guide ranks six picks across those roles and notes when a product is really a polish or wax rather than a wash. Order matters: wash, then correct, then protect, and none of these listings promises to fix deep gelcoat oxidation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41irzFKUhoL._SL500_.jpg";
 

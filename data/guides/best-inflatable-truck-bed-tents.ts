@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inflatable truck bed tent replaces poles with air beams, so one person can pump it up and be camping in a couple of minutes. The trade is a tent you must keep sealed and inflated, so beam diameter, fabric and bed fit become the deciding specs.",
   "Six inflatables made the list, most of them sold as one-size fits for 5.5 to 8 ft beds. I compared them on listed beam construction, interior size, awning options, ventilation and what each says about the truck bed fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

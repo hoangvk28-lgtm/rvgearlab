@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Nine people is the top of the range for tents that attach to an SUV, and every listing here sells it as a 5 to 9 person size family rather than a hard nine-bed count. The honest question is how much floor and covered porch you actually get for a big group.",
   "Three tailgate-style tents are compared. Each was read for its stated footprint, porch or awning, waterproof coating and the vehicle types the listing names, with the 5-9 label treated as a range of use rather than a promise of nine sleepers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

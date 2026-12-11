@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1000W power station with about 1kWh of battery can run a mini fridge, a coffee maker and a laptop in the same weekend. The choices come down to recharge speed, weight and how much output headroom you want beyond 1000W.",
   "Three 1kWh stations are compared here: a 25-pound BLUETTI rated at 1800W, a LiFePO4 STARYLINE and a lighter 999Wh GRECELL. Only three genuine fits made the cut, since several other listings repeat identical specs under different names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Monitoring both the tow vehicle and the trailer means counting every tire: a pickup and a tandem trailer need eight sensors, and more for duallies. This shortlist compares kits by whether they let you separate vehicle and trailer, how many tires they handle and whether the listing says they support tow vehicles.",
   "One pick is a set of GM trailer sensors for a factory system, not a complete kit. Sensor counts and psi ranges are quoted only where stated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lZVcu7QPL._SL500_.jpg";
 

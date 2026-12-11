@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4-person inflatable is the most common size, and almost every model uses a 118 by 83 inch floor. That sameness makes the details matter, such as the skylight cover, the stove jack type and the beam material.",
   "Six tents made the list: five labelled 4 to 6 people and one 2 to 4. Each is ordered by detail and honesty about how many sleepers the floor takes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

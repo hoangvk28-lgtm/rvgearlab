@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The right foldable solar panel depends almost entirely on what you power, and the range runs from a 10W phone charger to a 480W panel for a large station. This overview spans six sizes so you can find your tier first and then go deeper in the size-specific guides.",
   "The six picks cover 10W, 10W, 40W, 100W, 450W and 480W. They were compared on stated weight, folded size, ports, voltage and waterproofing within their own tier."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

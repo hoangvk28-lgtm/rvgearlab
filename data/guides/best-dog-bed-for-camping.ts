@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Mats and pillow beds roll or fold into a bag and suit tents, car trunks and RV lockers. A raised cot keeps a dog out of mud and lets air move underneath, which helps in hot weather and on wet grass, but it takes more room and assembles from parts. Size matters in both cases, because a bed that is too small gets ignored. A cot also keeps a dog clear of ticks and ants that live in ground cover.",
   "Picks are ordered by how well they cover the main campsite problems of damp ground, heat and weight, with size and weight limits called out so you can match a bed to your dog. Waterproof fabrics and washable covers are worth the effort, since a camping bed is going to meet mud."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31QGUj3Yx5L._SL500_.jpg";
 

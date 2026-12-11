@@ -6,7 +6,7 @@ export const mainKeyword = "best rv vent cover";
 export const introParagraphs = [
   "An RV vent cover either shields a vent from rain while it stays open, or replaces a cracked lid on a standard 14 inch roof vent. This roundup covers both sub-types in four picks, from MaxxAir rain covers to two low-cost replacement lids. Each one is matched to its job and the roof vent it fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316afHYMPjL._SL500_.jpg";
 

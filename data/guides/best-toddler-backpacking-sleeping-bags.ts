@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Almost no sleeping bag is made specifically for toddlers who backpack, and most kids' bags are sized for ages 3 to 8. This guide covers the two lightweight options with backpack-style sacks and clear ratings that fit that range, and it is open about how few exist.",
   "Both are budget bags in the 2.9 lb range or lighter, with water-resistant shells and compression sacks. A toddler will not carry them far, so think of these as bags a parent packs while the child carries the sack for the last bit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

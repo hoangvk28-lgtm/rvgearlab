@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The Grand Cherokee has been sold in several body styles, including the longer Grand Cherokee L, and the tent listings split their fitment accordingly. Picking by year range matters more here than comparing fabric, because a sleeve cut for a different hatch will gap.",
   "Three hatch tents that name the Grand Cherokee are compared. They were separated by the year ranges in their titles, the fabric each listing describes and how the structure is set up, with prices ranked from lowest to highest."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

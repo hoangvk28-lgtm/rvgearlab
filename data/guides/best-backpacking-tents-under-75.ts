@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $75 you start to see aluminum poles, welded floors and tents weighing close to three pounds. That is the sweet spot for hikers who have outgrown a heavy starter dome and still want a mid-priced shelter.",
   "The five tents here are ranked by value across weight, build and weather protection. Two are solo tents, two sleep two, and one is a trekking-pole design, so you can pick the format that fits your pack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

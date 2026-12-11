@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's ski base layers need to wick through hard laps, hold warmth on the lift and slip under shell pants without bunching. Fiber choice and fabric weight do most of the work.",
   "This list covers two merino sets, a heavyweight fleece set, a quarter-zip nylon-blend set and a budget three-pack. Fabric weight, moisture claims and how each fits under outerwear were compared."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

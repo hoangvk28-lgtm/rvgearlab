@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Fit is the practical issue to settle before ordering. RV sewer systems use a bayonet or lug connection on the coach side and a threaded or lug connection on the hose side, and the fittings are not always interchangeable. Take a close look at your own outlet and hose ends, because the right clear fitting is the one that locks on without a gap, not the one with the best photos.",
   "Dump station etiquette also shapes the choice. Many stations have a concrete pad with a small inlet set into the ground, and a hose that does not seat firmly will drift out as the tank empties. A fitting with a good lock and a bit of swivel lets you hold the hose in place with a block or a hose support instead of your hand. If you boondock and carry a macerator or a portable tote, check that the fitting also suits that gear, because the clear piece that works at your coach outlet is sometimes a poor match for a tote's smaller connection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-kFYBzxDL._SL500_.jpg";
 

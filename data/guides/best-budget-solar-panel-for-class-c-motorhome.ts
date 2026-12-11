@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget builds usually start with one or two 100W panels, because that size fits the leftover strips, weighs little on a roof and can be wired in parallel as the system grows. A small RV does not need an exotic array to cover a fridge, lights and a fan overnight, but it does need panels that bolt down securely and wiring that reaches the battery without a long, thin cable run. Those two details, mounting and wiring, decide whether a cheap system works for many years or becomes an expensive roof repair.",
   "This guide is written from the roof down. It compares panels by footprint, mounting holes, stated wind and snow loads and junction box ratings, then explains where each fits on a Class C, how to wire it, and which small panels are useful as a supplement rather than a main array. Every entry says plainly what it is good for, so you can tell a main-array panel from a supplement at a glance, and you can plan how the roof, the battery bank and the controller will fit together before you buy anything."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hpFW0FFPL._SL500_.jpg";
 

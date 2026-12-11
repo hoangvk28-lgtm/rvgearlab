@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold weather and ultralight are a pairing that usually costs money, because warmth by weight means down. The picks here lean on 650 and 680 fill power down in bags that stay under about 4 pounds.",
   "Each bag is ordered by how well it balances stated warmth against weight. The ratings are read as comfort first, and the notes call out where a listing gets vague."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

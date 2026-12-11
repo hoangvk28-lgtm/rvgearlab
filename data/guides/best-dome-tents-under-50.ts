@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The dome is the default camping shape because two flexing poles can hold a whole shelter, and under $50 it is still the best-value layout. The catch is how each maker spends its limited budget, because poles, coatings and floor size trade off against each other.",
   "These six domes are ranked for overall value, from a taped-seam solo dome through a pop-up hub tent to a seven foot square family floor. Each is judged on stated specs, setup and what it gives up compared with the one above it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

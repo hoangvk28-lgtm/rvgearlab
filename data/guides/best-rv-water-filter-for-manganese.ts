@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Manganese and iron stain fixtures and add a metallic taste, and a standard carbon filter is not designed for either. Only one product here names manganese, so it leads and the rest are treated as RV filters with limits.",
   "Each listing was read for iron and manganese wording, media type and how it connects, and general taste filters are called out as such."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51JrJoYDyRL._SL500_.jpg";
 

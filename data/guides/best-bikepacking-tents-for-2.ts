@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two riders carry one tent between two bikes, so a bikepacking tent has to pack short, split easily and still shelter two. Short-folding poles and a handlebar bag matter more than a few ounces.",
   "The four picks here are the real two-person bikepacking options in the plan. They are ordered by how bike-specific the design is, from the MSR with its included handlebar bag to a budget freestanding tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

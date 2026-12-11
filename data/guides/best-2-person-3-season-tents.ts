@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person tent only works if the numbers make sense: a floor wide enough for two pads, a peak high enough to sit up, and a weight you will actually carry. The 3 season label adds an expectation of good airflow and enough rain protection for showers.",
   "Only three listings gave a clear 2 person size and a 3 season or 3 to 4 season label, so this is a short list on purpose. One of them is sold as a 2/3/4 person size family, which is treated as a size family rather than a fixed 2 person model."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

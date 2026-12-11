@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here are all labeled for bears and come in two broad styles: 40 foot cans with a dense fog and 35 foot Trail Boss cans, plus a 9 ounce Mace with a long spray time, offered as a single or a two-pack. Spray time varies from about 5 to 9 seconds, and the real difference between them is what ships in the box, since most include a holster.",
   "We evaluated each listing for EPA registration, stated range and duration, formula strength, holster and extras. Bear spray belongs on your belt or chest strap where you can reach it, not buried in a pack, and you should check the rules of the park or agency where you camp, along with any seasonal guidance from rangers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414C7RSA3kL._SL500_.jpg";
 

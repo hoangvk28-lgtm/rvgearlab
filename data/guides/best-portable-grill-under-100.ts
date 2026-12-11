@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars is plenty for a good portable grill, and charcoal keeps costs down. Every pick here is a charcoal tabletop that costs well under that ceiling, so the choice is about size, ventilation and how fast it sets up.",
   "We compared grate area, lid design, vent control and folded size. The classics still hold up, and the folding models trade some durability for a much smaller pack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

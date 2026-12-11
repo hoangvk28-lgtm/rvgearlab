@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50, hiking boots are built for casual trails, wet weekends and camp chores, not for loaded multi-day treks. The five picks here run from about $28 to $45 and all use rubber outsoles and cushioned insoles, with four claiming a waterproof construction.",
   "They were compared on waterproofing, weight, outsole traction, insole comfort and ankle support. The ranking favors the boot that keeps feet dry and comfortable for the least money, and the notes say plainly where budget construction limits long-term durability."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

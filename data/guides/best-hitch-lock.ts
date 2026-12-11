@@ -8,7 +8,7 @@ export const introParagraphs = [
   "All of these locks deter more than they prevent. A determined thief with cutting tools can defeat any of them, so the realistic goal is to make your rig slower and noisier to steal than the next one, and to pair the lock with a tracker for recovery. A bright finish, a visible warning tag and a keyed cylinder that resists picking all add to the deterrent. Treat any hitch lock as a visible first layer, not the only layer.",
   "We compared the four on hitch type, the sizes each fits, the metal and finish, the lock mechanism and what the listing says about keys. The order moves from the fifth wheel king pin lock through the coupler lock to the two receiver pin locks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Uu9+3XlaL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular kids bags give a growing child room to roll and kick, and they unzip flat for sleepovers. This guide compares six, from a 20 degree TETON bag for cold camps to a very light bag for warm summer nights.",
   "Fit height varies, so check each listing against your child. Temperature ranges are the makers' own figures, and kids tend to run cooler than adults, so choose the warmer end of the range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

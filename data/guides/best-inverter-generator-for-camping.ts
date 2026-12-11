@@ -6,7 +6,7 @@ export const mainKeyword = "best inverter generator for camping";
 export const introParagraphs = [
   "A camping generator is judged over a whole day, not a spec sheet: a fridge that cycles, phones on charge, a coffee maker at 7 a.m. and quiet after 9 p.m. We compared six inverter generators by running watts, the runtime each lists, the distance and load behind its noise figure, weight and which outlets actually fit an RV cord, then matched them to a realistic 24 hour load profile."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41pN78FIAdL._SL500_.jpg";
 

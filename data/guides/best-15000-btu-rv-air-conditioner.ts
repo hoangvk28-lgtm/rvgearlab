@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 15,000 BTU rooftop air conditioner moves up from the standard size for large trailers, fifth wheels and motorhomes with lots of glass. At this size amp draw and heat options start to matter as much as raw cooling.",
   "The six picks include two classic Dometic and Coleman-Mach units and four 115V heat pump or combo units from newer brands. Prices run from about 619 to 1,008 dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316nmm3cvtL._SL500_.jpg";
 

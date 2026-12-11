@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Before ordering, take a photo of the dinette with a tape measure laid across the seat. It makes comparing the listing dimensions much easier, and it helps customer service if the cushions need to be exchanged.",
   "The cover choice sounds cosmetic, but it shapes daily life in the rig. A leather look wipes clean after a spill, while a fabric cover feels cooler on summer afternoons, so think about who sits in the booth and when."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413pRbP9j0L._SL500_.jpg";
 

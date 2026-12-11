@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An awning is the softest, most stain-prone surface on the rig, and the wrong cleaner can bleach vinyl, fade acrylic or leave a chalky film. The useful comparison is what each cleaner says it dissolves, whether it names vinyl or fabric, and whether the formula avoids bleach.",
   "The six picks range from a well-described Walex cleaner to bare listings that give only a name and a size. Each is compared on what its listing states, and any detail a listing leaves out is flagged as a check to do before spraying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414r++E5iPL._SL500_.jpg";
 

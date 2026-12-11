@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Backpacking water treatment comes in four formats: squeeze, pump, gravity and press, and each trades weight, speed and effort differently. The best choice depends on how many people you filter for and how cloudy your water sources are.",
   "These six cover each format with a clear role. Only the GRAYL GeoPress describes virus removal as a purifier, and the Membrane Solutions straw names the NSF/ANSI standards it cites, so the rest are best treated as bacteria and protozoa filters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

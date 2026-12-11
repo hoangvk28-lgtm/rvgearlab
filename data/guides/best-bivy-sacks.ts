@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most bivy sacks sold at low prices are reflective mylar sleeves built to hold body heat in an emergency, not breathable weather shells for nightly sleeping. That is a useful tool, but it changes what to look for, namely length, width, weight and what comes in the pack.",
   "Four sacks are ranked here after their listings were compared on dimensions, stated weight, material and extras such as whistles or head covers. Where several pack sizes of one product exist, they are treated as one pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

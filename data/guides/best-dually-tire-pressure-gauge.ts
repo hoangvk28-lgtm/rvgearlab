@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide is about that narrow job, not about tire gauges in general. The question is whether the head can seat on a recessed inner valve, whether the range covers the full cold pressure of an RV tire, and whether the body is long and strong enough to be used one-handed around a hot wheel. Motorhome tires often run 80 to 110 psi or more, so a gauge that tops out at 60 psi is useless on them. The inner tire also hides slow leaks well, so a gauge that reaches it earns its place quickly.",
   "The four picks below are all dual-head, mechanical gauges with ranges of 150 or 160 psi, and each one handles an angled or hard-to-reach stem in a slightly different way. Check pressure cold before driving, and match the range to the highest pressure on your tire sidewall."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IQNYJXvWL._SL500_.jpg";
 

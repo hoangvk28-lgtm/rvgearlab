@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At the ultralight end, a water filter should disappear into your pack and still filter a liter in about a minute. The leaders are squeeze filters that thread onto standard 28 mm bottles, plus collapsible bottles that fold flat.",
   "Four filters are compared here on printed weight and size, flow rate and what each listing says about testing. A few ultralight options are missing because their listings print no weight or no test standard."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

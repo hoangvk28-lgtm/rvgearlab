@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only three down bags on Amazon print enough detail to recommend for winter, and they differ a lot in how much cold they handle. This guide says so plainly, because a bag that is great at 20F can leave you shivering at 0F.",
   "The QEZER and AKMAX are the true cold-weather options, with printed ranges that reach below zero. The SYWSKW is the nearest fit for milder winter trips, and its listing says the 500 g fill model is aimed at 3 to 4 season use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

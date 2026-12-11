@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Poles are among the heaviest parts of a shelter, so weight savings here add up fast. Material, section count and packed length decide how well a pole rides in a pack.",
   "Five poles made this guide because their listings state a weight or call themselves light. A trekking pole tent that ships without poles was left out, and every weight quoted here comes from the listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

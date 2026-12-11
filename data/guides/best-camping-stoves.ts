@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping stove is the heart of a campsite kitchen, and the right one depends on how many mouths you feed and where you cook. Two-burner propane stoves handle family meals, while butane or small burners suit quick trips.",
   "At RV Gear Lab, we compared these six by listed BTU output, burner count, wind protection and portability. The list runs from heavy-duty cookers to a tiny backpacking burner so you can match power to your plans."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

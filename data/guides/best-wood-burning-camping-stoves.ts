@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wood-burning camping stoves range from tent heaters with chimney pipes to tiny twig burners. This guide splits the six picks along that line, so the ranking reflects whether you want to warm a camp, cook on it, or both.",
   "Every stove here burns wood and releases carbon monoxide, so run them outdoors or, for the chimney models, only in a tent built for a stove jack with a working carbon monoxide alarm. Read the listing for what each includes, since pipes, gloves and grates vary."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

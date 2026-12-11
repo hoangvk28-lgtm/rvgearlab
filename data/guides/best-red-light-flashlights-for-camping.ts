@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Red light preserves your night vision, which matters at a dark campsite and under a starry sky. It also bothers neighbors and wildlife far less than white light, making it a good choice for a late walk to the toilet block.",
   "Five red light flashlights made the list, from a rechargeable multicolor model to simple single-mode torches. They were ordered by flexibility, battery type and what each listing says about zoom and beam range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

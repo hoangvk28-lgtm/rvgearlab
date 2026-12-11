@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A laptop is the one device most campers plug into a car inverter every day, and it is also the device most likely to be mismatched with the inverter. The charger brick wattage, the number of AC outlets and whether the laptop can charge over USB-C all change which unit makes sense.",
   "Three plug-in inverters fit this brief, from a 200W pocket unit to a 400W model with a 30W USB-C port. They were compared on listed continuous watts, outlet and port mix, named protections and the warnings each listing prints about heavy loads."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

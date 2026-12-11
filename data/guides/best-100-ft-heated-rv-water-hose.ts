@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100 foot heated hose is the answer to a campsite where the water source sits across a field or at the far end of a park. At that length the choice is less about brand and more about how much power the cable draws, how heavy the coil is and whether the thermostat can be trusted.",
   "Each pick below is a real 100 ft model, ordered by rating, thermostat type and bore size. Prices run from under 100 dollars to well over 200, so the guide shows what the extra money buys and where a cheaper hose is the smarter call."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51EatGAVjEL._SL500_.jpg";
 

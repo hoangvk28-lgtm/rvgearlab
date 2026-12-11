@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys a full pair of aluminum trekking poles, and the five here run from about $21 to $40. None are carbon fiber, so the differences are alloy grade, grip material, lock style, weight and how small they fold for a pack.",
   "They were compared on shaft alloy, weight per pole, adjustment range, collapsed length and included accessories like baskets and spare tips. The ranking rewards the pair that covers the most terrain for the least money, with the pricier pairs justified only by folding size or weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

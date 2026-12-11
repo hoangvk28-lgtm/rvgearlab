@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 120W foldable panel adds about 20 percent more potential output than a 100W model without much extra bulk, which helps when you want to refill a mid-size power station in one sunny day. Cell technology and weight now separate the options more than the watt number does.",
   "The six panels here were compared on listed efficiency, weight and folded size, USB ports, waterproof rating and which stations they connect to. They span from about $90 to $140."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

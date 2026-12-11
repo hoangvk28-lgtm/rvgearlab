@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Bikepacking turns sleeping bag size into a packing puzzle, because the bag has to fit a handlebar roll or seat pack without starving the rest of your gear. Synthetic fill adds some bulk over down, but it keeps insulating if a bag gets damp on a muddy trail.",
   "Few listings target bikers directly, so three synthetic bags are included on the nearest fit: one with printed weight and stuff size, and two budget bags where you must plan packed volume yourself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

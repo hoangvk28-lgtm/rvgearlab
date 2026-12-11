@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Every softener here uses ion-exchange resin: hard minerals such as calcium and magnesium are swapped for sodium, and when the resin fills up you recharge it with salt. What separates them is capacity, quoted in grains, how many gallons of softened water that translates to, and the build of the tank and fittings. The six picks include 12,000 and 16,000 grain tanks, a 2,600 gallon pair of resin-grade models and a double-capacity unit.",
   "We evaluated each listing by grain capacity, resin grade, housing material, connection type and physical size. Because every pick is sized for a hose-fed setup, the practical questions are how long a tank lasts at your water hardness and how easily it stores in a bay."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/3136ZllQjHL._SL500_.jpg";
 

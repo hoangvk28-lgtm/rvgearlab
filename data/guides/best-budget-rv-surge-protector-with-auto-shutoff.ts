@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Typical EMS-style thresholds sit near 104 volts on the low side and 132 volts on the high side, with a reset delay of roughly two minutes so an A/C compressor is not forced to short-cycle as power flickers. Open neutral is the dangerous one on 50 amp service, because one leg can rise while the other sags. Listings that say auto shutoff but never says which faults trigger it, or how long it waits to reconnect, is telling you less than it seems to.",
   "This shortlist is built around that behavior. Five of the six picks state a shutoff, and they differ in whether power returns automatically or waits for you, and in how many faults they name. The AMEHO 30A sits at the top of the price range here, the Docusvect 30A and the GEARGO pair sit in the middle, and the 22000J 30A is the entry pick. Joule figures are listed but treated as a tiebreaker, since stated faults and a recognised listing matter more."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51kyHYWamjL._SL500_.jpg";
 

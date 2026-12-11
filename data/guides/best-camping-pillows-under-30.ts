@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars barely moves the camping pillow market past twenty, since most good pillows below $20 already do the job. What the extra ten dollars buys is a thicker memory foam pillow for side sleepers, and the rest of this list overlaps with cheaper picks on purpose.",
   "The five here run from about $15 to $29, and the guide asks whether the stretch above $20 earns its keep. The top spot goes to the one pillow that clearly does, and the others are placed by weight, cleaning and how they feel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

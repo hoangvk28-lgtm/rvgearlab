@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10x10 canopy is the standard campsite shade, big enough for a table and chairs. The differences show in the frame, the fabric rating and how many extras ship in the box.",
   "Five canopies were kept after checking the listings for frame type, fabric weight and the anchoring kit. They sit in two tiers, a premium Crown Shades pair and three budget canopies."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

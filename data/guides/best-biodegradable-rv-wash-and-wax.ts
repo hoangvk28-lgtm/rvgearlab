@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Biodegradable is a claim that only some wash products state, and it does not mean the runoff is harmless. Campground wash rules and local runoff limits still apply, so check them before washing.",
   "Only Gel Gloss states biodegradable on its listing, while the others are compared on what they do say, such as water-based, waterless or carnauba. None of these corrects oxidation, so a chalky finish needs a different product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41yKYvnpvkL._SL500_.jpg";
 

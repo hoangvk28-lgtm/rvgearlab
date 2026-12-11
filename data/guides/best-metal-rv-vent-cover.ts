@@ -9,7 +9,7 @@ export const introParagraphs = [
   "The three picks cover three different situations. The Safoner is a 14 by 14 inch aluminum kit that arrives with a hinge, a crossbar and seven screws, aimed at older Ventline and Elixir vents. The Heng's 90114-C1 is a universal 14 inch metal lid that adds a vent bag and slide bar at a lower price. The Ventline BV0534-00 is the original-equipment style Mill Dome made for the V2110 Ventadome. Each one solves a different problem, so the right choice starts with what is on your roof today. A few minutes with a tape measure and a phone camera before ordering usually saves a return shipment and a second trip up the ladder.",
   "We evaluated the lids on material, size, included hardware, stated vent compatibility and price, using the published specs and the experiences buyers share. The assessments below draw on manufacturer specifications and owner reports rather than hands-on use. Before ordering any of them, climb up or check your paperwork for the vent brand and model, measure the opening and look at how the lid hinges, because those three facts decide whether a replacement drops in or needs trimming."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/315xl5Xfq8L._SL500_.jpg";
 

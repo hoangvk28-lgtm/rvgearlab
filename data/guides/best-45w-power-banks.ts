@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 45W power bank charges a flagship phone faster than a wall brick and has enough output to top up a tablet or a small USB-C laptop. At this wattage the choice comes down to capacity, cable design and how much abuse the case can take.",
   "Six 45W banks made the shortlist, from 10000mAh pocket packs to 20000mAh models with built-in cables. They were compared on stated wattage, capacity, weight, cable type and weather protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

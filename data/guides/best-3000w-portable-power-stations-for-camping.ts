@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True 3000W portable stations are scarce, and the boxes sold under the label range from 2,000W units with a 3,000W peak to a 3,600W home-backup machine. The right pick depends on whether you need steady output, a bigger battery or the ability to swap modules.",
   "Four options are laid out, with the Jackery HomePower 3000 as the only true 3000W-plus unit. The EGO and UDPOWER entries collapse several listings of one line, and each is labeled with its real continuous rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

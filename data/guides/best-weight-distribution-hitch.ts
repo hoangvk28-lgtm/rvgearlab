@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A weight distribution hitch moves part of the trailer's tongue weight onto the tow vehicle's front axle and the trailer axles, which restores steering and braking feel and levels the rig. This shortlist is unusual because only two entries are complete kits (VEVOR and a Reese kit); the other four are replacement parts and hardware, which are listed as what they are.",
   "Sizing starts with the loaded tongue weight, usually 10 to 15 percent of the loaded trailer weight, then checks the hitch head's gross trailer weight rating and the receiver class. Each description below sticks to the ratings in the listing and says plainly when a listing leaves a number out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uKUTDbFFL._SL500_.jpg";
 

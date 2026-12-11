@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hard ground is not the same as rocky ground. Baked clay, gravel pads and packed campground dirt stop a light peg after an inch or two, so the question is whether a stake is stiff enough to take a hammer or threaded enough to be drilled.",
   "Five options are ordered here by how convincingly each handles packed soil, from rebar and screw-in designs down to general steel pegs that suit the softer patches. Diameter, thread and driving method set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

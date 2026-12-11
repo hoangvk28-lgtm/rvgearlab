@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pool exercise needs a different water shoe than a rocky beach. You want a sole that grips wet tile and the swimming-pool bottom, an upper that drains quickly and a fit that stays put while you jump, jog and kick.",
   "Six water shoes were compared on traction, upper, adjustment and wording around pool and water exercise. Several are unisex designs sold to women and men, so sizing needs care."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A flush connection lets you rinse a sewer hose or black tank without a second setup at the dump station. The six picks here split into two Valterra hose kits, a tank rinser, a rinse cap and two elbow adapters.",
   "No hose in the group ships with a built-in flush port, so the guide separates hoses from the flush parts that attach to them. Each part is judged by the hose or inlet size it names and whether it gives a shut-off."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41DtYwemcSL._SL500_.jpg";
 

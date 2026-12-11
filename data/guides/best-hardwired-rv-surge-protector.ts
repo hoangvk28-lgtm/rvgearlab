@@ -6,7 +6,7 @@ export const mainKeyword = "best hardwired rv surge protector";
 export const introParagraphs = [
   "A hardwired surge protector lives inside the rig, so a thief cannot unplug it and rain never touches it. The trade is permanence: you wire it once, and a wrong amp class stays wrong. We compared four hardwired units on what each one actually detects, how many joules it absorbs, how long it waits before reconnecting, and whether it fits a 30 amp or 50 amp service."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4132XaZ5qTL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "These units do not mount through the roof. The window models need a sash opening between roughly 23 and 36 inches wide with at least 13 inches of height, and the portable models sit on the floor and vent through a hose or window kit. Because the compressor is tiny, the power appetite is modest, with one listing quoting 440 watts and another 490 watts, which a modest generator or a mid-size inverter can handle, which opens the door to dry camping in summer without a battery bank sized for a rooftop compressor. Plan for the startup surge as well as the running figure.",
   "Budget buying in this size is less about features and more about sorting what you really need. Mechanical dials work for years, remote controls are nice in a bunk, and a heat mode matters for shoulder-season camping. The picks run from a unit built for RV windows to a refurbished model at the very bottom of the range, so each step here is explained by what it adds, not just the bill. Read the mounting range and the draw first, because those two lines decide whether a unit works in your rig at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41on3+UOx-L._SL500_.jpg";
 

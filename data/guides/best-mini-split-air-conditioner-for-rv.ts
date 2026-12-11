@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mini split separates the air conditioner into an indoor head and an outdoor condenser, so it needs no large roof cutout. That helps in vans and low-roof rigs, but the category mixes two very different products: 12V and 24V vehicle splits, and household 115V ductless units that were never designed for road vibration.",
   "These six picks are sorted by that line. Each is compared on voltage, BTU, how it mounts and what the listing says about its intended use, so you can tell a vehicle split from a house unit before you spend money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51rnXSX+T9L._SL500_.jpg";
 

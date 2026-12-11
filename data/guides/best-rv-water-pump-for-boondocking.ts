@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Boondocking water often comes from a jug, a bucket or a lake, and a built-in 12 volt pump is only part of the picture. The right pick depends on how much you carry, how you move water and how much battery the pump draws.",
   "The six picks include portable jugs and pumps, a transfer pump, a bottle kit and a winterizing pump converter, so they solve different problems. None of them is a replacement for an RV's built-in pump, and any pump should be matched to your plumbing's pressure limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51E3UatG26L._SL500_.jpg";
 

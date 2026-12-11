@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few double sleeping bags are built or labelled for kids, so most family listings just say adults and kids. Only two distinct products on Amazon fit that wording clearly, and this guide treats them as the starting point for siblings or a parent and child sharing a bag.",
   "Both are budget doubles, and both list sizes or variants that change weight and packed size. The advice below focuses on what matters for children: sleeping together safely, warmth for small bodies and easy handling for a family car camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

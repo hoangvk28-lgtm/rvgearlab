@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Class C roof is not a blank canvas. Between the air conditioner, vents, a skylight and an antenna there is often less open space than the 40 or so square feet a 400W array would want, and what is left is also the part of the roof you walk on when you reach the vents. So the useful question is not how many watts you can buy, but how many watts per square foot and per pound you can fit in the spaces that exist.",
   "We compared six roof-suitable options, all 100W or larger, priced from $71.05 to $243.09. Four are single 100W panels, two are 200W kits with a controller, and one is a flexible panel for curved surfaces. We looked at published dimensions and weights, mounting hardware, controller inclusion and cost per watt, and we note where the listing is silent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hH3UbUtML._SL500_.jpg";
 

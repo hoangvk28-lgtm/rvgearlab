@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30A MPPT controller passes about 360W to 450W on a 12V battery, and the real differences are the PV voltage window and the battery voltages it supports. This guide includes four standard 12V/24V units and two boost-type controllers that step solar voltage up for 48V, 60V and 72V batteries.",
   "This guide quotes each listing's stated limits and points out when a boost model is not suitable for a normal 12V RV bank."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ZqiNbCf5L._SL500_.jpg";
 

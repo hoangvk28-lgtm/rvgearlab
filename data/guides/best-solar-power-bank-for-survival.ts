@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A survival power bank earns its place when the grid, the car and the wall outlet are all gone. That means a battery that is already charged, a way to add energy without a plug and a case that survives rough handling.",
   "These five lean on hand cranks, IP-rated cases, built-in lights and compasses, since survival kits value redundancy over raw capacity."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

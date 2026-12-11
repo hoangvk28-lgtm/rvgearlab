@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screen room gives you a bug-free place to sit while the tent handles sleeping. Danny Walker split this list into two kinds, instant tents with a screen room built in and pop-up screen houses you pitch beside a tent, because buyers often need one or the other.",
   "Two instant tents carry attached screen rooms, and three pop-up screen houses cover the stand-alone option. Each pick is described by its listed dimensions and anchoring kit, so you can judge how much space it gives."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

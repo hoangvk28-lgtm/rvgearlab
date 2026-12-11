@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For a phone, a solar power bank is mostly a battery with a bonus panel. Capacity decides how many days a phone lasts, and the built-in cables, wireless pad and weather resistance decide how convenient the pack is.",
   "Six solar banks made the shortlist, from 10000mAh to near 50000mAh. They were compared on stated capacity, charging speed, built-in cables, wireless charging, lights and certifications."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

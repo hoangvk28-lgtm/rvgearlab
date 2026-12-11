@@ -6,7 +6,7 @@ export const mainKeyword = "best rv solar battery monitor";
 export const introParagraphs = [
   "A solar charge controller shows what the panels make, but not what your bank has left. A shunt monitor sits at the battery and counts both solar charging and loads, so you see real net energy through the day. These four picks all use shunts, with the main split between a standalone display and Bluetooth app. Pick by voltage range and shunt rating first, then by how you like to read data."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KiVa2nGBL._SL500_.jpg";
 

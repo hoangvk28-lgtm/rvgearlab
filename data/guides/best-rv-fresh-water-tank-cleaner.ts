@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fresh water tank cleaner is a deodorizing and cleaning treatment for the tank and lines, usually used when you de-winterize or when stale tastes and odors appear. This guide compares them by dose, tank size, ingredient and certification wording, and it makes no claim of disinfection beyond what a listing itself states.",
   "Three of the six picks are fresh water products. The other three appear in results but are for a different job: a sidewall streak remover, a gray tank enzyme treatment and a rubber roof cleaner. They are flagged so you do not put them in drinking water."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41AP+ugRI5L._SL500_.jpg";
 

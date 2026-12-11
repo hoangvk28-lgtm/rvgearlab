@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three kinds of 3000 watt unit appear in this guide. The cheapest are bare inverters that convert battery power and nothing else, a step up adds a battery charger in the same box, and the top of this shortlist adds an automatic transfer switch and surge ratings with a stated duration. We evaluated listings and product specs to place each of them. Each step up buys a distinct function, and the reasoning below says whether you need it. A bare unit is fine when the rest of the system already exists.",
   "A 3000 watt unit suits a microwave, a coffee maker, power tools or an induction cooktop in a rig with a lithium bank, and with a soft start it can come within reach of a roof air conditioner. Nothing here will make a lead-acid pair of batteries behave, so size the bank first and treat the inverter as the last decision. That order keeps a bargain inverter from becoming an expensive electrical problem, and it keeps the budget on the parts that decide how the system behaves under load. Cable and fusing belong in the same budget."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41sx9N2MEML._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tipi hot tent tapers to a single peak, which gives standing room in the middle and a natural place for the stovepipe to exit. That shape is why tipis are the classic stove shelter, and it also means every listing is really a question of diameter, venting and how the stove jack sits.",
   "Four tipis made this list, ranging from a two-person floorless model to a 4-8 person family shelter. Each was compared on listed floor size, door and vent layout, fabric ratings and whether an inner tent comes in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The catch is that a double chair carries two people on a single frame, so the numbers matter. Some picks state a combined rating such as 600 lb, with each seat holding half, and the width between the arms ranges from just over 41 inches to about 59 inches. A couple who want to sit without touching need the wider ones, and a pair who like to snuggle can choose a slimmer chair.",
   "We evaluated the listings for seat width, how the capacity is stated, cup holder layout, padding and how the loveseat folds and carries. A loveseat that is awkward to move tends to stay at home, so weight and folded size were weighed as seriously as comfort. Where a listing does not say how the rating is split between seats, confirm the split before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41tGE7KHu1L._SL500_.jpg";
 

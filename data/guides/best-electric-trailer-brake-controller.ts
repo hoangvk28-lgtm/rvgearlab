@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Electric trailer brakes are the magnet-and-drum setup on most travel trailers and fifth wheels, and the controller is what feeds those magnets the right amount of current. That makes wire gauge, circuit protection and axle ratings matter more here than a pretty display.",
   "This list leads with four controllers, three proportional and one time-delay, then closes with two Ford harnesses that carry the controller's power to the dash. Order follows how clearly each listing states its braking type, axle range and protection features, with Tekonsha copy listings flagged as clones."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wuhSENP4L._SL500_.jpg";
 

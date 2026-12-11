@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50, a sleeping pad is either closed-cell foam that never fails or a thick inflatable that costs a bit more. Neither will match a premium pad, but both beat sleeping on the ground.",
   "The four picks here run from a roomy 6 inch inflatable to a 0.6 pound foam roll. Each is ordered by how much comfort it delivers for the price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

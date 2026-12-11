@@ -7,7 +7,7 @@ export const introParagraphs = [
   "EPDM is the most common rubber roof membrane, and it needs a sealant that sticks to it without attacking it. The label should name EPDM, and the sealant type should match the joint you are sealing.",
   "The five picks are ranked by how plainly each states EPDM compatibility, how many tubes you get, and whether the sealant is self-leveling or non-leveling. Never put self-leveling sealant on a vertical joint, and do not assume silicone will take a future coating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KPb724qVL._SL500_.jpg";
 

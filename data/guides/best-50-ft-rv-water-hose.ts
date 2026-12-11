@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty feet is the long-reach choice for campgrounds where pedestals sit well away from the rig, and it is heavy enough that handling matters as much as spec sheets. Five of the six picks here are 5/8 inch hoses, and one Camco 50 ft lists a 1/2 inch inner diameter, so bore is a real sorting factor.",
   "Picks are ordered by certification wording, flexibility and fitting design. Because a 50 ft hose is hauled and dragged, strain relief, grip and coil behavior get more weight than they would on a short hose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/519j+CQ6dBL._SL500_.jpg";
 

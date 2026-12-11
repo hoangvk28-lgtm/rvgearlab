@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A filter system is the bigger step up from a hose-end cartridge: housings, cartridges, brackets and fittings sold as one kit that sits at your hookup. That kit decides how much water flows, how dirty water is handled and how easy cartridge changes are.",
   "Four systems made the cut, ranging from two-housing kits to a five-stage unit with an ultrafiltration membrane. We compared what each box includes, the stage layout, stated flow, and how clearly the listing describes what the filter actually does."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IIax7ZYAL._SL500_.jpg";
 

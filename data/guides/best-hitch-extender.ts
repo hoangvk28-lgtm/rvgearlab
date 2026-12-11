@@ -8,7 +8,7 @@ export const introParagraphs = [
   "It also quietly removes capacity. The longer a lever, the more force it puts on the receiver, so an extender or adapter typically cuts the rated tongue weight by roughly half, and the vehicle's own tongue limit still caps the total. Every extender here prints its own gross trailer weight and tongue weight, and those numbers, not the receiver's, are the ones that apply once the part is installed.",
   "The six picks are ordered by how clearly they state their limits and how well the length suits the job. Choose the shortest extender that solves your clearance problem, because every added inch trades away rating and adds bounce."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41D-2jklDML._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Running sunglasses live or die on weight and grip. A pair that bounces or slides down a sweaty nose gets left at home, no matter how good the lenses are.",
   "The search returned several color listings of the same QALLY and AJBAY models, so this list holds three distinct pairs. They were compared on frame weight, nose pad design, lens coating and what comes in the box, and all sit far below $100."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -6,7 +6,7 @@ export const mainKeyword = "best flexible solar panel for rv";
 export const introParagraphs = [
   "Flexible panels earn their place on curved roofs and weight-limited rigs, but nameplate watts are only half the story. A 200W panel in five hours of strong sun gives about 1,000 Wh before losses, and on a 12V system it can push roughly 17A into your controller. Here we compare five picks by roof weight, shading design, bend angle and what each listing leaves unsaid."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31D-PaDHJ0L._SL500_.jpg";
 

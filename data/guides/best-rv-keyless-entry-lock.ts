@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit is the first filter. Most replacement locks are built for the standard 3.75 by 2.75 inch cutout in the door, with a door thickness of roughly 1.25 to 1.5 inches, and many are made only for doors that hinge on the right. If your door differs, the lock will not seat and the whole purchase is wasted. Measure before you shop, since a few millimeters of door thickness can decide which lock fits.",
   "We compared the six on access methods, the cutout and door thickness each states, the hinge side, the body material and how the listing treats the deadbolt. The order runs from the most feature-rich app lock to the simpler keypad and fob locks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41VxnvBLwkL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "EPO, or emergency power-off, means the protector disconnects the RV when voltage goes outside a safe range, instead of passing it through. For a camper at a park with sagging power, that cutoff matters more than joule numbers.",
   "The six picks range from a hardwired 50A Power Watchdog to a few budget Bluetooth units, and they were compared on named shutoff behavior, amp class, monitoring and how the unit mounts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

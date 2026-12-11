@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A wireless trailer brake controller skips the dash entirely: it plugs into your vehicle's 7-way socket, your phone becomes the display, and you can move it between tow vehicles in a minute. The catch is that your socket must supply active 12V power, and that detail trips up more buyers than the app does.",
   "All six picks here are plug-in 7-way units, and several are priced and described as alternatives to the CURT Echo 51180 design, so they are third-party products. They are ordered by how much each listing explains about profiles, diagnostics and what happens if the phone connection drops."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312hx69qfcL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Every filter stage adds restriction, which is why a filter that cleans well can still leave you with a weak shower. For high flow the question is which listings state a flow figure, and which stage design is built to keep pressure up.",
   "Only one pick states a firm gpm number, so the ranking weighs that first, then claims of low pressure loss, then plain inline filters as a baseline. Treat unstated flow as unknown."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RyE3nnj4L._SL500_.jpg";
 

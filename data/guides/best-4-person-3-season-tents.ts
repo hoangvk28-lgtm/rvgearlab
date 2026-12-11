@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three-season is the sweet spot for most four-person camping, and two listings here say it outright while the others leave the season unstated. That makes the wording on the listing the first thing to check.",
   "Four picks made the list, ordered by how clearly the season is stated, then by floor size, fly protection and price. Each was compared on the numbers the listing actually gives."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

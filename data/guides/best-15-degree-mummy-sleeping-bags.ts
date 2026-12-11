@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No mummy bag in this price range prints a literal 15 degree label, so the list brackets the target with bags whose listings run from 0F to 20F. Each one is a tapered, hooded mummy built for cold weather rather than summer.",
   "We sorted them by how their stated ratings sit around 15F, then by weight, fit and the construction details each listing names. Prices stay modest, so these suit first cold-weather bags more than ultralight kits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars is where a solar generator becomes useful for a full weekend, and the five kits here run from about $171 to $200 with 192 to 288Wh batteries and 30 to 60W panels. A few use LiFePO4 cells, and all include a foldable panel.",
   "Compared with the $150 tier, the extra money buys more watt-hours, a bigger panel and in two cases a longer-lasting battery. The notes explain which upgrade matters most for your camping style."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

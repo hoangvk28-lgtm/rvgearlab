@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A high-voltage MPPT controller accepts long series strings, which means thinner wire runs and less loss for the same wattage. This guide covers five controllers with PV inputs from 145V to 250V, and the practical question is how to size a string against the cap with cold-weather margin.",
   "This guide quotes only stated caps and points out which units are for larger systems."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21HJPpIqwPL._SL500_.jpg";
 

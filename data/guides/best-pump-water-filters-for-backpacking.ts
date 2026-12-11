@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pump filter reaches into shallow or silty water on a hose, pushes it through a cartridge by hand, and delivers it straight into a bottle. It is heavier than a squeeze filter, but it handles sediment and groups better.",
   "Five pumps are compared here on printed flow, weight, cartridge life and what each listing says about test standards. Only the MSR MiniWorks EX names a test protocol, so numbers on the others are the maker's own claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

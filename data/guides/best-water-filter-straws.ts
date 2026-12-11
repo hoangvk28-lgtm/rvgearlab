@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Water filter straws come mostly in multi-packs, so the useful comparison is lifespan per straw, pore size and what each pack actually prints about testing. A cheap pack with no stated lifespan is a worse deal than a pricier one that tells you what you get.",
   "Six packs are compared here, ranging from a two-pack to five-packs. None of the listings states virus removal, so these are bacteria and parasite filters meant for typical backcountry water."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars buys a good camping fan, but the choice splits by how you power it: D-cell batteries, a USB battery pack or a small solar panel. The five fans here run from about $17 to $30 and all hang or sit in a tent, so the differences are runtime, noise and what happens when the battery runs flat.",
   "Picks were compared on rated runtime, motor speed, noise claims, charging options and extras like lights and timers. The ranking rewards the fan that keeps working in the most situations, not the one with the biggest battery number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

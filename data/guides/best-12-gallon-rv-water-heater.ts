@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12 gallon tank is a common upgrade for larger travel trailers and motorhomes, and Suburban dominates the category with several near-identical model numbers. This list sorts out those variants so you can tell which ignition and electric options each includes.",
   "Each heater was compared on the model name, ignition type, electric element and relay details in its own listing, with price used as a tie-breaker between otherwise similar tanks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51DIlHMU9EL._SL500_.jpg";
 

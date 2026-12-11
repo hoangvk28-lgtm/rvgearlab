@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Sizing works in three simple steps. Add the running watts of everything that will be on at the same time, add the largest single starting surge (usually the air conditioner), and leave headroom on top so the engine is never asked for everything at once. Published surge numbers for the same rooftop unit vary widely between sources, so the nameplate on your own appliance is the only figure worth sizing from. A 30 amp label on the panel describes the plug shape, not whether the engine can start your compressor, so read the wattage lines rather than the outlet list.",
   "This shortlist covers six budget inverter units from a compact 2200-watt model up to machines rated at 3400 running watts, all compared on listings and specs rather than bench tests. Each pick is described by its starting and running figures, its surge reserve, its runtime basis and its outlets. Prices are given as bands rather than figures, because a printed price goes stale and the reasoning about what the step up buys stays true. Read the sizing steps first, then match your own loads to the surge reserve each pick offers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KdBRQJSQL._SL500_.jpg";
 

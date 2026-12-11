@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The picks here range from standard 18 inch director seats to a bar-height design with a seat about 30 inches high. They also differ in frame, from solid American hardwood to steel and aluminum, and in how the side table works, whether a fold-down tray, a fixed shelf or an integrated panel with cup holders.",
   "We evaluated each listing for seat height, armrest firmness, capacity and weight, then for the table, pockets and cup holder. Chairs that are easy to stand from, comfortable on a long sit and manageable to carry ranked highest, since a tall chair is only useful if it makes sitting easier."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/419fGUMDqxL._SL500_.jpg";
 

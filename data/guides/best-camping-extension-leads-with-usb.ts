@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Phones, headlamps and fans all want a USB port, and a weatherproof strip with USB saves a pile of wall chargers at camp. Five outdoor strips fit the brief, ranging from a 6 ft two-outlet unit to a 15 ft ten-port model.",
   "They were compared on outlet and USB counts, USB-C availability, cord length, weather rating and electrical rating. None of the listings names GFCI protection, so plug them into a GFCI outlet or pedestal."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

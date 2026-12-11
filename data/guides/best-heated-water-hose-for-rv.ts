@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A heated hose is not one product but three: a self-regulating cable, a hose with an external thermostat, and a constant-heat cable with a built-in GFCI plug. Which one suits you depends on how cold your site gets, how far the spigot is from your inlet, and whether you hook up in a skirted or open setup.",
   "This hub ranks six heated hoses from 30 to 50 feet and explains what separates them, then points you to the spec that decides each case. Every pick advertises freeze protection somewhere between -40°F and -45°F, but a rating is conditional on insulation, wind and the spigot itself, so treat it as a starting point rather than a promise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41478YaOFgL._SL500_.jpg";
 

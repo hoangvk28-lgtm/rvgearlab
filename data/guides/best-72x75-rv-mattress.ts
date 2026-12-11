@@ -6,7 +6,7 @@ export const mainKeyword = "best 72x75 rv mattress";
 export const introParagraphs = [
   "The 72 by 75 inch size, often called short king, is a common RV bed that regular king mattresses cannot replace because of the length. This guide compares four mattresses sold in that size by thickness, build type and firmness. Prices vary widely, so the picks range from a premium hybrid to a mid priced foam bed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418Q4VMy1AL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A remote on a rechargeable lantern means you change brightness or set a timer without climbing a ladder or crawling across the tent. Four models are compared here, split between practical tent lanterns and decorative flame-effect pairs.",
   "They were judged on remote functions and range, battery size, light quality and weather rating. Brightness differs sharply between the two groups, so pick by the job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

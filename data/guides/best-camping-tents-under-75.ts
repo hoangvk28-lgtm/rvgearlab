@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Between $50 and $75 a tent usually gains aluminum poles, taped or welded seams and noticeably roomier floors. That makes this tier the first where you can choose by camping style instead of just price.",
   "Five tents are ranked here, from a 4-person family dome at the top of the range to a compact two-pole shelter near the bottom. Each is judged on design, stated waterproofing and how far the extra money stretches over a basic tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

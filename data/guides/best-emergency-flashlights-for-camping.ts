@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An emergency flashlight earns its keep when something goes wrong, so reach, a red strobe and a battery that holds charge matter most. Two listings fit, a four-in-one flashlight lantern and a two-pack of lanterns with a side flashlight.",
   "They were compared on lumens, beam range, battery size, weight and signal features. Where a listing leaves out a spec, the guide says so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

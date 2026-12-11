@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A quiet RV water pump comes down to what is inside: bearings, diaphragm chambers, a bypass that stops rapid cycling and a mounting base that kills vibration. This page separates pumps that document those features from those that only say quiet.",
   "Six pumps cover 3.0 to 6.0 GPM and 45 to 70 PSI. Higher pressure can overwhelm older RV plumbing, so each entry notes flow and pressure together."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Nvr7TOM7L._SL500_.jpg";
 

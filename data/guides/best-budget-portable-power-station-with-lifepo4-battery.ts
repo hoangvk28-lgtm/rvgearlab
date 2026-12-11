@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Reading the listings that way changes the ranking. The Jackery Explorer 300 states more than 4,000 cycles before the pack reaches 70 percent capacity, a complete claim. The DaranEner units state 3,000+ and 3,500+ without naming the end-of-life point, and two others state no number at all. A budget buyer is not paying for a bigger number, they are paying for a claim they can trust, so we ordered the six by how much each listing can back up. That ordering also exposes which picks are good buys for reasons other than the cycle claim, such as watt-hours or a bundled panel.",
   "The cheapest honest LiFePO4 option here is small: a 192Wh pack and a 200W inverter. Spending more buys watt-hours, a stronger inverter, a documented claim or a bundled panel, not a better chemistry, because the chemistry is the same on all six. We read each pick's listing and its ports, and where the price includes a panel, we say so. The sections below name the cost of every step up, in terms of what the extra money actually delivers. A buyer who wants only a laptop charger and a lantern can stop at the lowest rung."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31dGoXw1viL._SL500_.jpg";
 

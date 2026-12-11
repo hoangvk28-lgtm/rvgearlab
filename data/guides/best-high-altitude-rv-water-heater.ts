@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thin air changes how propane burns, so a heater that works at sea level may stumble in the mountains. A good listing says how high the heater is rated and how it adjusts.",
   "Only some of the six picks state an altitude limit, and the guide marks which. Flow rates are only meaningful with inlet and outlet temperatures, and propane tankless heaters still need 12 volts for their fans and controls."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41LN1-yaERL._SL500_.jpg";
 

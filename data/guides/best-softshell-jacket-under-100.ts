@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, a softshell stops being a luxury layer and becomes a practical one. Every jacket here sits far below that ceiling, so the real question is where the cheaper pairs cut corners: membrane ratings, pocket count, stretch and fit.",
   "Five men's jackets are compared, from a plain water-resistant bonded fleece to 3-layer membrane builds and a Columbia with stretch. They were ranked on weather claims, warmth, adjustability and how well each fits the budget promise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rooftop RV air conditioner has to clear three gates before cooling matters: it must fit the roof opening, match the power you actually have, and work with your ceiling hardware. This guide ranks six units with that fit-first logic, so a good-looking spec sheet never hides a swap that needs extra parts.",
   "Picks are grouped by what they ask of your rig: 120V non-ducted units, a 12V low-profile unit, and an 18,000 BTU pair with heat pump. Capacity figures are used as the makers state them and are not treated as equal across brands, because rating methods differ."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31M9j7Q+anL._SL500_.jpg";
 

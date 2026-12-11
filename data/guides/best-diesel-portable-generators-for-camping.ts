@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Diesel generators are rare in camping because they are heavy and expensive, so only two listings fit this list. Both are jobsite-grade machines with Yanmar engines that suit big motorhomes, base camps and long off-grid stays more than a weekend tent.",
   "They were compared on stated starting watts, tank size, runtime, outlets, start system and safety shutoffs. Neither listing states a weight or a CO sensor, so both need careful placement and a plan for moving them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

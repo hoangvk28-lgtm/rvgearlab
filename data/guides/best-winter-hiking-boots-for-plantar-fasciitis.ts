@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Plantar fasciitis in winter adds a second problem: bulky insulated boots often squeeze the forefoot and flatten the arch you need supported. The boots here pair cold-weather linings with listed arch support or a roomy, flexible sole.",
   "Only boots whose listings mention plantar fasciitis made the cut, which left four. Two are orthopedic women's boots with arch support and wide fits, and two are barefoot-style boots from Hike Footwear that argue for a natural gait instead of a supported arch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

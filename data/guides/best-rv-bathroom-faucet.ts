@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The standard footprint is a 4 inch centerset, meaning two handles and a spout on a single base with mounting shanks four inches apart. That is true for the great majority of travel trailers, fifth wheels and motorhome half-baths, and every pick here is built for it. What differs is the flow rate, how high the arch rises, whether a drain or supply lines are in the box, and whether the body is stainless or lightweight plastic.",
   "Our approach was to compare the stated specifications on each listing and group the picks by how they would behave in a small bathroom with a limited fresh tank. Flow rate gets extra weight because it controls how fast a hand rinse drains your fresh supply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31LpQUzgV5L._SL500_.jpg";
 

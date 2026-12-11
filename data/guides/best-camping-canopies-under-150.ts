@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 canopy budget buys a different class than $75 or $100: sidewalls, a wheeled bag and a longer warranty, instead of just a roof. Even so, only four canopies in this range pass the bar here, and the list shows where the extra money actually goes.",
   "They are ordered by how much utility each adds beyond shade. The GVDV comes first because it pairs a full sidewall set with a warranty, while the cheapest pick, the Zeny, stays on the list as the sensible no-frills option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A deep cycle battery is bought for how many times it can be drained and refilled, not for how much it holds on day one. That is why the number on the box that matters is cycles at a stated depth of discharge. One LiFePO4 listing here claims 4,500 cycles when drained completely and 8,000 when drained to 80 percent; a typical lead-acid battery, by the same listing's own comparison, manages 300 to 500. Run the arithmetic and the cheaper battery is often the expensive one.",
   "We compared five 12V deep cycle batteries priced from $164.49 to $349.99: three two-packs of 100Ah LiFePO4, one single 100Ah LiFePO4 and one 100Ah AGM as the lead-acid reference. Each is judged on the cycles it claims at each depth, the cost per kilowatt-hour delivered over that life, case size, cold behavior and the 12V wiring rules that decide whether two batteries add capacity or accidentally make 24V."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41FZ7hxQb5L._SL500_.jpg";
 

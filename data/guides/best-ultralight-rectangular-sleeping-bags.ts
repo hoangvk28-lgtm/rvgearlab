@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rectangular bag trades warmth for freedom, and an ultralight one pushes that trade further, so these are warm-weather tools at about 1.3 to 1.5 lb. Most listings describe a zip-open, blanket-style bag rather than naming the shape outright.",
   "Few listings target this exact need, so the four bags here are the nearest fit: three synthetic or cotton-lined warm-weather bags and one down option. Each is compared on its printed weight, packed size and rated temperature."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

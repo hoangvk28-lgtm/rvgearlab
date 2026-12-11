@@ -7,7 +7,7 @@ export const introParagraphs = [
   "USB-C is the one charging port a modern camper already carries cables for, so a headlamp that refills from a power bank, a car or a laptop never needs a stash of batteries. What differs is how bright the lamp gets, how long it runs and how well it handles rain.",
   "Six USB-C models made the shortlist, from a 1500 lumen focusing lamp to a lightweight trail lamp and two-packs. They were compared on stated lumens, runtime, ingress rating, red light and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

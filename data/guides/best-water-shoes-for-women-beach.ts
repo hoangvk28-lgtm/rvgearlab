@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach shoe has a different job from a creek shoe: it has to shed sand, protect against hot sand and shells, and stay light enough to carry. Drainage, a protective sole and an easy fit matter more than rock-hopping traction.",
   "Five pairs sold for women, most of them unisex listings with women's sizing, were compared on sole protection, drainage, closure and weight. Two cost less than six dollars, so the question is mostly how much sole you need."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

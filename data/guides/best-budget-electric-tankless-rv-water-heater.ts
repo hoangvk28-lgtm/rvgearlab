@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why these heaters are sold for sinks, not showers, and why each one here is a point-of-use unit rated at a trickle of flow. They heat water on demand with no tank, so there is no reserve to recover and no standby loss. The price of that convenience is a heavy current draw for as long as the faucet runs, and an internal RV circuit that was built for 15 or 20 amp outlets will not carry it. A hot sink faucet is not worth a tripped main or an overheated cable.",
   "The five picks below are the budget end of the category, and the honest question for each is whether your rig can feed it. We compared the stated wattage, the flow figure, the wiring method and the protections in each listing, then ordered them by relative cost within this shortlist, never by a quoted figure. If a 50 amp service or a large generator is part of your setup, these become practical. If not, a plug-in mini tank is the safer purchase, and our 120V guide covers those options in detail."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31DuOqLsaVL._SL500_.jpg";
 

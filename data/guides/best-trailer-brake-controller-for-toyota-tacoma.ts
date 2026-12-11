@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Toyota Tacomas built with a factory tow package typically have a trailer brake connector under the dash, and that port decides how simple a controller install will be. With a harness that matches it, the job is plug in, mount, and set gain, with no splicing.",
   "The six picks mix two complete controller kits with four harnesses, so decide first whether you are buying a controller or only the connector. Only listings that name the Tacoma, and the years they cover, are treated as fitment claims here."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31UcTPBulLL._SL500_.jpg";
 

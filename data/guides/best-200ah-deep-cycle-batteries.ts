@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 200Ah battery stores roughly 2560Wh at 12V, enough to run a fridge, lights and device charging through a weekend of dry camping. That is also a lot of stored energy in one case, so the battery management system and your fuse and cable choices matter more than they do on a small pack.",
   "Every battery here is listed as 200Ah LiFePO4. They were compared on stated BMS current, cycle claims, low-temperature behaviour, expansion limits and any monitoring features, with one 24V model included for larger systems."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

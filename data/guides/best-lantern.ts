@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lantern lights the whole table instead of a single spot, which makes cooking, card games and tent time more comfortable. Power source, color modes and how small it folds decide which one fits your trips.",
   "At RV Gear Lab, we compared these five lanterns by battery type, light modes, claimed runtime and packability. They cover a rechargeable workhorse, a collapsible solar light, a multi-pack and a patio-style solar set."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three features separate the wands here: how far and how flexibly they reach into the tank, whether they have a shut-off valve at the handle, and what the spray head is made of. Reach matters most on offset and basement style tanks, where a rigid tube cannot turn the corner. A valve at the handle saves repeated walks back to the faucet. Spray head design decides how much of the tank wall actually gets washed.",
   "We compared the six on length, flexibility, valve type, build material and the fittings each listing describes. One safety point applies to every wand: if the wand hose is connected to a potable water source, the line needs a backflow preventer, and none of the listings here name one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41y+-y-d9qL._SL500_.jpg";
 

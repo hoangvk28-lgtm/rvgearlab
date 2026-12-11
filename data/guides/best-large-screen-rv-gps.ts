@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A large screen makes a GPS easier to read from a moving driver seat. Bigger displays also help when you need to watch a route, a lane guide and a warning at the same time.",
   "These six units range from a 10 inch Garmin to 7 and 9 inch budget navigators. The notes below state what each listing documents, so you can see where size comes with RV routing and where it only comes with a bigger map."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51l2HjYLe+L._SL500_.jpg";
 

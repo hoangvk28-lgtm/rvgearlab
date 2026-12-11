@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are three connection styles in this guide. A cellular camera carries its own 4G modem and works anywhere you have a signal, a WiFi battery camera needs a router or hotspot you control, and a window camera sits inside the rig and looks out through the glass. Each trades something, whether that is a monthly plan, a hotspot or a view limited to one window. Think about where the rig sits most of the year before you choose a connection.",
   "We compared the four on how they connect, how long the battery lasts, how footage is stored, what alerts they send and what the listing says about plans and cloud storage. The order starts with the camera that works without WiFi and ends with the camera that depends most on a good local network."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41audIOceoL._SL500_.jpg";
 

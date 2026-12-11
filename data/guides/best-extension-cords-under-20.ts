@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $20 you can buy a 50 foot grounded outdoor cord, but every pick here is 16 gauge and rated for 13 amps. That is fine for lights, a fan, a phone charger and a laptop, and not for a space heater or an air conditioner.",
   "I compared the six on length, grounding, jacket type and the cost per foot. The budget corner that matters most is the gauge, so the guide explains what 16 gauge can and cannot run and which cords cut the grounding pin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

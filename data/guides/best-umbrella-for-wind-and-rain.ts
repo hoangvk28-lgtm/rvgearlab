@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wind is what destroys cheap umbrellas, so a good one for wind and rain needs a vented canopy and flexible fiberglass ribs. Size matters too, because a big canopy catches more gust while a compact one folds into a pack.",
   "The six picks split between oversized golf umbrellas for coverage and compact auto-open models that tuck into a backpack. They are ordered by how clearly each lists its wind-handling design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

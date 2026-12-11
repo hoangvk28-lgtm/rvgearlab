@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pump paired with an accumulator tank cuts rapid on-off cycling, which means steadier flow at the tap and less wear. Six kits here bundle the two, from a 0.2 gallon cushion to a 2 gallon tank.",
   "Picks were ordered by how clearly each listing states the pump rating, tank volume and included parts. Nominal tank size is not the same as usable water, so volumes are not overweighted."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4181W3BQpHL._SL500_.jpg";
 

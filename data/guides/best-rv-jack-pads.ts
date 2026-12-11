@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Pads divide into three groups. Rigid grid pads in plastic or resin interlock for storage and lock under a stack jack's foot. Solid rubber pads grip pavement and protect the finish. Hybrid stacks combine a rubber face with a plastic core and can also build height for leveling. Which group fits depends on the ground you camp on most, and on whether you also need height for leveling.",
   "Size is the number that matters most, because pad area is the load-spreading mechanism. This list ranks six sets by how much surface each gives and how well each fits typical stabilizer feet. All of them steady and support the jack foot, and none is a substitute for a proper leveling system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41pkwMavYgL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Aluminum on an RV can be bare, anodized or painted, and the right cleaner depends on which one you have. Strong aluminum restorers are made for unpainted metal and can dull paint, while gentler wipe-on products suit painted surfaces.",
   "Four of the six picks are real aluminum or streak cleaners, and two are RV toilet bowl cleaners that appear in the results but are not aluminum products. Each pick is compared on what its listing says and which surfaces it names, and the two toilet cleaners are flagged so no one buys them for metal."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lAftGK8DL._SL500_.jpg";
 

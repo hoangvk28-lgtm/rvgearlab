@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person inflatable swaps poles for air beams, which suits a couple who want a tall, quick-pitch shelter without sleeve threading. The trade is a pump and a heavier bag than a basic dome.",
   "Four tents made the list. NANJEEN is listed for 1 to 2 people, catnaoa for 2 to 3, and SANHOVO and SHANQUAN for 2 to 4, so each entry says how the range reads for a pair of campers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

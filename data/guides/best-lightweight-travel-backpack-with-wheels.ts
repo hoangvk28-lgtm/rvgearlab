@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rolling backpack trades weight for relief: the wheels and handle add pounds, but they take the load off your shoulders in long airport walks. True lightweight options are rare in this category, so the practical goal is a bag that stays small and rolls well.",
   "Five listings are compared here, from a 30L laptop roller to an 80L foldable wheeled duffel. Several list their size for under-seat use, and the entries note where weight is not stated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

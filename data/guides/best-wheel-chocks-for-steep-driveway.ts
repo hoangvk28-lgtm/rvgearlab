@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three things separate a chock you can trust on a slope from one you cannot: height, footprint and release. Height decides whether the tire meets the chock high enough to push it into the ground instead of rolling over it. A common rule of thumb is that a chock should be roughly a quarter of the tire's diameter or taller. Footprint decides whether the chock stays put on smooth, sloped pavement. Release decides whether you can pull it out after the trailer has loaded it.",
   "This shortlist leans toward the large end of the category. We compared a tire-size-matched Checkers pair of models, a commercial-style Vergo pair, a Vestil with a metal handle and a HOXWELL four-pack, looking at published dimensions, tire ranges, handles, ropes or eyebolts, and how many chocks you receive. Prices run from about $32 to $68, and the best pick depends on your tire diameter more than any other factor."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Udk5ieM8L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "String lights turn a bare tent or awning into a proper camp, and the power source decides how you use them. AA-battery strings are simple to swap, while built-in lithium reels charge by cable and double as small lanterns.",
   "Six strings made the list, from a 49.2 ft reel with a 5400mAh battery to a 20 ft AA star string. Each was read for battery type, stated runtime, length, lighting modes and how it stores."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

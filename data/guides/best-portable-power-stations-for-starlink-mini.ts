@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Starlink Mini needs steady DC power at camp, and a battery built for it saves cable and adapter fuss. Only two such battery stations were found with clear listings, so this is a short, focused guide.",
   "They were compared on capacity, stated runtime, output ports, charging, stand or case and weather rating. Runtime depends on usage and signal conditions, so treat 8 hours as a best-case figure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

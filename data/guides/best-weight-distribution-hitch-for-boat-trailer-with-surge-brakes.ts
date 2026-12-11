@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Surge brakes use forward movement of the trailer against the tow vehicle to apply the brakes, and the forward force of many weight distribution systems can engage the actuator. No listing here states that it is compatible with surge brakes, so none is called surge-compatible.",
   "The five picks are three Andersen chain hitches and two Equal-i-zer four-point kits. Before buying, ask the hitch maker and the trailer maker whether the system is rated for surge brakes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31cv2MHxAmL._SL500_.jpg";
 

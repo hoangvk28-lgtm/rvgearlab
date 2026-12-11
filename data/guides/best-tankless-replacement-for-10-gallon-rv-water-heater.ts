@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Replacing a 10 gallon tank with a tankless heater is a cutout and plumbing job as much as a product choice. The opening, the door size and the 12 volt supply all have to match before the new heater lights.",
   "Three picks are RV-oriented tankless heaters and two are tiny filter screens that fit Rinnai units, not RV heaters. The guide says so plainly, and a flow rate means little without its temperature rise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zGYdKy8lL._SL500_.jpg";
 

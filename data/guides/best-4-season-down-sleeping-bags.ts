@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A down bag sold as 4 season should carry real fill and a temperature figure you can plan around. Six listings qualify here, with down weights from 840 g up to 3.3 lb and printed ratings that range from 32 degrees F comfort down to -18 degrees F.",
   "Each pick is judged on named down, fill power, listed weight and packed size, and any comfort or limit numbers on the listing. Where a bag lists no temperature figure, that is flagged as a buyer tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

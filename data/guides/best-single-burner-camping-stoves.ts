@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A single burner is the simplest camp kitchen: one pan, one flame and a minute to set up. Five tabletop stoves are compared here, split between propane and butane, and all built around a stable base rather than a pocket-sized head.",
   "The picks are ordered by how well each handles a real pan: pan size, wind protection and safety listings come first. Run any of them outdoors only, on a level surface, with the fuel clear of the flame."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

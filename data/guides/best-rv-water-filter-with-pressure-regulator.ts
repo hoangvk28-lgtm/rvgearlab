@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bundled kit saves you from matching a regulator, filter, elbow and hose on your own, which is where new RVers usually go wrong. The trade is that a kit's parts are individually modest, so what matters is which pieces are actually in the box.",
   "The ranking here follows completeness and regulator type: fully loaded kits with hoses and a case first, then adjustable-regulator kits, then the fixed-pressure option. Every kit uses an inline hose-type filter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51yLaKdijwL._SL500_.jpg";
 

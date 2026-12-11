@@ -6,7 +6,7 @@ export const mainKeyword = "best rv cover for hot climates";
 export const introParagraphs = [
   "Heat and UV punish roofs, decals and seals, and a cover that traps hot air can do as much harm as bare sun. These three picks were chosen for UV-treated fabric, venting and fit across Class C, travel trailer and fiberglass camper bodies. Only complete covers are listed, so roof-only covers and small accessories are left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WdFYSZJWL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "High-flow pumps start around 6 GPM and run to 7.5 GPM, and they draw more current and push higher pressure. Five 12V pumps here fit that class, from a branded 55 Series to a washdown-style kit.",
   "Picks were ordered by how clearly each listing documents pressure, chambers, bearings and kit contents. Flow and PSI stay separate, so the biggest GPM does not lead on its own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/516DQV5rMXL._SL500_.jpg";
 

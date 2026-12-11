@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill shrugs off damp better than down and costs less, and the trade-off is a bigger packed size. This guide looks at five synthetic bags and ranks them by how small and light each listing says it packs.",
   "Packed height, weight and temperature ranges come straight from the listings, and several skip one or more of them. Most of these bags are warm-weather designs, so pair them with a liner for cool nights."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Class C owners have an extra twist to consider: the ceiling opening, the air distribution box, usually called the ADB, and the thermostat wiring. A replacement that works with your existing ADB saves a lot of work, and a unit that needs a new ADB adds cost and labor. Reading the listing for ADB compatibility is one of the most useful steps in the whole process.",
   "Finally, think about how you use the coach. A weekend camper on shore power faces different needs than a full-timer boondocking on a generator or a solar-and-battery system. The sections below tie each unit to those situations, so you can narrow the list before opening a listing. Class C coaches also vary a lot in insulation and window area, which means two owners with the same floor plan can need very different cooling, and a shaded campsite or reflective window covers can change the picture as much as another thousand BTU."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/319xnGt-yxL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 amp rig can pull up to 12,000 watts across two 120V legs, so the protector standing between the pedestal and your coach has more to guard than a 30 amp unit. Fifth wheels, large trailers and Class A coaches with two air conditioners are the usual owners.",
   "The six picks run from a plug-in unit under $50 to a hardwired-style smart model, and they were sorted by stated joule rating, fault shutoff, display type and weather rating. Brand claims are compared as listed, so treat joule numbers as marketing figures that only compare cleanly within one maker."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

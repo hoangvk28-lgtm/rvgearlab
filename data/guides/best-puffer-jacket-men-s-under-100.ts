@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A men's puffer under $100 should do three things: pack small, shed light weather and give real warmth for the money. Most of the market sits well below the cap, so the choice is about features, not price.",
   "These six picks all land between roughly $17 and $42. They were compared on shell fabric, insulation type, hood design, pocket layout and how each handles packing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -6,7 +6,7 @@ export const mainKeyword = "best shunt battery monitor for rv";
 export const introParagraphs = [
   "A voltmeter guesses at your battery; a shunt counts the amps going in and out and turns that into a real state of charge. That matters most with lithium, where voltage barely moves until the pack is nearly empty. We compared four shunt monitors from a $17.99 meter to a $118.65 app-connected unit, and focused on what each one actually reports and how it mounts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41C7gevyKGL._SL500_.jpg";
 

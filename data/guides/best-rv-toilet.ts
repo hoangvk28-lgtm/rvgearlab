@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This shortlist stays with foot-pedal gravity toilets that drop straight into the black tank, since that is the layout most factory bathrooms use. Gravity units need no pump, no extra wiring and no special plumbing beyond the water line, so a swap is mostly bolts and a new gasket. Picks are ordered by how safely they drop into an existing cutout, then by comfort extras like chair height and a bidet sprayer.",
   "Because every toilet here empties straight down, the old flange position decides what will work. Measure the distance from the wall to the flange center before you shop, and use the height of your overhead cabinets to decide between a standard and a chair-height bowl."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31OF39iLRVL._SL500_.jpg";
 

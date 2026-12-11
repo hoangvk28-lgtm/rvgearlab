@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this guide splits into two families. The BELLA slim toaster and the Nostalgia MyMini are electric models for shore power, a generator or a large pure sine inverter, while the Coghlan's, Rondauno and Hiiooweiyi camp stove toasters are folding steel racks that sit over a propane flame and use no electricity at all. Both ways make toast, and the right one depends on how you camp.",
   "The five picks were compared on footprint, slot size, cleanup and how they fit the power setup of a typical RV, with the energy source treated as the first decision. Before you plug any electric toaster into an inverter, compare the label wattage with the inverter's continuous rating, not its surge number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31s-57nZm1L._SL500_.jpg";
 

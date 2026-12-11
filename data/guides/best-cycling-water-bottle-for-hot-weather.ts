@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a 95 degree afternoon a standard plastic bottle gives you warm water within the first hour. Heat changes what you need from a bike bottle, from insulation to volume to how easily you can drink while pedaling.",
   "The five bottles below split into insulated options that protect temperature and large squeeze bottles that cut refill stops. The order reflects how well each handles a long, hot ride on a standard cage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A small accumulator is a pressure cushion sized for a pump bay where a two gallon tank will not fit. Every tank here is a 0.75 L or 1 L unit with a 125 PSI maximum, so the real decision is fit, ports and precharge rather than raw size.",
   "Picks were ordered by how much each listing documents: stated volume, factory precharge, thread size and any included fittings. Nominal volume is not the same as usable water, so the ranking rewards clear specs over big numbers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GJuhyiJDL._SL500_.jpg";
 

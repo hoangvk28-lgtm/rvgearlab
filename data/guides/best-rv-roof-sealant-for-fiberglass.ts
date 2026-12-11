@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fiberglass roof is rigid, so the sealant sees less stretch than on rubber but still faces sun, vibration and rain. The listing should name fiberglass or a close match, and the sealant type should suit the joint.",
   "The five picks are compared on whether they name fiberglass, how the sealant levels and what the pack contains. Self-leveling products suit flat laps only, and silicone should not be assumed to accept future coatings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51zUtkieFVL._SL500_.jpg";
 

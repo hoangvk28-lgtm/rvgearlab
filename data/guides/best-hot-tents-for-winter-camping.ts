@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter changes what a hot tent has to do. It needs a snow skirt to seal the edges, fabric that sheds wet snow, enough room to keep a stove away from the walls and a weight you can drag or carry to a snowy camp.",
   "Six tents are compared here on those winter needs, using stated weights, waterproof ratings, snow skirts, inner tent details and stove jack design. Stoves are not included in any pick, so each criterion also covers safe stove use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

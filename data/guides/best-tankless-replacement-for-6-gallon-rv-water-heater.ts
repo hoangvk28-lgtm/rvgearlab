@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The two products available for this search are 6 gallon tank heaters, not tankless units, so the real comparison here is tank versus tank. Both are propane and electric hybrids that fit most 4 to 6 gallon cutouts, which makes them true drop-in replacements for a worn-out Suburban, Atwood or Dometic. That is often the most practical path, because a tankless conversion can mean a different cutout, door and gas or electrical supply.",
   "We compared the CAMPLUX and the KINGRVER on control method, ignition, tank construction, fit and the extras that come with each. Both cost $399.99, so price does not separate them. If you want a true tankless heater, the tankless guides on this site cover those, along with what to check on your cutout, door size and 12 volt supply before you commit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hx4ZhVW8L._SL500_.jpg";
 

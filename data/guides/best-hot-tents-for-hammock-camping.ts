@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hammock camping and hot tents rarely mix well, because a hammock needs length and two anchor points while a stove needs clearance. The shelters on this page are wall tents sized and shaped so a hammock can hang inside with room left for a stove.",
   "Five models are ranked here after collapsing duplicate listings of the same Dandelion shell. I compared them on listed interior dimensions, the number and position of stove jacks, fabric ratings and packed weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

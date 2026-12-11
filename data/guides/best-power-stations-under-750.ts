@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seven hundred and fifty dollars is the point where a power station stops being a phone charger and starts running a fridge, a CPAP and a coffee maker for a weekend. The six here hold from 1,070Wh to 2,150Wh and cost from about $500 to $650.",
   "The ranking asks what the last $150 buys beyond a 1 kWh unit: more watt-hours, more AC output, a faster recharge or expansion. The top spot goes to the best capacity per dollar, and the premium picks are placed by the feature you pay for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

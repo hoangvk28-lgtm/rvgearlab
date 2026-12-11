@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, an ultralight tent is a game of compromise: the genuinely light ones give up floor space, and the roomy ones give up weight. The skill is spotting which listing actually states a weight and which one just uses the word.",
   "Four tents earn a place, ordered by how clearly each backs up its light claim with a number and how well it protects you from rain. Stated weight, waterproof rating and pole material did the sorting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

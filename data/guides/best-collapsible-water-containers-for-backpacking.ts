@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On the trail you carry a collapsible container for camp water, not as your main bottle, so it should fold small and hold a size you can actually lift. A 1.3 gallon bag is about 11 lb when full, and a 2 gallon jug is about 17 lb.",
   "None of the listings print a weight or packed size, so this guide ranks five options by capacity, opening, spigot and material, and tells you what to check. Two are 1.3 gallon bags, two are 2 gallon jugs and one is a pair of 5.3 gallon jugs for vehicle use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

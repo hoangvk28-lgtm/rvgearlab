@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six grinders here include five manual burr mills and one electric blade grinder. The manual picks differ in burr material, from stainless steel to ceramic, in how many grind settings they offer, in how many grams of beans they hold and in how much they weigh. The electric pick suits an RV on shore power, where speed matters more than silence.",
   "We evaluated each listing for burr type, capacity, adjustment range, body material, weight and cleaning notes. We then matched the picks to the way people actually brew at camp, from a press pot to a pour-over cone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41AqDQnDLEL._SL500_.jpg";
 

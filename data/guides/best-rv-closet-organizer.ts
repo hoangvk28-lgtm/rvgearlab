@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Closet organizers in a moving home face a problem a bedroom closet never does: everything is shaken for hours at a time. A shelf that looks fine parked can slump, tip its contents forward or swing against the wall on the first rough stretch of highway. For that reason the list leans on front lips, rigid inserts and secure hooks rather than on raw pocket count.",
   "Each organizer was evaluated for how it hangs, how it holds its shape when loaded, how easily it comes out for laundry or storage, and how well its stated dimensions suit a typical narrow RV wardrobe. Rod-to-floor height, shelf depth and removable support boards decided the order more than colour or style."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KAmQ61d4L._SL500_.jpg";
 

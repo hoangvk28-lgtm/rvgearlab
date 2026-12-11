@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True toddler mummy bags barely exist, because a tapered cut that is safe and roomy for a two-year-old is hard to get right. The three picks here are the closest fits, and each one says how far from a classic mummy it really is.",
   "The KidzAdventure and REDCAMP use a true mummy shape sized for kids. The AZITREK is a wearable puffy bag for ages 2 to 4, with sleeves and a bottom zipper, so it earns its place as the toddler-specific option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

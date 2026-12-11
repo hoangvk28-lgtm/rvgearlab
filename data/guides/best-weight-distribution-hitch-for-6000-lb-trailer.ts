@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A loaded 6,000 lb trailer typically puts 600 to 900 lb on the ball. Two kits here, Blue Ox's BXW0650 and the Equal-i-zer 90-00-0601, are rated exactly 6,000 lb and 600 lb tongue weight, which is the tightest match on the list.",
   "Heavier-rated kits follow, ranked by how far above the load they sit. A rating at the bottom of the typical range leaves little margin if cargo pushes the tongue weight up, so weigh the loaded trailer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31eKyYW21GL._SL500_.jpg";
 

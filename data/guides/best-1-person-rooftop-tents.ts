@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No rooftop tent here is sold as a 1 person model. The smallest ones are labeled for 2 people, and a solo camper gets spare room for gear and a dog.",
   "That changes how to choose. Look at closed footprint, weather rating and your rack's dynamic load rating, which the listings do not state, and pick the lightest build you can trust."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

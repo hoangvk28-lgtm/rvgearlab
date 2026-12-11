@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Adjustability in a weight distribution hitch shows up in three places: the shank (drop or rise), the head height and the sway control. This shortlist covers a clamp-adjusted Camco kit, a CURT hitch with a flip-over deep drop shank, a CURT round bar, and two parts (a flip shank and a replacement trunnion bar).",
   "Ratings are quoted from each listing, and two entries are parts rather than hitches. Adjustment helps match ride height, but it does not change a hitch's rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ktxF4He8L._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv outdoor rug with stakes";
 export const introParagraphs = [
   "A light plastic rug can flip or bunch in the first gust, so a rug with stakes and corner loops is worth buying as a set. Three RV outdoor rugs here ship with their own stakes, from a 9x12 to a heavy-duty 9x18. They differ in stake count, size and how much weather abuse they are built for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NoDKKkPSL._SL500_.jpg";
 

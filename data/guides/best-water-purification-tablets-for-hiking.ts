@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tablets are the lightest water treatment a hiker can carry, and three distinct products fit this need. Two are Aquatabs, in a 49mg foil-strip format and a 397mg bulk format, and one is the older Potable Aqua bottle.",
   "We ordered them by documentation and trail practicality. Every tablet needs contact time, and cloudy water needs filtering first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

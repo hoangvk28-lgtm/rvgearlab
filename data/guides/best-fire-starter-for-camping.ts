@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here differ in count and in what they are made from. One is a bulk box of 110 wooden pieces, one is a pack of 50 weatherproof plugs, one is a roll of 32 hardwood and paraffin starters, and three are natural wax and wood-shaving cubes. Burn times run from about 6 minutes in damp conditions to 8 to 10 minutes on the longer ones.",
   "We evaluated each listing for materials, stated burn time, weather resistance and the count per pack. A starter does not replace fire rules, so check any fire ban or campground restriction before you light one, and store the box away from heat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51+XEvlZlcL._SL500_.jpg";
 

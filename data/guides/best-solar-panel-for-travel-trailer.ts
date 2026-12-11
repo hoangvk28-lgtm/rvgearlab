@@ -6,7 +6,7 @@ export const mainKeyword = "best solar panel for travel trailer";
 export const introParagraphs = [
   "A travel trailer has far more roof than a van, so the real limits are your controller, your battery bank and how much wiring you are willing to run. Four options are compared here, from a 100W starter kit up to 400W of N-Type panels. Each is translated into daily watt-hours at 3, 5 and 7 sun hours, with a note on expansion headroom, included hardware and what you still have to buy before the first charge."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ouu03inTL._SL500_.jpg";
 

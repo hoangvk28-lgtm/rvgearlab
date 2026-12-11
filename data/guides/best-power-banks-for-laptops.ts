@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A power bank for a laptop needs far more than phone-class output: 65W to 165W on USB-C, or an AC outlet that can power a standard laptop brick. Capacity in watt-hours decides how many hours of work you get, so the numbers matter more than the mAh headline.",
   "Five banks made the shortlist, from a 165W aluminum USB-C pack to two 27000mAh banks with a 100W AC outlet and a mini power station. They were compared on output, capacity, cable design, airline notes and ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good hiking sock is the cheapest upgrade in your pack. The right fiber, cushion and height keep feet drier and calmer than any shoe change at the same price.",
   "Five pairs are compared here, from a lifetime-guaranteed Vermont-knit midweight to budget merino multipacks and a plain synthetic crew. They are ordered by how clearly the listing supports long hiking days."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A long battery life matters most on multi-day trips with no outlet, but listed hours are usually for the lowest mode. The numbers to compare are low-mode hours, medium-mode hours and how long a recharge takes.",
   "Five rechargeable headlamps state long runtimes or large batteries. They were ordered by the clarity of their stated hours, the mode those hours apply to, and the weight and water rating of each lamp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

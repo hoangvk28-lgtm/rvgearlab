@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No solar generator here lists exactly 3500 watts, so every pick is labeled as a 3600W nearest fit. At that size, they are home-backup and big-RV machines that run a microwave, a pump or an air conditioner, with 2000 to 3800 watt-hours of battery and room to add solar panels.",
   "Each unit was compared on stated AC output, capacity in watt-hours, battery chemistry, solar input, RV and 240V outlets, panels in the box and warranty. Several ship panels in a separate package, which the guide notes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

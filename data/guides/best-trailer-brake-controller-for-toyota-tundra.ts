@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The Tundra is a case where model year matters more than anything else, because the listings that give Tundra years name 2015 to 2017 for the harness-bundled controllers, and a newer truck needs its own check. A Tundra with a factory integrated controller does not need any of this.",
   "These picks are two controller kits, a Tekonsha P3 dash mount, and three plug-in harnesses. Sort yourself by whether you need a controller, a connector, or a clean place to mount one, then verify the year before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31qmiLNfqRL._SL500_.jpg";
 

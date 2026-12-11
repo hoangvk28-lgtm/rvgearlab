@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An awning turns the tailgate into a shaded kitchen or sitting room, and the three tents here approach that idea in different ways. Two are full tents with a built-in screened porch and awning, and one is an awning-first hatch shelter.",
   "Each was read for the awning or porch size the listing gives, the waterproof coating and the vehicle types it names. The Napier is a different kind of tent from the other two, so its role in the list is stated plainly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

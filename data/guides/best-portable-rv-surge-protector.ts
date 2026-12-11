@@ -6,7 +6,7 @@ export const mainKeyword = "best portable rv surge protector";
 export const introParagraphs = [
   "A portable surge protector rides between the pedestal and your RV cord, so it takes the abuse of rain, dropped plugs and bad campground wiring. Joules get the headlines, but fault detection is the part that saves a coach: a good unit cuts power on low voltage, reverse polarity or an open ground instead of just absorbing spikes. These five cover 30 amp and 50 amp rigs. Pick the amp service first, then compare what happens when power goes wrong."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410Z5nA8S4L._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery monitor under 100";
 export const introParagraphs = [
   "Under $100 you can still get a real coulomb-counting monitor with an external shunt, but the cheapest units quietly drop things that matter in an RV: shunt rating, app access, or a listed amp ceiling. We ranked these five by what each one measures, how much current it can safely handle, and what you give up as the price falls. The ranking is about ownership cost and replacement risk, not the sticker price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51aK-ou1-LL._SL500_.jpg";
 

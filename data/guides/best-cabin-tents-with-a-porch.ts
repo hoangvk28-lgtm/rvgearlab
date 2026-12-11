@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A porch changes how a cabin tent works day to day. It gives you a covered entry for muddy boots, a spot for a cooler and, on some models, a screened room where bugs stay out.",
   "Four tents are ranked here by porch design and by how well the sleeping area behind it holds up. Each porch type is different, from an open vestibule to a screened room and a pole-supported awning."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

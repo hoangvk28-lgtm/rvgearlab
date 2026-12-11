@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sandals are a risky choice for sore heels, because a flat strap-and-sole design gives the arch nothing to lean on. The five sandals below were chosen because their listings describe arch-shaped footbeds, thick cushioning and secure heel cups, and four of them name plantar fasciitis outright.",
   "They are all women's sandals, and they trade differently between structure, cushioning and adjustability. Nothing here is medical advice, so the picks are footwear options to take to a podiatrist, with comparisons built only on what each listing says."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

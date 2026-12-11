@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The picks here sit in the 1,000Wh to 2,000Wh class, large enough to hold up a fridge, a laptop desk and a few lights for a day. Four of them are LiFePO4 or semi-solid LiFePO4 units rated for several thousand cycles, which matters when the unit lives in a bay that swings from freezing nights to hot afternoons. Two carry a small built-in panel, which is a trickle charger and nothing more. Cycle rating, cold behavior and a quick recharge matter more here than they would on a shelf at home, since the unit is moved, jostled and stored in a bay.",
   "We compared them on stored energy, inverter size, charging sources and what each does in the cold, then sorted them by price band. The ordering shows where the spend buys more watt-hours, a faster recharge or a unit built for freezing mornings. We leave the rooftop air conditioner out of the promise, because starting a full-size RV air conditioner is a job for a soft start or a much larger system. That scope keeps every recommendation honest about what a unit of this size can and cannot do on a campground pedestal."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415pBoECNsL._SL500_.jpg";
 

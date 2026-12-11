@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Your first backpacking bag should be forgiving: a rating you can read, a weight on the page and a design that does not need babying. The five bags here cover that, from a 41F Thinsulate mummy to a down bag with ISO figures for hikers ready to step up.",
   "Entry-level does not mean cheapest. Printed weight and stuff size matter more at this stage than shaving a few dollars, because they let you plan your pack before the trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

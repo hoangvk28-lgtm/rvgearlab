@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Compact canister stoves screw straight onto a fuel canister, so the whole stove is the size of a fist. What separates them is the connector, the regulator and the pot you can safely put on top.",
   "Five picks are compared on power, fuel connection and stability. Check the canister thread before ordering, because a stove built for one valve type will not seat on another, and never run any of them inside a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

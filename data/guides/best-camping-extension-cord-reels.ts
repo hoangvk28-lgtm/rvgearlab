@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cord reel keeps a long run tidy, but it also hides a safety rule: a coiled cord under load traps heat, so the reel must be unwound for real loads. This list covers five reels from 25 to 60 feet, each with four outlets and mostly a built-in breaker.",
   "Each reel was compared on cord length, gauge, outlet count, breaker or switch protection, USB ports and weight. Several listings lean toward workshop and household use, so outdoor suitability is flagged where the listing is silent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

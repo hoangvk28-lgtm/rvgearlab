@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Alcohol stoves have no moving parts and no canister to buy, which is why ultralight hikers keep coming back to them. This guide ranks six burners and kits by how little they weigh, how they seal fuel and how much extra gear each one needs.",
   "Weights and boil times below come only from the listings, and several do not print them, so read each verdict for what is missing. Run any alcohol stove outdoors on a stable base, keep fuel stored away from the flame and never use it in a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

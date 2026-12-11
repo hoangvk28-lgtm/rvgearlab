@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Low-cut hiking shoes are lighter than boots, but they put more demand on the footbed, because there is no tall shaft to share the load. For plantar fasciitis, the arch support, heel cushioning and forefoot room are the three things to judge.",
   "Three women's shoes name plantar fasciitis in their listings: the Orthofeet Bristol and two OrthoComfoot designs. A fourth pick, the Brooks Caldera 8, is a plush trail runner without a plantar fasciitis claim, included for cushion-first buyers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

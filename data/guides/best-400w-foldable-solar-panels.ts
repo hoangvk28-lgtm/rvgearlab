@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 400W foldable panel is built for large stations and RV battery banks, and the key limits are weight, voltage and whether your station can accept 400W at all. Weights in the list run from about 20 to 31 lbs.",
   "Six panels were compared on stated weight, voltage, efficiency, folded size and weather rating. Prices run from about $260 to $420."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

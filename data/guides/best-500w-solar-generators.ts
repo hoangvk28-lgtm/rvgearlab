@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 500W solar generator label covers two different products: stations rated 500W, and large kits whose solar array is 500W. This guide covers both, since a buyer typing the keyword could mean either one.",
   "Five options are lined up, from a 512Wh ALLWEI to a 5kWh Jackery whale. They were compared on battery capacity, output, solar recharge time and the extras each kit includes, with the two 519Wh listings counted as one product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

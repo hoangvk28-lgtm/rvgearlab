@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 canopy budget finally gets you walls. The jump from a bare 10 by 10 top to a frame with removable sidewalls, or a larger 12 by 12 screen gazebo, is the main reason to spend more than $75.",
   "Four canopies fit under the cap. They are ordered by how much usable shelter each gives, from a sidewalled 10 by 10 to a screened 12 by 12, and by what you give up as you move down the list."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

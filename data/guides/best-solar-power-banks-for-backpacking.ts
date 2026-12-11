@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Because there are only two picks, the decision is a clean one: do you trade capacity for weight, or weight for capacity? The sections below map that choice to the type of trip, the devices you carry and the way you plan to recharge, so you can pick without reading a long list of near-identical products. If you are still undecided after reading, ask how often you actually run out of phone battery on a typical trip, because that single number answers most of the question.",
   "A final word on expectations. Solar charging on the trail works best when the bank is left in direct sun at midday, angled toward the sun and clipped outside the pack. Cloud, shade, forest cover and a dirty panel all cut the trickle to almost nothing. Treat the panel as a bonus and plan your energy budget around the stored capacity, charging by wall or car cable before you leave the trailhead."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

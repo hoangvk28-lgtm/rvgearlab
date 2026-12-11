@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 4500 watt number on these two OUPES stations is a surge rating. Their continuous output is 2000 watts, and the 4500W covers the brief jolt a compressor or motor needs to start. No listing in this set offers 4500 watts of continuous solar-generator output, so these are the two honest fits.",
   "They were compared on stated continuous and surge watts, capacity, charging speed, solar input, ports, weight and warranty. Both run on LiFePO4 cells and hold the same 1024Wh, so the choice comes down to expansion, input and ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

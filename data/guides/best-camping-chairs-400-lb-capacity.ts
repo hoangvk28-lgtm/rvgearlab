@@ -6,7 +6,7 @@ export const mainKeyword = "best camping chairs 400 lb capacity";
 export const introParagraphs = [
   "A 400 pound rating is a minimum for larger campers, and the useful differences are seat width, frame build and how the chair feels after an hour. This guide compares five chairs rated from 400 to 500 pounds by stated dimensions, weight and storage. Every pick is rated at 400 pounds or above on its own listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

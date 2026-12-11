@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The shortlist here is small because honest 50 amp EMS behavior is scarce at low prices. Two units describe automatic cutoff on a 50 amp rating, one is the Power Watchdog reference for wireless alerts and a swappable surge module, one is a USA-built classic with a long fault list, and one is a 30 amp unit with full EMS logic included as a point of comparison for owners with a second, smaller rig.",
   "Pricing climbs steeply from the entry pick to the reference unit, so we focus on what each step buys. The middle of the ladder is where most coach owners should look, since it combines voltage cutoff with a live display. Read the sections below to see where that sweet spot sits and what you give up by staying there."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312sQGCcUnL._SL500_.jpg";
 

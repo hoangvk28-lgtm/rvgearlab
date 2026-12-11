@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred watts is where an RV solar setup stops being a trickle charger and starts covering a real day. At 5 peak sun hours the nameplate math gives 1,500 watt-hours, and after an estimated 25 percent loss to heat, wiring and the controller you can plan on about 1,125. That is enough for a compressor fridge, lights, a water pump, laptops and a few hours of fan, but not for an air conditioner.",
   "The catch is that a 300W listing can mean three different things: one large rigid panel, a set of smaller panels sold as a kit, or a folding portable panel with a handle. We compared six, from $41.59 to $386.98, on what the 300 watts is made of, how much space it takes folded or mounted, what controller comes with it, and whether the price makes sense for the hardware."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51LzfmOf7iL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sizing is the real RV question: how many roof panels you have, what voltage your house bank runs at and how much of that array the controller can actually pass to the batteries. This guide frames six controllers around that sizing math, from 8A units for a single small panel to a 30A PWM that accepts about 450W on a 12V bank.",
   "Most of the picks here are small, so this guide says clearly which array sizes each handles and when you would need to step up to a larger controller. The ranking favors units that name the battery chemistries and panel wattage they accept over units that leave you guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rUe8+DK0L._SL500_.jpg";
 

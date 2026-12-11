@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill is the practical choice for kids: it dries fast after a spill, survives the washing machine and keeps some warmth when damp. Only a few kids' bags on Amazon actually name their fill, and this guide says which ones do.",
   "The Kelty Callisto and MalloMe name synthetic insulation, while the Coleman and oaskys bags are included as nearest fits with clear sizing and ratings. All four are light enough for a child to help carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

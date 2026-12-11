@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hot tent is an ordinary tent with a heat-resistant opening for a stove pipe, and the choice between models comes down to size, weight and how the jack and fabric are built. The three tents below cover a large modular family shelter, a mid-size four-season dome and a light hammock-friendly tent.",
   "Listings for stoves that appeared next to these tents were left out, because a stove is an accessory and not a tent. What remains were compared on listed floor size, weight, waterproof detail and stove jack description."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seven people is an awkward number for a beach tent, because makers sell in 4, 6 and 8 person steps. The tents that really cover seven are those whose listings say 6-7 or 6-8 people, so this list focuses on those size claims and their actual dimensions.",
   "Four tents from four brands were compared on listed capacity, open dimensions, privacy doors, ventilation and weight. Two color listings of the OutdoorMaster were counted as one pick, as were two Etto sizes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

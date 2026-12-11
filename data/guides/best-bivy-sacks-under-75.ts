@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is where bivy sacks stop being emergency foil and start being real shelter: breathable waterproof covers, sealed seams and one-person bivy tents. The big choice is whether you want a cover for your sleeping bag or a small tent that holds you inside.",
   "Five picks fit the cap, ordered by how much dependable weather protection each gives. Prices sit near the top for the two headline picks, and the cheaper two cover specific jobs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 600W foldable is the largest panel most campers can still carry, and three listings state 600W exactly while two nearby panels cover lighter, lower-priced needs. Voltage, weight and folded size separate them more than watts do.",
   "The five panels were compared on stated wattage, operating voltage, weight, folded dimensions, ingress rating and the cable that ships with them. The 480W and 400W panels are marked as nearest fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

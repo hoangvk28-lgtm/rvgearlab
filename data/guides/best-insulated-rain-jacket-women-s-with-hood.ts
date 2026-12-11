@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An insulated rain jacket has to do two jobs that fight each other. It must block water, and it must hold warmth without turning into a sauna on the climb.",
   "Six hooded women's picks are compared here, from fully waterproof three-layer softshells to a plain water-resistant slicker. They are ordered by how strongly the listing backs up both rain protection and insulation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

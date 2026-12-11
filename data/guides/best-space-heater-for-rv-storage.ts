@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heating an RV in storage is not the same as heating one you are living in. The questions are whether the heater can hold a set temperature, whether it shuts off if it tips, and whether it makes sense to leave it running while nobody is there.",
   "Three electric heaters, a propane radiant unit and a full RV furnace are covered. Each entry states what the listing documents, and none of these should be assumed safe for unattended use unless the maker's manual says so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41PjmW18C7L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For men under $100, a rain jacket choice comes down to a few real differences: a nylon shell from a major brand, a sealed-seam budget shell, or a very cheap windbreaker-style layer. Knowing which one you are buying matters more than the price tag.",
   "Several of the listings returned for this search are the same Columbia model in different colors, so this list holds four genuinely different jackets. They were compared on shell material, seam construction, hood design and how well they pack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

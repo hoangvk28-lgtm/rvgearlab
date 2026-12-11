@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only two beach tent listings state a capacity near five people, and both are pop-up sun shelters rather than sleeping tents. Both are meant for shade, a changing space and a place to keep the kids out of the glare.",
   "Their stated capacity differs, with one listing saying 4 to 5 and the other 5 to 6, so the question is how many adults sit comfortably. The picks were compared on that wording, the floor, the sun rating and the setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

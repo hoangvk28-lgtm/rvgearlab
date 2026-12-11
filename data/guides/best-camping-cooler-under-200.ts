@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $200 reaches the entry tier of serious coolers. You can get a bear-resistant chest, a big wheeled marine cooler or a thick-walled compact, so the choice comes down to ice life, capacity and the places you camp.",
   "The four picks here run from a 25 quart hard cooler to a 90 quart wheeled one, plus a collapsible bag for the day trips. We compared stated ice retention, wall thickness and handling, and noted where a feature like bear resistance changes the decision."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's bags are cut with more insulation and a narrower shoulder and wider hip than unisex bags, and synthetic fill keeps working when the tent gets damp. That combination suits cold sleepers who camp in mixed weather.",
   "Five synthetic bags are ranked on their printed ratings, weights and shape descriptions. Where a listing gives an ISO comfort and limit figure it is quoted, and where only a single number appears it is treated as the seller's own rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

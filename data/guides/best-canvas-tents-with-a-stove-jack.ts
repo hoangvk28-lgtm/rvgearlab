@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The jack is the whole point of this list: a flame-resistant port in the wall or roof where a stove pipe passes through. How it is placed, how big it is and how the fabric around it handles heat decide whether the tent suits a stove.",
   "Four canvas bell tents were kept, each with a stove jack or pre-cut chimney opening named on its page. The sections below describe the jack first and the rest of the tent second."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

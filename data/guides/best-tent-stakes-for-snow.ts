@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Standard pegs pull straight out of snow, because soft powder gives a thin stake nothing to grip. Snow stakes are wide and long so they spread the load over more surface, and many tie off through several holes so the guyline can be buried or locked in place.",
   "Four U-shaped aluminum picks are compared here by length, width, weight and hole count. Two color variants each of the Takelablaze and TRIWONDER listings were folded into single entries, which leaves four distinct stakes that all name snow in their own listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

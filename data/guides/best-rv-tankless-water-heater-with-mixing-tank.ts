@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A built-in mixing tank buffers the temperature swings that make cheap tankless showers go hot then cold. This shortlist compares four 65,000 BTU-class propane heaters that describe a mixing tank or chamber in their own listings.",
   "Each heater was read for how it describes the buffer, claimed flow and altitude rating, certifications and door fit. GPM claims depend on temperature rise and are reported as listing claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rBX9Ry3gL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An eight-person tent suits a family of five or six that wants room to spread out. The useful questions are the floor length, whether there is a divider or a porch and how long the pitch takes.",
   "Five tents are included, from an instant Coleman with blackout fabric to tunnel and cabin shapes. They are ranked by how plainly each listing backs its floor and layout."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

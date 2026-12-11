@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular bags suit men who toss and turn, since the cut gives shoulders and knees room that a mummy cannot. Few listings combine a rectangular shape with a men's label, so this guide covers the two that give clear sizes and temperature ranges.",
   "Both are budget flannel bags aimed at car camping and cool nights. One leans on length and the other on a lower printed range, so the choice comes down to height and how cold the nights get."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

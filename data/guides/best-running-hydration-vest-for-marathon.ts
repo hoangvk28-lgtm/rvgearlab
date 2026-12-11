@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A marathon vest has to stay quiet for hours. The best ones are light, hold gels and a phone within reach and carry just enough fluid to bridge the gaps between aid stations. Bounce and chafing matter far more at mile 20 than extra capacity.",
   "Four vests fit that brief. They are compared on flask or bladder size, front pocket access and the fit details that decide whether a vest is still comfortable late in the race."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

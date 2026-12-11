@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Instant tents have the poles attached to the fabric, so the whole frame lifts and locks in about a minute. For a family arriving after a long drive, that matters more than any spec on the label.",
   "Five instant tents made the cut, from a three-room 12-person model to a budget 6-person model. Each is ordered by room, weather detail and how fast the listing says it pitches."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

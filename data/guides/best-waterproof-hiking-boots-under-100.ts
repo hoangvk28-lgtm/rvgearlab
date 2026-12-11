@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, a waterproof hiking boot usually means a sealed membrane inside a suede, leather or synthetic upper, with rubber lugs and a foam midsole. What you give up compared with a premium boot is mostly durability and refinement, not basic dryness.",
   "Four boots, all priced well under the ceiling, were compared on membrane wording, toe and heel protection, midsole type and tread. Two are men's, two are women's, and the spread in price is wide enough to show what extra money buys here."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

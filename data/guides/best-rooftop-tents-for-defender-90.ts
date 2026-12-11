@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing here names the Defender 90, so these are universal crossbar-mount hard shells. The number that decides the fit is the dynamic load rating of your roof rack, which the listings do not state.",
   "The Defender 90 is a short vehicle, so check the tent's closed length against your rack. Four hard shells were compared on waterproof ratings, shell type, winter options and setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

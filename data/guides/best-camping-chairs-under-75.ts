@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is the point where you can choose between two very different jobs. Heavy-duty chairs rated to 400 lb sit at the top, while 2 to 3 lb aluminum backpacking chairs cost about $25 to $40. The five picks here show that spread.",
   "They were compared on frame material, stated capacity, carried weight, packed size and comfort features like padding and anti-sink feet. The notes explain what moving from a $25 chair to a $60 chair does and does not give you."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

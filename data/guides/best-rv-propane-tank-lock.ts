@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Thread size is the one detail that decides whether the lock fits. Tank hold-downs use a threaded post, most commonly 1/2-13 or 3/8-16, and a plate cut for one thread will not engage the other. Buying by looks and not by thread size is the most common mistake with these locks. Check the post with a caliper or a spare nut before shopping.",
   "We compared the six by the thread size each states, whether a padlock is included, the metal and finish and how the lock plate is built. The list starts with the lock that covers both threads and then groups the single-thread plates, ending with a keyed-alike LP lock that works differently."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31L5QdoGGZL._SL500_.jpg";
 

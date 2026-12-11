@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 300W foldable panel is the step up for large stations and RV batteries, and the weight tops out around 19 lbs for the lightest named picks. This is a short list because few listings state 300W foldable specs clearly.",
   "Five picks were compared on weight, folded size, voltage options, ports and waterproof rating. The two DOKIO 300W listings are the same line, so one represents them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

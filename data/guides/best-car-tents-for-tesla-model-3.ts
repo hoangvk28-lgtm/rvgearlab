@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings name the Tesla Model 3, and the two that do are car awnings, not enclosed sleeping tents. Both attach at the tailgate and give shade and weather cover for a campsite, beach day or road-trip stop.",
   "With only two genuine listings, the question is which kit and coating suit the way you camp. The picks were compared on the model named, the setup kit and the weather claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

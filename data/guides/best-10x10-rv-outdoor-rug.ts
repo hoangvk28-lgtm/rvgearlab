@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What separates a good mat from a frustrating one is mostly weave and weight. Open HDPE mesh lets rain pass straight through, so there are no puddles, and it dries fast, while solid plastic traps water, smells musty and can kill the grass underneath. Fabric weight, measured in GSM, decides whether a mat lies flat or curls and flips in a breeze, and the stakes and grommets decide whether it stays put once the wind picks up.",
   "All three picks are reversible HDPE mesh in the same blue-gray pattern, so the choice comes down to fabric weight, stake count and how easily each packs away. The guide is organized by how you camp: long stays, frequent moves or breezy sites, with tables that tie each situation to a named mat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51mKfzKlJcL._SL500_.jpg";
 

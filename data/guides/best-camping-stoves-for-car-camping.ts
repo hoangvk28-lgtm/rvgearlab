@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping frees you from counting ounces, so the stove can be bigger, hotter and more comfortable to cook on. The question is whether you want a two-burner that cooks a whole dinner or a light single burner for coffee and eggs.",
   "The six picks include two-burners, dual-fuel and butane singles, and one simple folding steel stove. Use all of them outdoors only, on a stable table, away from the tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

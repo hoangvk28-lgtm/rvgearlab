@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dual fuel inverter generator burns gasoline or propane, which matters at a campsite where a 20 lb propane tank is easier to store and carry than a can of gas. The catch is that propane almost always means a drop in output, so the useful spec is the rated watts on each fuel.",
   "Six dual fuel inverter generators were compared on gas and propane ratings, runtime, noise figures, outlets and CO protection. Every unit must run outdoors, well away from tents and campers, whichever fuel you choose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

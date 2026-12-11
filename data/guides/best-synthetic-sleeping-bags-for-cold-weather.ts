@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold weather is where synthetic fill earns its keep, because frost and breath moisture do less harm to it than to down. Only two listings fit this need, and they sit at opposite ends: a heavy expedition mummy and a roomy bag with a comfort figure of 30F.",
   "Read the Browning as the true cold-weather pick and the WKFAMOUT as a cool-night bag. We kept both because they serve different buyers, and we say so plainly where a listing claims more than its details support."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

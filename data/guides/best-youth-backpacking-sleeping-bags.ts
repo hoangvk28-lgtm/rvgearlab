@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one listing here is truly sized for kids, the Big Agnes Little Red. The other three are adult-length bags that list boys, girls or youth among their users, so we flag where they run long.",
   "We ordered them by how well each listing documents a child's fit and warmth. Expect to add a pad and a liner, since a youth bag is only as warm as the ground allows."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

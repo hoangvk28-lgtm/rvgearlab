@@ -8,7 +8,7 @@ export const introParagraphs = [
   "These five were sorted by how they suit a rig living off-grid, from a 12V fan-ventilated unit with an electric agitator down to bag-based portable options. Capacity, power need and size drove the order more than looks. Fixed units suit long stays, while the lighter portables fit weekend trips and temporary setups.",
   "Because composting toilets vary so much in size and routine, the right pick depends on how many people use it and how long you stay between empties. Think through the liquids bottle first, since it is the part you handle most often."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31XVv9qqFKL._SL500_.jpg";
 

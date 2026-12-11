@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping changes what an inverter has to do: it runs off a vehicle battery that may sit unstarted overnight, in a cabin where fan noise and heat both matter. The question is less raw watts than how each unit connects and what it protects.",
   "Six car-ready inverters from 150W to 1000W were compared. They are grouped by connection style, from plug-in socket adapters to larger units meant for battery clamps, and by the protections, displays and ports each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

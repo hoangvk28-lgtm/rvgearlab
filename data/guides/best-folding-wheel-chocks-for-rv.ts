@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The price of that convenience is a hinge. Every folding chock has a joint that must survive years of tire weight, gravel grit, road salt and being kicked into place. A hinge that bends, a pin that wears or a welded point that cracks turns a folding chock into a liability. That is why metal, particularly steel, tends to be the first thing to look for, and why plastic folding chocks are best matched to lighter loads.",
   "This shortlist covers four foldable options, two steel pairs, one compact metal pair and one molded poly chock. We compared them on published material descriptions, folded and open dimensions, whether a storage case comes with them, weight class and price, which runs from about $9 to $39. The right pick depends on how much weight your rig puts on the chock and how tight your storage space is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41PA318FXfL._SL500_.jpg";
 

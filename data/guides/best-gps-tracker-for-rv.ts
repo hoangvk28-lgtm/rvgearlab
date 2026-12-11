@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The big split is between cellular trackers and Bluetooth tags. A cellular tracker has its own modem and reports from anywhere with a signal, and it nearly always needs a monthly or annual service plan. A Bluetooth tag has no plan but only reports when a phone running its app is nearby, which makes it a weaker tool for a rig stolen from a storage lot. Before choosing, look at where your rig sits most of the year and whether it has sky and signal.",
   "We compared the six on whether a plan is required, the battery life and how it is charged, whether it reports live or only as history, and how it mounts. The order runs from the cellular units with solar or long battery to the no-fee Bluetooth tag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ndlh9eH8L._SL500_.jpg";
 

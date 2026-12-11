@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Because the designs look so alike, the differences are in details: how the base height adjusts, how the crossbars move, what padding protects the hulls and what comes in the box. A rack that cannot raise its base off the ground will scrape the hull of a short kayak on every dip, and a rack with the wrong strap setup will leave a boat loose on the highway. Because the six listings repeat the same 150 lb and 12 foot figures, the real choice comes down to fit details and what is in the box.",
   "The weight is the other consideration. Each rack here lists a 150 lb load, and the rack's own steel weight plus the boats must stay under the receiver's tongue rating, which drops sharply if you use a hitch extender or adapter in front of it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wArAMOhbL._SL500_.jpg";
 

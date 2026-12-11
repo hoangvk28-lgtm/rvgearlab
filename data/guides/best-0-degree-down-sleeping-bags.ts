@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down is the fill to beat for cold nights, and only three listings here name it outright. Those three put 650 fill power duck down in a mummy bag with a printed temperature range or ISO rating.",
   "Three more bags are cheaper non-down options for the same 0 degree class, included as nearest fits and labeled that way. Rankings follow the temperature figures the listing prints, then the down weight and packed size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

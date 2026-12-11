@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping fridge is a motor load. Its compressor pulls extra current for a moment each time it starts, so the best fridge cord is short and thick, not long and thin. This list favors 14 gauge cords between 3 and 6 feet, plus one 12V cable for a car-style fridge.",
   "Each cord was compared on gauge, length, amp and watt rating, plug shape, jacket and safety listing. Most listings describe household appliance use, so outdoor protection is flagged where the listing is silent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Summer backpacking asks one thing of a sleeping bag: be light and small without cooking you on warm nights. Few listings target this exactly, so four warm-weather bags are the nearest fits, each stating a weight and a range near 43 to 70F.",
   "None of them is a cold-weather bag, and a summer night at altitude can undercut their ranges. Use the printed range as a guide, bring a liner for cool dawns, and rely on a sleeping pad for ground insulation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 ceiling is where real down jackets start to appear, but it is also where heavy synthetic parkas crowd in at much higher sticker prices. The six jackets here span about $30 to $96, and the useful question is which price tier actually adds warmth.",
   "Each jacket was compared on fill type and fill power, shell protection, hood and length, and weight. The pick with the best warmth for the money leads, and the pricier parkas are ranked by what they add beyond a light puffer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

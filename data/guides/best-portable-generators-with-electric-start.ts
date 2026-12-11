@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Electric start trades a hard recoil pull for a button or key fob, which matters for anyone with a bad shoulder, cold mornings or a generator parked out of easy reach. It runs from a small starter battery, so charging that battery becomes part of maintenance.",
   "Six electric-start generators made the list, from a 4750 watt open frame to a 12,500 peak watt dual-fuel unit. They were compared on running watts, fuel options, CO protection, outlets and the extras each listing includes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

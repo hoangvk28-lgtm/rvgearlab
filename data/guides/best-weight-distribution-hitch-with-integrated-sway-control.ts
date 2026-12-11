@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Integrated sway control means the sway resistance is part of the weight distribution hardware rather than a separate friction bar bolted on later. This shortlist covers six such hitches, including two trailer-mounted CURT TruTrack models, two Fastway e2 kits and two Husky kits, with ratings quoted from each listing.",
   "Tongue weight is the first sizing number, usually 10 to 15 percent of the loaded trailer weight, followed by the stated gross trailer weight. Two e2 kits are sold without a shank, which must be bought separately."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ZjOf+aK6L._SL500_.jpg";
 

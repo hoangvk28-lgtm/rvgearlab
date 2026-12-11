@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar lantern with a power bank should light the night and also keep a phone alive on a cloudy weekend. The deciding factors are the battery size, the way the pack recharges and whether the listing states a lumen figure.",
   "Five solar lanterns with a power bank function made the list, from a 6000mAh single to four-packs with AA backup. They were sorted by stated pack size, brightness, the charging routes available and the weather protection named."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

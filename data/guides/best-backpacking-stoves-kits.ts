@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A stove kit bundles the burner with pots, a mug and utensils so you can cook on the first night. The tradeoff is that the stove inside a budget kit is rarely its best part.",
   "Five kits are compared here, from two-pot nesting sets to a one-person MSR system. Cook outdoors only, and buy canister fuel that matches the stove's thread."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

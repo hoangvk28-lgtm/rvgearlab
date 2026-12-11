@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Gravity filters do the work while you pitch the tent, which suits hikers in pairs and groups. The six here run from a 1 gallon pack set to a 6 liter group system.",
   "We ordered them by how well each listing documents flow, lifespan and standards. Most do not claim virus removal, so pair them with tablets for international trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

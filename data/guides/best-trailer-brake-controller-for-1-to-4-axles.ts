@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Every controller on this page is listed for trailers with one to four axles, which covers a single-axle teardrop up to a heavy triple-axle fifth wheel. The axle rating matters because each axle adds two brake magnets, and a four-axle trailer pulls current for eight of them.",
   "The five picks below split into proportional and time-delay designs, with different ways to mount and control them. Each entry says what the listing states about axles and brakes, and where it is silent or inconsistent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fhKtKYusL._SL500_.jpg";
 

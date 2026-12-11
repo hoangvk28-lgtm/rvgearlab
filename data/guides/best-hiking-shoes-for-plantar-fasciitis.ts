@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Plantar fasciitis turns a flat trail into a long day, so arch shape and heel cushioning matter more than weight or looks. This list is built around shoes whose listings name arch support or plantar fasciitis directly.",
   "Four of the picks are full shoes or boots with orthotic-style insoles, and one is a gel insert you can drop into footwear you already own. They are ordered by how much structure and trail capability each one brings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

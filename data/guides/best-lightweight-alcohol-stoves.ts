@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Alcohol stoves are the oldest light-cooking trick: a small cup of denatured alcohol, a stand and a pot. They weigh almost nothing and have no moving parts, which is why gram-counters like them, but they are slow and demand care with wind and refueling.",
   "Four stoves are compared here. Two are bare-bones brass or aluminum burners, one is a one-piece 100 gram kit and one is a heavier, higher-power stainless system. Lightweight is judged against what each one gives back for its weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

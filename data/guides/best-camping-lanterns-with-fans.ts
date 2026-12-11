@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lantern with a fan hangs from the tent ridge and gives light and a moving breeze from one hook. The compromises are small: a compact fan moves little air and the light shares its battery with the fan.",
   "Six picks made the list, powered by solar, USB, D cells, AAA cells and rechargeable packs. They were sorted by listed light output, battery size and runtime, power source and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

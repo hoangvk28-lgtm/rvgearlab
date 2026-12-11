@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Travel trailers are where rooftop air conditioner shopping gets confusing, because the same 18,000 BTU heat pump appears under several brand names with nearly identical specs. The real differences are small, so the useful comparison is what each listing actually states about refrigerant, coverage area, temperature range and the extra 12V connection.",
   "The six picks are one Dometic R32 unit and five 18,000 BTU non-ducted heat pumps. Each is compared on the specific details its listing gives, with BTU, noise and square footage figures treated as manufacturer claims and not measured results."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31YdfpQ0DHL._SL500_.jpg";
 

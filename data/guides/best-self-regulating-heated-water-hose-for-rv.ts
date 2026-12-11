@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A self-regulating heated hose adjusts its heat output as the temperature changes, so it should draw more power when it is colder and less when it is warm. The listing details to compare are the freeze rating, the length and whether there is a thermostat controller as well.",
   "Six hoses run from a 20 foot Ficstar to 50 foot CircleRiver and Ficstar models. One listing, the RVSNAIL, gives two different freeze ratings, so its entry flags that."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Ylz4aTS1L._SL500_.jpg";
 

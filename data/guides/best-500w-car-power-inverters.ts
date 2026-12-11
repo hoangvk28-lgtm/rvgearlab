@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred watts is where an inverter stops being a socket adapter and becomes a battery-connected tool. At 12V that is over 40 amps, far more than a vehicle accessory socket is built to supply, so connection method matters as much as the label.",
   "Four 500W models are compared here on waveform, clamp or socket connection, outlet and USB mix, size and what each listing says about continuous and peak output. Two near-identical BESTEK listings are treated as one pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

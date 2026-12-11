@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 500W portable panel is for large stations and RV batteries that can take big solar input, and weights span from 12 lbs to 28 lbs depending on the build. Voltage varies widely too, so reading the Voc is essential.",
   "Five picks were compared: four single panels and one two-panel flexible kit. A power station bundle was left out because it is not a 500W panel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars covers a good camping pillow, and the choice comes down to air or foam. An inflatable packs to pocket size and an adjustable loft, while a foam pillow feels like home and needs no blowing up.",
   "Six pillows clear the cap, from a $9 five-pack of basic inflatables to a $20 pillow with a washable cover. Moving toward the cap buys a thicker, better-shaped body and a removable cover, and the cheapest options save by using thin flocked PVC."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

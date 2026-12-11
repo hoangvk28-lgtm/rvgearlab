@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4-season canvas tent has a hard double job: breathe and vent in summer, hold heat and shed snow in winter. The fabric and the openings decide how well it does both.",
   "Four canvas bell and yurt tents made the list, each with a stove jack and a named canvas or cotton fabric on its own page. A polyester tent that carries canvas in its name was left out because the listing says it is polyester."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

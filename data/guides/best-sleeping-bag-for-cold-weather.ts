@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cold weather bag lives or dies on one number most listings bury: the comfort rating, not the headline limit. Danny's rule is to read the comfort figure first, then decide whether the bag has the draft tube, hood and bulk to back it up.",
   "These five are roomy, heavy-insulation bags aimed at cold nights at the car or cabin rather than long carries. They are ordered by how clearly each one states its warmth and how much real insulation it brings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

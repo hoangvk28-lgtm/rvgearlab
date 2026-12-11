@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most converter roundups sort by amp rating, but the job you hire a converter charger for is the second half of its name: putting current into a battery bank while the rig's 12V loads also pull. A 200Ah lithium bank can accept a lot more than a 45 amp box can spare, and that gap, not the label, decides how long you wait. As a rule of thumb, an effective charge rate is the converter's amps minus the loads you leave running, and at 13.6 volts every 10 amps is about 136 watts of DC.",
   "We compared six aftermarket chargers from 55 to 80 amps, priced from $72.81 to $169.90, with the charge angle in mind: voltage modes, stage descriptions, cooling and the battery sizes each listing actually claims. For name-brand OEM replacement parts see our factory-part guide, and for a specific size see the amp-specific pages. Here the question is which unit fits a bigger or lithium-heavy battery bank without wasting money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413K5S1vzVL._SL500_.jpg";
 

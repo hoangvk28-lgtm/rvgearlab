@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six gallons per minute is a step into high-flow territory, built for rigs with a tankless heater or several taps open together. Three pumps here are rated at 6 GPM and one at 7 GPM, all at 70 PSI or higher.",
   "The order follows what each listing states about power source, bearings, bypass and pressure adjustment. Flow and PSI stay separate ratings, so a bigger figure never wins a place alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51iT5zPvYaL._SL500_.jpg";
 

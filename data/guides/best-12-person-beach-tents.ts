@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing sells a purpose-built 12-person beach tent, so this guide uses the closest real thing: 12-person cabin tents with shade canopies and heavy ventilation that big groups pitch on shoreline campsites. Treat them as large camp shelters, not pop-up beach shades.",
   "Four picks made the list. They are ordered by how well the listed canopy, mesh and floor suit a hot, breezy open site, with weather rating and setup as tie-breakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV furniture mixes fabric, vinyl, leather and carpet in a small space, and a cleaner that works on one can harm another. Spills and body oils also build up on seat edges and headliners.",
   "This list covers fabric-first cleaners and multi-surface interior cleaners, judged on the materials each names, how they apply and what they leave behind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ze2kpK7dL._SL500_.jpg";
 

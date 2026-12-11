@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars is the first price where a deep cycle battery can store over 1000Wh. The six picks here range from a 120Ah lithium marine battery to 75Ah gel and AGM units and two dual-purpose AGMs that can also start an engine.",
   "The list is ranked by stored energy per dollar and by how many jobs a battery can do. A lithium leads, and the dual-purpose AGMs show when a battery that starts an engine and runs a trolling motor is worth the extra weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

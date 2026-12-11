@@ -6,7 +6,7 @@ export const mainKeyword = "best rv wheel chocks";
 export const introParagraphs = [
   "RV wheel chocks come in two sub-types: wedge chocks that block a single tire, and X-style stabilizers that wedge between tandem tires to stop rocking. The five picks here cover both, from a USA-made steel stabilizer to rubber and plastic wedges. Each one is matched to the job it does best rather than ranked as interchangeable."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51wDHSViFzL._SL500_.jpg";
 

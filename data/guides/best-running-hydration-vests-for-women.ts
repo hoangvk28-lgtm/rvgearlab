@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fit decides everything with a running vest. A pack that rides high, stays put and does not rub depends on a published chest range, strap adjustment and a weight that suits a smaller frame. These are the five vests whose listings give the most to go on.",
   "Most are unisex designs, and only one is sized in a way aimed at smaller women. That is flagged below, along with what each vest comes with, since some ship without a bladder or flask."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

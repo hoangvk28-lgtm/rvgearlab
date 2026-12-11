@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lithium iron phosphate (LiFePO4) batteries trade a higher upfront price for lower weight, stated cycle counts in the thousands and a built-in battery management system. For camping the questions shift from watering and venting to charger settings, cold-weather limits and how a bank can grow.",
   "Six lithium batteries from 20Ah to 300Ah were compared on stated capacity, BMS rating, cycle claims at different depths of discharge, weight and size where listed, and special features such as self-heating and expansion limits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

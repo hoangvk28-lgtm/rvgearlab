@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter changes what a tent needs to do. Warmth, snow loading and condensation matter more than airflow, so mesh-heavy summer cabins do not belong on this list.",
   "Four tents made it, each with a cold-weather feature named on its own listing, such as a stove jack, a snow skirt or a wall tent design. A 6-person summer family tent was left out because it leans on mesh windows."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

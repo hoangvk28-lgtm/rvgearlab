@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Comfort on the trail comes from thickness, a stable surface and enough warmth to relax. Most pads trade one for another, so the list ranks which ones give the best mix in a pack-friendly size.",
   "Six pads cover insulated air, self-inflating foam and thick foot-pump mats. Ordering reflects how comfortable each should feel at a realistic backpacking weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

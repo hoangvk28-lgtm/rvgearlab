@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The answer in this shortlist is not one number. One pick is a genuine 0.2 micron absolute cartridge. One is a two-canister kit with a 0.5 micron carbon block. The rest are 5 micron or 1 micron stages that protect plumbing and taste but do not claim to stop microbes. Each has a different job, and that spread is the point of the guide.",
   "Tighter filtration also slows water. A sub-micron element on a weak pump can turn a shower into a trickle, so we weighed flow ratings next to micron ratings, and we noted whether a listing says absolute or nominal. Viruses sit below even 0.2 micron cartridges in any marketing sense, so treat those claims with care and read the certification, not the headline."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cV50d2oJL._SL500_.jpg";
 

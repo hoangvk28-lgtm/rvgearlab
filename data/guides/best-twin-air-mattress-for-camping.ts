@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four picks here cover the main answers. One has a built-in rechargeable pump, one has a built-in 120V electric pump, one has a built-in USB pump that runs from a phone charger, a car USB port or a portable battery, and one ships with a separate hand-held battery pump. Heights run from 9 to 12 inches, and all use beam or coil construction that keeps the surface flatter than a simple air chamber. Every pick is a twin, so the comparison is about the pump, the height and the structure, and not about size.",
   "We evaluated each listing for pump type and power source, stated dimensions, height, beam construction, weight limit where given and surface finish. Because an air mattress holds a large pocket of cool air under you, none of these listings states a thermal rating, so we treat insulation as something you add."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xMnZvfBLL._SL500_.jpg";
 

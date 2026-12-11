@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV AC soft start kit ramps the compressor up slowly so the inrush current stays low enough for a generator, a 30 amp hookup or a shared circuit. The useful questions are how much startup reduction a listing states, whether it covers your BTU size and how it is protected on the roof.",
   "This list runs from a $60 110V module to a $355 universal soft starter rated for up to 6 tons, with the 15,000 BTU, 2200W generator claims scattered between."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51os22rWmfL._SL500_.jpg";
 

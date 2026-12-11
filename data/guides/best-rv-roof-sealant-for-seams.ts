@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seams are where RV roofs fail first, and the seam orientation decides which sealant is safe. A horizontal lap takes a self-leveling sealant, while a vertical joint needs a non-sag one.",
   "The five picks are separated by that rule and compared on pack count, stated coverage and system pairings. Self-leveling sealant on a vertical seam will run before it sets, and silicone should not be assumed to accept later coatings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31k8Bz6NJ8L._SL500_.jpg";
 

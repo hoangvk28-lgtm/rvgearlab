@@ -8,7 +8,7 @@ export const introParagraphs = [
   "All five picks here are full-length, synthetic-filled quilts, so the usual decision between down and synthetic is already made. Synthetic fill tolerates damp better and costs less than down, though it weighs more and packs larger. The differences that remain are the stated temperature range, the quilt size, the weight and how the ends cinch to the hammock.",
   "We evaluated each listing for its stated temperature range, shell and lining fabric, fill, dimensions, weight and attachment method. Because makers often quote survival temperatures and not comfort temperatures, we treated every number as a best case and kept a margin of 5 to 10 degrees in mind when comparing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hD0QnJvFL._SL500_.jpg";
 

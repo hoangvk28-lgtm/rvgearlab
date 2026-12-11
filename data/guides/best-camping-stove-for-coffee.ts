@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Coffee asks less of a stove than dinner does, but it wants steady heat, a stable base and quick boils. A wobbly burner and a full pot of near-boiling water is a bad combination.",
   "These picks mix single-burner stoves with percolators that brew on any flame. We compared stated output, flame control and base size, and flagged the percolators that need a separate heat source."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

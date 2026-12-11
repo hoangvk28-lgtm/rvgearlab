@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Socket coverage matters just as much. RV and trailer wheels often use larger lug nuts than a small car, and a wrench that stops at 3/4 inch will not help on a 7/8 inch nut. Every pick here is a four-way or telescoping design that bundles several sizes in one tool, so you carry one wrench instead of a drawer of sockets. Carrying one multi-size tool also removes the guessing game when you borrow or inherit a trailer.",
   "We compared the picks by handle length, whether they extend or fold, the socket sizes stated and the steel and finish. The order runs from the longest-reach design to the most compact folding options."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41XU01iA6cL._SL500_.jpg";
 

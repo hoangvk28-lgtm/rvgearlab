@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Budget RV navigation is a trade between price and how much your rig's size is respected. The cheapest units use car-style maps with a vehicle profile, while a Garmin RV model brings full RV routing at several times the cost.",
   "This list orders the picks from the one RV-specific premium unit down to the lowest-cost options. It also includes one non-navigation item, so read the notes on it before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Dvanec4+L._SL500_.jpg";
 

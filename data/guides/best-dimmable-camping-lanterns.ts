@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dimmable lantern earns its place when one light has to work for cooking, reading and sleeping. Smooth dimming and a warm color setting matter more here than a headline lumen number.",
   "Five lanterns made the list, from a handcrafted aluminum lantern to a 4-pack of AA lanterns and a D-cell lantern. They were sorted by dimming type, color options, battery or cell, runtime and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

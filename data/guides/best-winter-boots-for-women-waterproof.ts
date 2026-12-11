@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof is the word every winter boot listing uses, but the build behind it differs a lot: a seam-sealed shell, a vulcanized rubber boot and a water-resistant fabric upper protect feet in very different ways. For women who face slush, the construction wording is the first thing to check.",
   "Five boots were compared on stated waterproof construction, lining, closure and traction. One is a fully rubber Chelsea bootie, and one is a fabric boot whose wording stops at water-resistant, so each entry spells out how sealed it is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

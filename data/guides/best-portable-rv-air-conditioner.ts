@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable air conditioner is for a space where a rooftop unit does not fit: a tent, a van, a toy hauler or an extra bedroom. The important details are the BTU rating, weight, noise, exhaust hose setup and whether the unit is a real compressor or an evaporative cooler.",
   "Five compressor units run from 3,400 BTU to a 14,000 BTU Garvee, which lists a lower SACC figure, while the Ylkf is a personal evaporative cooler with a very different capability."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BO9jEmkFL._SL500_.jpg";
 

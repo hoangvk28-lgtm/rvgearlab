@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a backpacking trip a bivy sack earns its place by weight and by what it does about condensation, not by its warmth claims. The picks here run from a 130 gram Tyvek cover to a full modular sleep system, so the first decision is how you plan to use it.",
   "Five options were compared on listed weight, packed size and sleeping-bag fit. Emergency mylar bags are included only where the listing gives weight and size, since a pack carry demands numbers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

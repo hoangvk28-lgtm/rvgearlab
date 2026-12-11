@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We ranked five budget-friendly options by how much real EMS behavior each listing describes. At the top sit units with relay cutoff on high and low voltage, then units adding thermal shutoff and a delayed restart for air conditioners. At the bottom sits a simple analyzer that earns a place as a cheap baseline rather than a true EMS.",
   "The practical question for a budget buyer is where the money stops paying off. A cutoff relay is the feature that protects a compressor, so it is worth paying for. Extras like app control are nice but secondary. Read each pick below with that ladder in mind, and note which rung matches the equipment inside your own rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41czPrZjsGL._SL500_.jpg";
 

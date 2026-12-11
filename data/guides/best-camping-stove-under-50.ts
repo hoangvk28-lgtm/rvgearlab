@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 you give up the second burner and the fancy grate, but you do not have to give up heat. All four stoves here are single burners that cost well under the ceiling and boil water fast.",
   "We compared stated output, wind protection, ignition and fuel type. The spread runs from a compact folding butane burner to a windproof multi-fuel stove, so the right pick depends on your canisters and your weather."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The picks here are all handheld heads sold as kits with a hose and a holder, so the swap is mostly a matter of unscrewing the old head and threading on the new one. They split into two groups, the ones with a full stop button that halts the water completely and the ones with a trickle valve that only slows it. Spray modes, hose material and whether the kit includes a filter are the other things that separate them.",
   "Every pick uses the common half inch connection that most RV showers share, which keeps the upgrade simple. If your water pressure is weak across the whole rig, the head is rarely the cause, so look at the pump and the filters before blaming the nozzle. The sections below explain what each kit offers and who it suits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51OR7IlauiL._SL500_.jpg";
 

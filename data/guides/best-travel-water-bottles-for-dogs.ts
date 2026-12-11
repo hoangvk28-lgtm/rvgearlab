@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dog on a road trip needs water at rest stops, in hotel parking lots and at campsites. The bottle has to ride in a cupholder or door pocket without leaking and serve water without a separate bowl.",
   "The six picks vary from a 10 oz stainless bottle to 19 oz foldable and two-layer designs with a food compartment. They are ordered by how well each handles a day of car and campsite use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

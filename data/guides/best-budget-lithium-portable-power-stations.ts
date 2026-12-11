@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide treats chemistry as the main sorting question. Three of the six picks state LiFePO4 outright. Two describe a lithium-ion pack, and one says only lithium, so the listing leaves its chemistry as an open question. That split is the reason the picks below are grouped and argued by cell type first. The budget buys small capacity, from about 90Wh up to 288Wh, and inverters between 100W and 350W. What gets dropped is big-appliance power, fast multi-source recharging and app control. Those are fair omissions at this size, and none of them stops a unit from covering a weekend of phone, laptop and lantern duty. Where the money does show up is in the cells, the inverter shape and the weight.",
   "Who should stop at this tier? Anyone running phones, a laptop, a camera, LED lighting or a 12V fan for a night or two belongs at this tier. Anyone planning to run a fridge, a coffee maker or a rooftop air conditioner should look at a bigger class entirely, because continuous watts and stored watt-hours both run out fast. We evaluated each pick from its listed specs, ports and stated cell type, and ordered them by how much service life the money buys, so a quick skim shows where each one sits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HMqYQKR6L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 9500 watt generator is rated for two RV air conditioners or whole-home essentials, and it needs a 50A outlet and a plan for where it sits. Only two listings state this exact 9,500 watt peak figure, both from the same maker, so this guide is short.",
   "The two DuroMax inverter generators differ by fuel: one runs on gasoline and propane, the other adds natural gas. They were compared on stated running watts, fuel options, CO protection and outlet layout."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

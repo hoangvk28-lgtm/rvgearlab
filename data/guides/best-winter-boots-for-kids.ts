@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids' winter boots fail in two ways: cold, wet feet after twenty minutes of snow play, and a closure a child cannot manage without help. Warmth and waterproofing matter, but so do wide openings, bungee cords, hook-and-loop straps and sizing that leaves room for thick socks.",
   "Six pairs for school-age and big kids were compared on listed insulation, shell material, closure and traction. Two are rubber-shell boots built for slush and puddles, and four are lace, bungee or strap boots with fabric uppers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

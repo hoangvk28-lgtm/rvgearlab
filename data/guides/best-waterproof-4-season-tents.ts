@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A four-season label tells you a tent is built for wind and snow, but waterproofing is a separate question: it depends on the fly's millimeter rating, the floor's rating and whether the seams are taped. Winter camping is wetter than most people expect, because snow melts and condensation builds inside.",
   "Only three tents in this price range name both a four-season design and a waterproof construction in their listings: a double-wall hot tent, a canvas-style bell tent and an ultralight dome. They were compared on stated ratings, fabric weights, poles and stove readiness."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

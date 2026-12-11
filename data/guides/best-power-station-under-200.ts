@@ -7,7 +7,7 @@ export const introParagraphs = [
   "With a $200 ceiling you can have a 200W AC outlet, a few USB-C ports and an LED light in a single box. These stations run laptops, routers, CPAP-adjacent gear and small fans for a night or a weekend.",
   "All five are rated 200W, so they are compared on stored energy, weight, battery chemistry and how fast they refill. Differences are real even when the headline wattage matches."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

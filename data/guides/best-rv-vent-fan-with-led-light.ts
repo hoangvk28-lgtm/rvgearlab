@@ -6,7 +6,7 @@ export const mainKeyword = "best rv vent fan with led light";
 export const introParagraphs = [
   "A roof vent fan with an LED light replaces both a ceiling fan and a small dome lamp, which frees up a roof cutout and a 12V circuit in a tight camper. This list compares four standard 14x14 fans and one 11x11 fan on how the light is controlled, how many speeds you get and how thick a roof each flange will accept. Fan and light share one hole, so fit comes first and features second."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411kEmg5FIL._SL500_.jpg";
 

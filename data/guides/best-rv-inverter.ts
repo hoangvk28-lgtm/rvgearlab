@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV inverter turns 12V battery power into 120V AC so a laptop, TV, CPAP or phone charger works without a plug-in hookup. The size you pick matters less than most shoppers assume. A 1000W unit and a 3000W unit both run a TV, but the larger one demands roughly three times the battery current, thicker cable and a bigger fuse before it does anything useful.",
   "This hub compares five inverters from $41.99 to $149.99 and treats each as a purchase decision, not a spec race. For every pick we say who should buy it and who should skip it, and we flag what the listing leaves unstated. If you already know your wattage, the 1000W, 1500W, 3000W and 4000W guides on this site go deeper, and the inverter charger guide covers units that also charge your batteries."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/512kv3yD7WL._SL500_.jpg";
 

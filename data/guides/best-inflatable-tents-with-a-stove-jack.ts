@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inflatable tent with a stove jack puts a wood stove inside a pole-free shelter, which only works if the fabric, the jack panel and the air beams are built for it. Four tents here carry a jack, from a 4-person air tent at about 200 dollars to a 13 by 10 ft glamping model near 570.",
   "They were ranked by how plainly each listing describes the jack, the fabric and the interior size, with the listing's own storm and rain cautions weighed in. Stoves are not included on any of them, so plan that cost separately."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

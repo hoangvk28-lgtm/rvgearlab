@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Viruses are far smaller than bacteria or protozoa, so most backpacking filters with a 0.1 micron hollow fiber membrane do not claim to remove them. Only two listings on Amazon say outright that they remove viruses, and this guide puts them first.",
   "The other two picks are popular 0.1 micron gravity filters that do not claim virus removal. They are included as contrast, so you can see why the wording matters and what each system does name."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

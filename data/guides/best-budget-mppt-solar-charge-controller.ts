@@ -7,7 +7,7 @@ export const introParagraphs = [
   "MPPT does not have to cost much if you accept trade-offs, but the cheapest listings tend to publish the fewest specs. This guide runs from an 18-dollar 10A unit to a 33-dollar 100A unit and up to premium-feeling app models, and says what each price buys.",
   "This guide separates documented units from thin listings, and this guide says plainly when a spec is missing so you know what to ask the seller."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41eSWdawyAL._SL500_.jpg";
 

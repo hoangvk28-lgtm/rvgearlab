@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred dollars gets you a proper 250 to 300Wh class power station, and the six picks here run from about $122 to $290. Outputs are 300 to 600 watts, and several use long-life LiFePO4 cells.",
   "At the low end you get lithium-ion cells and fewer ports, and at the cap you get brand-name build quality and fast charging. The notes explain what each step adds and which pick makes the most of the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

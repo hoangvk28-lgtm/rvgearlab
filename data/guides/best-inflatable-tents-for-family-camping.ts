@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inflatable tent swaps poles for air beams, so one adult with a pump can raise a family-sized shelter alone. For families the questions shift from the frame to floor space, light control and whether the tent can handle a cold night.",
   "Six inflatable tents made the list, split between a compact 4-6 person class and a large 8-12 person class. They are ordered by how much real family space and weather detail each listing documents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here split into two groups. Some use a flip-up table that swings out of the way when you sit down, and others have a fixed surface attached to the arm. What varies most is the cup holder and phone slot arrangement, and how stable the table feels when you set down a full cup.",
   "We compared the listings for table style, cup holder and phone slot details, stated capacity, weight and seat dimensions. Chairs that bundle a table with a stable seat and a manageable carry weight ranked highest, because a table you cannot use or carry is no help. Where a listing gives no table size, treat it as a detail to confirm before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41a463zEbKL._SL500_.jpg";
 

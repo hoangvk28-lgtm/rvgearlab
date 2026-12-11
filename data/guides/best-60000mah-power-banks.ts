@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 60000mAh bank carries several days of phone charging for a couple of people, which suits long weekends and trips with no hookup. These models all land at 22.5W, so the differences sit in cables, extra inputs, lights and how heavy the brick feels in a bag.",
   "Five 60000mAh banks were compared on port layout, included cables, display and light features, size and the extras listed in their bullets. The order favors the one that covers the most camp situations without needing extra gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

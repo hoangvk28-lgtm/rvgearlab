@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The trade is a one-way door. Roofs coated in silicone generally have to be recoated with silicone, and a tape or a different coating will struggle to grip it later. Anyone who picks silicone is committing to that chemistry for the life of the roof.",
   "Picks were compared on how each describes its silicone content, whether it asks for a primer, and what container size suits which roof. The Henry and the Dicor sit at the top of the price range; the Countryman quart and the Gociean gallon are the lower-cost ways in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41W3EXMhWyL._SL500_.jpg";
 

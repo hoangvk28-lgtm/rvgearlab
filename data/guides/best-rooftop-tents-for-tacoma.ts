@@ -7,7 +7,7 @@ export const introParagraphs = [
   "One rooftop tent listing here names the Toyota Tacoma, and it is by far the priciest. The other three are universal crossbar hard shells, so the real fit question is your rack's dynamic load rating.",
   "Check your rack manual before ordering and measure the crossbars. The Tacoma's cab and bed configuration can change where a rack sits, so match the mount to your setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

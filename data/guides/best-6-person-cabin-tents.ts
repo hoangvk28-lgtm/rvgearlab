@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six-person cabin tents suit the family that has outgrown a dome but does not need a circus tent. The floor has to hold two queen air beds, and the walls have to stay tall enough to stand beside the bed.",
   "Five tents are included, ranked by how well each stated size matches its measurements. Instant frames, blackout fabric and plain budget builds each have a slot, so you can match the tent to how you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

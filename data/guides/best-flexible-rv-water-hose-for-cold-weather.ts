@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Flexible in the cold does not mean freeze proof: a standard hose full of water can still freeze solid, and heated hoses are a separate product. This guide ranks hoses that state a flexible cold range and are honest about what that range means.",
   "Four picks are regular hookup hoses with stated temperature ranges, and two are special-purpose: a tank fill hose and a short shower hose. Each is described by what the listing says about cold, flexibility and drinking-water wording."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41DARZmyWNL._SL500_.jpg";
 

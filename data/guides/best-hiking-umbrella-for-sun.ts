@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hiking umbrella for sun is a different tool from a street umbrella. The job is shade on exposed trail, so weight, canopy coating and whether it can hang off a pack strap matter more than how fast it pops open.",
   "The six picks run from a carbon-frame thru-hiker model to a hat-style canopy that keeps both hands free. They are ranked by how well each is built for walking in direct sun."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

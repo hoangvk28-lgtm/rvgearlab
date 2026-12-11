@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ultralight and under $100 pull in opposite directions, so every bag here makes a trade. Some save weight with down but skip a stated rating, while others hold to a warmer rating and give up grams.",
   "The picks run from warm weather bags near 1.5 pounds to a 20 degree mummy. Each entry says what it saves and what it skips so you can match it to your nights."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for what each set includes, the stated sizes, the fabric and the care notes. Because RV living favors lightweight layers you can wash in a small machine, we paid close attention to how each set is described for travel and all-season use.",
   "A good set also changes how the bedroom feels, since the bed is often the largest soft surface in a camper. Matching colors and a clean drape make a small space look larger, and a layer that is too bulky makes it feel cramped."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GgvSgXw0L._SL500_.jpg";
 

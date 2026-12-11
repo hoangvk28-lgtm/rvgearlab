@@ -6,7 +6,7 @@ export const mainKeyword = "best 5500 watt rv generator";
 export const introParagraphs = [
   "A 5500 watt label can mean 5,500 running watts or just a short peak burst, and the difference decides whether your air conditioner starts. Only one generator here truly lists 5,500 running watts, on gasoline. The other three reach 5,500 only as starting or peak watts, so we ranked them lower and spell out the running numbers. Read the tradeoffs before choosing, since a 30A RV outlet is not guaranteed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51pfC+YAU3L._SL500_.jpg";
 

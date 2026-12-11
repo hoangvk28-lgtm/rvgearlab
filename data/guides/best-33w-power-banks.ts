@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings name a 33W output, so this guide leads with the one that does and fills the rest with the nearest 30W, 35W and 45W banks. All of them sit in the fast-charge band where a phone refills quickly and a small tablet charges without crawling.",
   "Five banks were set side by side on the watt figure each listing states, how many ports share that output, built-in cable options and cell capacity. Size and weight also counted, since a camp bank rides in a pocket or a daypack all day."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

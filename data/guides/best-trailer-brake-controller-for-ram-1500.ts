@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Ram 1500 changes how you shop for a trailer brake controller, because the truck may already have a factory module, a harness port, or neither. Most items in this guide are modules or harnesses, so read what each one actually is before you pay.",
   "We sorted the picks by what they do for you: two OE-style replacement modules, one complete aftermarket controller kit, and three vehicle-specific harnesses. Each description says plainly whether it brakes a trailer by itself, and none is assumed to fit your year without a check."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vfcP1eN1L._SL500_.jpg";
 

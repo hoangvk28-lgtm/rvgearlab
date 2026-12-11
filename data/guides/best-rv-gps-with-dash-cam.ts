@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dash cam inside an RV GPS saves a windshield mount and one cable, but it is not the only way to get both. This guide separates all-in-one navigators from stand-alone GPS dash cams so you can decide whether the camera belongs in your navigator at all.",
   "Two Garmin units combine navigation and a camera, one with true RV routing. The rest are dash cam systems with GPS logging, from a 4K front and rear pair to a six-camera monitor made for trailers and trucks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hCDWnh2EL._SL500_.jpg";
 

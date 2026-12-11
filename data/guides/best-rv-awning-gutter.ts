@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit is the whole decision. Trim comes in fixed lengths that you cut and mount along the roofline, so length and color matter, and spouts must match the width of the gutter rail they slide onto. A spout that is slightly too small or too wide will not seat and will leak at the joint. Use a tape measure on the rail and the roofline before you start comparing.",
   "We compared the six by whether they are trim or spouts, the stated length or rail width, the material, the color options and the extras on each listing. Two are aluminum trim kits, three are four-piece spout sets and one is a short OEM-style spout. Where a listing gives no rail width, we flag it so you can measure first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41abvoZmrML._SL500_.jpg";
 

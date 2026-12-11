@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The trade-off is wind. A poncho flaps and billows in a gust, and a long one can catch on brush or a trekking pole, so the best choice depends on where you hike. For exposed ridgelines a fitted jacket is still the better tool, but for a forested trail, a campground or a sudden afternoon shower, a poncho is hard to beat for weight and price.",
   "This shortlist mixes four reusable ponchos with two disposable multipacks, because those are really two different buying decisions. We compared waterproof ratings, seam construction, weight and extras like hood design and shelter use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31O0VpMdCXL._SL500_.jpg";
 

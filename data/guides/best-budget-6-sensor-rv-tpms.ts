@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The picks below all include six sensors, so the comparison is about everything else. Screen design, how often the sensors refresh, signal range and whether a booster comes along separate the cheap kits from the dear ones. Each is built with external sensors that screw on, so setup takes a few minutes.",
   "The price gap is wide. The entry pick delivers the six sensors and the basic alerts for very little, while the top kit adds a booster for long trailers and room to monitor ten tires. Decide whether the extra reach matters for your length before paying for it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/416sgilyeeL._SL500_.jpg";
 

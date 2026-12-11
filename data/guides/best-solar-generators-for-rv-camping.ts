@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar generator pairs a battery with panels so an RV or camper can run lights, a fridge and electronics without a campground hookup. Watt-hours decide how long it runs, and the watt rating decides what you can plug in at once.",
   "Only two listings here clearly combine a power station with solar panels at different sizes, so the shortlist is a full-size Jackery kit and a small ZeroKor starter set. They were compared on watt-hours, AC output, panel wattage and ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

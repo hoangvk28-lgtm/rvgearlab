@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A group of ten wants coffee at the same time, which makes single-serve brewers a bad fit. What matters is cup capacity and how well the pot handles open flame or a two-burner stove.",
   "These six range from a 24-cup stainless percolator down to a battery brewer. We compared stated capacities, heat sources and materials, and noted where a pot only suits small crowds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

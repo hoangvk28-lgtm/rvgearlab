@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Compare a housing system with a pack of hose filters on that basis and the arithmetic gets interesting. The CLEAR2O three-pack costs $98.97, or about $33 per filter. The Glacier Fresh four-pack costs $40.99, near $10 each. A single AQUA CREST costs $23.99. A housing like the Beech Lane carries an up-front price and then cheaper refills. Which wins depends on how many months you travel, and the ranges in this guide are large enough to show the crossover. A few weeks of travel favors the pack, and several seasons favor the housing.",
   "Spending up to $100 is sensible for owners who plan to keep a filter for years, who want a lifetime warranty on the hardware or who want finer 0.5 micron media than any hose-end filter offers. Weekend travelers can stay under $41 and lose very little, because disposable filters need no tools and no storage. Full-timers and anyone with a hard-to-trust water source will want the dual system, and those who need certified microbial removal will find that the next shelf up, near $150, adds ultrafiltration. Buyers weighing that jump can read the system guide linked below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/61gK5Md7dzL._SL500_.jpg";
 

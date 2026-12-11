@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wi-Fi as WAN means the router joins a campground or hotel Wi-Fi network as its internet source and shares it on your own private network. Only two listings here state that kind of mode clearly, so this is a short shortlist.",
   "Picks were ordered by how clearly each listing describes hotspot or repeater modes, the radio speed class and the ports. Neither product includes cellular."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41O2lueo7pL._SL500_.jpg";
 

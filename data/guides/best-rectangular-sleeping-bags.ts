@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular sleeping bags trade packability for room. They open flat into a blanket, let you roll over and bend your knees, and they suit car camping, cabins and kids' sleepovers far better than a trail.",
   "Five rectangles are compared, from a standard-size Coleman to an oversize 90 by 39 inch bag and a canvas hunting bag. Most are cool-weather or cold-weather designs, so the notes below separate the temperature figures that listings print from the ones they only imply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

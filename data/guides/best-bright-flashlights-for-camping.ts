@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Bright flashlight listings are full of wild lumen numbers, and the figure in the title is usually the least useful number on the page. A camper needs to see a trail, a campsite perimeter or a distant tree line, so beam distance, runtime on the brightest setting and battery type say more than a headline lumen count.",
   "Six lights are compared here, from a 1200-lumen AA tactical model to rechargeable zoom lights and a rechargeable lantern-flashlight. Where a title shouts an unrealistic lumen figure, the write-up leans on beam distance, modes, battery and water rating instead."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

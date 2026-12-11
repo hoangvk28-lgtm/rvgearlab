@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twelve-person cabin tents are really about floor plans, because a label of 12 means shoulder-to-shoulder sleeping bags. The better question is how many queen air beds the footprint fits and whether you can split it into rooms.",
   "Six tents earned a place by stating a 12-person rating and a footprint on the listing. They split into instant frames that pitch in minutes and manual designs that use standard poles at a lower price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

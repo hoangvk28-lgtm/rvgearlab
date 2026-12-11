@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof solar lanterns are the set-and-forget end of camp lighting: they sit outside all day, charge themselves and switch on at dusk. They are decorative first and bright second, so the useful questions are battery size, backup charging and build.",
   "Five IP65 lanterns made the list, covering flame-effect, metal and filament styles. They were compared on battery capacity, whether the listing offers USB-C as a backup to solar, build material and how the lantern hangs or sits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

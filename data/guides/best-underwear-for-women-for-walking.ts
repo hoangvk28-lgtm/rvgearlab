@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Walking underwear has one job: stay put and stay dry for hours. Fabric, waistband and leg-opening design matter far more than looks once the mileage adds up.",
   "Only a few listings here are built for activity, so this list leans on moisture-wicking blends and soft waistbands and flags the picks that are better for lounging or cold days. Fabric, coverage and leg design were compared across the five."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

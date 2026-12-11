@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An everyday-carry flashlight earns its keep in the pocket, not on the shelf: it needs to be small, clip securely and be bright enough for camp chores. At camp, the useful extras are a magnet for hands-free work, USB-C charging and a red or low mode that does not wreck night vision.",
   "Five pocket lights are compared, from an OLIGHT with white, red and UV sources to a 400-lumen WUBEN. The two WUBEN G5 listings are one product, so they appear once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

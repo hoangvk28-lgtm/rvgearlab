@@ -6,7 +6,7 @@ export const mainKeyword = "best 10 speed rv vent fan";
 export const introParagraphs = [
   "A 10 speed roof fan gives far finer control than a three-speed unit, letting you run a whisper-quiet trickle overnight and ramp up while cooking. The catch is that the extra speeds usually come bundled with other features such as a thermostat, rain sensor or remote, and those change both the price and the wiring. These five 14 by 14 inch fans are compared on how they pair the 10 speed motor with the controls around it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413Tz-uXq1L._SL500_.jpg";
 

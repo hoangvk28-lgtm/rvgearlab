@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A campground WiFi booster does one job, which is to pull in the park's WiFi from far away and share it inside your RV. It cannot create internet, so a weak park network stays weak, and a cellular hotspot is a different product that needs a SIM or data plan.",
   "Four picks are WiFi receivers, extenders or antennas, one is a cellular hotspot and one is a power protector with built-in WiFi. The guide labels each so you do not mix them up, and no range figure here is a promise since walls, trees and rigs cut it down."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31cN3rreUwL._SL500_.jpg";
 

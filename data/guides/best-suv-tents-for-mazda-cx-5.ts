@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The CX-5 is among the most common compact SUVs, so the choice of hatch tents is wide, and they range from a roughly 100 dollar canopy to a custom-fit tent three times that price. The first decision is whether you want a sleeping shelter or a canopy.",
   "Five CX-5 options are compared. Each was read for its model-year range, fabric, setup and what is in the box, with the cheaper canopy-style listings treated as shade shelters rather than full tents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

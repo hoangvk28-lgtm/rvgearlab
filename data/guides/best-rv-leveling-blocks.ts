@@ -6,7 +6,7 @@ export const mainKeyword = "best rv leveling blocks";
 export const introParagraphs = [
   "Leveling blocks let you build a stable stack under one or more tires so the fridge and the floor sit level. This roundup compares five interlocking sets, from the original Lynx 22 pack to 12-piece budget kits. Each set is judged on block size, stacking options and what you get in the bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/61jFElr2MYL._SL500_.jpg";
 

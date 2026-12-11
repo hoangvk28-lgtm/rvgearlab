@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six hoses here run from 7 to 20 feet in length and use 1/4 inch quick-disconnect fittings at the RV end, with either a 1/4 inch female or a 3/8 inch female flare fitting at the appliance end. Some include adapters for 1 lb throwaway cylinder threads, some include a shutoff valve or an elbow, and one lists CSA certification. Listings differ on whether the RV regulator stays in place, so read your RV and appliance manuals before connecting anything. None of these hoses replaces a proper check of your own RV and appliance, which is the real safety step.",
   "We evaluated each listing for hose length, fitting sizes at each end, material, included adapters and valves, certification and the appliances it names. Because the correct fitting depends on your RV port, we recorded the sizes each listing states and recommend checking them against your port before you order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fzwbL1tvL._SL500_.jpg";
 

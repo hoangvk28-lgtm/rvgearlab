@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover three cooler families. Four fit RTIC Ultra-Light coolers in the 52 and 72 quart sizes, one is built only for the RTIC 32 quart, and two target the Yeti Tundra Haul and Roadie coolers, with a note that a few list compatibility with Coleman and Igloo models too. Each is wire, which lets cold air circulate and does not collect condensation the way a plastic tray can. Several listings carry a clear note that the cooler itself is not included, which is worth reading before you add one to your cart.",
   "We evaluated each listing for the exact models it names, the stated dimensions, the wire material and coating, how many baskets come in the set and whether the listing says the cooler is not included. Where a seller tells you to confirm the size before buying, we treat that as a real instruction."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xSVDBh1qL._SL500_.jpg";
 

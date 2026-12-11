@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Aftermarket here means a controller you add yourself, either to a truck that left the factory without one or to replace a worn unit. That puts the harness at least as high on the checklist as the controller, since a controller without the right connector is just a box.",
   "The list mixes three controllers with three wiring parts and orders them by how complete the listing is for a do-it-yourself install. Two controllers are third-party copies of Tekonsha models and are labeled that way, and the harnesses are called out as accessories, not controllers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RvQCXx1DL._SL500_.jpg";
 

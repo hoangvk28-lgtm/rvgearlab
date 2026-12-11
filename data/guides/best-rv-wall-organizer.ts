@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Mounting is the whole story on a thin RV wall. Adhesive strips keep the paint intact and need no tools, but they let go in a hot, closed coach; screws and pins hold harder but leave holes. The five picks here span that range, from a pocket bag that sticks on to a shelf that bolts through. A good rule is to pick the mount first and the style second, since a beautiful organizer that will not stay on the wall is only clutter.",
   "Every organizer was evaluated for how it mounts, what the listing says it can carry, whether it folds away when not needed and how it deals with the moisture and vibration of a camper. Capacity numbers came straight from each listing, and the order favours the options that fold flat or hold their shape on the road."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31CxOMkcGnL._SL500_.jpg";
 

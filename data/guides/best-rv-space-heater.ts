@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV space heater has to fit a small electrical budget, so wattage is the first filter. A 1500W heater draws about 12.5 amps at 120V, which is a large share of a 30-amp supply, while a 250W personal heater barely registers.",
   "This hub separates cabin heaters from a wall-mounted bathroom heater and an underbelly heater that protects tanks and plumbing, and ranks six picks across those jobs. All six are electric, so none is a combustion heater, but confirm the safety features on each listing and never leave any heater unattended."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Z4LdvtMwL._SL500_.jpg";
 

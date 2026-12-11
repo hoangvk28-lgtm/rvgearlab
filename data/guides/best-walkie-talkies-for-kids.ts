@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The best kids' walkie talkies are the ones a five-year-old can operate alone. That means a big push-to-talk button, a durable shell and a range that fits a campsite rather than a county.",
   "These six cover rechargeable 3-packs, ASTM-rated toys and character models. They are ordered by usefulness at a campsite, with age fit and durability as the tie-breakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

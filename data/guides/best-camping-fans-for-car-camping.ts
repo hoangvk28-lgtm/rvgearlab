@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping puts you in a small, windowless metal box that heats up fast, so the right fan is one that clips, hangs or perches in a vehicle. Space, mounting and charging from the car are the deciding factors.",
   "Six fans were picked to cover clip-on, lantern-style and ceiling-style layouts, from a 3,000mAh clip to a 20,000mAh fan, plus a D-cell lantern. Each was read for how it attaches inside a vehicle, how long it runs and what it plugs into."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

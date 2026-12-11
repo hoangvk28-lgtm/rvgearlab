@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 300Ah battery stores about 3840Wh at 12V, enough to run a 50W camp fridge for days or feed an inverter that powers a coffee maker and a few small appliances. At that size, the choice between LiFePO4 models comes down to BMS current, cold-charge protection, physical dimensions and how easily you can add a second battery.",
   "Six 300Ah LiFePO4 batteries are compared here, five at 12V and one 24V model. Each was judged on the BMS rating it lists, low-temperature behavior, size and weight where stated, and expansion options."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

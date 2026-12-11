@@ -6,7 +6,7 @@ export const mainKeyword = "best portable power station for the money";
 export const introParagraphs = [
   "Cheap and good value are not the same thing in a power station. A $60 unit and a $470 unit can both say portable, but one stores 97.6Wh and the other 1,024Wh, which is a tenfold gap in what you can actually run. We ranked these five by cost per watt-hour, liftability and the compromises each one hides, then checked what an RV owner gets for the dollars: fridge hours, CPAP nights, or just phone charging. None lists a TT-30 outlet, so shore power stays a separate job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41D55awBh3L._SL500_.jpg";
 

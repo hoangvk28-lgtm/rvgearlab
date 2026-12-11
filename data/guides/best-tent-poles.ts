@@ -7,7 +7,7 @@ export const introParagraphs = [
   "When campers search for tent poles, many are after adjustable telescoping poles that hold up a tarp, awning or shade shelter, not replacement frame poles for a dome tent. This list covers those adjustable poles, which extend from about 31 inches up to 8.7 feet.",
   "We compared five sets on extended height, collapsed length, material and lock design, plus what comes in the box. If you need a bent or broken frame pole for a specific tent, look for a brand replacement instead, since these poles cannot swap for an arched tent pole."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

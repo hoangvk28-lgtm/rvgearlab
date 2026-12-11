@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solo 4 season tent has a simple job: keep one person and their gear alive in wind, rain and cold without adding much weight. The numbers that matter are packed weight, interior length for taller sleepers, the waterproof rating and whether the skirt and vestibule suit snow.",
   "Five single-person tents sold as 4 season were compared on those specs. Two camppal listings with identical details were collapsed into one pick, and the Naturehike is a 1/2 person title whose own features describe a one-person design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

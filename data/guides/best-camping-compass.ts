@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here cover three jobs. Three are handheld baseplate-style compasses that suit hiking and map reading, one is a paracord bracelet with a compass built in alongside a fire starter and whistle, and one is a stick-on ball compass for a vehicle dashboard. Choosing the right one depends on whether you walk or drive to your campsite.",
   "We evaluated each listing for baseplate material, rotating bezel, declination adjustment, magnifier and scale, and weight. A compass is a backup to a map and common sense, so learn to use it before you need it, and keep it away from metal that can pull the needle off."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/513xgFGUTpL._SL500_.jpg";
 

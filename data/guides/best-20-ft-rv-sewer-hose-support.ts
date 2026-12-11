@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty feet of sewer hose sags in the middle unless something holds it up, and a sag is where waste pools and clogs form. The six picks include Camco's telescoping Sidewinder, two Kohree accordion supports and three lower-cost plastic cradles, so the question is how much structure you want under the hose.",
   "Each support is compared on the way it extends, the height control it lists and what it says about stability. A 20 foot label is only a rating, and bends and end connections eat into the usable run."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41e2XUHwZ8L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hot tent is a shelter built to take a wood stove, and under $150 you get polyester tipis and small chalets rather than canvas. The savings show up in fabric thickness, so the real question is how much room and weather rating each tent gives you.",
   "Five tents made the cut, from a 52 dollar four-person tipi to a 140 dollar chalet. They are ranked by size, weight and stove-jack quality for the money, with the strongest all-round value first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

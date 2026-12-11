@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Five of the picks are controllers: a Tekonsha Voyager, a Lrichy 90885 Prodigy-style unit, a CURT Venturer Next, a JURPLIX and a Ketofa. The sixth is an Oyviny harness for late-model Ford Super Duty trucks. The Tekonsha and Lrichy lead on price, the CURT and JURPLIX fill the middle, and the Ketofa is the cheapest controller before the harness at the bottom.",
   "At this budget, the compromise is usually between brand heritage and feature set. The sections that follow pair each pick with a tandem scenario so the right unit is easy to spot."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uN9PhkvFL._SL500_.jpg";
 

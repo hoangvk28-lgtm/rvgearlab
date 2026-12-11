@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12.8V 100Ah lithium battery stores 1,280 watt-hours on the label, and that single number is where most 100Ah comparisons stop. For an RV the more useful questions are physical and electrical: will it drop into a Group 24 or Group 31 tray, how much current can the battery protection circuit pass, at what temperature does it refuse to charge, and can you read its charge level without a separate monitor. Those answers differ more than the capacity does.",
   "We compared six 12V 100Ah LiFePO4 batteries priced from $142.99 to $219.99 on cost per nominal kilowatt-hour, case size class, published temperature limits, monitoring and warranty. The whole field costs between about $112 and $172 per kWh, so a spread of $77 between cheapest and dearest comes down to size, app and documentation rather than energy. One 100Ah battery is also the natural building block for larger banks, so we noted how each one expands."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41mIFvkyqlL._SL500_.jpg";
 

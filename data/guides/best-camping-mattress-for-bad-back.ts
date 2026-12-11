@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping on the ground tests a sore back because a soft, thin pad lets the hips sink while the shoulders stay high. Good support means a supportive base under a cushioned top.",
   "These five are two-layer foam mattresses from 3.5 to 4 inches thick. Thickness, base foam and cover design set the order. None is a medical product, and comfort varies by person."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

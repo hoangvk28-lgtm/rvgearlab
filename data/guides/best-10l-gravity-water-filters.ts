@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only two listings here are true 10 liter systems, the Katadyn BeFree Gravity 10L and the MSR AutoFlow XL. A 10 liter bag fills once and feeds a group for the evening, which is the whole reason to buy this size.",
   "The remaining three picks are the nearest fits: smaller gravity sets in the 1.5 to 3 liter range that hang the same way. Each one is placed by bag size, filter life and how it packs, so you can see what stepping down in capacity costs you."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

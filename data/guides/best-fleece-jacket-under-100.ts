@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, the word fleece covers everything from a thin classic zip to a softshell with a fleece lining. They solve different problems, so the right pick depends on whether you want a mid layer, a standalone jacket or something that blocks rain.",
   "All six picks here cost far less than the cap. They were compared on fabric type, lining, weather protection and pocket layout, and the ones that are not true fleeces are flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 80A controller passes about 960W on a 12V battery, 1920W on 24V and 3840W on 48V, which is already a large RV, van conversion or cabin. At this size all six listings here are MPPT, because PWM would waste the voltage difference on arrays this big, and the real choice is among PV limits, documentation and price.",
   "This guide compares stated PV caps and efficiency figures, flags the parallel unit and notes which listings are thin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31g8ipoItiL._SL500_.jpg";
 

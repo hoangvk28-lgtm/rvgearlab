@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An all-in-one hybrid unit packs an inverter, an MPPT solar charge controller and usually an AC battery charger into one box, which saves wiring and space compared with buying each piece. These are not plain charge controllers, though, and nearly all of them need a 24V or 48V battery bank rather than a typical 12V RV house bank.",
   "This guide compares six such units by output voltage, battery bank voltage, MPPT size and monitoring. Because several listings are home-backup products, this guide flags where the AC output is 220/230V rather than the 120V that RV outlets expect."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41H587UfwhL._SL500_.jpg";
 

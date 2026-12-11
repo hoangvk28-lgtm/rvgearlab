@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 7000 watt generator is the first size that comfortably handles two RV air conditioners or a well-pump and fridge during an outage. It is also where weight, noise and price jump, so the right pick depends on how fixed or mobile your use is.",
   "Three 7000 watt generators made the list, one premium inverter and two lower-cost units. They were compared on the stated output, fuel options, noise and the safety features each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

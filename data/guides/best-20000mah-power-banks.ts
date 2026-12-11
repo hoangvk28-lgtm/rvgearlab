@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20000mAh power bank is the multi-day option for a camper without a vehicle: it refills a modern phone about four times and still fits in a daypack. Output wattage, built-in cables and port count then decide how convenient it is.",
   "Five 20000mAh models made the shortlist, from a 30W Anker with a built-in cable to a bank with four built-in cables. They were compared on stated wattage, cable design, ports, size and safety features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

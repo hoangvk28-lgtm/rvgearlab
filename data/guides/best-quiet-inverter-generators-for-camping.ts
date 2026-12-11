@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Campgrounds enforce quiet hours, and a generator that is polite at noon can still annoy a neighbor at ten at night. Inverter engines already run quieter than open-frame units, but the real difference lies in how each listing states its noise and what Eco mode does.",
   "Five inverter generators were compared on stated decibel figures, running watts, weight and carbon monoxide protection. Only one listing gives a measured dBA number, so the others are sorted by how they present noise and by their quiet-oriented design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

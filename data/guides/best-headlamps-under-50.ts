@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camp tasks rarely need more than 200 to 300 lumens, which is why a good headlamp can cost well under $50. What matters at that price is comfort, a usable red or low mode, and a rating that matches your weather.",
   "These five span two-packs, a zoomable lamp and a long-throw spotlight. They are ordered by how well each handles real camp work, not the biggest lumen label."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

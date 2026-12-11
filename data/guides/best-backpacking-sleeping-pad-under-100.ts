@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sleeping pad does two jobs: it cushions you and it blocks heat loss into the ground. Under $100 for the trail, the real choice is between light closed-cell foam that cannot fail and inflatable pads that pack smaller and sleep softer.",
   "These six cover the range, from one very warm air pad to bare-bones foam. The ranking weighs packed size, listed insulation and how each pad handles a night on rough ground."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

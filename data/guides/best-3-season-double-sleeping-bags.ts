@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A three-season double bag has to cover cool spring nights and mild summer evenings for two people. This guide compares five queen-size doubles on the comfort and limit figures their listings print, plus size, pillows and whether the bag separates into two singles.",
   "A single wide bag also gives two sleepers a shared sheet of cold air at the seam, so draft tubes and hoods matter more than usual. One single bag that can be zipped to a twin was left out, since two purchases are needed to make a double."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

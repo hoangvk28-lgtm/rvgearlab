@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A handyman multi-tool earns its place with tools that do real work: a wrench, a hammer, pliers that cut wire and a driver that does not strip. A pocket knife with scissors does not make the cut.",
   "The six picks cover a premium Leatherman and five value tools. They are ordered by how well each handles household repairs and camp fixes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

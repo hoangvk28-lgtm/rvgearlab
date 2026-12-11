@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The Telluride is a large three-row SUV, so its hatch is taller and wider than a compact crossover, and the tents sold for it pitch themselves as family shelters. Every listing here names a 2019 or 2020 start year and a run through the present.",
   "Five tailgate tents that name the Telluride are compared. They were separated by the year range printed in the title, the fabric each listing describes and how the doors and setup modes work."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

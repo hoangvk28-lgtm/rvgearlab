@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleeping puts all your weight on two small points, the hip and the shoulder. A pad that is too thin lets them touch the ground and turns every night into a morning of aches.",
   "Thickness and firmness lead this list. Each pick is a thick, soft-edged pad chosen because it keeps those two points lifted, from a 3 inch memory foam to a 5 inch inflatable."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

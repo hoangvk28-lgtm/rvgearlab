@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Replacement cartridges only help if they fit your system, and compatible filters from third parties can be a good value or a poor match. The model number you are replacing matters more than the brand on the box.",
   "The picks fit specific systems, such as Clearsource Ultra, Camco EVO and Flow-Pure 8, plus one disposable inline filter for comparison. Fit statements are the seller's claims, so confirm the part number against your housing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cpU86bC7L._SL500_.jpg";
 

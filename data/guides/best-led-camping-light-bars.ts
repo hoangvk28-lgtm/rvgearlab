@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An LED light bar spreads light along a strip, which suits tent ridges, vehicle hoods and camp tables better than a single bulb. Magnets, hooks and a rechargeable battery make them quick to hang and easy to recharge.",
   "Six bars made the list, five at around 3000 lumens and one at 2200. They were sorted by listed lumens, battery size, modes, mounting, weather and impact ratings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Four picks are full controllers: a Lrichy 90885, a Rizz-Man 8507111, a CURT Venturer Next and a Gihdfer Towpower. The BildeeMait Wireless leaves the cab entirely by plugging into the 7-pin connector, and a Dacall switch restores the factory control on a Silverado. The Lrichy tops the price range, the Rizz-Man and CURT sit in the middle, and the Dacall takes the entry spot.",
   "A small footprint is a design choice, not a quality score, so each pick is described by what it gives up in return for being small."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wuhSENP4L._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What the extra money buys is mostly convenience and documentation. A tilting head makes the adjustment easier, integrated brackets remove the separate sway part and a chain-free layout removes another. A buyer paying $450 to $500 is mostly paying to handle fewer pieces at each hookup. A buyer paying $334 for a Camco kit with a pre-installed ball and chains is paying for a ready-to-tow bundle instead. Either way, the money goes into setup time rather than raw capacity, and that is the honest summary of this price band for most buyers.",
   "Stopping at $500 fits owners of mid-size and larger trailers who hitch and unhitch regularly and who value a shorter setup routine, along with anyone who wants a recognized trunnion or round bar system with integrated sway control. The tier is more than a weekend owner of a light trailer needs. Buyers on tighter budgets should look at the $300 and $400 guides, where complete kits cost far less, and buyers who tow very heavy trailers should confirm tongue weight ratings from the maker, since several listings here name a class without one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Vfn1TfeUL._SL500_.jpg";
 

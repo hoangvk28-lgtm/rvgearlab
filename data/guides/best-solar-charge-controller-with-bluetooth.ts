@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Bluetooth turns a controller you never see into a phone dashboard that shows solar watts, battery voltage and daily harvest, which is useful when the unit sits behind a panel in a closet or a van wall. This guide compares six controllers with Bluetooth or app monitoring, from a 40A MPPT to inexpensive 30A PWM units.",
   "This guide separates built-in Bluetooth from modules sold separately and from Wi-Fi add-ons, since the listing wording matters for what arrives in the box. This guide also notes the control scope of each app and where the controller itself is a PWM design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4106TvUmy1L._SL500_.jpg";
 

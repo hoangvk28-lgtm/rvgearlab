@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A compact sewer hose is one that fits in a small bumper tube or a narrow bay without losing reach. These six picks include three Valterra and Camco collapsing hoses, a SheeChung kit, a basic Camco hose and a P-trap accessory that works with hose supports.",
   "Stated collapsed lengths do most of the ranking, backed by what each kit includes. Shorter packed length helps small rigs, and fewer parts help tidy storage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Wqs0B49+L._SL500_.jpg";
 

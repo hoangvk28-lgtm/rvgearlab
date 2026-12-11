@@ -6,7 +6,7 @@ export const mainKeyword = "best off grid solar kit for rv";
 export const introParagraphs = [
   "A solar kit's nameplate watts mean little until you convert them into daily watt-hours and check that the controller and battery voltage match. Four hours of good sun turns 400W into roughly 1,600Wh, before wiring and heat losses. We compared four kits on what they actually include, how they charge, and what each can run, and we flag the specs a listing leaves vague."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51EqzMZUi3L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bikepacking tent has to do something a hiking tent does not: ride on a handlebar, frame or seat pack. That makes packed length and diameter just as important as weight, and a tent that stuffs into a short, narrow roll beats a lighter one that will not fit the bag.",
   "Six tents are ordered here by how well each pairs a stated light weight with a packed size or bike-friendly detail. Listings that give both numbers rank above those that give one or neither."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

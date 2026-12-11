@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down is the natural choice when pack space matters, since it compresses further than synthetic fill of the same warmth. This guide covers three down bags whose listings give real packed numbers or weights: QEZER, SYWSKW and HLITMOUT.",
   "They differ in warmth: QEZER is a warm-weather bag, while the other two offer several fill weights up to cold-weather versions. The guide helps match packed size to the night you expect."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

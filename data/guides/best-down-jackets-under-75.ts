@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Moving up to $75 brings better shells and more pockets, but real down is still the exception, because most jackets at this price use synthetic down alternative. The six puffers here run from about $30 to $56, and the differences are DWR rating, pocket layout and whether the fill is natural or polyester.",
   "Each jacket was compared on fill, water resistance, packability and cut. The top spot goes to the jacket that adds the most real features over a basic puffer, and the lowest-priced jacket is placed as the down option for dry cold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

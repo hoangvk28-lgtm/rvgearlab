@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True ultralight two-person bags barely exist on Amazon, so this guide covers the light-duty doubles that list backpacking or hiking among their uses. All four are rectangular flannel-lined or fiber-filled bags that zip into two singles, and all are far heavier than a pack-focused mummy.",
   "We compared them on stated temperature range, size and how they pack, so you can see which are fine for a short walk-in site and which belong in the car."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

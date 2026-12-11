@@ -7,7 +7,7 @@ export const introParagraphs = [
   "EternaBond and other butyl-based roof tapes are pressure-sensitive, so a seam roller is not a luxury, it is how you push the adhesive into the surface. This guide ranks the roller itself, then three tapes you can pair with one.",
   "Two true rollers lead, a 2 inch steel roller and a silicone seam roller, followed by a tape that ships with a rubber roller and then three rolls of tape that still need a separate roller."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31TPZXUt+xL._SL500_.jpg";
 

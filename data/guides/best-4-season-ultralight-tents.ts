@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four-season labels get stuck on many tents, and the useful details are the fabric, pole count, snow skirts and the weight stated on the listing. For ultralight use, you want those features without a heavy shell.",
   "Four tents are compared on stated weight, packed size, waterproof rating and which listings name a four-season design. Size-family listings are described as families, since one listing offers both 1 and 2 person models."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

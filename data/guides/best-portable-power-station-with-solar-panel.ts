@@ -6,7 +6,7 @@ export const mainKeyword = "best portable power station with solar panel";
 export const introParagraphs = [
   "A bundled panel looks like a bargain until you do the math. A 40W panel in five good sun hours yields roughly 150 to 200Wh, which is less than one charge of a 288Wh station, so these kits refill slowly. We compared six power stations that include a panel by panel wattage, how much solar the station can accept, weight and price, so you can see which bundles actually recharge in a day of camp sun and which are really emergency kits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WCwJSqWbL._SL500_.jpg";
 

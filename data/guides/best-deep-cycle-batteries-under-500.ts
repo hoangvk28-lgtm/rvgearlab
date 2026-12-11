@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred dollars buys either a 300Ah lithium battery or a 200Ah AGM with room to spare. The six picks here mix three lithium batteries with two 200Ah and 225Ah AGMs and one dual-purpose 100Ah, so chemistry is the real decision.",
   "Few good options sit between $300 and $500, so the extra money mostly buys lead-acid weight or a bit more lithium capacity. The list shows when each is worth it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

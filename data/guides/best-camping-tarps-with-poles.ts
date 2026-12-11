@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tarp with poles takes trees out of the equation, so you can put a roof over a beach or an open lot. The kit matters, from pole height and diameter to how many stakes and guylines ship in the bag.",
   "Three complete tarp-and-pole kits lead this list, followed by two stand-alone telescoping pole sets for readers who already own a tarp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

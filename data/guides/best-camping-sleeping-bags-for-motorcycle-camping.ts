@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Motorcycle camping favors the lightest, smallest bag you can sleep in, and warm-weather envelopes are the only affordable bags that pack that small. This short list covers two such bags, one with a stated 1.7 lb weight and one whose listing names motorcycle travel directly.",
   "Both are summer bags and the listings say so, so they work for warm-season tours and not for cold passes. Several ECOOPRO listings with identical details were treated as one product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

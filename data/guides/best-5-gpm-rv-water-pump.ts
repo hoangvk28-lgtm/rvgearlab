@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5 GPM pump is the right size when two fixtures run at once or a tankless heater sits in line. Four pumps here fit, three rated at 5 GPM and one at 5.5.",
   "Picks were ordered by what each listing documents on pressure, switch behavior and power type. Flow and PSI are separate ratings, and a higher number does not mean a better pump."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/513i0RoIQaL._SL500_.jpg";
 

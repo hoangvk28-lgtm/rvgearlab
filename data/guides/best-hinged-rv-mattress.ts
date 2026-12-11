@@ -6,7 +6,7 @@ export const mainKeyword = "best hinged rv mattress";
 export const introParagraphs = [
   "A hinged RV mattress splits into two halves so one side can be lifted to reach storage underneath. Only a few short queen models are genuinely built this way, so this guide covers three. Pick based on foam type and thickness, since the hinge works the same on each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+rUEhfj5L._SL500_.jpg";
 

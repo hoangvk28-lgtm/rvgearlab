@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Beach wind and sand change what a good canopy looks like. A sandbag-anchored shade that works in a park may fly away at the shore, so anchoring matters more than size.",
   "These six cover pop-up beach tents and traditional 10 by 10 canopies. They are ordered by how well the listing answers the beach question of wind and sand."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

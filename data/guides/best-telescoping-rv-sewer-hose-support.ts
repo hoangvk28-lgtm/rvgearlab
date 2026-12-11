@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A telescoping support extends to match the distance between the waste port and the dump connection, then folds down for storage. The key checks are real length, slope adjustment and how well the cradle holds the hose.",
   "The six picks run from 10 to 30 feet. Nominal length is not the usable run once bends and end connections are counted, so add margin when you choose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41e2XUHwZ8L._SL500_.jpg";
 

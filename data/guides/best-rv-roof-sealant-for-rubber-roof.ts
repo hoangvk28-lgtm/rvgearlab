@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rubber RV roofs are usually EPDM, and the sealant has to bond to a flexible membrane without attacking it. A good listing names EPDM and describes where the sealant belongs.",
   "The six picks include four self-leveling tubes, a coating gallon and a lap sealant branded for rubber roofs. Self-leveling sealant suits flat laps only, and silicone should never be assumed to accept future coatings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21zX9N4YUEL._SL500_.jpg";
 

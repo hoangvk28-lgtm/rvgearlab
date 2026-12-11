@@ -6,7 +6,7 @@ export const mainKeyword = "best generator for rv air conditioner";
 export const introParagraphs = [
   "A 13,500 BTU rooftop AC pulls a startup surge two to three times its running draw, which is why a generator that lists 3,000 watts can still stall the compressor. The picks below are RV-ready inverter or open-frame units rated 2,900 to 3,700 running watts, each with a 30A receptacle. Rated watts, not the peak figure, decide whether the AC keeps running with a fridge and converter on the same line. A soft-start kit can help in marginal cases, but it is an add-on, not a substitute for watts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qn+udD3YL._SL500_.jpg";
 

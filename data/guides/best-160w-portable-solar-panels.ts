@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable 160W panels sit between the pocket-size chargers and the heavy 200W blankets, and the three real 160W listings take very different routes. One tracks the sun on two axes, one is a premium N-type panel for a single brand, and one is a long, thin 18V panel at a low price.",
   "A 100W panel is included as a lighter, cheaper alternate. A power-station bundle that merely includes a 160W panel was left out. Each pick was compared on stated wattage, weight, voltage, folded size and the weather protection named on the listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

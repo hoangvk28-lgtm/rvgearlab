@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10,000 lb weight distribution hitch typically suits a trailer with a loaded tongue weight of 1,000 to 1,500 lb. Six kits here are rated 10,000 lb, and the real differences are the stated tongue weight, bar style and whether sway control is included.",
   "Two kits state a 1,000 lb tongue weight (Fastway e2 and VEVOR), while the CURT listings state only the gross rating. A 10,000 lb trailer at 10 percent puts 1,000 lb on the ball, so that rating leaves no margin for a forward-loaded trailer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ZjOf+aK6L._SL500_.jpg";
 

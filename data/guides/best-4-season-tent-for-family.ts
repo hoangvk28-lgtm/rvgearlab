@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four season for a family usually means a big shelter with room to stand, stash gear and heat with a wood stove. These are bell and cabin tents, built for car camping rather than carrying.",
   "The five picks are ordered by how well their listings back up cold-weather claims. Fabric, stove jack and floor design decide how each one handles a family trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

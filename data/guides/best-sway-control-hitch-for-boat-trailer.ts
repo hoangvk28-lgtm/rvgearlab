@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Boat trailers raise sway questions that camper owners rarely face, including surge brakes, wet frames, and a tongue weight that shifts when the boat is loaded. This guide sorts complete hitches from bolt-on kits so you know what each part really does.",
   "The six picks run from a full Fastway system to small adapters and a replacement ball. Each one is ranked by how much of the job it handles on its own and how clearly its listing explains frame and brake fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31PqLRXdIOL._SL500_.jpg";
 

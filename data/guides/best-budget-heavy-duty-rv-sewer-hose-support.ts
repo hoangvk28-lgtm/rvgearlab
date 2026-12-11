@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Heavy duty is the phrase this guide had to define for itself. None of these listings publishes a load rating, so the honest proxies are the hinge construction, the depth of the cradle that holds the hose, and how wide the base sits on soft ground. These details are what decide whether a support survives a season of folding, kicking and dragging over gravel.",
   "Six picks sit well inside a modest budget, and the spread between the cheapest and the dearest is only a step or two of real features. The reading below tells you which step is worth taking for the ground you park on and the hose run you actually have."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410KonpHTBL._SL500_.jpg";
 

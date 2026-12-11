@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Subscription fees on navigation can add up, so many RV owners look for a unit that keeps working after the purchase. The goal here is a GPS whose listing promises free or built-in map updates.",
   "The four picks include two Garmin RV bundles with Wi-Fi updates and two budget units that advertise free lifetime updates. Their differences are screen size, routing depth and how updates reach the device."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ui++QWABL._SL500_.jpg";
 

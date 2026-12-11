@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cabin tents earn their place with straight walls and standing room, and $150 is enough to buy real ones. The trade is weight and a longer pitch, so this guide ranks the cabins by what the money actually buys at each step up.",
   "Six tents are ordered from the best overall value down through a pop-up hexagon, an inflatable and two large two-room cabins. Floor size, peak height, stated fabric rating and setup effort decide each position."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

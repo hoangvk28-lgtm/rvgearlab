@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium battery for motorhome";
 export const introParagraphs = [
   "Motorhome battery shopping starts with a tape measure, not a spec sheet. Coach bays are built around Group 24, 27, 31 or 4D footprints, and a battery that is a half inch too tall never gets installed. We compared five lithium picks on physical fit, BMS current limits, cold-charge cutoffs and what they cost per usable amp hour, then ranked them by how little rework each demands in a typical house bank swap."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vWl-uBVhL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hardwired EMS is wired into the RV's electrical system instead of plugging in at the pedestal, which keeps it out of the weather and away from thieves. Only three hardwired units made this list, so each one gets a full look at what it protects and what it asks of the installer.",
   "Hardwiring changes the buying questions: where the unit mounts, whether the display is reachable from inside, and who does the wiring. The entries cover those points and say plainly where a listing is silent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41nZA1uuVLL._SL500_.jpg";
 

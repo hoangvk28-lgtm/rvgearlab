@@ -7,7 +7,7 @@ export const introParagraphs = [
   "One thousand lumens is enough to light a campsite table or a large tent, yet the same label hides big differences in runtime and battery size. This guide compares five rechargeable lanterns that each state a 1000 lumen peak.",
   "They were compared on charging route, dimming and color modes, stated runtime and water rating. Several listings quote runtime only at lower brightness, so the guide flags where that matters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Android users have many map apps, and the real question for an RV is whether a phone can handle vehicle-size routing, offline maps and a long day on a dash mount. This page covers dedicated navigators that sit beside or replace a phone.",
   "Three Garmin RV navigators lead, including a 10 inch bundle with built-in Wi-Fi and a 7 inch bundle with a memory card, followed by two lower-cost 7 inch units that list free lifetime map updates. App choices are described only in general terms, so check each app's store page."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qUUYG5oTL._SL500_.jpg";
 

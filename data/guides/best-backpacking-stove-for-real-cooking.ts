@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Real cooking on the trail means more than boiling water. You need a stove that can turn down, a pan that fits, and a pot that does not scorch rice.",
   "These picks lean toward flame control and cookware rather than raw weight. We compared burner adjustability, pan fit and what each kit includes, since a stove that cannot simmer limits you to freeze-dried meals."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv full mattress";
 export const introParagraphs = [
   "RV full beds come in two widths, a short full at 48 by 75 inches and a household full at 54 by 75, and mixing them up is the most common buying mistake. This guide covers five full-size memory foam mattresses, one made for RVs and four household fulls that suit larger rigs. Measure the platform width before you pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41dULMYwr2L._SL500_.jpg";
 

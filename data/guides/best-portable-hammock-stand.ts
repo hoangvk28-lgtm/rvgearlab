@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Most stands here are 9 foot designs that fit hammocks up to about 9 feet long, while one is a complete hammock-and-stand set. Capacity runs from 450 lbs to a static 620 lbs, and the numbers behave differently when you move, which is why a dynamic rating matters more than a static one. Height adjustment and the type of feet decide how well the stand sits on a gravel pad or a deck.",
   "We evaluated each listing for stand length and dimensions, stated capacity, steel and finish, the number of hook positions, feet, assembly method and weight. Where a listing gives both static and dynamic ratings, we favor the dynamic figure when judging everyday use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/311BwFDo97L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 is where first aid kits stop being a bandage box and start being a real kit. The budget decides piece count, case toughness and whether the kit is built for two people or a whole crew.",
   "These six span the full range under that ceiling, from a small kit near the bottom to a 100-person box near the top. They are ordered by how much real coverage each delivers per dollar."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

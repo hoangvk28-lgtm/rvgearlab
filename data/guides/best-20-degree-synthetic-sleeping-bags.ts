@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill is the practical choice when a 20 degree night might come with condensation or rain, since it keeps most of its loft damp. Only three listings here name the fill, and two more are the nearest fits.",
   "The comparison looks at which listings state a fill type, how much weight and packed size they print, and the fit and extras. A missing fill name is flagged as a buyer tip, not a flaw."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

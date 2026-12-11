@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Long trailers stretch signals, and the farther the rear tires are from the display, the more likely readings drop out. This shortlist favors kits that include a repeater or state a long range, and notes where a listing is silent about range.",
   "None of these listings states a maximum trailer length, so none is rated for a specific one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410wUDwAH5L._SL500_.jpg";
 

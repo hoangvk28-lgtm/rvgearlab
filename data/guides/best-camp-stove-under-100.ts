@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 is more than enough for a good camp stove. Every pick here costs well under that ceiling, so the real decision is fuel type, not money: propane for cold weather and convenience, butane for compact cooking, wood or solid fuel for the lightest packs.",
   "We compared stated output, ignition, safety features and carry size across six very different stoves. The cheaper ones cut corners on windscreens and simmer control, while the best of them add certifications and shut-offs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

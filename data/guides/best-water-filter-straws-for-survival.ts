@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A survival straw earns its place in a go-bag by being light, cheap and ready to use from any puddle. The five packs here range from a two-straw pair to a six-straw kit with accessories.",
   "We ordered them by how well each page documents testing, lifespan and maintenance. Straws target bacteria and protozoa, and none of these pages claims virus removal, so keep tablets in the kit as well."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

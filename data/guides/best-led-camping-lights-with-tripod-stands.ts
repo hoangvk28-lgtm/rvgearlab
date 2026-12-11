@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tripod light lifts the lamp above heads and tents, so it lights a whole camp area instead of a table corner. Tripod height, head count and battery size decide how useful it is.",
   "Five lights made the list, from a 45,000mAh solar unit to a 1.7 lb packable lantern. They were sorted by listed lumens, tripod height, battery, weight and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

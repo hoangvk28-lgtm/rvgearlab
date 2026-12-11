@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy duty is a promise about metal, not a size tag. A forged steel stake at 0.35 inch thick behaves very differently from a galvanized wire peg at 7 mm, and the listing is where that difference shows up.",
   "Six stake sets are ranked here by what the listings say about material, diameter, length and the extras that help you drive and pull them. Sets built for decoration or garden edging that only mention tents in passing were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

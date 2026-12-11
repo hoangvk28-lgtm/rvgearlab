@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A canvas yurt tent is a bell tent with taller sidewalls, which changes the experience more than the diameter does. The wall height decides where you can stand and where cots can sit.",
   "Three yurt-style canvas tents are covered, each named a yurt on its own listing. The WHITEDUCK Regatta appears in several sizes, so it is treated as one size family."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

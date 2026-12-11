@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The weak point is the attachment. A strap or clamp that works loose will rattle, and a mirror that rattles also shakes the image you are trying to read. Clamp type, the rigidity of the arm and the quality of the glass decide whether a clip-on feels steady at highway speed or becomes a blur.",
   "The six picks here are universal designs ordered by how securely each is described to hold. Check the pack count, since some listings sell a single mirror, and measure your factory mirror body against any stated size range before you buy. None of these replaces a properly adjusted factory mirror, so set the factory glass first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rhFwuRMkL._SL500_.jpg";
 

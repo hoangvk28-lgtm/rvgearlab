@@ -7,7 +7,7 @@ export const introParagraphs = [
   "AGM batteries are sealed, spill-resistant lead-acid units that need no water top-ups, which makes them a common choice for trailers, cabins and boats. Four distinct AGM lines are compared here, from a 12Ah standby unit to a 200Ah house bank.",
   "They were compared on deep-cycle or dual-purpose design, capacity, size, temperature range and warranty. AGM is heavier than lithium and should not be drained below about half, so capacity math matters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

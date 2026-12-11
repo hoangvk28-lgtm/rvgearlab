@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A leak is almost never fixed by painting the whole roof. The water enters at a seam, vent or crack, so the best leak coatings flow into those spots and say what they bond to.",
   "This list ranks five products by how specifically each states its leak-repair method, substrate list and coverage. None replaces repairing rotted decking, so test the area before you coat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31NbGc7xj8L._SL500_.jpg";
 

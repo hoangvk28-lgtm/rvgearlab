@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ice retention is the one thing a soft cooler is judged on at camp. A bag that leaks meltwater or lets cold escape through a thin wall turns a weekend of food into a bag of warm drinks by the second afternoon.",
   "The five bags below are ordered by how seriously they treat insulation: wall thickness, seam construction, closure style and the layers listed for each. Capacity and carry comfort break the ties."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

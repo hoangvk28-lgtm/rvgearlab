@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Android Auto shows a phone's navigation app on a car display, so there is no RV GPS app inside these listings. Only one pick, a 10 inch stereo with cameras, lists Android Auto, and the other five are standalone GPS units for owners who would rather not depend on a phone.",
   "That makes this a two-path decision: pair an Android Auto display with an RV-capable app on your phone, or buy a dedicated unit with its own maps. Subscription costs and app features sit outside these listings, so verify them yourself and check road signs, bridge clearances and legal restrictions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WEtc8c5jL._SL500_.jpg";
 

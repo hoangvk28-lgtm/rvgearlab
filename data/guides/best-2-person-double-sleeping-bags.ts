@@ -9,7 +9,7 @@ export const introParagraphs = [
   "This RV Gear Lab guide compares three double bags: the AGEMORE cotton flannel bag at $66.39, the MEREZA flannel queen XL bag at $65.99 and the ShinHye bag with two pillows at $47.99. We researched stated dimensions, fill, shell fabric, certifications and zip layout, then matched each bag to a sleeper type rather than naming one winner for everybody. Read the sections below to see which bag suits your rig, your climate and your budget.",
   "One more reality check on double bags: they are a comfort product, not a technical one. They shine on a campground, in a camper with a failing furnace and as a guest bed, and they are the wrong tool for a backpacking route where weight counts. Buy for the setting you will actually use, and the three picks here make sense."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

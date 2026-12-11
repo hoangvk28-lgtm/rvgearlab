@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50, a hydration pack is a light bladder pack, not an insulated expedition rig. Every pick here sits well below that ceiling, so the choice is about fit, bounce control and how much you want to carry besides water.",
   "The four packs run from a children's CamelBak to a 2L running vest and a pack with an insulated bladder compartment. They are ranked by how clearly each listing describes comfort and storage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

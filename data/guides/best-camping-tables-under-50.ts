@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys a small, light camping table, but not a full family dining table. The five picks here cost about $21 to $32 and mostly have tops between 14 and 24 inches wide, so they suit coffee, a stove or snacks rather than a six-person dinner.",
   "They were compared on tabletop size, weight, folded size, height and extras like side racks and storage nets. The ranking favors the table that gives the most usable surface and storage for the price, and notes where the cheapest options run out of space."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

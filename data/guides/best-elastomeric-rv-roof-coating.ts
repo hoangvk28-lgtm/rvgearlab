@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Elastomeric means the coating stretches and returns as the roof expands and contracts, and listings back this up with an elongation percentage. Elongation figures vary widely, from 650 to over 1000 percent, and they are not standardised across brands.",
   "This list ranks elastomeric coatings by how specifically each listing states elongation, reflectivity, coverage and compatible roofs. Roof compatibility is the number that matters most, because a coating for metal is not automatically right for TPO."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/516UqJJn48L._SL500_.jpg";
 

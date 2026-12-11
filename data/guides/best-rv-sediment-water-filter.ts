@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sediment is the grit that clogs aerators, scratches pump seals and settles in your fresh tank. A sediment filter is a physical screen, so the number that matters is its micron rating and how fast it clogs.",
   "Only four picks qualify here, and they are sorted by how directly they act as a particle screen. Expect 20-micron hose filters and a stand-alone pre-filter, not fine multi-stage systems."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KXc1116fL._SL500_.jpg";
 

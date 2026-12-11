@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What the budget buys is a flat, quick-drying mat that folds into a storage bay, with a second pattern on the back so you can flip it when one side gets stained. What gets dropped is cushioning, a bonded backing and, on most of these, any accessories at all. A few listings add stakes and a carry bag, and those small extras decide whether a rug ever leaves the bay. Compare the six on kit contents and edge finishing first, then on size, because pattern and color choices are close to interchangeable across the group.",
   "The right buyer to stop at this price is the camper who sets up on gravel pads, dirt sites or grass for a weekend and wants a clean place for chairs, boots and a dog. Someone who stays put for months, parks on an exposed windy lot or drags furniture across the weave every night should read the picks below with durability in mind, since the entry pick and the top pick differ in edge work and included gear more than in basic material. Every ranking here comes from the specs in each listing, compared side by side."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51CEjdKlC7L._SL500_.jpg";
 

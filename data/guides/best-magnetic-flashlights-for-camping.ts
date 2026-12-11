@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A magnetic flashlight sticks to a truck hood, a camper door or a metal tent pole and frees both hands for cooking, repairs and set-up. The magnet only helps if the light is bright enough, the body is sealed against rain and the battery lasts through the evening.",
   "Four rechargeable flashlights with magnetic bodies made the list. They were ordered by battery size, water rating, beam range and how much each listing says about the magnet and side light."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

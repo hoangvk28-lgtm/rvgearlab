@@ -6,7 +6,7 @@ export const mainKeyword = "best inverter generator with co shutoff";
 export const introParagraphs = [
   "A carbon monoxide sensor that shuts the engine down is the best safety feature a portable generator can have, but it is not a license to park it beside the awning. We compared five inverter generators that list a CO shutdown sensor by rated watts, RV outlets, noise at a stated distance, warranty and price, and we call out what the sensor does not do so you place and run the unit sensibly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WHgfefjrL._SL500_.jpg";
 

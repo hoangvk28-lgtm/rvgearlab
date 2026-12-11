@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A thermostat is what keeps a heated hose from running all night, but listings describe it in very different detail. This guide compares the six that name a thermostat, and notes which ones state turn-on points and which only say smart.",
   "The picks span 15 and 30 feet, from -20°F to -45°F, and from about 50 to 75 dollars. Each is described by what its own listing says about control, safety and sealing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41aGZ5NdxQL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Every pick in this shortlist is a WiFi extender, repeater or access point, which means it needs an existing WiFi network to work with. None of them is a cell signal booster, and none helps at a boondock with no park or neighbor network. They suit a long-stay site, a seasonal pad or a campground where the office WiFi sits across the field, and they solve a distance problem rather than a coverage-from-nothing problem. That also means the guide cannot promise a signal that is not there, and it says so for every pick.",
   "For the five picks we read listing specs, comparing antenna design, stated reach, weather ratings, power method and how many devices each supports. The cheapest options trade a weaker radio standard for a lower position on price, and the dish is the only one built to pick up a far-off network rather than extend a nearby one. Each pick is described from what its listing states, and every step up the shortlist is tied to an antenna or a rating you can look up. The aim is to show which unit fits a given site rather than to crown one winner for everyone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zcucIG8VL._SL500_.jpg";
 

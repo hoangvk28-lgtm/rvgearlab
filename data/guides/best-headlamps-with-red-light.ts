@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A red light mode matters more than it sounds: red keeps your eyes adjusted to the dark, so you can read a map, cook or walk to the latrine without ruining the stars or waking tent mates. The details to look for are a true red LED, a way to reach red without cycling through white, and whether the lamp runs on AAA cells or USB.",
   "Five headlamps are lined up, from a USB-C sofirn with a 660nm red source to an AAA 5-pack for a family. One pick is a red-only lamp built for astronomy, so it is labeled as such."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

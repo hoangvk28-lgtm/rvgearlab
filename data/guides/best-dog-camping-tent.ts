@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here split evenly across those ideas. Two are enclosed pop-up tents with mesh sides, one is a roomy tent with a magnetic door, and two are elevated cots with canopies. Size information varies a lot, with one tent stating a dog under 60 lbs and a body length of up to 39 inches, and an elevated bed stating a 150 lb limit, so match the number to your dog before you buy. Weight guidance is stated by only two of the five listings, so size choices lean on the footprint figures.",
   "We evaluated each listing for the stated footprint and height, the weight or size guidance, the canopy or door design, ventilation, setup time and materials. Because dogs overheat quickly in a parked camper or a sunny site, we weighed airflow and shade more heavily than extras like pockets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Zr9gmwlRL._SL500_.jpg";
 

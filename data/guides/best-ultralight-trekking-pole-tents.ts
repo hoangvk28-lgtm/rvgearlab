@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A trekking pole tent drops its own poles and borrows yours, which is how it reaches such low weights. The trade is that no pole is included in any of these listings, so you must own poles of the right length before the tent is useful.",
   "Four tents were compared on listed weight, fabric and waterproof rating, floor dimensions and the pole height each one asks for. One-person and two-person versions of the Buerts and Underwood lines were counted as a single pick each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Whether a weight distribution hitch suits an F-150 depends on the specific truck's tow rating, receiver class and the maker's rules, so those must be checked first in the owner's manual and the door-jamb sticker. None of these listings states an F-150 fit, so each description sticks to its own specs.",
   "The picks are two Reese Dual Cam II kits, two Blue Ox SwayPro hitches and a Camco sway accessory. Ratings are quoted from each listing, and the F-150's receiver size should be measured."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312977Dd-WL._SL500_.jpg";
 

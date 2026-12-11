@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover three material families. Cotton sateen and cotton liners are breathable and soft, a nylon-style liner is ultralight at about 5 oz, a poly-flannel liner is a heavier cold-weather option, and a thermal knit liner uses hollow-core fibers to reflect body heat. Sizes run from a single to a double, and the warmth figures on these listings are the makers own estimates.",
   "We evaluated each listing for the stated material, size, weight and zipper design, and for the warmth claim and how it is phrased. Because no warmth figure here comes from an independent test, we treat each degree number as a rough maker estimate and compare liners mainly by fabric type and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21ePj5Yed4L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Goose down is the classic insulation for cold camping because it traps a lot of heat for very little weight. The catch for shoppers is that many bags titled simply down never say which bird the fill came from.",
   "Only a few listings target this exact need. One names goose down outright, and two OMVMO rectangular bags say down without naming the bird, so they are the nearest fit and are included on that basis."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks cover both. Tank models handle multi-day trips with a dump point nearby, and folding kits pack small for backcountry use. Two of the kits add a pop-up privacy tent, which matters at beaches, festivals and open campsites. Order follows weight, setup time and what ships in the box.",
   "Think about how you will empty the toilet before you buy one. A tank needs a dump station or a regular toilet, while a bag kit needs only trash service and a supply of liners and gel. Weight rating and seat height also deserve a look, since a toilet you dislike sitting on will not get used on a long trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qDaEiAboL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10,000 BTU rooftop air conditioner suits a small trailer, van or camper, and in this size the listings are dominated by 12V and 24V DC units meant to run from a battery bank. That changes the buying question from cooling power to how many amp hours you have to feed it.",
   "The picks run from about 456 to 946 dollars and were compared on stated power use, battery runtime claims, noise and extras like a heater or remote. Voltage is flagged on every pick so nobody orders a 24V unit for a 12V system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31-TGHeMeWL._SL500_.jpg";
 

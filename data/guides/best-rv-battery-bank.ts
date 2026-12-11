@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery bank";
 export const introParagraphs = [
   "A battery bank is more than a bigger battery. It is the decision of how many volts, which chemistry and how you will wire it, because series strings and parallel strings fail in different ways. We picked four options that cover the main paths: one large 12V lithium, a compact 320Ah lithium, a 200Ah AGM and a pair of 6V golf cart style AGMs. For each one we focus on usable energy, expansion limits and the hidden wiring cost of building a bank."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rltUYpeuL._SL500_.jpg";
 

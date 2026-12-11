@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 60W foldable panel can charge a laptop over USB-C and feed a small power station through DC at the same time. Weight ranges from under 3 lbs to nearly 5 lbs, so the differences between picks come down to ports, display and weather rating.",
   "Six panels were compared on stated weight, folded size, port wattage, efficiency and IP rating. Prices run from under $50 to about $90."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

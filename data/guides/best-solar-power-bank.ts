@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar power bank is a phone charger with a small panel on top. The real value is the battery inside, since the panel only trickles in power when you leave it in the sun for hours.",
   "At RV Gear Lab, we compared six solar power banks by listed capacity, charging speed, built-in cables and weather protection. Treat the solar panel as an emergency top-up and charge the bank from a wall or car before the trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

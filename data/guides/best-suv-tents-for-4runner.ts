@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Practical details separate a good SUV tent night from a frustrating one. Park on level ground, because a slope tilts both the vehicle and the sleeping area, and leave the hatch open only as far as the sleeve allows. Bring a small broom for sand, a headlamp for the cargo bay and a few extra stakes, since campground soil varies from soft sand to hard clay. Most owners also learn to keep keys, phones and a light where they can reach them from a sleeping bag.",
   "Safety deserves a sentence of its own. A vehicle attached to a sleeping space should never be run with the engine on while people sleep, because exhaust can collect near the rear. Turn the engine off, keep a window cracked for airflow and leave the sleeve clear of the exhaust pipe and any hot parts. Those habits cost nothing and remove the largest risk of vehicle based camping."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

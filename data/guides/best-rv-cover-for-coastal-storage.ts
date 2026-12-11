@@ -6,7 +6,7 @@ export const mainKeyword = "best rv cover for coastal storage";
 export const introParagraphs = [
   "Salt air, sea wind and morning fog punish a stored RV, so a coastal cover needs airflow and strong restraint as much as waterproofing. The five picks below were chosen for vent layouts, wind straps and heavy top fabric across Class A, Class C and trailer sizes. Each entry lists its length range because fit decides how well the straps work."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/514GPeG3CsL._SL500_.jpg";
 

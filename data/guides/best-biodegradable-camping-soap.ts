@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good camp soap does several jobs in one small bottle: dishes, hands, pots and sometimes your body. Concentrated formulas go the furthest, so a 4 ounce bottle can last a whole season of weekends.",
   "At RV Gear Lab, we compared six biodegradable camp soaps by concentration, scent, suds level and the jobs each is meant for. Even biodegradable soap should be used well away from streams and lakes, which is part of Leave No Trace."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

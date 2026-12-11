@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A patio changes the fire pit question. Smoke drifts toward seating and walls, sparks land on furniture and the pit has to double as a table when it is not burning.",
   "That is why propane tables lead here and wood-burning pits fill the budget end. We compared heat output, certifications named in each listing and how the lid or tabletop works."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

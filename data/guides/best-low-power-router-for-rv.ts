@@ -6,7 +6,7 @@ export const mainKeyword = "best low power router for rv";
 export const introParagraphs = [
   "On battery or solar power, a router that idles at under a watt can matter more than raw speed. The two routers here are both Semtech AirLink 5G RedCap models, with dual SIM or LTE fallback and quoted idle draw below 1 W. They differ in rugged rating, port layout and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/313C8X7BT2L._SL500_.jpg";
 

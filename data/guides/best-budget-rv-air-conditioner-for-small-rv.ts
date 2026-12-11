@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Footprint and profile come first in a compact camper. Several units here sit on the standard 14.25 inch roof opening, one stands just 5.5 inches above the roof, and one can be mounted on a wall instead. Those details decide whether the install is a one-afternoon job or a roof rebuild, and for a small body they matter more than another few thousand BTU of headline capacity on the box. Think of the cabin volume first, the roof second and the badge last, since that order protects both comfort and budget.",
   "We evaluated six rooftop units from the entry of the budget range up to a name-brand pick, comparing listed capacity against the cabin sizes the makers state, then layering in noise, weight and power source. Every pick is positioned relative to the others, so you can see what the extra money genuinely buys, and which buyer is right to stop at the cheaper end. The ordering rests on specs and mechanisms, so each pick earns its slot on stated features such as profile height, compressor type and mounting options. Where a listing leaves a number out, we say so as a buying tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41w38Zf5B7L._SL500_.jpg";
 

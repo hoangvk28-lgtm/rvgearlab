@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A women's cold-weather base layer sits closest to your skin, so fit and softness matter as much as warmth. The best sets stretch easily, avoid bulk under jeans and keep you dry.",
   "These six picks run from one premium merino set to budget fleece-lined sets with stated fabric weights. They were compared on fiber, weight, fit and how each handles moisture and everyday use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

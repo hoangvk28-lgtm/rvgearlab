@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A variable-speed pump slows or speeds its motor to match demand, which removes the surge and cycling of a standard diaphragm pump and can reduce the need for an accumulator tank. The questions are voltage, flow, shut-off pressure and whether the pump is actually made for fresh water in an RV.",
   "This guide ranks five picks, and the field is mixed: two SEAFLO units, a Jabsco and an Aqua Tec fit the idea, while the 115V IPW unit is low-flow and suits few RV systems. Each entry says so, and the 12V and 24V SEAFLO pumps must be matched to your system voltage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412TphHKyuL._SL500_.jpg";
 

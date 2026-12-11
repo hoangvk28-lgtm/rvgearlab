@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 15,000 lb trailer typically puts 1,500 to 2,250 lb on the ball, so a 1,500 lb tongue weight rating sits at the bottom of the range. Only two kits here, Blue Ox's BXW1500 and the Reese kit's body text, state 1,500 lb, and one entry is a shank, not a hitch.",
   "The picks are ranked by how well their stated ratings reach 15,000 lb and 1,500 lb. Two kits state only 1,000 lb tongue weight, which is not enough for a 15,000 lb trailer, so they are ranked low."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+4rScA1wL._SL500_.jpg";
 

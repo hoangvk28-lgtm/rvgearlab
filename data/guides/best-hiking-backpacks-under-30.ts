@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars buys a light 30 to 35 liter daypack, not a loaded backpacking pack. The five picks here run from about $15 to $25 and weigh from under a pound to about 1.2 lb, so they suit day hikes, short overnights and packing into a larger bag.",
   "They were compared on capacity, empty weight, carry comfort, hydration support and fabric. The ranking favors the pack that offers the most hiking-specific features for the money, and notes where the cheapest options are really travel bags in disguise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

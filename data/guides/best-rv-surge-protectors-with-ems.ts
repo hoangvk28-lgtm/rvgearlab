@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An electrical management system, or EMS, goes beyond absorbing spikes: it watches voltage and wiring and cuts power when something is wrong. Few listings use the EMS label, so this is a short list built around the nearest real fits.",
   "Two Progressive Industries units name their built-in fault detection and shutoff behavior, and a third GEARGO smart model lists auto shutoff and a live display. They were compared on named faults, amp class, joules and housing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

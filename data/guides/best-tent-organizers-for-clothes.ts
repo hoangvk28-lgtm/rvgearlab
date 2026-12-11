@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Clothes are the biggest source of tent clutter, because a duffel bag turns into a pile as soon as someone digs for socks. A dedicated clothes organizer gives each person a shelf or pocket, which keeps outfits clean and off a damp tent floor.",
   "Five organizers are compared, four shelf closets and one hanging pocket bag. The listings were read for shelf count, stated weight limits, fabric, frame and ground-stake details, with attention to what suits folded shirts and bulky layers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

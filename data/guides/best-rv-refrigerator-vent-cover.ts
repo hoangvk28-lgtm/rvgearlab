@@ -6,7 +6,7 @@ export const mainKeyword = "best rv refrigerator vent cover";
 export const introParagraphs = [
   "An RV refrigerator vent cover shields the roof or side-wall vent that lets the cooling unit shed heat, and it is one of the first plastic parts to crack under years of sun. Fit is everything here, because Dometic lids come in old and new styles, and side vents come in set cutout sizes. This list is ordered by how clearly each listing ties the cover to a specific vent style or dimension."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41JdqHIb-7L._SL500_.jpg";
 

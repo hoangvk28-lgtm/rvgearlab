@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backup camera changes what you need from a navigation screen. Some buyers want a dedicated RV navigator and a separate camera, while others want one big monitor that shows route, rear view and side views together.",
   "This list splits the field by how much camera function each unit documents on its own listing. Garmin's profile routing sits at one end, multi-channel camera monitors with GPS sit at the other, and a mirror dash cam covers the simple rear-view case."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qUUYG5oTL._SL500_.jpg";
 

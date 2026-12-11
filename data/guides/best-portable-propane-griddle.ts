@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Burner count sets how many heat zones you get. A two-burner griddle gives a hot side and a gentle side, and a three-burner unit like the SKOK adds a third zone for a big group. Cooking area runs from 246 square inches on the smaller models to 326 square inches on the biggest.",
   "Picks are ordered by how complete they are as a stand-alone cooking station, then by value. The collapsible stand on one model and the tabletop design of the others decide where each one works best."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41I4ubqh9sL._SL500_.jpg";
 

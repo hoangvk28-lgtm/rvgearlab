@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dog on a trail or at a campsite meets a different set of hazards than a person does: ticks, cut pads, snake bites and heat. A human first aid kit covers little of that, which is why a dog-specific kit is worth carrying.",
   "The four kits here differ in size, case style and extras such as thermometers, slip leashes and printed guides. The order reflects how fully each one covers the usual outdoor problems for a dog."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

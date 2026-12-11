@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Spray-on sealant promises speed, but only a few products here are true aerosols. Others are self-leveling sealants that flow like a liquid and two Dicor products that clean and protect rather than seal.",
   "Six products are compared. Read the product type on each listing, because a cleaning spray will not stop a leak and a tube will not spray."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31l64X0CP+L._SL500_.jpg";
 

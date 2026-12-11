@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar generator is a power station sold with its panel, and the 1000W kits are the first size that can run a cooler, a fan and a laptop through a weekend and refill from sun. What decides the buy is how fast the 200W panel can win the battery back and whether the connectors match.",
   "Four 1kWh kits are compared. Two are brand-name stations with a 200W panel, and two are lower-cost kits with panel bundles whose listings carry less detail, which the write-up flags."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

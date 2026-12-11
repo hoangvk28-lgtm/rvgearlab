@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For a drinking water hose, the certification wording is the buying decision. CA65 compliance, lead-free and phthalate-free are material claims, NSF 372 tested is a lead-content test, and NSF/ANSI 61 certified hose is a named drinking-water standard, and a listing that blends them can look more certified than it is.",
   "This guide ranks six picks by how clearly each states its drinking-water basis, then by length and fittings. It does not repeat the general RV water hose comparison, and no listing here covers the fittings and liner together, so flush any new hose before you drink from it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51x1kHuAnYL._SL500_.jpg";
 

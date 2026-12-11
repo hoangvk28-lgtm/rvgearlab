@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A thousand dollars is the ceiling for a household-class portable generator. The five picks here run from about $550 to $999, and every one of them can power a fridge, a furnace blower and lights during an outage.",
   "What separates them is output, fuel flexibility, noise and weight. The $450 spread buys either more watts, a quieter enclosed case or dual-fuel convenience, and the notes show which one earns its price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

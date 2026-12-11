@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV grill has to fit storage bays and pull propane from a small cylinder or even the RV itself. Some travelers want a mounted grill, some a tabletop that tucks away, so the right pick depends on how you camp.",
   "These five include a bracket-mounted RV grill, a griddle combo and three tabletop or wheeled Coleman and Bestfire models. We compared total BTUs, cooking area and how each connects to propane."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

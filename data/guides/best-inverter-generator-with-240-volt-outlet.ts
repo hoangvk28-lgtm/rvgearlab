@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 240 volt outlet on a generator does not add power, it reorganizes it. The same running watts feed the 120V receptacles and the 240V one, so a 5,250 watt unit can deliver about 21.9 amps at 240V only if nothing else is running, and every watt taken from a 120V outlet comes off that budget. The \"30A\" on a twist-lock label is a socket rating, not a promise, and the real limit is the running watts divided by 240, which we label as an estimate below.",
   "We compared six inverter generators from $549.99 to $2,299 whose listings name a 120/240V receptacle: an L14-30R, a 120V/240V 23A twist lock or a 14-50R. We read running watts, outlet type, runtime, noise, weight and what the listing says about neutral configuration, since a well pump, an EV charger or a transfer switch each ask different things of the outlet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51KrrFrL8ML._SL500_.jpg";
 

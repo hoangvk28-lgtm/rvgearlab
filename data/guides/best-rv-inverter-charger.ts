@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inverter charger does two jobs in one box: it makes 120V AC from your battery, and when shore power or a generator is connected it charges the battery and passes that power to your outlets. The phrase is used loosely on shopping pages, so some products sold under it are really an inverter with a transfer switch, a charger only, or an inverter with no charging at all.",
   "We compared five products from $115.99 to $229.99 and sorted them by what the listing actually says they do. The question that decides this purchase is not watts, it is whether you need battery charging inside the same unit, which battery chemistry you charge, and what happens in the moment shore power drops. Where a listing is silent, we say so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/419YlNRsZDL._SL500_.jpg";
 

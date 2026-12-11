@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for microwave";
 export const introParagraphs = [
   "Running a microwave from a 12V RV battery is a sizing problem before it is a product problem. A microwave labeled 1,000 watts of cooking power often pulls 1,400 to 1,700 watts from the inverter, and at 12V that is well over 125 amps from the battery. We narrowed the field to two pure sine wave inverters that can carry that load: a 1,500W unit for compact microwaves and a 4,000W unit for larger ones, and explain the battery, cable and duty cycle limits that decide which one fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51C6jbiwP6L._SL500_.jpg";
 

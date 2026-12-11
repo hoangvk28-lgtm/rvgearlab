@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three questions sort this shortlist quickly. Does the shoe need insulation for cold nights, or is it just a pack-light recovery shoe for warm ones? Does the sole grip wet ground well enough for a midnight trip to the restroom? And how much room does it take on a pack that is already full? Every one of the six picks here answers those differently, so the comparison below is organized around them.",
   "Camp shoes also serve RV owners, who spend more time stepping between a rig, a picnic table and a campground shower house than most backpackers do. For that crowd a slip-on with a firm outsole matters more than ounces. We kept both groups in mind when ranking."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21qD-8T0OiL._SL500_.jpg";
 

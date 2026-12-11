@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 you can now buy carbon fiber poles, which was not true a few years ago. The real trade-off is no longer price versus quality but carbon's lighter weight against the folding size and grip choices of aluminum.",
   "All five poles here sit well under the ceiling, and the ranking weighs weight per pole, locking system and packed length. Weights are the numbers each listing gives, not our own scale readings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

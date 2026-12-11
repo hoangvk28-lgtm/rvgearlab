@@ -7,7 +7,7 @@ export const introParagraphs = [
   "USB-C is now the main way modern phones, tablets and many small laptops charge, so a camp bank should treat it as the main port rather than an afterthought. What separates these six is how much PD power the USB-C port carries, how well the case survives rain and drops, and whether a light or cable is built in.",
   "Six banks were compared on stated USB-C wattage, ingress ratings, capacity, built-in lights and cable arrangements. Trip style drove the order, with rugged waterproof builds first and big-capacity budget bricks last."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -6,7 +6,7 @@ export const mainKeyword = "best 3000 watt inverter generator";
 export const introParagraphs = [
   "Three thousand watts sounds like enough for most campers, but the three generators here show how loose that number is: one lists 3000 rated watts, another 2600 rated, and another only 2350 running. That spread is the difference between a quiet fridge and fan setup and a tripped breaker. We ranked these by how honestly each listing reaches the 3000 mark, then by weight, noise at 23 feet and expansion options."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51gIN6FDCKL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Several claims thin out at this price, and the listings make it easy to see which. Independent certification goes first: the SpiroPure names no NSF mark and the CFS cartridges name no standard, while the Flow-Pur pair cites NSF certification only in its listing text. Flow rate goes next, since none of the six prints a figure. What stays is the concrete detail: 1 micron on the SpiroPure, 20 micron on the Membrane Solutions cartridge, 5 micron on the Flow-Pur pair, a 97.9 percent chlorine reduction on the Glacier Fresh pair and a 50 mesh screen on the strainer.",
   "Stopping under $40 is a sound decision, because small outlays keep the water system simple. That fits a weekend traveler who fills from campground spigots, a first-time owner who wants basic protection before learning more, and anyone who already owns a housing and just needs cartridges. Spending this little falls short for owners who drink from questionable sources, who need a stated microbial rating or who spend full seasons in one site. Those buyers should read the $100 or $150 guides linked at the bottom, where housings, wrenches and multi-stage cartridges are part of the price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41CejfEibJL._SL500_.jpg";
 

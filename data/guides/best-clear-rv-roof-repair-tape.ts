@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Clear repair tapes are not butyl roof sealers. They patch fabric, awnings, tarps and underbelly material, and they can help with small cracks on vinyl or plastic, but they are not a replacement for sealing roof seams.",
   "Six clear tapes are compared by width, length and material. Match the tape to the surface it will cover and do not use it as the only seal on a leaking roof seam."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Ss9Jx2EEL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5 foot bed is the shortest common pickup bed, and a tent cut for a 6 foot box will sag, pool rain or leave the tailgate end loose. Every tent here states a 5.0 to 5.2 ft fit in its listing, with one stretching to 5.4 ft, so the sizing question is settled before you compare anything else.",
   "Five tents are ranked on listed bed range, waterproof coating, awning or roof shade, vents and how fast they go up. The mix covers an inflatable frame, two Umbrauto variants, a straight-aisle JOYTUTUS and a low-price WildFinder, so each one answers a different short-bed priority."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

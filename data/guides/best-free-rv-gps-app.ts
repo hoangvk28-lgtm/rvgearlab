@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Searching for a free RV GPS app usually means two goals: avoid paying a monthly fee and avoid low bridges. A phone app can cover the first goal for casual trips, though app features and prices change, so check the app's own store page before relying on it for a tall rig.",
   "Because apps are not sold on Amazon, this page shows dedicated navigators for readers who want more than an app. Four listings state free lifetime map updates, and the two Garmin units use RV-specific routing and a preloaded RV park directory."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WEtc8c5jL._SL500_.jpg";
 

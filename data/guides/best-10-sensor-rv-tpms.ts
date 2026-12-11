@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ten sensors fit a motorhome plus a toad, a pickup plus a three-axle trailer or a long fifth wheel. This shortlist compares ten-sensor kits on touchscreens, solar, 188 psi ranges and the number of tires each display can track.",
   "One entry is a four-sensor GUTA kit that tracks up to 10 tires, included for expandability and labeled as four sensors."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Gs5445ncL._SL500_.jpg";
 

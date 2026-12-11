@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Dual cam sway control uses cams on the trailer frame that the spring bars ride in, so the system pushes the trailer back toward center instead of only resisting motion. It is set once and then needs little adjustment at each hookup.",
   "Four of the picks below are Reese dual cam products, one is a friction kit that works differently, and one is a small ball plate. The entries say plainly which is which, and where a listing leaves out what is in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312977Dd-WL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A fiberglass roof is also hard and smooth, unlike a rubber membrane, so the primer that EPDM demands is replaced by a degreaser and prep wash. Buyers who carry rubber-roof habits over to fiberglass tend to spend on the wrong product.",
   "We evaluated five picks on whether they name fiberglass, whether a prep product is part of the system and how each describes its film. The Dicor acrylic is the most expensive pick here, the Dicor prep is the cheapest, and three water-based gallons fall between them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41kv1OF8lyL._SL500_.jpg";
 

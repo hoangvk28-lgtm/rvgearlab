@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10x10 screen house is the middle size in the category: big enough for a table and four or five chairs, small enough for most campsites and patios. Only three listings here claim the size.",
   "I compared weight, setup method, wall material and what each includes. The three picks cover a quick pop-up, a light pole-style house and a budget kit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

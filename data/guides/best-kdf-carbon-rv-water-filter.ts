@@ -7,7 +7,7 @@ export const introParagraphs = [
   "KDF is a copper and zinc media that filters alongside carbon, and it appears on some RV inline filters but is often listed without any numbers. The label should state stages, capacity and the standard it was tested to, because a KDF name alone proves little.",
   "The six picks all name KDF, carbon or both. They are compared on what each listing states, and a filter reduces what its testing covers and nothing more, so none of these should be treated as a purifier."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51cEM+M8mIL._SL500_.jpg";
 

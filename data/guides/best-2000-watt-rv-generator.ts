@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Almost every generator sold as a 2000 watt model reaches that number only for a few seconds. The figure on the box is usually starting (surge) watts, and the power you can draw all day, the running watts, is often 1,600 to 1,800. That gap decides whether your fridge, lights, laptop and a small appliance run together or the generator trips as soon as the microwave clicks on.",
   "We compared five 2000W-class inverter generators priced from $278.99 to $569 on the number that matters most, rated running watts, then on weight, published noise, the outlets that are actually on the panel, and how clearly the listing states what it can deliver. One rule shaped the ranking: a unit that publishes a real 2000 running-watt rating sits above one that only advertises 2000 as a peak."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41foXvygQkL._SL500_.jpg";
 

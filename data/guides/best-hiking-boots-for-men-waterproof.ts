@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A waterproof boot is only as good as its weakest seam, and the word waterproof appears on almost every listing regardless of how the boot is actually built. This guide ranks five men's boots by the detail each listing gives about the membrane, the sealing and the tongue design that keeps water out.",
   "Mud, creek crossings and wet snow all test different parts of a boot, so the picks are spread across leather, suede and insulated builds. Comparisons stick to what the listings describe, and a missing detail is treated as a reason for caution."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

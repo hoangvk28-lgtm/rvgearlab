@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for panel size, hanging method, stated light blocking and fabric. The sections below explain which situations suit each curtain and how to avoid the common sizing mistakes.",
   "It also helps to think about the sleeping window separately from the living windows. Daytime sleepers and shift workers need a true blackout in the bedroom, while the living area may only need glare control."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/3113CXGt3ZL._SL500_.jpg";
 

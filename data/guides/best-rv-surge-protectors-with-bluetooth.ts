@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Before comparing details, settle the amp question. A 30 amp coach uses a three-prong plug and a 50 amp coach uses a four-prong plug, and the two are not interchangeable without an adapter that changes the protection math. Four of these five are 30 amp, and only one is 50 amp. If you have a 50 amp rig, that one fact narrows the field to a single product in this lineup.",
   "Finally, remember what a protector cannot do. It cannot fix a bad pedestal, it cannot add power that the park does not supply, and it cannot replace a good extension cord and a careful plug-in routine. What it does is stop the most damaging events, and the app gives you early notice of the slow problems. Reading the display for ten seconds at every new campsite, before the coach draws any load, is a habit that catches miswired pedestals, open grounds and reversed polarity long before they cost you a repair bill."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

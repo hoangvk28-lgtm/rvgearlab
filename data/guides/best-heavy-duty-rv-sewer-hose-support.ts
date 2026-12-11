@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A heavy-duty hose support earns the label by staying put: stakes in the ground, a deep cradle, or ropes against wind. The six picks here run from a six-section staked Camco kit to a plain polypropylene accordion, so the first decision is how much anchoring your site needs.",
   "Each support is judged by what its listing says about anchoring, elevation and the build material, not by weight capacity, since none states one. A support that locks in place beats one that only rests on the surface."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41q2Fg3JaxL._SL500_.jpg";
 

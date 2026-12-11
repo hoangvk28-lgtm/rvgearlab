@@ -7,7 +7,7 @@ export const introParagraphs = [
   "LED camping lights cover everything from a pocket bulb that hangs in a tent to a 1500 lumen area light. The right choice depends on whether you want AAA cells, a USB-C pack or a magnet to stick it to the car.",
   "Five lights made the list, from a four-pack of AAA-powered bulbs to a 4000 lumen magnetic light. They were read for stated lumens, power source, hanging design and weather ratings, with notes wherever a number is missing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

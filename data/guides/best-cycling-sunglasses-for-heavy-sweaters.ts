@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sweat is the enemy of sunglasses: it lubricates the nose pads, runs down the temples and sends a loose frame sliding mid-climb. For a heavy sweater, grip features matter more than lens color.",
   "These six picks were compared on nose pad design, temple grip, elastic band options and lens coatings. Only some of them say anything about sweaty use, so the ones that do not are marked as partial fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

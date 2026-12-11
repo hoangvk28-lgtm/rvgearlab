@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A down jacket budget of $150 buys real down insulation in a shell good enough for camp mornings, and the spread between $30 and $150 shows up in fill power, shell fabric and length. The five here run from about $30 to $150 and all use goose or duck down.",
   "The ranking asks what the extra money over a $50 puffer buys: higher fill power, a heat-reflective lining or a long parka cut. The top spot goes to the best all-round layer under the cap, and the long coats are placed by who needs them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

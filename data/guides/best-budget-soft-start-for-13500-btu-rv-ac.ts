@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget here means a wide spread. The top of this shortlist buys a Bluetooth-monitored module or a weatherproof housing with fault lights, the middle buys a name-brand pre-wired kit, and the entry end buys a bare-bones module that does the ramping and little else. Every one of these makers claims a reduction of roughly 70 to 75 percent in startup current, and those are manufacturer claims rather than independently verified figures. Prices across the six picks spread from the cheapest way in to roughly several times that, so each step has to earn its place with a concrete feature rather than a nicer logo.",
   "Spend only what your rig needs. If you camp on 50 amp shore power and never run a generator, a soft start is a nice-to-have. If you boondock on a 2,000 to 2,200 watt inverter generator or share a 30 amp pedestal, it can be the difference between cooling and silence, provided the air conditioner can already run continuously on that source. The ramp helps the start; it never changes how much the AC draws once it is running. Skipping the module is a perfectly reasonable answer for owners who never leave powered campgrounds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41L6j3lVH1L._SL500_.jpg";
 

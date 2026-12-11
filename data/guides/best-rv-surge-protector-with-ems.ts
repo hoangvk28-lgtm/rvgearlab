@@ -6,7 +6,7 @@ export const mainKeyword = "best rv surge protector with ems";
 export const introParagraphs = [
   "An EMS, or electrical management system, is supposed to do more than absorb a surge: it should watch for low voltage, open ground and reversed polarity, then cut power and wait before reconnecting. Joules alone do not tell you that. We compared five EMS-style protectors on the faults they cover, the reconnect delay, and what you pay, from a $59.99 budget unit to a $399.99 WiFi model."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xaBDuq-yL._SL500_.jpg";
 

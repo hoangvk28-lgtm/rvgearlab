@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cooking over a campfire is rough on gear. Flames lick the sides of pots, handles overheat and soot coats everything, so the pieces that last are the ones built for it.",
   "These six combine nesting pot sets with grill grates and a cast iron tripod. We compared materials, handle design and what each kit gives you for flame cooking, since a pot built for a stove can fall apart over a fire."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

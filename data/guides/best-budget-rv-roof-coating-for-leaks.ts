@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Coatings do not fix everything. A coating seals cracks, seams and fastener heads, but it cannot rescue a roof with soft, delaminated decking. The best leak coating is the one that matches the failure point, so finding the leak comes before buying anything.",
   "Evaluation centered on stated cure time, how it describes seam and crack sealing, and whether the container fits a repair or a whole roof. The EverBond pail is the most expensive pick here, and the small Ziollo can is the cheapest way in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vgg-EP8XL._SL500_.jpg";
 

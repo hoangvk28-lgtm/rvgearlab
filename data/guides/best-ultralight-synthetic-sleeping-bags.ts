@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Light synthetic bags are rare because synthetic fill carries weight. The two genuine fits are very different: a mummy built around a 30 percent lighter claim, and a tapered rectangle that prints a real weight.",
   "We ordered them by how well each listing supports its ultralight claim. Treat both as three-season or two-season bags rather than cold-weather gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

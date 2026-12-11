@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one listing here names 3-season use, and it says 3-4 season, which is the common wording for a mid-weight dome. The other two are 3-person tents that do not state a season, so the guide says so plainly.",
   "Three picks made the list, ranked on how clearly the season is stated, then on floor size, weight and weather build."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

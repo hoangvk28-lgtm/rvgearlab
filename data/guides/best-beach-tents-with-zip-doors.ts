@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A zip door turns a sun shade into a private room. It matters for changing swimsuits, nursing, naps and keeping sand and wind out, and how the door opens decides how airy or private the tent feels.",
   "Four zip-door tents were compared on door style, mesh windows, interior dimensions and anchoring. The two OutdoorMaster listings were counted as one pick, and the Wolfwise 3-4 and 4-5 person listings as one size family."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

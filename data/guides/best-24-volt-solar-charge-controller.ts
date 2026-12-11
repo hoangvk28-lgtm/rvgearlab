@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 24V bank halves the current for the same wattage, so a 24V controller can do more with fewer amps: 480W needs only about 20A at 24V versus 40A at 12V. This guide covers six controllers that handle 24V, from a 30A PWM two-pack to a 120A multi-voltage MPPT.",
   "This guide keeps to the numbers each listing states and notes where a unit auto-detects voltage or only works on specific banks. Wide-range units were ranked on PV limits and documented efficiency."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31AoLzMTovL._SL500_.jpg";
 

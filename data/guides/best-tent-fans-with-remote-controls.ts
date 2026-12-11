@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A remote turns a tent fan from a thing you get up for into a thing you adjust from your bag. All four picks here have a remote, so the difference is what the remote controls and what the fan does besides spin.",
   "I compared remote functions, timers, battery capacity and extras like oscillation and power bank output. The picks are ordered by how much control they give from inside the sleeping bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

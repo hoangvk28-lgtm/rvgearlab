@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A gas grill makes camp cooking easy: turn a knob, wait a minute, and you are cooking. The tradeoff is size and cost, so the picks here range from a basic single burner to a 2-burner Coleman that costs several times more.",
   "We compared stated BTUs, cooking area, fuel connection and cleanup, because those four specs decide whether a gas grill fits a small campsite or ends up in a garage. Everything here runs on propane."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

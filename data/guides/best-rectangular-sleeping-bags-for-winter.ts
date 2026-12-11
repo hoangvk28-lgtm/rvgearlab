@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter rectangles are vehicle-camping bags: heavy, bulky and roomy, built for people who park next to the tent. What matters is how much insulation sits inside and how honestly the label describes it.",
   "The four picks range from a 5 lb Holofill bag to a pillow-equipped MEREZA that is more cool-night than deep winter. Each entry says how its rating should be read, so a buyer can match the bag to real lows and not just the headline."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

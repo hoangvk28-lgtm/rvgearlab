@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hard shell rooftop tent closes under a rigid lid, so it opens in seconds, drives quieter than soft-shell designs and sheds weather in transit. What separates the models is the shell material, how the lid is lifted and what keeps condensation and winter cold out of the sleeping area.",
   "Five hard shells made the list, from a sub-$1,000 aluminum model to a premium X-frame design. I compared them on listed materials, opening system, waterproof ratings, insulation options and what comes in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A packable backpack that also carries a laptop is a narrow category, because most foldables skip padding to save weight. Only a couple of listings here name a laptop sleeve, so the useful question is which ones actually protect a computer and which just hold one loose.",
   "The six packs below fold into their own pocket and weigh well under two pounds. They are sorted by how clearly each listing handles a laptop, then by weight and size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

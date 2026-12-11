@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 budget moves walkie talkies out of the toy aisle and into rugged, waterproof sets with weather alerts, headsets and rechargeable packs. The six here run from about $34 to $94 and split between license-free FRS radios and one GMRS pair that needs an FCC license.",
   "The ranking asks what the extra money over a $35 set adds: a floating IP67 body, NOAA alerts, a real battery and a headset. The top spot goes to the best overall kit under the cap, and the cheaper multipacks are placed by group size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Campers, pop-ups and small van conversions have thinner plumbing and less room for hardware, so a regulator that is easy to read and gentle on fittings goes a long way. Many small rigs run quite low rated plumbing, so the output band matters more than a big dial.",
   "These six cover three styles: a filter kit, adjustable gauge units with a handwheel or screw, and a fixed 40 to 50 psi budget model. The order reflects how well each suits a small camper where simplicity counts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BclPCGeOL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That changes what budget means. Every unit here costs several times a bare controller, because it replaces three components, and the savings come from skipping separate boxes, cabling and mounting. What you give up is flexibility: the controller cannot be swapped without replacing the inverter, and an inverter fault takes the solar charging down with it. The decision hinges on solar charge amps, AC charge amps, bank voltage and which source the unit prefers when both the sun and the wall are available to charge the bank, since a wrong default can mean paying for generator fuel the roof would have covered.",
   "We compared six listings that each state a built-in MPPT rating and an AC charger, ordering them by how clearly the numbers are printed and how well the solar stage matches the AC charger beside it. Three are 12 volt units that suit the bank most RVs already carry, and three are 24 volt units better matched to a cabin or a bigger lithium bank. Each entry explains what its priority modes do in practice, so you can match the unit to the way you camp and to the generator you own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316tU6u6mGL._SL500_.jpg";
 

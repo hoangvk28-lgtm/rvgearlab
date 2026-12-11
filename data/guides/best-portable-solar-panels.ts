@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable solar panel turns sunny hours into power for a battery station or a phone. Wattage sets how fast it charges, and weight sets whether you can carry it.",
   "At RV Gear Lab, we compared these six panels from 5W to 220W by listed output, weight, connectors and weather rating. Big foldables suit power stations at camp, while small panels suit hikers with phones."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

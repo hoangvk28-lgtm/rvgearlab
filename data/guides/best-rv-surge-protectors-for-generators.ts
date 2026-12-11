@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable generator can send a rough waveform or an unstable voltage into the RV, so a protector between the genset and the rig is cheap insurance. The first question is the plug: a TT-30 or 14-50 pedestal protector only works if the generator has a matching outlet or an adapter.",
   "Five protectors made the list, one of them a twist-lock adapter built for the L14-30 outlet that many generators use. They were compared on plug type, listed joules, analyzer functions, the cover, and the warranty or certification each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

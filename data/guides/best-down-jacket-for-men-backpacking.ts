@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a backpacking trip the down jacket is camp comfort: you pull it on at the end of a day and it must pack small and stay warm. Fill power, weight and shell protection set the tradeoffs.",
   "These six picks run from a budget Eddie Bauer to premium Rab and Outdoor Research jackets. They were compared on fill power, shell, hood and packing features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

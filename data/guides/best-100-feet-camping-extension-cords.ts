@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100 foot run is where wire gauge stops being a footnote. Voltage drops with length, so the thicker 12/3 cords on this list are the safer choice for fridges, heaters and power tools, while the thin 16/3 cords suit lights and chargers.",
   "Each cord was compared on stated gauge, amp and watt rating, jacket type, safety listing and the plug and strain relief design. Where two listings use the same gauge but print different amp ratings, the guide says so plainly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

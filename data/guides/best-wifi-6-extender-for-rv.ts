@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A WiFi 6 extender repeats an existing network with the newer standard, which helps when many devices share the link. It cannot add internet, and an RV's metal body and distance to the park router limit what any extender can do.",
   "The six picks include two outdoor WiFi 6 units, three indoor extenders and a portable travel router. Each listing's speed class is a maximum, and a Starlink or cellular source is a separate subscription, not something the extender provides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31z5AR6xDhL._SL500_.jpg";
 

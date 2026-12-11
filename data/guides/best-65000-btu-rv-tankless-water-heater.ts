@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 65,000 BTU propane tankless heater is the top rung of the common RV range, built for simultaneous shower and kitchen use. This list compares the four 65,000 BTU models that state that output in their own listings.",
   "Each heater was read for door and opening sizes, quoted flow and temperature range, remote or panel controls and listed safety features. Flow figures such as 3.9 GPM depend on temperature rise, so they are reported as listing claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41dJM34ViCL._SL500_.jpg";
 

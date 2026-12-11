@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 400W car inverter promises more than a 150W or 300W adapter, yet the cigarette socket in most vehicles cannot supply all of it. The useful comparison is which of these plug-ins gives the best ports and protections for the 100 to 150W most campers really draw.",
   "Six 400W units were sorted by waveform claims, USB-C power, displays and the safety features named on each listing. Two BESTEK models appear because one lists pure sine output and the other lists a lower price with ETL certification."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

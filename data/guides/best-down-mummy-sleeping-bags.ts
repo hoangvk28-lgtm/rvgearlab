@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down mummies give the most warmth per ounce, and only three lines here name real duck down and print enough detail to compare. A fourth listing in the search results used polyester fill and was left out.",
   "They are ranked on fill power and down weight, printed ISO or brand ratings, weight and packed size, with QEZER's two fill tiers treated as one line."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

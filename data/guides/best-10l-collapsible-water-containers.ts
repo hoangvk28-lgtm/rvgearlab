@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10-liter jug holds 2.6 gallons, which weighs about 22 lb full, and is the largest size most people can carry comfortably with one hand. Collapsible versions fold flat when empty, so they suit camps where a rigid jug would eat trunk space.",
   "The four picks here all list a 10-liter capacity. They differ in spigot or cap, in the material they name and in pack count, so the guide compares those details and flags what each listing leaves unsaid."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

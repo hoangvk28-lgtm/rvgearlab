@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A stove jack turns a canvas tent into a winter shelter. The key details are the jack's size, how many people can sleep with a stove running and whether the floor, fabric and frame suit cold weather.",
   "Five tents are included, from a Kodiak lodge to budget bell tents. All five list a stove jack or a pre-cut opening, and the stove itself is sold separately."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

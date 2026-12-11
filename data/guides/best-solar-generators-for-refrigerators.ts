@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fridge is a steady, quiet load, so the battery capacity and low standby draw of a solar generator matter more than raw output. Few kits list fridge use, so this guide covers the two BLUETTI kits that print the specs a fridge buyer needs.",
   "Both were compared on stated watt-hours, continuous and surge watts, panel wattage and recharge time. Fridge runtime is not promised by either listing, so the guide frames the math rather than a number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

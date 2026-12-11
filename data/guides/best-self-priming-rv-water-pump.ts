@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Self-priming means the pump can pull water up from a tank below it without hand priming. Six pumps here state priming ability, with lifts from 6 to 10 feet.",
   "Picks were ordered by how clearly each listing states the priming lift and the protection around it. Lift, flow and pressure are separate figures."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51-v9PPjVUL._SL500_.jpg";
 

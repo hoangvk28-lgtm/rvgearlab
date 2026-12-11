@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A car kit has to survive heat, cold and a trunk full of luggage. It should be small enough to stay in the vehicle every day and organized enough to use at a roadside.",
   "The six kits here range from an 80-piece mini to a 320-piece hard shell. They are ordered by how well each fits a vehicle and covers road-trip and campsite problems."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

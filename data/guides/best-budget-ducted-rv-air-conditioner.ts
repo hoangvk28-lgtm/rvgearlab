@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why a budget ducted guide reads differently from a plain budget AC list. The cheapest way into this category is rarely the cheapest unit on the market, because the unit has to be rated for ducting, fit the 14.25 inch roof opening and keep working with the ceiling parts you already own. We included one ductless 12 volt unit on purpose, as the contrast case.",
   "We evaluated each pick on its listed ducting support, capacity, compressor design and power needs, working from product specs. Shared ceiling parts matter more than brand, so each entry says what it expects from the interior side. Start with the first table, which sorts the six by the ceiling you have rather than by size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Ds2AKcGDL._SL500_.jpg";
 

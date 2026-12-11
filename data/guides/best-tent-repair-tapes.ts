@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Repair tape is the quickest field fix for a torn tent, but the backing decides where it works. A nylon-faced tape suits a modern tent, a canvas tape suits canvas tents, and fiberglass-reinforced tapes handle awnings and tarps.",
   "We compared four rolls by backing material, width, length and the temperature or weather claims on the listing. All are peel-and-stick, so the question is which surface each one is built for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

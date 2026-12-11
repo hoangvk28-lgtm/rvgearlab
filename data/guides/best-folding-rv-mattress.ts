@@ -6,7 +6,7 @@ export const mainKeyword = "best folding rv mattress";
 export const introParagraphs = [
   "A folding RV mattress lets you open a dinette bed, reach underbed storage or fit through a narrow door without wrestling a slab of foam. This guide compares five genuine folding short queen mattresses by fold count, thickness and foam. Decide first whether you need a hinged bifold that stays in place or a multi-fold you can stack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+rUEhfj5L._SL500_.jpg";
 

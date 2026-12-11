@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $30 you choose between two very different pads: a thick inflatable that cushions hip and shoulder, or a thin foam mat that never goes flat. Every one of these six costs between $20 and $24, so the question is not price but which style fits how you sleep.",
   "The list is ordered by comfort per dollar, from a 5.9 inch inflatable to a 5 ounce foil mat. Insulation ratings are rarely published for pads at this price, so assume three-season use and plan a foam layer underneath for cold ground."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

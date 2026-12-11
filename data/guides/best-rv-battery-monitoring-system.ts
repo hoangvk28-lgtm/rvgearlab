@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The word system in a battery monitoring system usually means more than one piece: a sensor on the battery, a display or app, and a way to see your readings when you are not standing next to the rig. That raises questions a simple monitor never faces, such as whether data reaches your phone over Bluetooth or WiFi, whether the sensor needs your main cable cut, and what happens to your readings when the battery drops out.",
   "We compared five units from $36.50 to $87.96 that make remote access or easy installation the point: a Renogy kit with a Bluetooth module, an AILITRON with an app, two WiFi and Bluetooth units sized for 50 and 100 amp loads, and a Hall effect sensor that clamps over the cable with no shunt at all. Wired display-only monitors and the classic Victron picks are in our sibling guides, so this one stays on remote visibility and install method."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41JMJoWZwTL._SL500_.jpg";
 

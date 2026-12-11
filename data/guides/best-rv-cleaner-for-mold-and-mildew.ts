@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Mold and mildew show up on RV exteriors as green and black stains on awnings, vinyl, roof membranes and seams. This guide covers stain removers only: it compares how each product treats those visible stains and makes no claim about disinfection or full mold remediation.",
   "The big split is between fast buffered-bleach sprays, bleach-free slow treatments you spray and leave, and surface-specific cleaners for awnings and roofs. Each pick is compared on what its listing says about bleach, fabric safety, dwell time and runoff, and every product needs a hidden-spot test first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41J1dRUvk3L._SL500_.jpg";
 

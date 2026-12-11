@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a trail, a solar panel earns its place by weight, packed size and whether it keeps working when it rains. These four pocket-class chargers cover the range from an ultralight 25W panel to a 40W unit with fast ports.",
   "They were compared on stated wattage, weight, folded dimensions, USB port speed, waterproof rating and the extras that help on a pack. Real output in full sun is always lower than the rating, so each pick is aimed at phones, headlamps and power banks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

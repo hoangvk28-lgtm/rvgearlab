@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Horizontal runs favour accumulator tanks with a low profile and a clear way to mount them. This list leans on stated lengths, wall brackets and port threads rather than orientation claims the listings do not make.",
   "Picks were ordered by how much usable mounting information each listing gives, from published dimensions to included brackets, and by how simply each connects to the pump outlet. Always follow the maker's instructions on valve stem direction for the one tank that states it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312HcMlvlVL._SL500_.jpg";
 

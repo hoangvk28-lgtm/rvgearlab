@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular and semi-rectangular bags give you room to roll over, and 50F is the number to look for on warm summer nights. This guide gathers four with clear ratings and notes where the listing does not call the shape rectangular.",
   "The list leans on printed numbers: a 50 degree limit, a 40 to 50F comfort range, a 30/40/50 label, and sizes from standard to XXL. It ends up a mix of summer bags to suit different bodies and budgets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

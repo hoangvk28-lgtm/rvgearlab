@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Not every RV owner needs a shunt and a color screen. If you just want to know whether the 12 volt battery under the step is healthy, or whether the house bank is sagging, a voltage-based monitor that clips on or panel-mounts for $10 to $50 answers the question. The catch is understanding what voltage can and cannot tell you, because a reading of 12.8 volts means different things on a lead acid battery and a lithium one.",
   "We compared six voltage-based 12 volt monitors from $9.99 to $47.99: three Bluetooth battery testers that stay clamped on the terminals and three panel or plug-in meters. Most are sold for cars, so we read each listing for what applies to RV batteries and what does not, and where a unit adds temperature or history. Full shunt-based monitors, which count amp-hours, are covered in our sibling guides. Treat these as health and voltage gauges, not fuel gauges."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51wD3--zMsL._SL500_.jpg";
 

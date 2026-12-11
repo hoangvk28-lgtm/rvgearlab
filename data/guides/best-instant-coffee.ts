@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Instant coffee is the lightest way to make a camp morning bearable. You only need hot water, a mug and a spoon, and nothing needs to be washed afterward.",
   "At RV Gear Lab, we compared six instant options by format, roast and how easy each is to pack. Sticks and sachets win for backpacking, while jars give the best value for car camping."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

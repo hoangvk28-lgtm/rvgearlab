@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mummy cut is the warmest shape for its weight because it leaves little dead air around the body. That helps a 0 degree class bag, though the label on the front still tells less than the numbers inside the listing.",
   "Six mummy bags are compared here on taper and shoulder room, hood design, listed fill and weight, and any comfort or limit ratings printed. A trim cut keeps the warmth in but can feel snug for side sleepers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

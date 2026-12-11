@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A power station that ships with its own panel solves the first-time question of what to pair it with. The catch is that bundled panels are usually small, so the real test is whether the panel can refill the battery in a realistic camp weekend.",
   "Four kits are compared, from a 1024Wh unit with a built-in panel to small 100W and 300W stations with 40W to 60W foldable panels. The ZeroKor family appears once, since its 100W, 300W and kit versions share one design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dome that holds ten people has to be wide before it is tall, because the curved roof drops fast at the edges. That makes floor dimensions and center height the numbers that tell you whether a ten-person label is real.",
   "Four dome-style tents made the cut. Each one lists a 9 to 10 person range or a ten-person floor, and the four are ordered by usable space, rain rating and how many rooms you can make from the floor."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

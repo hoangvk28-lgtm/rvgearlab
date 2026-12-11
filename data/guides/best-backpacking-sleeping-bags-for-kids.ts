@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids lose heat faster in a bag that is too big, because empty space around them stays cold. On the trail the other problem is weight, since a child's pack can carry only a small fraction of what an adult carries.",
   "These five bags run from a true kid-sized mummy to adult-length bags that handle growth. Fit, packed weight and warmth claims decided the order, with the kid-sized bag first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

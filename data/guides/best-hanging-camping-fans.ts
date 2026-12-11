@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hanging a fan from the tent ceiling frees the floor and sends air down over a bed. Two listings fit this brief, a compact three-in-one and an oscillating fan with a big battery.",
   "They were compared on battery, remote control, lighting modes, hanging method and noise. A spec the listing leaves out is flagged as a buyer tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

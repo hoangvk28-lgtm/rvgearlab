@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A sprayer speeds a big roof and leaves an even film, yet it also demands the right viscosity, a good mask and a dry day. Some listings state sprayer use outright, and some stay silent, so reading the application line matters more here than anywhere else in the category.",
   "Selection turned on whether the listing names a sprayer, how it describes coat count and coverage, and what container size suits a sprayed job. The Nationwide pail is the most expensive pick, and the Tenee gallon is the cheapest way in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51PLHsbbFrL._SL500_.jpg";
 

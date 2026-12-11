@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camp light with a built-in power bank saves carrying a separate charger and gives you a phone top-up on a dead-battery night. This guide compares five that list a USB output.",
   "Each was judged on battery capacity, how many ports it offers, light output and water rating. Shared battery means every phone charge shortens the light's runtime."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three listings name the Nissan Frontier. One is titled for it outright, one lists it at a 5 foot bed length, and one is a cap-style tailgate tent.",
   "Measure your bed and look at your cab and bed configuration first, since the Frontier is sold with more than one bed. The picks are ordered by how directly each one speaks to the Frontier and how it attaches."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

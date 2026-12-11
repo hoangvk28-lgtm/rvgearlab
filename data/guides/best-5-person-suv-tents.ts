@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5-person SUV tent attaches to your rear hatch, so the cargo area becomes part of the bedroom and gear stays within reach. The number on the box is only a headcount, though, and the footprint and ceiling height tell you whether five people can actually sleep there.",
   "Five tents are ranked here after folding two Timber Ridge 13 by 10 ft listings into one pick. I compared them on listed floor dimensions, center height, sleeve fit, ventilation and the weather coating each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Arsenic is a serious concern for well and rural water, and almost no hose filter lists a specific arsenic claim. This list leads with the one cartridge that names an arsenic-selective resin and treats the remaining picks as general RV filters.",
   "Every product was read for what it claims about arsenic, heavy metals or other contaminants, and the ranking rewards products that name their media instead of implying broad protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/2147QBSuU0L._SL500_.jpg";
 

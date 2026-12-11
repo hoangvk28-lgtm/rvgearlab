@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here span an ultralight foil mat to a 4 inch inflatable. Only one states an ASTM R-value directly, which is 4.2, while others cite an SGS-tested or certified figure of 5.5 or 9, and one states a 5.2 figure with no named test, and the foil mat gives no R-value at all. We report each as the listing states it and flag the source. Because naming conventions vary, the comparison below always says who measured the number.",
   "We evaluated each listing for the stated R-value and how it is certified, thickness, weight, packed size, inflation method and fabric. As a rule of thumb from outdoor guidance, R-1 to R-2 suits summer, R-3 to R-4 suits three seasons and R-5 or higher suits winter, so we used those bands to explain what each number is for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/311JAYKmHcL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A collapsible lantern pulls up to light and pushes down to switch off, and it packs flat in a drawer or a pocket. Few listings in this niche qualify, so this guide covers two genuine lines and says so plainly.",
   "The two picks run on AA or AAA cells, with a 190 lumen lantern sold in packs and a pocket-size lantern collapsing under four inches. They were compared on lumens, battery type, collapsed size and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

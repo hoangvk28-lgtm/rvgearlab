@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar power bank with a wireless pad sounds like the perfect camp gadget, though the small built-in panel only trickles in charge. Two listings fit the brief, one huge 80000mAh bank and one light 20000mAh model.",
   "They were compared on capacity, output, wireless pad, panel and weather protection. The guide treats solar as an emergency top-up, never as the main way to charge."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

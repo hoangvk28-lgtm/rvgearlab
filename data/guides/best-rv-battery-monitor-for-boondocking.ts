@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery monitor for boondocking";
 export const introParagraphs = [
   "Boondocking turns your battery into the only fuel gauge you have. If a rig pulls 40 amps through an inverter overnight, a voltage-only reading will tell you everything is fine until the bank suddenly is not. This short list separates the one shunt-style monitor from two cheap Bluetooth voltage checkers, so you know exactly what each can and cannot tell you at 2 a.m. in the desert."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41pe6AYBUdL._SL500_.jpg";
 

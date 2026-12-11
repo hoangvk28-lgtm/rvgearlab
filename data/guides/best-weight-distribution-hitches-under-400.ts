@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks also show what a bigger rating costs. At $328.86 the CURT 17057 lists up to 14,000 lb, about $23 per 1,000 lb of rated weight. At $366.88 the CURT 17062 lists 10,000 lb with a sway kit, about $37 per 1,000 lb but with sway included. The $239.99 spring bar kit states 12,000 lb of towing for about $20 per 1,000 lb, though it prints no tongue figure. Reading cost per rated pound is useful, as long as the rating is the right kind, and a gross weight class is not the same thing as a tongue weight.",
   "Stopping at $400 is sensible for owners of mid-size to large travel trailers who want a rated round bar kit from a maker with part numbers and manuals online, since that documentation makes parts and setup easier. It is also the right shelf for truck owners with lifted suspensions, who need the deep-drop option. Shoppers who want every kit to print a tongue weight, or who want a trunnion hitch with integrated sway control from a leading maker, should read the $500 guide linked below before settling on a kit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ViCsDyHLL._SL500_.jpg";
 

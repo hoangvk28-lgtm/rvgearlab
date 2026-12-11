@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 240V solar generator can run what a 120V unit cannot: a well pump, a clothes dryer or a big RV air conditioner. The price of that capability is size, weight and a bigger battery.",
   "Three distinct generators state 120V/240V output. Listings of the same 6,000W model from different sellers were counted as one, and each was judged on capacity, solar input and expansion."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

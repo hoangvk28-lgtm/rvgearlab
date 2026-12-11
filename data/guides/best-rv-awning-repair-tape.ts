@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fabric matters first. RV awnings are made of vinyl or acrylic, and a repair tape should be matched to the fabric it is going on, since an adhesive that grips vinyl may not grip a woven acrylic the same way. Width and length come next, because a wide tape covers a long tear in one piece and a narrow tape suits a small hole. Measure the tear and the fabric color before you shop, since both decide the right tape.",
   "We compared the five by width and length, surface type, the weather and temperature claims, what each lists as unsuitable and the warranty. The order starts with the wide clear vinyl tape and runs through the black and clear options to the smallest roll. Where a listing makes a strong claim, we note it as the seller's statement rather than an established fact."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31UTpO9GzhL._SL500_.jpg";
 

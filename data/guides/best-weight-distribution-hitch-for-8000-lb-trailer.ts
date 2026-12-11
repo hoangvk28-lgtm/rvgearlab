@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A loaded 8,000 lb trailer typically puts 800 to 1,200 lb on the ball. Three kits here state an 8,000 lb rating, and the rest are either unstated or far heavier, so ratings drive the ranking.",
   "The picks are ordered by how clearly their listings state 8,000 lb and an 800 lb tongue weight, with unstated and much heavier ratings below. A kit rated at the bottom of the typical range leaves little margin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/310MbzOQLkL._SL500_.jpg";
 

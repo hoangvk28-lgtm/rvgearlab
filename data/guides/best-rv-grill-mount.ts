@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are three families here. A bumper swing arm bolts to a 4 inch bumper and swings a grill out behind the trailer, a rail bracket clamps to a round or square railing such as a ladder or boat rail, and a mounting rack is a brand-specific plate for a particular grill. One pick is a rail-hung table that adds a prep shelf next to the grill. Whichever style you pick, plan where the propane cylinder will sit before you drill any holes.",
   "Compatibility is the whole decision. Match the mount to your grill brand, the part number where one is given, and the rail diameter or bumper size you have, since a wrong fit means a return. Always check that the structure you are mounting to is rated for the weight of a grill and its propane."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/310HdbDaMfL._SL500_.jpg";
 

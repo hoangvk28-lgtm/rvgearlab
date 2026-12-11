@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Coleman-Mach rooftop air conditioners dominate the RV market, and several soft start kits name the 450XX to 482XX series directly. The listings that name those series, or use the 1497-3601 part number, give a clearer fit than a generic universal kit.",
   "The picks run from about 50 to 130 dollars. They show which kits name the series, which cover many brands and what to check on the AC's own model plate."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41j94egikZL._SL500_.jpg";
 

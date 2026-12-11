@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fiberglass on an RV shows up in four places, and each needs a different cleaner: sidewalls with streaks, a fiberglass roof with grime, shower walls with soap scum, and faded panels that have dulled. A product that is gentle on one can be wrong for another.",
   "This guide matches six products to those four jobs and says plainly when a pick only partly fits. It does not repeat the general RV cleaner comparison, and nothing here can fix deep gelcoat damage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21Lqewm4RzL._SL500_.jpg";
 

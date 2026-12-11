@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A four-person dome is the classic family tent, but the label tells you very little. The useful numbers are the floor in feet, whether the fly makes a vestibule and whether the fabric keeps daylight out when kids nap.",
   "Five domes made the list. One states a 4-person rating, and the four others are size families that include a 4-person version, so each is described by its own features and not by an exact size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

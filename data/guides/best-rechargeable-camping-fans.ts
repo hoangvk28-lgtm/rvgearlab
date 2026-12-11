@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable camping fan swaps disposable batteries for a built-in lithium pack, which saves money over a season and keeps the noise low. The catch is that every pack needs a charging plan.",
   "Six rechargeable fans were picked from 20,000mAh to 48,000mAh packs. Each was read for stated hours at specific speeds, charging details, light output and how it mounts in a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

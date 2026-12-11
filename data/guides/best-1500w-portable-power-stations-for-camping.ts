@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1500W power station can run a small air fryer, a coffee maker or a space-saver fridge plus a laptop, which is where camp kitchens and outage kits start to feel real. Capacity decides how long that 1500W lasts, so the watt-hours matter as much as the headline figure.",
   "Two stations state 1500W exactly, and a third at 1800W is included as the nearest step up. They were compared on continuous output, capacity, charge time and what each listing says about chemistry and ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

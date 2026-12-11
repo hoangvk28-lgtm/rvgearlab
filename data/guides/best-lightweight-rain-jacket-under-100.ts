@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lightweight rain jacket earns its place by disappearing into the pack and showing up when the sky opens. Under $100, the compromise is usually between a refined shell that costs more and a basic packable jacket that costs a lot less.",
   "Four true lightweight shells and one fleece-lined softshell are compared here. They are ordered by how clearly the listing backs up waterproofing and carrying convenience, with the heavier softshell placed last as an alternative."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

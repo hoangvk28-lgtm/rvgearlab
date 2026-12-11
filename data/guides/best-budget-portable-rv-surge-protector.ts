@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Hardwired units mount inside the rig, wired in near the panel, which keeps them out of the weather and away from thieves. The price of that safety is installation work, and the protection stays with that one coach. A portable unit asks for a free pedestal and a dry corner of the bay, so it suits renters, owners who swap rigs, and people who tow a pop-up one year and a fifth wheel the next. It also means the unit sits outside on the pedestal for the whole stay, exposed to rain, sprinklers and passersby.",
   "On this shortlist the spread is wide. The two Southwire units sit at the top, the Progressive SSP-30XL lands in the middle, and the GEARGO, CRTBETLIF and 26000J picks come in at well under half the cost of the Southwire pair. What the extra money buys is mostly brand pedigree, a named fault list and in a couple of cases a lock ring or thermal protection, while the cheapest units answer with sealed covers and big joule figures. Our comparison rests on those physical and diagnostic traits rather than on the joule claims, which brands publish under different conditions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31QDrYLvukL._SL500_.jpg";
 

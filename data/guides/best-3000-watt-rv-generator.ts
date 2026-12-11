@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Search for a 3000 watt generator and you will find models whose continuous rating ranges from 2,350 to 3,000 watts. All five carry a 3000 on the box, but only two of them can hold that number for hours. The rest reach it as a short peak, and the 650-watt spread between the highest and lowest continuous rating here is roughly the difference between running one roof air conditioner comfortably and tripping it.",
   "We compared five 3000W-class inverter generators priced from $319.99 to $599 on continuous output, whether the listing names a 30 amp RV outlet, weight, published noise, safety certifications and parallel capability. At 120 volts, 3,000 continuous watts is 25 amps, so a 30 amp outlet has headroom, and that math framed every ranking below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Be-NolARL._SL500_.jpg";
 

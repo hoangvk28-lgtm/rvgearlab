@@ -6,7 +6,7 @@ export const mainKeyword = "best rv generator with remote start";
 export const introParagraphs = [
   "Remote start sounds simple until the key fob does nothing at 6 a.m. because the starter battery was never connected. Every generator here lists a key fob or remote electric start, and each needs a charged starter battery before the fob works. All three are dual fuel and have an RV-ready TT-30 outlet. The real choices are running watts, weight and which one gives you a clear first-use setup. Confirm those before you worry about brand."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51cs60X1ZjL._SL500_.jpg";
 

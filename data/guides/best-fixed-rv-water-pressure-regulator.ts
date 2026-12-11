@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fixed regulator makes one decision for you: it drops campground pressure to a preset band and keeps it there. That is why the output number printed on the listing is the single most important spec, more than the brand or the color of the handle.",
   "Here the six picks are sorted by how clearly they state that band, how they handle flow, and what extras come with them. One pick is technically adjustable but ships preset, and it is flagged so you know what you are buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/5188lLUL8nL._SL500_.jpg";
 

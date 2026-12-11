@@ -6,7 +6,7 @@ export const mainKeyword = "best solar charger for rv battery";
 export const introParagraphs = [
   "A small solar charger will not run your RV, but it can keep a starter or house battery alive through months of storage. The question is how many watt-hours reach the battery on a normal day and whether the controller regulates charging properly. We compared three 12V chargers at 30W and 50W, translated nameplate watts into daily energy at 3, 5 and 7 sun hours, and picked by use case."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/519E911RpOL._SL500_.jpg";
 

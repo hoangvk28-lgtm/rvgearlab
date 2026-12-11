@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pop-up tent opens the moment you release it, which is a very different experience from threading poles. The cost is a springy frame that has to be folded in a specific way, so packed size and fold technique deserve as much attention as floor space.",
   "Six tents were compared here on stated floor width, fold size, weight where given and the fabric ratings each listing names. Two of the picks are small enough for one person, and they are labeled so you know the real trade."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

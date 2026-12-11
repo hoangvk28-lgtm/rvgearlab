@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No single 400W panel exists in this price range. Every option here is a set: two 200W panels, four 100W panels, or one folding portable that adds up to 400W. That matters more than the cost per watt, because the layout decides how much roof you cover, how you wire the strings, and what a shaded corner does to the rest. At 5 peak sun hours, 400W is 2,000 watt-hours nominal and roughly 1,500 usable after an estimated 25 percent loss.",
   "We compared six 400W sets priced from $174.56 to $399.99 by roof footprint, panel count, wiring options, bifacial claims and the evidence a listing gives for its numbers. Two of them are bifacial, which sounds like free extra power but mostly pays off on reflective ground, not on a dark RV roof, so we treat those claims with care."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ouu03inTL._SL500_.jpg";
 

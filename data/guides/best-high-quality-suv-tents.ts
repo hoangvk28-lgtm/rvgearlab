@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An SUV tent is a ground tent with a sleeve that wraps around a hatchback, SUV or minivan, so the cargo area becomes part of the sleeping space. A higher-end one earns its price through structure, headroom and a sleeve that seals around the vehicle.",
   "Four SUV tents cover the range, from instant-setup cabin designs to the long-running Napier Sportz pair. They were compared on stated fit, headroom, setup time, weather features and what each adds beyond a plain tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

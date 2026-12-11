@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true battery system with solar means the battery, inverter and panel arrive together and work out of the box. Three kits fit that brief, from a 237Wh weekend set to a 1070Wh base-camp system. Panel-only kits were left out because they come without a battery.",
   "The kits were compared on battery size and chemistry, panel wattage, AC output and recharge time. Panel size is the main limit, so each entry says how fast the included panel can realistically refill the battery."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

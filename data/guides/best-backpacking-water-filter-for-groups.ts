@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Group water is a volume problem. A pump or squeeze filter built for one hiker turns into a chore when four people need liters each evening, so gravity systems with big reservoirs or one straw per person make a real difference.",
   "These five filters cover both approaches. Each is a filter, not a purifier, so none is described here as removing viruses."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A wash and wax soap should clean a big surface without stripping the wax you already have, and ideally add a little of its own. This guide sorts six soaps by whether they actually contain wax, how far a bottle goes and what the listing says about decals and finishes.",
   "Two real wash and wax concentrates lead, followed by a car-style wax soap and a Gel Gloss in two sizes. Two soap-only products, a STAR BRITE wash and a Meguiar's boat wash, fill out the cleaning side."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41iiSMENSML._SL500_.jpg";
 

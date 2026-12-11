@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Catalytic heaters are a particular type of propane heater. Instead of a visible flame, propane reacts with oxygen across a catalyst pad and releases heat quietly. There is no fan, no flue and no chimney, which makes them silent and efficient in a small space. The same design also means they consume oxygen in the room and need fresh air, so ventilation and a carbon monoxide detector are essential, not optional extras.",
   "This guide covers one product, the Camco Wave-8, which is the catalytic heater that clearly lists a self-generating piezo starter. With one pick in the category, the useful comparison runs sideways: portable propane heaters with battery pulse ignition, the factory forced-air furnace, and electric space heaters on shore power. The question is whether silent, battery-free heat is worth about $947 for the way you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ZGfzTGcOL._SL500_.jpg";
 

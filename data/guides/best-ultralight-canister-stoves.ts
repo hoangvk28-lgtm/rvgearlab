@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Canister stoves are the easiest backpacking burners to run because there is nothing to prime or pour. The question for a lightweight build is how much stove you get per gram, and which fuel connection the listing actually supports.",
   "Five canister stoves are compared here, from a 25 g titanium burner to a 95.5 g remote model with a built-in windscreen. Run any of them outdoors only, in open air, never in a tent or vehicle, and keep the canister away from the flame."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

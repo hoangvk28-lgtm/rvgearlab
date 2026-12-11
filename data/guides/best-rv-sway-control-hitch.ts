@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Picking an RV sway control hitch starts with your rig's numbers, not the brand name. Loaded weight, tongue weight, receiver size and brake type decide which hitch is even eligible.",
   "The picks below run from full weight distribution systems to friction add-ons and spares, and each is tied to a size or setup so you can narrow quickly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31dofVaFKaL._SL500_.jpg";
 

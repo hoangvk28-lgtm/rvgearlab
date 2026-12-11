@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pressure washer makes quick work of an RV, and a wash and wax soap that rinses cleanly lets the machine do the lifting. The five picks here include foam cannon soaps, pressure washer detergents and a waterless spray, so compatibility with your equipment comes first.",
   "Each product is compared on the application method the label names, the dilution and what it leaves behind. Use the pressure setting your RV manufacturer recommends, since high pressure can damage seals and decals."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QLiBja+cL._SL500_.jpg";
 

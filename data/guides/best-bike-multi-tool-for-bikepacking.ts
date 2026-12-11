@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Pair the tool with a small repair kit. A quick link sized for your chain, a spare tube, a patch kit, a pump and a few zip ties handle most trailside problems when combined with the multi tool. Many experienced riders also carry a spare derailleur hanger for their specific frame and a bit of tape wrapped around the pump for emergency repairs. The multi tool is the core, and these small items are what turn it into a rescue kit.",
   "Practice matters as much as gear. Learn which hex key fits which bolt on your own bike, and do a trial chain repair in the garage. A tool you have used once is far more valuable than a better tool you have never opened, since the first time you use a chain tool is the worst possible time to learn how."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

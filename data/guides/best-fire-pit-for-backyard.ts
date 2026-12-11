@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backyard fire pit has to do three things: hold a fire safely near the house, seat a handful of people and survive the weather between uses. Most buyers underweigh the second and third until the first cold evening.",
   "The five pits here span a 31 inch grill hybrid to a 43 inch table, with decorative cutout models in between. They are ordered by how well they balance heat, cooking and yard presence."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

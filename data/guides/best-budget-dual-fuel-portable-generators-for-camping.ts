@@ -8,7 +8,7 @@ export const introParagraphs = [
   "All six accept a standard propane cylinder as well as a gas can, and the rated output falls when you switch to propane. The gap is the number to learn, because a model rated at 3500 watts on gasoline may deliver 3150 on propane, and that difference can decide whether a rooftop air conditioner keeps running on a hot afternoon. The shortlist spans entry conventional hardware up to compact inverter units that add clean power, tidy outlet panels and automatic fuel switching, so you can see the step each rung adds.",
   "Staying near the lower end of the dual fuel market means accepting some omissions: no electric start on most listings, smaller tanks on the inverter builds, and wattage labels that run ahead of what a 30 amp RV cord can use. Listings and specs were compared rather than run on a bench, so the guide focuses on what each product states about its output on both fuels, its outlets, its safety shutdowns and its runtime, and on which camper each one fits, from a weekend tent trip to a 30 amp trailer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41S2h7L6c7L._SL500_.jpg";
 

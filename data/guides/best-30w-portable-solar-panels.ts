@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30W panel is a phone-and-power-bank charger, so the ports and the weight matter more than the headline watts. The four picks differ in how fast their USB-C ports can charge and in whether they also feed small DC gear.",
   "They were compared on stated port wattage, weight, folded dimensions, adapters, waterproof rating and the warranty each listing names. Real output in full sun is lower than 30W, and every listing says so in one way or another."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

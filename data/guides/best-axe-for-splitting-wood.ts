@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Splitting is a different job than chopping. A good splitter has a wedge-shaped head and enough head weight to do the work, so you let gravity and mass do the splitting rather than your arms.",
   "These five span a hand-forged German heavy splitter, a Fiskars maul and three carbon steel axes. They are ordered by splitting power and build, with a hatchet pick for kindling."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

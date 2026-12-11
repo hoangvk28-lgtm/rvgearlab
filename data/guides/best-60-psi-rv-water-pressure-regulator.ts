@@ -7,7 +7,7 @@ export const introParagraphs = [
   "60 psi is the upper edge of what many RV plumbing systems are built to handle, so this shortlist is about a regulator that holds close to that figure and an in-line valve for plumbing. Only three products fit the RV hose or plumbing use, so the list is short and specific.",
   "Each product was read for its stated pressure, thread or pipe size, material and extras. Because 60 psi leaves little margin, confirm your RV maker's limit and measure with a gauge under flow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uVDH0xVRL._SL500_.jpg";
 

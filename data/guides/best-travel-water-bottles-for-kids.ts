@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a trip a kids bottle rides in a bag, a car seat pocket and a stroller cupholder, and it gets thrown, sat on and left behind. Leak-proof lids and sturdy bodies matter more than a cute print.",
   "These six cover insulated steel and lighter plastic, with sizes from 12 to 20 oz. They are ordered by how well each handles a day of travel, with insulation and cleaning as tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

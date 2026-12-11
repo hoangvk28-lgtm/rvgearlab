@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Very few camping lanterns state 3000 lumens, and the two that do are aimed at big spaces: a group campsite, a garage or a storm-night living room. Few listings target this exact brightness, so this guide is short and says where each one fits.",
   "The two were compared on stated lumens, battery capacity, charging methods, light modes and weather rating. A second Cullaby listing with matching copy was folded into the first rather than counted twice."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

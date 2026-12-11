@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Real down is rare under $50, and most jackets sold as down jackets at this price use a synthetic fill called down alternative. Six puffers here run from about $30 to $43, and only one carries a stated duck down fill, so fill type is the first thing to read.",
   "Each jacket was compared on fill, shell water resistance, hood design, pockets and packed size, since a puffer lives in a pack between cold mornings. The ranking puts true down at the top and sorts the synthetic jackets by what their shells and details add."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

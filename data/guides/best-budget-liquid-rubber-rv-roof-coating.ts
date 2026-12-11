@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget shopping in this niche mostly comes down to how many gallons your roof really needs. Several makers quote the same rule of one gallon per 50 square feet as a total finished thickness, which means a 25 foot trailer roof swallows far more product than a one gallon can suggests.",
   "We evaluated each pick on the roof types it names, whether a primer is part of the system, and what the container size does to your cost per square foot. The cheapest ways in are small cans; the largest pail is the most expensive pick here but suits a full-roof job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51la2cJY99L._SL500_.jpg";
 

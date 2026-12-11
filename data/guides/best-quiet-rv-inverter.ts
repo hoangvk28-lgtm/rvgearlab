@@ -6,7 +6,7 @@ export const mainKeyword = "best quiet rv inverter";
 export const introParagraphs = [
   "A quiet RV inverter is mostly about fans, and fans spin faster as load rises, so a silent label at 100W tells you little about 1500W. Renogy states under 51dB, while AIMS lists no noise figure at all, so we flagged that gap. Quiet also depends on where you mount the unit, since a bedroom closet changes everything. We ranked four pure sine units on what the listings actually say."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31thxmm37hL._SL500_.jpg";
 

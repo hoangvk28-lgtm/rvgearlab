@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 40A MPPT controller suits a 480W to 570W roof on 12V, and the key spec is PV voltage window, which runs from 100V to 150V across these listings. Three of the six are Renogy Rover variants, so this guide also spells out how they differ.",
   "This guide quotes only stated limits and flags which Rover listing includes Bluetooth wording, which lists dual-peak tracking and which is the plain version."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31gfVeVs2eL._SL500_.jpg";
 

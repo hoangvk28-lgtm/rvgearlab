@@ -6,7 +6,7 @@ export const mainKeyword = "best slim lithium rv battery";
 export const introParagraphs = [
   "A slim lithium battery earns its place when the bay is shallow, but thin cases hide trade-offs in cold-weather charging, BMS amps and price per usable kilowatt-hour. LiFePO4 cannot be charged safely below freezing without protection, so heater or cutoff design matters as much as thickness. We compared five slim batteries, including two multipacks, on a cost per kWh basis."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41EN+fjJ4tL._SL500_.jpg";
 

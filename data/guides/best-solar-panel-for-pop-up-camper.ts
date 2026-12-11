@@ -6,7 +6,7 @@ export const mainKeyword = "best solar panel for pop up camper";
 export const introParagraphs = [
   "A pop up camper changes the solar rules, because the roof lowers onto a canvas box and a fixed panel can add weight to the lift or block the crank. Many owners keep panels off the roof and set them on the ground instead. This guide ranks four options that suit that reality, from a 200W roof kit to a folding 100W panel and a small 35W trickle kit, with notes on cable length, storage size and the daily watt-hours each one realistically adds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hH3UbUtML._SL500_.jpg";
 

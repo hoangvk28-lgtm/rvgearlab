@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is the entry point for portable propane, and the five picks here include one gas grill alongside four charcoal models. They run from about $27 to $50, with cooking areas from 150 to 165 square inches in the larger models.",
   "The extra money over the $30 tier buys a thermometer, a griddle side or a gas burner. The notes below explain which upgrade fits the way you camp and where the cheaper picks hold their own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

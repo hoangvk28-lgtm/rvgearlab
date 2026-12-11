@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for air conditioner";
 export const introParagraphs = [
   "An RV air conditioner is the hardest load an inverter will see. A 13,500 BTU rooftop unit often runs near 1,400 to 1,800 watts and its compressor can briefly pull several times that at startup unless it has a soft start. On the DC side, 2,000 watts means 170 amps or more at 12V. We picked three pure sine inverters with different strengths, and explain which one pairs with a soft start AC and which would need a larger battery bank or a higher voltage system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51OwO8qqdbL._SL500_.jpg";
 

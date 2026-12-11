@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An EMS, or electrical management system, goes beyond surge absorption: it watches the pedestal's voltage and wiring and cuts power when something is wrong. For a 30 amp rig that runs an air conditioner, that shutoff is the feature that saves the compressor.",
   "Six models made the shortlist, from Power Watchdog smart units with replaceable modules to Kohree and GEARGO units with named voltage cutoffs. They were compared on stated joules, shutoff thresholds, monitoring and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

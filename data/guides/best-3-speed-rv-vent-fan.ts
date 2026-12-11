@@ -6,7 +6,7 @@ export const mainKeyword = "best 3 speed rv vent fan";
 export const introParagraphs = [
   "Not everyone wants a dozen speeds, a thermostat and an app on the ceiling. A three-speed roof fan gives low, medium and high airflow, which covers most real use with less to go wrong. The four fans below are all 14 inch class vents with three speeds, from a well-known Maxxair unit to budget manual models."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21njHYcRBwL._SL500_.jpg";
 

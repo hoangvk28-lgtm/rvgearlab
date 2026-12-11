@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three people sharing a tent can split the weight, so the per-person load can stay low even when the tent is not tiny. The question is what you give up to get there: floor area, headroom, premium fabric or a freestanding pitch.",
   "Six 3-person tents with ultralight or lightweight wording were compared on listed weight, pole type, floor and head height, waterproof coating and included extras. Prices stretch from a budget Underwood to a premium Big Agnes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

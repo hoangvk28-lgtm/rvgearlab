@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for fifth wheel";
 export const introParagraphs = [
   "A fifth wheel is the RV type where inverter fit becomes a real puzzle. Most have 50 amp service built from two 120V legs, a basement or pass-through bay for the electronics, and a battery bank that sits far from the panel. That makes physical size, ventilation and cable length matter as much as watts. These four picks split into 24V inverter chargers with a built-in transfer switch and simpler 12V inverters, so you can match the choice to how much of the coach you want backed up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41m5w3uKlQL._SL500_.jpg";
 

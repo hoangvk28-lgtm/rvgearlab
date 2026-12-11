@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings pair the word telescopic with a real camping light, so this guide has two picks rather than a long ranking. Both extend or retract to change how the light is carried and placed, which is the whole point of the category.",
   "The pair was compared on how each one extends, stated battery size, brightness steps and what else the body does. Where a listing leaves out a weight or a rating, the guide says so as a buyer tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

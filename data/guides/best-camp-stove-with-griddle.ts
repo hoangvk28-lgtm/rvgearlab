@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here include two 2-in-1 propane units with a single 10,000 BTU burner beside a 3,000 BTU griddle, two two-burner propane stoves with griddle plates, and a compact butane stove with a nonstick griddle. Heat figures are listed in BTU on most of these, but BTU is a maker figure that tells you maximum output and not how evenly the surface cooks. Cooking surfaces heat unevenly on any small stove, so rotating food is part of the routine.",
   "We evaluated each listing for burner count, fuel type, stated BTU output, griddle material, ignition, windscreen or lid design and what ships in the box. Because many campgrounds allow propane appliances with on and off valves when open fires are restricted, we weighed propane designs for that flexibility."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51gUGkxswnL._SL500_.jpg";
 

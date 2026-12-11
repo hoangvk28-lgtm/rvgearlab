@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seven hundred and fifty dollars finally brings in a true inverter-charger, the Tripp Lite, alongside the big modified sine units. The other four picks cost far less, so the cap mostly buys features rather than watts.",
   "Few good options sit in this price band, so the list shows what the extra money over $500 does and does not buy. Choose by whether you need a transfer-switch style unit or just a lot of raw power."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

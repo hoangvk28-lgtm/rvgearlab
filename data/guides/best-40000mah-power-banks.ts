@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 40000mAh power bank is a ground-camp tool: big enough to refill phones for a week, but too heavy and, at the top end, too large to fly with. The choices come down to output wattage, built-in cables and the extras that make a bank useful after dark.",
   "Five 40000mAh models made the shortlist, from a 65W laptop-capable pack to a budget 22.5W bank. They were compared on stated wattage, ports, cables, weather protection and the airline note each listing carries."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An ultralight footprint has one job: protect a thin tent floor without adding grams to a pack. The spread here runs from about 150g to nearly a pound, so fabric, size and pack volume matter more than waterproof numbers alone.",
   "I compared weight, fabric denier, stated waterproof rating, packed size and the tent sizes each sheet covers. The picks are ordered by how well they serve a backpacker watching every ounce."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

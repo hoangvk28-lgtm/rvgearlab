@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars buys a very capable camping lantern, but the budget decides what kind. The cheapest picks run on AAA cells or a small USB-C battery, while the top of the range packs a 10,500mAh pack or a 4000 lumen output into one hanging body.",
   "I ranked the six by usable light per dollar, then by how long they run and how well they handle rain. The list also shows where the cheapest lanterns cut corners, mostly on battery size and the weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

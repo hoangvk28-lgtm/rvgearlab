@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover three formats. Four are travel bottles with a built-in fold-out bowl, one is a collapsible sack that folds to the size of a banana, and one is a pair of silicone attachments that slip onto a regular disposable water bottle. Capacities run from 12 to 35 ounces, so a small dog and a large dog on a long hike will want different ones. Where a listing gives a bowl size, we note it, since a bowl that is too small frustrates a big dog.",
   "We evaluated each listing for stated capacity, the release or lock mechanism, leakproof claims, the bowl size and carry options such as straps and carabiners. Materials matter for a dog bowl, so we noted food-grade and BPA-free statements and dishwasher-safe notes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BjlSJCVwL._SL500_.jpg";
 

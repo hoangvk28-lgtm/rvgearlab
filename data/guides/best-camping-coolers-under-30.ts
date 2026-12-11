@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars opens up a real hard cooler for the first time, alongside the best soft bags. The five picks here run from about $18 to $30, and the main decision is a rigid 48 quart chest or a collapsible bag with extra decks.",
   "Capacity and format change as the price goes up, so the notes describe what the last $10 buys. At the low end the coolers are simple and hold cold for hours, and the top end adds size and structure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

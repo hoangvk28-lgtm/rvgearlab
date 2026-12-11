@@ -7,7 +7,7 @@ export const introParagraphs = [
   "When a listing says 2500 watt, the first question is which number it means. Every inverter here lists 2500W continuous and 5000W peak, but the peak is a two-second burst for starting motors, not a figure you can live at. The continuous number is the real boundary, and on a 12V system it already asks for about 208 amps before losses and roughly 231 amps at 90 percent efficiency, which is more than a single typical lithium battery management system can deliver.",
   "We compared five 12V to 120V inverters priced from $122 to $220 on how each defines its 2500W, what it says about transfer switching and hardwire connection, the protections and remotes included, and what it leaves out of the listing. We also set aside one 2500W unit in the search results because it takes 48V input, which does not fit a 12V RV bank."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51OwO8qqdbL._SL500_.jpg";
 

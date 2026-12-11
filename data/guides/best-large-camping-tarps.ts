@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A large camping tarp has to span a table, a few chairs and some gear, which is a very different job from a hammock fly. Real coverage in feet matters more here than any marketing size name.",
   "Three tarps qualify, from a 19x14 ft awning with poles to a budget poly sheet in 12x16 ft. Each is listed with stated dimensions, and the cons say what each size and material costs you."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

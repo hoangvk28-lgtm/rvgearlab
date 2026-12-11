@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV toilet bowl is different from a house bowl. Many are plastic, the water level is low, and whatever you flush ends up in a holding tank with sensors and seals.",
   "This list focuses on bowl cleaners and stick packs that name RV use. Each is ranked on bowl-surface wording, tank and sensor claims, and how simple it is to apply without harsh scrubbing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51FB437W8XL._SL500_.jpg";
 

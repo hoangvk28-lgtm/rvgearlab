@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $200 ceiling is where ultralight tents get real. Weights drop under 4 lb, fly fabrics move to 10D and 20D nylon, and brands start to print packed sizes you can actually compare.",
   "Five tents make the cut, ordered by how well each balances stated weight, weather protection and floor space. Where a listing gives no weight, the pick sits lower in the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

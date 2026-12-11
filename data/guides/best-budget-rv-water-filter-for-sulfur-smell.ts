@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Standard carbon handles chlorine well and struggles with sulfur gas. Catalytic carbon, which is treated to break compounds down instead of just trapping them, is the media aimed at hydrogen sulfide and chloramine. Two picks here are built around it, one lists German-made catalytic carbon, and the rest rely on KDF and plain GAC.",
   "Because the smell often comes from the park, not your own tank, an inline or external filter at the hookup is the right place to treat it. The sections below separate picks with media aimed at sulfur from those that mainly address chlorine, so a modest budget lands on the right tool."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51l3LtshqzL._SL500_.jpg";
 

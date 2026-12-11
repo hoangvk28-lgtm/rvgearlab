@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few foldable panels name XT60 in the listing, because many sellers ship MC4 plugs and leave adapters to the buyer. Two do: a 400W panel that includes an adapter cable set, and a 200W panel with XT60 and Anderson connectors built in.",
   "They were compared on stated wattage and voltage, weight, kickstands, waterproof rating and which power stations the listing names. Loose XT60 cables and adapters were left out because they are accessories, not panels."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

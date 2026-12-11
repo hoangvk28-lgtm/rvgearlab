@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is enough for a full-tang bushcraft hatchet and a branded splitter, but not enough to change what a camp axe does. The six tools here run from about $19 to $65, and the real question is which upgrade over a $19 hatchet is worth buying.",
   "Each tool was compared on blade steel, handle material, weight, sheath and extras like a saw or fire starter. The pick that offers the best construction for the weight leads, and the sub-$25 tools are kept to show where cheaper options fall short."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

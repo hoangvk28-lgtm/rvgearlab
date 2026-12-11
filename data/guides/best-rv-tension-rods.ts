@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The spec that decides whether a rod works is its adjustable length range. A bar that is too short will not span the shelf, and a bar that is too long will bow or jam. Fridge interiors in an RV usually fall between 14 and 28 inches, so a rod that extends across that range covers most models.",
   "The six picks run from a compact four-piece set to a six-pack of general cupboard rods. We compared listings on stated length range, spring or twist design, end grips, bar style and how many pieces each pack contains, with road vibration in mind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41mqz2cGonL._SL500_.jpg";
 

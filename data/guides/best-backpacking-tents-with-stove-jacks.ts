@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A stove jack only helps a backpacker if the tent is light enough to carry to camp, and most hot tents are built for car camping. This list leans on the models that give a weight or a compact pack size, with a couple of heavier shelters included for short carry-ins.",
   "Six tents are ranked here by how carryable they look on paper: stated weight, packed dimensions, fabric denier and what floor or inner is included. Safe stove use matters more than any spec, so the criteria and FAQ cover pipe approval, clearance and carbon monoxide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

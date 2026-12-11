@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping at 20F is a car-camping problem more than a pack-weight problem, so this guide favors bags with room, draft control and washable materials. The list runs from a name-brand 20F bag to wide flannel-lined bags labeled colder.",
   "We checked each listing for a printed rating, fit height and named construction. Where a label and a comfort figure disagree, the guide says so plainly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

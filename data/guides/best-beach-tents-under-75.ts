@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is enough to get past flimsy pop-ups and into shelters that come with sandbags, stakes and a UPF 50+ fabric. The real question is whether your money goes into floor area, frame strength or small comforts like mesh windows.",
   "Five shelters sit in this range, from a 7 by 4 foot basic to a 10 by 10 foot canopy. They are ranked by how much usable shade and anchoring each one delivers near the cap, with the largest sensible value first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

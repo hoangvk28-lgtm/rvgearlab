@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A propane-capable generator lets you run on the same tank as your stove and grill, and propane stores for years without going stale. Output on propane is lower than on gasoline, so the derated watts matter more than the headline rating.",
   "Three dual fuel generators made the list, which is all that targets this need clearly. They were compared on stated propane watts, noise, outlets and the safety features each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

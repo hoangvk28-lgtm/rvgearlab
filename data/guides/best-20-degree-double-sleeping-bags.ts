@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only three listings print a 20 degree figure for a double bag, so the choice is clear-cut: a vent-equipped Kelty, a roomy TETON and a canvas-shell Guide Gear. Each sleeps two adults and is meant for car camping rather than carrying.",
   "We compared them on shared width, insulation weight and named features, because those details separate a cozy night from a drafty one. With only three options, the guide is as much about what to look for as about which to buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

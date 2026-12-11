@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A four-person cabin tent promises standing room and square walls, yet the label hides a trap. Many sell as 4-person while real comfort is two adults and gear, so floor area and mattress fit tell you more than the number on the box.",
   "Five tents are ranked here by how honestly they back their size with measurements, and by how much extra protection they add beyond a basic shell. The group ranges from a four-season blackout cabin to plain steel-pole budget builds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

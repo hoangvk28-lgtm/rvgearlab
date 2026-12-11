@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids use a beach tent differently from adults: they crawl in and out, drag toys inside and nap in it, so low door height, ventilation and a floor big enough for play matter more than headroom. A tent sized for two or three children is a different product from a baby shade.",
   "Five tents are compared, from a toddler-height pop-up to a family tent with a kids theme. They were compared on listed interior dimensions, UPF 50+ claims, windows, bug protection, weight and anchoring."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

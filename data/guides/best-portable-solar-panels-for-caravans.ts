@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A caravan lives on a 12V leisure battery, so the useful solar panel is one that charges that battery or a power station when you park without a hookup. A foldable panel you set on the grass beside the van suits that job better than roof glass for many owners.",
   "Five panels made the list, from a 200W panel for power stations to small 12V maintainers that keep the leisure battery from sagging between trips. They were sorted by listed wattage, controller or regulator, weight and connector set."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping canopies come in two families, open pop-up shade tops and screen houses with mesh walls. Which one fits depends on whether you fight sun, bugs or both, and how often you want to pitch it.",
   "Six shelters earned a spot after the listings were checked for size, frame type and what each one actually protects against. Two are classic one-push canopies, and four are screen houses with different strengths."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

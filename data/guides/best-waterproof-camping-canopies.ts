@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof is the claim that most often falls apart on a canopy, because many listings quote UV protection and call it rain-ready. This list favors listings that name a coating, a seam treatment or a millimeter rating.",
   "Four shelters are ranked here, from a 10x30 commercial canopy to a tarp awning with poles. Each one states some form of water protection, and the cons say where that protection stops."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

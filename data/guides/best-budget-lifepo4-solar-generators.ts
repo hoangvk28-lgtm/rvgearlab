@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six options below make that claim in different ways. One listing says a battery keeps over 70 percent after 4,000 cycles, another promises 80 percent after 3,000, and a kit-style entry quotes a range of 2,500 to 7,000. Each maker defines end-of-life differently, so the numbers are not directly comparable, and we say so where it matters.",
   "Our evaluation weighed cycle claims, capacity, outputs, recharge routes and bundled hardware. Here, the entry pick is a small camp-light station, the mid-pack includes two DIY solar and battery kits, and the most expensive pick is a 1,024 Wh unit with a 200 watt panel in the box. Positions stand in for prices."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Eg7EkHYHL._SL500_.jpg";
 

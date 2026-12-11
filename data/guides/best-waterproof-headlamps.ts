@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few headlamp listings reach beyond splash protection, so this is a short list built on the highest water ratings that listings actually print. Two reach IPX5, which handles jets of water, and the other two cover rain and spray. None here is rated for submersion.",
   "Each lamp was compared on its printed IPX rating, battery type, band material and brightness. With only four fits, the guide says plainly which water claims are strong and which are loose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

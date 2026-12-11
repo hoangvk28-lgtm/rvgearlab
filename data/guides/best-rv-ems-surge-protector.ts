@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Shoppers search for an EMS surge protector as if the two were one product, but the listings show a spectrum from a spike absorber to a unit that disconnects on bad voltage. This guide sorts six models along that line and says where each one sits.",
   "Joule ratings, shutoff behavior and wiring-fault lights are the three signals that matter here. Each entry names which ones the listing actually states, so you can tell a real protector from a tester with a big surge number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41LI7swlzyL._SL500_.jpg";
 

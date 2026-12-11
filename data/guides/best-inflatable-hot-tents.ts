@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inflatable hot tent swaps poles for air beams and adds a stove jack, so you get fast setup and a heated shelter in one package. The catch is that a stove next to fabric and air tubes needs more planning than in a canvas wall tent, and I weigh that heavily here.",
   "Four inflatables made the cut: three 13 by 10 ft family-size models and one smaller 2-4 adult tent. I compared them on listed floor space, ventilation, the fabric around the stove jack and what each listing says about weatherproofing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

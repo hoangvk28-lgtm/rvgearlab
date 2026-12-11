@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars covers truck tents with storm flaps, awnings, tunnels and well-known fitment. That adds up to better weather protection and more usable space, though the right tent still depends on bed length and cap or topper.",
   "Five tents made the list, from a $70 tunnel tent to a $184 name-brand model. They are ranked by fit, features and value."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

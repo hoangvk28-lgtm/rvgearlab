@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rain tarp is a roof made of tensioned fabric, so the numbers that matter are its coating rating, how many tie-out points it has and how much ground it covers. Sheet size alone does not keep you dry.",
   "Three tarps made the list, each with a stated waterproof rating or sealing method in its listing. Duplicate colour versions of the same FREE SOLDIER tarp were merged into one pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

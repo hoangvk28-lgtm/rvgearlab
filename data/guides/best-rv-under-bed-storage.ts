@@ -8,7 +8,7 @@ export const introParagraphs = [
   "RV beds add a few wrinkles that a house bedroom never has. Many platforms are only a few inches tall, the access is often from the foot or the side rather than the open front, and everything under there bounces down the road. A flat, low-profile bag or a rolling drawer that stays put is more useful than a deep tote, and it should keep bedding clean and dry in a space that can run humid.",
   "This shortlist covers five options with different shapes: two long four-pack fabric sets in a big 95L size, a shorter four-pack for tighter platforms, a budget two-pack with extra handles, and a rolling metal grid drawer for open-front beds. Each one was compared on listed height and length, closure type, handle layout and how easily it slides out, so you can match it to the hatch or opening in your own rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41mYYLgI9GL._SL500_.jpg";
 

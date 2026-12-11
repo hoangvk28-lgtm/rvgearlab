@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A double wall tent pairs a mesh inner tent with a separate rainfly, so moisture from breathing collects on the fly instead of dripping on you. In a 4 season build the fly reaches the ground, and a snow skirt stops wind and drifting snow.",
   "Only three listings clearly describe a double layer with a 4 season label, and they are compared here on fly rating, floor rating, size and venting. The GEERTOP 2P also appears in other tent guides, so this one stays focused on the double wall design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

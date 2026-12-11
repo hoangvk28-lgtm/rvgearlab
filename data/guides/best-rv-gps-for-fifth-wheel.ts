@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fifth wheel adds height, length and weight that a car GPS ignores. The right navigator needs to let you enter those numbers and show the route on a screen you can read from the driver seat.",
   "These five units run from a 10 inch Garmin down to sub-$60 truck-style GPS units. Each is described by what its own listing documents, so you can see where the real routing features stop and generic map content begins."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51l2HjYLe+L._SL500_.jpg";
 

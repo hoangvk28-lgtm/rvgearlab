@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The trade-off is that a gravity bag only pays off once you are sitting still. It adds a reservoir to the pack, it needs something to hang from, and flow is slower than a pump when the bag is nearly empty. Budget versions of this system all use the same basic recipe, a 0.1 micron hollow fiber membrane, a TPU bag and a length of hose, so the meaningful differences are reservoir size, replaceable parts and how honestly the listing describes its standards. That last point matters more than it sounds.",
   "This shortlist runs from a bare bag you pair with a filter you already own up to a full group system, so decide first whether you are carrying water for one person or six. Then look at what each listing says about replaceable parts and standards, because that is where budget gravity systems separate. Two bags with the same micron rating can differ a lot in how long they stay useful. A short, honest listing is a better sign than a long one full of superlatives, and a modest reservoir that you actually carry beats a large one that stays home."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WEjuxoxAL._SL500_.jpg";
 

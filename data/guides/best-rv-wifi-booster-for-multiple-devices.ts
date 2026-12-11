@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A WiFi booster and a cell phone signal booster are different products. A WiFi extender repeats an existing WiFi network to your devices, while a cellular booster amplifies phone and data signal from a tower and needs a carrier plan to be useful.",
   "Two picks are cellular boosters, one is an automatic directional WiFi antenna with a router and three are WiFi extenders. Device counts on listings are the maker's claims, and they depend on the network feeding the extender."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41k7lBH5bFL._SL500_.jpg";
 

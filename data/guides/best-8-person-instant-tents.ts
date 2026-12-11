@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Eight-person instant tents are big enough to fit three queen air beds, which is why they suit families who bring their own bedding. At this size a few feet of floor and a few inches of ceiling change daily comfort a lot.",
   "Five tents made the list, ranked by stated dimensions, standing height, porch or vestibule space and the weather details each listing offers. Several pages cover multiple sizes, so the pick notes which size to choose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

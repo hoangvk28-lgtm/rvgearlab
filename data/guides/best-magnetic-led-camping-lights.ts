@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Magnetic LED camping lights stick to a truck, a pole or a metal tent frame and leave your hands free. They hold on steel and iron, not on aluminum or carbon fiber, which shapes where they work.",
   "Six lights made the list, from a 3-pack of AAA work lights to a 1000 lumen lantern with a 300 hour low mode. They were sorted by magnet design, lumens, battery type, hooks and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Propane two-burners range from gentle campsite cooktops to roaring outdoor cookers. The six here include two Colemans, a Camp Chef, a Gas One, a high-pressure ROVSUN and a Gospowor.",
   "We ordered them by how well each page documents output, ignition and surface area. Propane stoves are for outdoor use only, never in a tent, vehicle or enclosed space."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 13,500 BTU rooftop air conditioner is the most common RV size, and most soft starts are rated well above it. The decision is less about whether a kit fits and more about generator size, install effort and whether you want to replace the AC instead.",
   "The shortlist includes five add-on kits and one Coleman-Mach Mach 10 unit with soft start built in. Prices run from about 52 to over 1,100 dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QqDCVi0uL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars buys a charcoal grill and nothing else: no gas, no lid thermometer, no side tables. The six picks here run from about $10 to $30 and from a book-sized folding grate to a 150 square inch kettle-style cooker with a locking lid.",
   "Moving toward the cap adds cooking area, a lid and better airflow. The cheapest picks work for burgers and hot dogs for one or two people, and the notes below show where the corners are cut."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

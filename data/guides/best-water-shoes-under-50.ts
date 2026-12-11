@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Water shoes at this budget tend to follow two designs, a laced shoe with a thick sole and an elastic barefoot-style sock shoe. Both drain and dry quickly, and both cost far less than a hiking sandal, so the choice depends on rocks, sand and how much sole you want.",
   "Six pairs priced under $50 were compared on listed outsole grip, toe protection, drainage and closure. Because a low price often means thin cushioning, each entry notes where that corner is cut."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

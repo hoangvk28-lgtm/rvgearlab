@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Bags are sold by cubic feet and by outside dimensions, and the two decide what fits. A 60 by 24 inch bag matches the common 60 inch baskets, while a 47 or 53 inch bag matches smaller baskets. Seam construction, zipper covers and strap count matter more than the headline waterproof claim, because water finds the weak point and a bag that flaps at highway speed destroys its own seams.",
   "The six picks are ordered by how complete a protective solution each gives. Match the dimensions to your basket first, then compare capacity, zipper design and security features. Where a listing says water resistant instead of waterproof, the write-up keeps that distinction."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51gSnRz3WoL._SL500_.jpg";
 

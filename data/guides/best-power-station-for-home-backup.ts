@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Home backup asks a different question than camping does. You need to know how many hours the fridge, router and a few lights will run when the grid is down, and whether the station can start a sump pump or a well pump.",
   "The five stations here span a 292Wh grab-and-go unit to a 3,584Wh whole-room system. They are ordered by how much of a home they can realistically cover, with output, capacity and recharge notes for each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

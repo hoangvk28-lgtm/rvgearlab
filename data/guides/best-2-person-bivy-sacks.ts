@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person bivy is mostly an emergency shelter, and the listings here reflect that. Three are thin reflective or windproof sacks for survival, and one is a canvas shelter that some call a bivy tent.",
   "The four picks were compared on listed size, material, packed weight and how each handles wind and rain. Treat the thin ones as insurance, not a comfortable sleeping plan."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

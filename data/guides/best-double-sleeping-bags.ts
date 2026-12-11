@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good double sleeping bag gives two adults a shared, warm space and still splits into singles when needed. Six queen-size options are compared here, with printed ratings from 30 degrees F limits to comfort bands that start near 40 degrees F.",
   "The ranking weighs printed temperature figures, listed size and extras like pillows and flannel. Where a listing prints no rating or size, that gap is noted as a buyer tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

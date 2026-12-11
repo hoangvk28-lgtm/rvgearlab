@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rooftop tent turns your vehicle into the bed, which means no ground scouting and a fast pack-up, but it also adds real weight to your roof. This guide looks at three full hard shell tents and how they differ on capacity, shell material and bundled gear.",
   "Only complete rooftop tents qualify, so the stage tents, annex rooms and accessories that show up in Amazon searches were left out. The three picks were compared on listed dimensions, setup claims, weather ratings and included equipment."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

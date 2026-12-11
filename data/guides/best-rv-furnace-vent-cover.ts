@@ -9,7 +9,7 @@ export const introParagraphs = [
   "Five picks are covered. The PRO-RVER two-pack uses a C-hook lock that anchors to the interior vent bar. The RVGUARD two-pack is a low-cost spring-hook screen at 2.8 by 1.3 inches. The TONDA round is a similar two-pack that states its 0.12 inch mesh openings. The TONDA square is a single 4.5 inch square screen. The Caravista is a heavy-duty 7.5 by 4.1 inch rectangular screen that also covers water heater and battery vents.",
   "We evaluated each screen on shape and size, mounting method, mesh opening, materials, included tools and price, using the specs in each listing and what installers and owners report. The order below follows documented specifications and the owner record behind them. Before ordering, remove the old cover or look closely at the vent opening and measure its width and height, since shape comes first and price a distant second. A quick photo of the vent with a tape measure beside it is a handy reference when you compare listings later at your desk."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ED2uVOdtL._SL500_.jpg";
 

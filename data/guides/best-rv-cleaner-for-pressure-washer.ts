@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pressure washer detergents are mostly sold for decks and driveways, and only a few list RVs, so surface compatibility is the first filter. This guide ranks six detergents and boat washes by what each names, how far each concentrate stretches and how it is applied.",
   "Some picks are general outdoor concentrates, some are vehicle washes, and the Meguiar's is a boat and RV soap that works as a manual wash. Where a listing does not name RV surfaces, the pick is positioned as a general cleaner you should test first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ZJHuEurkL._SL500_.jpg";
 

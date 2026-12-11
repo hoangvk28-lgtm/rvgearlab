@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10000mAh solar power bank gives you a phone-sized backup with an extra trick: a panel that trickles in power on a sunny day. The panel is a bonus, since a small panel takes days to fill 10000mAh, so wall or USB charging is still the main route.",
   "Three genuine 10000mAh solar banks made the shortlist, from a 30W foldable-panel pack to two compact wireless chargers. They were compared on stated panel size, ports, wireless charging, water rating and cables."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

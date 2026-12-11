@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV water heaters come in two real types: a 6-gallon tank unit like the Suburban that stores hot water, and a propane tankless unit that heats on demand. The choice turns on how much hot water you use in a row, how big your existing cutout is, and whether you can supply the 12V control power a tankless unit needs.",
   "This hub sorts six picks into those camps and explains what each trades away. Headline GPM figures mean little without the inlet and outlet temperatures, and propane tankless units typically still need 12V power, so read both before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510B6zj1X0L._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit is the whole game with a wheel clamp. These are universal clamps that adjust across a range of tire widths by moving a pin or latch to a numbered hole, and the range printed on the listing must include your actual tire. A boot that only just reaches around the tread will not seat, and one that is loose on a narrow tire can be slipped off. Take a tape measure to the tire before you shop and note the tread width.",
   "We compared the six by the tire width each one fits, the number of adjustment positions, the number of locks and keys in the box, the cylinder design and the finish. Most are sold in pairs for a tandem trailer, and one is sold singly, so the box count matters as much as the clamp itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41JYQyyw2rL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 80000mAh power bank is a base-camp battery, not a daypack item. At roughly 296Wh it refills a phone more than a dozen times, but it is too large for airline cabins and heavy enough that ports, handles and weather protection decide how useful it is.",
   "Few listings state 80000mAh clearly, so the shortlist is three banks from three different lines. They were compared on stated capacity, fast-charge wattage, port counts, light and weather features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

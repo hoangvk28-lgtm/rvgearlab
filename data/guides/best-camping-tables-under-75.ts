@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is enough for a table that seats a family, though not for a full camp kitchen with every extra. The five picks here run from about $43 to $74 and include a three-foot aluminum table, a long adjustable table, a kitchen station, a grill table and a roll-top classic.",
   "They were compared on tabletop area, adjustable height, weight, folded size and storage. The ranking favors the table that serves the most jobs for the money, and the notes spell out what the extra $25 over the cheapest option actually adds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

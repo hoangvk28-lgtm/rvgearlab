@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The detail that decides success is the last foot of the system: the plug. Alligator clips, SAE leads, Anderson connectors, MC4 and DC barrel jacks all appear across these listings, and one of them warns that low or no power is usually a mismatch in connector, voltage or both rather than a dead panel. Before the first purchase, find out what your battery box or power station actually accepts.",
   "We compared six options by controller, connectors, folded size and pitch setup. Our entry pick is a 10 watt maintainer, the mid-pack options are 100 watt kits, and the most expensive is a 100 watt kit with an MPPT controller and Z-brackets. Positions replace figures, and each step up is tied to a named benefit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GU-wW19zL._SL500_.jpg";
 

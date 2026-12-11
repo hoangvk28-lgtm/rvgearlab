@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here run from a 6 by 6 inch bushcraft grate that fits in a pocket to a 27 by 12 inch folding grill with legs, and a few add a griddle plate to the grate. Materials include carbon steel, iron, welded steel mesh and 304 stainless steel. One listing is explicit that its grate is meant to hold cookware over a fire and not to touch food directly, which is worth knowing before you grill a steak on it. Stainless grates are the easiest to clean, while carbon steel and iron are tougher over a big fire.",
   "We evaluated each listing for stated dimensions open and folded, material, leg design, any griddle or mesh surface and what is in the box. Because many campgrounds restrict open fires during dry spells, we also point out that a grate is only useful where a fire is allowed, and that a propane stove is often the fallback."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51i4bXew-bL._SL500_.jpg";
 

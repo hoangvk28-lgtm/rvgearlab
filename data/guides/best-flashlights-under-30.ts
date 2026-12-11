@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Moving from $20 to $30 does not buy a better pocket flashlight so much as a different kind: a big 30W hand light, a bendable work stick or a bulk set of minis. The six picks here range from a $12 pocket light to a $29 flexible stick.",
   "I ranked them by usefulness per dollar, then by runtime and water rating. The notes explain why the biggest lumen numbers on this page are marketing figures and what to look at instead."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

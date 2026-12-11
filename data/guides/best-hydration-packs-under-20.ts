@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars buys a complete hydration pack with a 2 liter bladder, though the packs are thin and the bladders are basic. The five picks here run from about $11 to $19 and range from a 14 oz running vest to a 20L hiking backpack.",
   "They were compared on pack volume, weight with the bladder, fit adjustment, pockets and how each handles insulation or reflective safety. The ranking favors the pack that suits the most activities, with the lightest options noted for runs and the roomiest for hikes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

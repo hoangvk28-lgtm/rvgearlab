@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 6 volt AGM battery is never bought alone in an RV. Two of them wired in series make one 12 volt bank, and the pair keeps the amp-hour rating of a single battery while doubling the voltage, which is why the prices below must be doubled before you compare them with a 12V battery. The sealed AGM version of the familiar golf-cart GC2 size trades the flooded battery's low price and watering for a spill-proof case you can mount without a vented box.",
   "We compared six sealed 6V AGM batteries as pairs, priced from $219.99 to $467.99 each, on amp-hours, case height, stated weight and an estimated cost per usable kilowatt-hour at a 50 percent depth of discharge. The pair math matters: a pair of the cheapest here costs $439.98, while a pair of the most expensive costs $935.98 for about the same stored energy, and the reasons are worth knowing before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41a7knWIp3L._SL500_.jpg";
 

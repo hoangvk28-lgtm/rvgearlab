@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True ultralight shelters cost far more than fifty dollars, so this budget is about picking the lightest tent that still keeps you dry. The five tents here range from a 3 lb solo camo shelter to a two-person freestanding tent that drops to about 4.4 lb on the trail.",
   "They are ranked by overall value for hikers, weighing stated trail weight, pole material, rain protection and how easily one person can pitch each one. A tent that saves a pound is worth more than a tent that adds a window."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

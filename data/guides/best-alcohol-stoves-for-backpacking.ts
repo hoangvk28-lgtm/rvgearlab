@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a long trail, every ounce counts, and an alcohol stove can weigh less than a candy bar. The trade is slower boiling, so the question is which burner gives the best weight for the heat it delivers.",
   "These five picks range from 0.24 lb to 13.6 oz, and each listing gives at least a weight. Pack your fuel in a sealed bottle, and use the stove only in open air."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

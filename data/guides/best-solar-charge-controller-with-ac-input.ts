@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Solar charge controllers do not take AC power, so an AC input means a hybrid inverter-charger that adds a battery charger and often a transfer switch. This guide compares six such units, from an 1800W 12V model to a 12000W 48V split-phase system.",
   "This guide emphasizes listings that state utility or grid charging, and this guide flags output voltage and system size. The largest units are home-scale products rather than RV equipment."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31eXlkCeNYL._SL500_.jpg";
 

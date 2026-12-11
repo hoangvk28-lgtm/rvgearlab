@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An accumulator tank stores a small cushion of pressurized water downstream of your pump, so the pump cycles less often and the faucet flow smooths out. The choice is mostly about volume, maximum pressure, port type and whether the tank is pre-pressurized for your pump's cut-in pressure.",
   "This hub explains those specs and ranks six picks, five small 0.75 to 1 liter tanks and one 2 gallon tank. Nominal tank size is not usable water volume, because the air charge takes up room, so compare the stated pressure and use realistic expectations."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KTP1FgSLL._SL500_.jpg";
 

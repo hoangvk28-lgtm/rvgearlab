@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hammock with a stand solves the biggest backyard and campsite problem: no trees. For budget buyers, the question is weight capacity, stand build and what comes in the box.",
   "These five are complete sets with a hammock, a steel stand and in most cases a carry bag. They are ordered by how well the listing supports stand strength and ease of assembly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

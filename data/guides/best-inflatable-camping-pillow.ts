@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here cover three kinds of design. Two use a TPU bladder, one with a removable washable cover, one is a contoured pillow with an elastic strap and quick-deflate valve, and two sets are flat flocked PVC travel pillows that act as minimal head or lumbar support. Inflated sizes run from about 12.6 inches to 17.5 inches long, and packed sizes from a soda can to a flat 6 by 4.75 inch pouch.",
   "We evaluated each listing for the bladder material, the valve and how many breaths it takes to inflate, whether the cover washes, the stated inflated and packed dimensions and how well the pillow stays in place. Because material feel is personal, we weighed the stated surface finish, such as brushed fabric or flocked PVC, as a comfort clue."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WElT0O35L._SL500_.jpg";
 

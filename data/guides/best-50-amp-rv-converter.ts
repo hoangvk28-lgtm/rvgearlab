@@ -6,7 +6,7 @@ export const mainKeyword = "best 50 amp rv converter";
 export const introParagraphs = [
   "Searching for a 50 amp RV converter turns up a lot of products that only borrow the number. Many are 24V industrial supplies or small chargers that happen to say 50A somewhere in the listing. We kept only a real 120V AC to 12V DC power center sized for a 50 amp class rig. That leaves one pick, and the guide below explains what to verify before you buy any converter at this size, including battery chemistry, breaker space and your DC load."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411AYmb+V3L._SL500_.jpg";
 

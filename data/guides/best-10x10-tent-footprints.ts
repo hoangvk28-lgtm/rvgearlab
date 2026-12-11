@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10x10 footprint covers a pop-up canopy, a screen house or a mid-size cabin tent, and a poor fit either collects rain or leaves floor exposed. Four sheets here claim a 10 foot footprint, from a square branded mat to hexagonal tarps.",
   "I compared the size on each listing, the shape, the fabric and the way each one stakes down. Sheets sold for 12-foot or 12 by 10 foot shelters were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

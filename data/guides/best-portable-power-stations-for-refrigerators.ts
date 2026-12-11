@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A refrigerator is a stubborn load: it cycles on and off all day, and its compressor needs a surge to start. The best station for one balances low idle draw, enough output to start the compressor and enough watt-hours to last the outage.",
   "Three distinct stations are compared. One is the purpose-built slim BLUETTI FridgePower, sold in several variants that count as a single line here, and the other two are general stations judged on the same fridge needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

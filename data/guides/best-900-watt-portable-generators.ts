@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one listing here states 900 rated watts exactly. The other two are nearest fits at 800 and 950 rated watts, and all three are small two-stroke units that burn mixed fuel and suit lights, fans, phone chargers and a slow cooker, not an air conditioner.",
   "Each generator was compared on stated rated and surge watts, weight, tank size, runtime claim, fuel-oil mix and outlets. Where a listing contradicts itself on watts, the guide says so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

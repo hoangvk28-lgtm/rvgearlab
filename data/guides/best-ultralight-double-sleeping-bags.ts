@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No Amazon listing sells a true ultralight double sleeping bag, so this guide offers the nearest fits: two spliceable lightweight singles, a double liner and one genuine double. Each listing is judged on stated weight and packed size, and none of them is an ounce-counter's dream at double scale.",
   "Think of the picks as ways to share a sleep system for two with the least carried weight. The two spliceable singles prove the lightest per person, and the Kelty is the only one with built-in warmth for cold nights."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

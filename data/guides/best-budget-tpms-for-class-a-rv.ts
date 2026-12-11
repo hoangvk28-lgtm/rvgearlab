@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Every kit in this guide ships with at least six sensors or sells sets that scale up, and all of them use external screw-on sensors. We focused on how many positions each tracks, how far the signal travels, whether a booster is bundled and how sturdy the sensors look.",
   "Price climbs with capacity and extras. Down at the entry level, six wheels are covered simply, the middle of the field adds copper sensors and 120 foot boosters, and the top kit brings ten flow-through sensors with locking nuts. Settle the wheel count before the budget."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51M6cOxn6lL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men's vests are sized by chest circumference, so the first job is to measure around the fullest part of your chest. After that, the choice is between a vest that carries flasks at the front and one that carries a bladder on the back.",
   "Four vests make the list, and they split the field: a premium Osprey with two flasks, two SWIFTVEST vests with a flask and weather protection, and a 2L bladder pack. Sizes and what is in the box matter more than any single feature."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

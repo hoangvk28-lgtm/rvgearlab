@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12x12 canopy covers 144 square feet, enough for a camp kitchen, a picnic table and chairs in one shaded footprint. Size is the easy part; frame, fabric and anchors decide whether it survives a windy weekend.",
   "Five canopies are listed here, ordered by build quality and the extras each listing names. Two colours of the same Crown Shades model are counted once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

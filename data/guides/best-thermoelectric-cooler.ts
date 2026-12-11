@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here claim a drop of roughly 27 to 35 degrees Fahrenheit below ambient, and most flip into a warmer mode that heats to about 140 degrees for a meal on the road. They run from 12 volt car outlets and wall plugs, and none of them cycle off like a compressor, so they draw power constantly while plugged in. Because they never cycle off, the real cost of running one is a steady drain on whatever power source feeds it.",
   "We evaluated each listing for the stated drop below ambient, the cooler and warmer range, power options, capacity and noise. Because these units are not for freezing or for long off-grid trips, we also noted where each makes sense, such as a drive to the lake or a day in the shade."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41A6yc7C2TL._SL500_.jpg";
 

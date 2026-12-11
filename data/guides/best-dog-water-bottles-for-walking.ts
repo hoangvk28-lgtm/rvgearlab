@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A walk with a dog means one hand on the leash and often a bag in the other. The right bottle gives water on demand without a separate bowl, and it does not soak the inside of your pack.",
   "The six picks below cover rigid bottles with a flip-out bowl, a collapsible sack and a few combo designs with a treat compartment. They are ordered by how well each one works for a quick drink on a real walk."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

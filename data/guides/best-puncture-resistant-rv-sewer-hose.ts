@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pinholes and punctures are the failure that turns a sewer dump into a mess, so this guide ranks six options by how their listings describe puncture resistance. The group runs from a 20 foot Lippert Waste Master system to short TPE sections and a repair coupler.",
   "Each pick is judged by the wall material and construction named, and by what a puncture would cost you to fix. A repair coupler matters here because a damaged hose can often be shortened and rejoined."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41C-scCHmjL._SL500_.jpg";
 

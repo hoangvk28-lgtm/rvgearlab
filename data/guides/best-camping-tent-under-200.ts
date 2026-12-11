@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $200, camping tents split into two groups: light backpacking shelters and big family car-camping tents. The price lets you pick a good one in either group, as long as you match the tent to the trip.",
   "These five span from a 1 or 2 person ultralight to an 8 person screen-porch tunnel. They are ordered by how clearly the listing proves its weather and size claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

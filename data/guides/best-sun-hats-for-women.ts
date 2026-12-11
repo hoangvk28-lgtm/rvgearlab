@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good sun hat does three jobs: shade the face and neck, stay on in wind and fold flat enough to travel. Brim width, a chin strap and a ponytail opening decide whether a hat gets worn or left in the car.",
   "Six women's sun hats are compared on brim size, fabric, UPF claims and packing. They span straw beach hats, a quick-dry hiking hat and ponytail visor styles, so the list covers trail, pool and park."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 24 volt air conditioner runs from a 24V battery bank or vehicle system instead of 120V shore power, which is why it shows up in vans, trucks and off-grid builds. The decision is rarely brand, because the biggest risks are voltage mix-ups between 12V and 24V wording, BTU claims that differ within one listing, and installs that assume a certain roof or cab.",
   "These six picks are listed as 24V DC units, and each is compared on stated BTU, compressor, noise and mounting style. Several listings mix 12V and 24V language, so the guide treats voltage confirmation as a first step rather than a footnote."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4105uTr-x-L._SL500_.jpg";
 

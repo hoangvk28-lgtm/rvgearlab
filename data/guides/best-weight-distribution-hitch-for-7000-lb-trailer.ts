@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A loaded 7,000 lb trailer typically puts 700 to 1,050 lb on the ball. Four kits here are rated 8,000 lb or more, one is rated only 4,500 lb and one entry is a hardware kit, so ratings matter more than usual on this list.",
   "The picks are ranked by how well their stated ratings cover a 7,000 lb trailer and a tongue weight in that range. A hitch rated below the load is not a safe pick even if the listing is for a weight distribution hitch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31U+J5WC1yL._SL500_.jpg";
 

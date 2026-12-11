@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No rooftop tent listing here names the 4Runner, so these three are universal crossbar-mount hard shells. The fit comes down to your roof rack's dynamic load rating and its width, neither of which the listings state.",
   "Check your rack manual and measure the crossbars before you order. The three picks are all hard shells, ordered by how complete the package is, how tall they open and how many people they sleep."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

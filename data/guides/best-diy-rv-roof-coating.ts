@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A DIY roof coating job is rarely about the coating alone. You also need a cleaner, a primer for some membranes, seam sealant and the right roller, and a pail that covers fewer square feet than it seems. This guide ranks six options by the real total a weekend project demands.",
   "The picks range from a boxed kit with cleaner, primer, sealants and roller to single gallons and a 5 gallon commercial pail. Each is compared on coverage, substrates the listing names, whether primer is called for and how long before rain, and none of them repairs rotten decking or failed seams."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vL8HVZcIL._SL500_.jpg";
 

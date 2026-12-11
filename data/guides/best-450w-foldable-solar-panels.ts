@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Very few foldable panels state a 450W rating, so this guide covers the two 450W ZOUPW designs and the nearest fold-up blanket, a 400W Renogy. At this size the key question is not just watts but whether your station accepts a 40 to 60V input.",
   "The three options were compared on stated wattage, how they fold or pack, voltage window, shade handling, weight and the stations named as compatible. Treat it as a short list for large stations rather than a broad field."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

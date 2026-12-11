@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A kid's hiking pack has to be small enough to sit on a child's back without pulling at the shoulders, and light enough that it never turns a hike into a chore. Size matters far more than features here.",
   "The five packs below are all kid-scaled, from a 1.5L hydration pack to a 20L school-and-trail pack. They are ranked by how well their listed size, straps and safety details match a young hiker."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

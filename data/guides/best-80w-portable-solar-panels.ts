@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Eighty-watt portable panels are a small niche, so only a few listings name that exact figure. This list leads with the three true 80W units and adds the nearest-fit 100W panel as a clear step up.",
   "Each pick was sorted by the listed wattage, port types, folded weight and cell technology. The point is a panel that tops up a power bank or small station without the weight of a suitcase."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

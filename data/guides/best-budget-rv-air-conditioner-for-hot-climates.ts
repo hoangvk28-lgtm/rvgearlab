@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this guide leans on headroom rather than the lowest sticker. We looked for units with a comfortable capacity margin, a fan that moves a lot of air, and a power source that suits long midday runs, whether that is a campground pedestal or a big lithium bank. Several picks run from the 12V house battery, which changes the math on how long cooling can last when the sun is high and shade is scarce. Reading the listing for stated runtimes is therefore as important as reading the BTU line.",
   "The five units below span the entry of the budget range to a name-brand pick with serious airflow. We evaluated them from product specs, comparing cooling capacity, noise, housing material and the stated battery runtimes. Each pick is positioned against its neighbors so you can see what a step up buys, and who should stop early to keep the rest of the budget for shade, insulation and a bigger battery bank. We ordered them on specs and mechanisms, never on popularity, so the ranking stays checkable by anyone who reads the same listings and compares the same stated numbers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31CL-L4q20L._SL500_.jpg";
 

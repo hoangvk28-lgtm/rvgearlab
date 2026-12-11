@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bivy under $100 is a waterproof shell that wraps your sleeping bag, and the price range separates light mummy covers from heavier military-style shells and one full bivy tent. The five here run from about $37 to just under $100.",
   "The ranking asks what each extra twenty dollars buys: a stated waterproof rating, a lower weight, or a bug net and frame. The top spot goes to the best mix of protection and weight, and the others are placed by the camper they fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

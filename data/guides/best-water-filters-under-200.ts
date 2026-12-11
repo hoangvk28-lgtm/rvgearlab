@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars covers the premium under-sink systems, yet very few are priced between $155 and $200, so only four genuinely good options sit under this cap. They range from about $111 to $155, and the guide is about what the last $50 beyond the $150 tier actually buys.",
   "That answer is flow rate, a wider contaminant list and a better-known name. Three of these picks also appear in the $150 guide, since no new product sits near the cap."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

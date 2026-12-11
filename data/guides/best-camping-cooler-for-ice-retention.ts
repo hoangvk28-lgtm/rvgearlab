@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ice retention is the number everyone shops by and few can verify. Listings quote anything from 36 hours to 3 days, and the real answer depends on temperature, how full the cooler is and how often you open it.",
   "These six all state a hold time or describe the insulation that drives it. We compared the claims, the conditions attached to them and the seal and lid design, and flagged where a pick is built for a day rather than a week."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

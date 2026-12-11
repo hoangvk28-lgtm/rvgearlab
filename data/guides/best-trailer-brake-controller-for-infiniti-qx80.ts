@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The Infiniti QX80 shares its tow-harness family with Nissan's Armada, and listings that cover it typically name the 2014 to 2021 model years. If your QX80 has a factory tow package, a connector under the dash accepts a plug-in harness, and a factory-integrated controller would make any aftermarket unit unnecessary.",
   "The five picks are three Rizz-Man controller kits that include harnesses and two harness-only products. Start by confirming the port and your model year, then decide whether you want a controller bundled in or want to choose your own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31rPEIOiITL._SL500_.jpg";
 

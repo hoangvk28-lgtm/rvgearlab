@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Youth bags cover the awkward range between toddler gear and adult bags, roughly ages 6 to 14, when a child is growing fast and an adult bag is too long. The five here differ most in temperature rating and in how well they handle a growth spurt.",
   "Ratings run from 20F to 50F, so the first question is how cold your trips get. After that, check the stated height range and whether the bag adjusts, so it lasts more than one season."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

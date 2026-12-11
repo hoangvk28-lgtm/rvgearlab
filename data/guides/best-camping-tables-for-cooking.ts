@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cooking table has a harder job than a picnic table. It holds a hot stove, a cutting board and a pot of boiling water, so top material, stability and workspace decide whether camp meals feel easy or chaotic.",
   "These five tables suit stoves, griddles and prep work. We compared tabletop material, side shelves and storage, and carry size, because a cook station that is tough but awkward to pack stays home."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $30 you can buy a 20,000mAh bank that recharges a phone four or five times, or a slim 10,000mAh bank that disappears into a jacket pocket. The six picks here run from about $10 to $30 and all stay inside airline limits.",
   "Price differences at this level come down to charging wattage, built-in cables and build quality. The notes below explain where the $10 banks cut corners and what an extra $20 actually buys."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

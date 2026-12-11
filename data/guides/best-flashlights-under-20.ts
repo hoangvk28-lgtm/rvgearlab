@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars buys a good camping flashlight and often two or four of them in one pack. The six picks here run from a $8 two-pack to a $17 four-pack, and all of them have a zoomable beam or a rechargeable battery.",
   "I ranked them by usable features per dollar, then by water rating, mode count and how many lights come in the box. The notes explain why a lumen number alone tells you little and where the cheapest packs cut corners."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

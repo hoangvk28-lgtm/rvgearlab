@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 6 inch drop suits many stock-height trucks and mid-height trailers, which makes it the most common drop for weight distribution hitches. The five picks here share that drop, so the choice comes down to rating, shank size and how the sway control works.",
   "Three are Andersen hitches with a friction cone and tension chains, and two are Weigh Safe True Tow hitches with an adjustable anti-sway head. Each entry says what the listing states about ratings and brackets, and where to confirm fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31QdetzAhsL._SL500_.jpg";
 

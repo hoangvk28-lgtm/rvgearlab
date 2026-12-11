@@ -6,7 +6,7 @@ export const mainKeyword = "best rv solar panel kit with inverter";
 export const introParagraphs = [
   "Most solar kits stop at panels and a controller, so an AC outlet means another purchase. These three put an inverter in the box, which is what you want for a coffee maker, laptop charger or small microwave. The catch is that inverter size, battery capacity and array watts rarely line up, so we compared how long each kit can really run AC loads and how fast it refills."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51v8xQPtykL._SL500_.jpg";
 

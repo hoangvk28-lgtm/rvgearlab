@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few good hammocks sit between $25 and $50, because the sub-$30 hammocks already cover the basics and the next jump is to full sets near $70. Only three clear the bar here, and they differ on net, spreader bar and weight.",
   "That is a short list on purpose. The Wise Owl is the one pick priced above $30, and the other two are budget hammocks that keep their place because they fit specific needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

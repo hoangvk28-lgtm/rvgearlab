@@ -6,7 +6,7 @@ export const mainKeyword = "best 7500 watt inverter generator";
 export const introParagraphs = [
   "Seven and a half thousand watts is a peak number on every listing here, and the running figure sits between 5100 and 6300 watts. That gap matters for an RV, because a 30A rig tops out near 3600 watts and a 50A rig near 12000 watts. This guide sorts four options by documented running watts, the outlet that fits your cord, and fuel choice. One listing is a true inverter and two are open frame or portable designs, so the label is checked rather than assumed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51zAI+DV9SL._SL500_.jpg";
 

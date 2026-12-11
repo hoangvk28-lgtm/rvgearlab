@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 110 volt water pump runs from shore power or an inverter and replaces a 12 volt pump or boosts pressure from a tank. The two numbers on the label are flow in gallons per minute and the shut-off pressure, and neither tells you what your RV's plumbing can take.",
   "Five picks are 110 volt AC diaphragm pumps from 45 to 70 PSI and one is a 12 volt pump that shows up in the same results. Do not run residential-level pressure without confirming your RV plumbing and fixtures can tolerate it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41u+2VhIPDL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Removable fittings let you add a rinse, cap or adapter only when you need it. They keep the permanent hose setup simple while giving you a way to flush, seal and tighten.",
   "Six products are compared by role, from tank rinsers to a sewer cap, a flexible seal and wrenches. Read each listing to see the exact size, since 3 inch bayonet parts do not fit other styles."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41dORXQ2luL._SL500_.jpg";
 

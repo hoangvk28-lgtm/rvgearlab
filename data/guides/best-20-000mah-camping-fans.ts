@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20,000mAh battery is the common middle size for camping fans, big enough for a night or two on low and small enough to keep the fan light. The label tells you little by itself, because runtime swings widely with speed, motor and extras like lights.",
   "Four fans list a 20,000mAh pack, and a larger 40,000mAh fan is added as a clearly labeled step up. They were sorted by listed runtime on low and high, airflow, mounting options and power bank ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

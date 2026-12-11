@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100 watt panel is a nameplate number, not a daily harvest. That rating is measured in a lab at 1,000 watts per square meter of light and 25°C cell temperature, and a roof in July runs far hotter. Multiply 100W by 3, 5 and 7 peak sun hours and you get 300, 500 and 700 watt-hours as a ceiling. Once wiring, heat and controller losses take roughly a quarter (our estimate, not a listing claim), the usable figures fall to about 225, 375 and 525.",
   "We compared six 100W options priced from $49.99 to $139.95 on cost per watt, physical footprint, what is in the box, and whether the listing lets you work out a real daily number. One of the six is a pair of panels, two are bare panels at very different prices, and three arrive with a controller, so the right pick depends mostly on what you already own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zl4REf4lL._SL500_.jpg";
 

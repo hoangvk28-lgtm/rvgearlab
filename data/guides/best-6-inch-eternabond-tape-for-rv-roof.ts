@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six inch tape is the wide option for big tears, large seams and areas where a narrower roll leaves too little overlap. It costs more per foot, so check the width and color before buying.",
   "Six rolls are compared here, from EternaBond RoofSeal in black or white to butyl tapes. One listing sells an 8 inch title but mentions 6 inches in its bullet text, so confirm size before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31NncQAQ8LL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable grill needs to light fast, cook evenly and fold small enough for a trunk. Propane tabletop models do that best, while charcoal and electric grills fit specific situations.",
   "At RV Gear Lab, we compared six grills by fuel, cooking area, burner output and setup. They run from a compact 14 inch charcoal grill to 20,000 BTU two-burner models, so pick the fuel and size you can actually carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down is the usual choice when three-season warmth has to fit a pack, and four mid-priced mummy and semi-rectangular bags qualify here. A synthetic bag that appeared in the raw search results was dropped, since it is not a down bag.",
   "Fill power, printed weight and any temperature figures are what separates these four, and each listing varies in what it prints. Read the verdicts for what each states, then match the low end to your coldest night."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

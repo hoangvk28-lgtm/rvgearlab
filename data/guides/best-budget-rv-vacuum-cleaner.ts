@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Spending little on a vacuum changes the trade. You give up long run times, a bagless cyclone and a full-width floor head, and you gain something a camper needs far more: a tool that is light, quick to grab and cheap enough that it will not hurt to leave in a rig that sits in storage over winter. The entry picks are battery or USB-C powered, the mid picks add wall docks and washable filters, and the corded options trade independence for steady power.",
   "Before choosing, decide where the vacuum gets its power. A cordless battery model runs anywhere, including a dry campsite with no hookup. A corded unit needs shore power, a generator or an inverter close enough for its cable to reach. The picks below are ordered by their listings, from the most expensive docked handheld to the lightest, cheapest battery unit, with the reasoning for each step spelled out so you can stop at the right place."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31WtoZYBB5L._SL500_.jpg";
 

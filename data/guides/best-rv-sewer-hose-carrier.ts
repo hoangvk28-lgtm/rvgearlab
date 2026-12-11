@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sewer hose carrier keeps the hose out of the basement and off your cargo. These six picks include a bumper-mount aluminum carrier, three adjustable tubes, a hose bag set and a kit with a built-in support.",
   "They are compared by how they mount, how much hose length they fit and how they lock or vent. Adjustable telescoping tubes suit different hose lengths, while a fixed carrier suits a fixed setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31K5e6j+7tL._SL500_.jpg";
 

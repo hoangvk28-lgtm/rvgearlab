@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars buys real comfort in a sleeping pad: three inches of self-inflating foam, a six-inch double, or a foam mat light enough to carry. The five here run from about $27 to $56, and the right one depends on whether you drive to camp or walk.",
   "The ranking weighs thickness, width and packed size against price, with the top spot going to the pad that gives the most comfort per dollar. The foam mats are placed by weight and durability, and the wide inflatable by who shares the tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

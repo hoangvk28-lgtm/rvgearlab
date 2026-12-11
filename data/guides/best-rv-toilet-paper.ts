@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The two numbers that matter most are ply and sheet count. A 1-ply tissue puts less paper into the tank per wipe and tends to break down quickest, while 2-ply and 3-ply trade some dissolve speed for comfort. Every pick here is sold as rapid-dissolving and septic safe, so the choice is how you balance softness against how fast the paper breaks down.",
   "We compared the six on ply count, roll and sheet quantity, additives such as dyes and fragrance, and the dissolving claims each listing makes. The list starts with the best all-round roll and finishes with the small travel packs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RPTv1ma9L._SL500_.jpg";
 

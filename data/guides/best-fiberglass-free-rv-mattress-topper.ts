@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The catch is that many product pages never mention fiberglass at all, and a certification such as CertiPUR-US covers the foam, not necessarily the fire barrier in the cover. A trustworthy pick says outright that it is free from fiberglass, names the foam certification, and explains how the cover stays on. In an RV you also need a size that matches a short, narrow bed and a topper that does not creep around on the road.",
   "These two picks both state that they are made without fiberglass. They differ in size, thickness, cover design and price, so the guide is organized around those differences: which one fits a full RV bed, which suits a bunk, and how to decide if the extra money buys useful features. Settle the bed size question first, because that alone decides which of the two toppers you can use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51VbKK8tpkL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ninety watts is enough to run many laptops, which is why a 90W bank earns a place in a camper's kit. Every listing here pairs that output with a 20000mAh cell, so the choices come down to cables, port layout and recharge speed.",
   "Four distinct models were compared from two brands, each sold in more than one listing variant. The ranking looks at the cable setup, number of USB-C and USB-A ports, recharge claims and how clearly each listing names its limits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

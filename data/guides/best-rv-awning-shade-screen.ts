@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Size is the part that trips people up. A front screen has to be slightly shorter than the awning fabric and tall enough to reach the ground, while a side shade must match the arm and the pitch of the awning. This list covers two Dulepax front screens, a SHADEPLUS front screen, two compact side shades and one full screen room.",
   "Picks are ordered by how well they solve the common case, a black mesh panel that can be hung quickly by one person. The screen room sits at the end for owners who want enclosed living space and have the budget for a custom-made product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51W1CsKS89L._SL500_.jpg";
 

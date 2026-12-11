@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Battery charging is a different job from running gear, because the panel must charge a battery slowly and safely over hours. That favors a panel with a built-in controller for 12V batteries, or a small USB panel for power banks.",
   "Four panels fit, from a 6W USB panel up to a 30W foldable. They were compared on controller protection, battery types named, panel build and output ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

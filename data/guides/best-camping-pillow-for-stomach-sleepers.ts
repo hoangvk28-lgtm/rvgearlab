@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Stomach sleeping puts the head face down, so even a medium pillow forces the neck upward. At camp the best pillow is one thin enough to barely lift the head.",
   "This list ranks pillows by how little they lift the head and how well they compress. A true flat pillow leads, and taller ones follow with a note about when to flatten them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv vent fan";
 export const introParagraphs = [
   "An RV roof vent fan swaps stale air for fresh and helps keep a camper cool, but only if it fits the standard 14 by 14 inch roof opening. These five 12V fans range from a rain-sensing automatic unit to simple manual models. They are compared on airflow, speed steps, control style and noise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NjfZI5UhL._SL500_.jpg";
 

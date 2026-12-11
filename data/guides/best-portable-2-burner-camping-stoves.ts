@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable means different things: a suitcase-style fold, a carry bag, or just a latch. The five here range from a 10,000 BTU thin fold to a 30,000 BTU foldable, and one Coleman as the full-size benchmark.",
   "We ordered them by how well the page documents folded size and what is in the kit. Cook outdoors only, with the stove on a stable, level surface."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

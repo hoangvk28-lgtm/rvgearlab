@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For car camping, packed size matters less, so under $100 the question is how thick the pad is and how easy it is to use. Thickness decides comfort, while the material decides whether it survives a few seasons.",
   "These six pads cover foam rolls, foot-pump air pads and one foil sheet. They are ordered by comfort per dollar for campers who drive to the site."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

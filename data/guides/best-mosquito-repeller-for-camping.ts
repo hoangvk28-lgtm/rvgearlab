@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four picks here mix approaches. One is a heat-activated patio shield with a stated 15 foot zone, one is a rechargeable fan-driven device with plant oil cartridges and a listed range of up to 30 feet, and two are scented balls hung in pouches. Zone size, power needs and refill life separate them more than the brand names do.",
   "We evaluated each listing for repellent type, stated zone or range, run time per refill and how it is powered. Fragrance-based products rely on airflow and conditions, so treat their claims modestly. Read the product label for safe use, and use outdoor-only devices only outdoors. Because the two approaches behave differently, we kept the comparison to what each listing actually states: a zone, a range, a duration or a refill count."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GyMeiwL3L._SL500_.jpg";
 

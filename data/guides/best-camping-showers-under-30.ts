@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars crosses the line from gravity bags to rechargeable pump showers. Three battery kits at about $23 to $27 give real pressure from a bucket of water, while two solar bags at $10 to $14 stay as the no-power fallback.",
   "They were compared on rated runtime, battery size, spray modes, waterproofing and kit contents. The ranking rewards the shower that gives the best pressure and run time for the money, and the solar bags are scored as the cheap, power-free alternative."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

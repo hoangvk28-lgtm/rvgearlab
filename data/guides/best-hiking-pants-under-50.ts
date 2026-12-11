@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars sounds tight, yet every pair below costs well under that, so the spread inside this list is about fit and features rather than price alone. The real gaps are fabric stretch, whether UPF is stated, how the pockets close and whether the brand offers petite or tall lengths.",
   "Three are women's cuts and three are men's, and each name carries the gender label so you can jump straight to your fit. Picks were compared on what the listings spell out, with silence on a spec treated as a reason to check before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

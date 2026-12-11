@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 60A MPPT controller passes about 720W on 12V, 1440W on 24V and 2880W on 48V, and what sets these units apart is the PV window, the parallel options and the cold-weather features. This guide compares six listings from a low-temperature-cut-off RV unit to a 230V-input controller that covers 12V to 96V.",
   "This guide quotes stated PV caps and efficiency numbers only and flags the thin listings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rOiabbZ3L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cabin tent trades the curved dome roof for near-vertical walls, and that one shape change is why you can stand at the bed, set up a cot or change clothes without crouching. This guide looks at what separates one cabin from another once the walls are straight.",
   "Three instant cabins made the list because each one lists a real standing height, a pitch time and a packed size. Pole-by-pole cabins from big-name brands sit in the sibling guides by size, so this page stays on grab-and-go models."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

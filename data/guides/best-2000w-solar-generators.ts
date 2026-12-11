@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2000W solar generator is the sweet spot for running a coffee maker, microwave or small space heater off-grid, but the label hides big differences. Some pair a 1,000Wh battery with a 100W panel, while others carry nearly 1,800Wh and leave the panel as an optional extra.",
   "Five models made the cut, four with a 2000W-class rated output and one 1000W unit that peaks at 2000W for lighter use. They were ordered by how much usable energy and recharge speed each listing states for the price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

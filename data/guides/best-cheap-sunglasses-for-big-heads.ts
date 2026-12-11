@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Standard sunglasses squeeze a large head, press into the temples and slide down the nose. Frame width, measured across the front in millimeters, is the number that decides whether a pair is comfortable.",
   "Only three picks here state an oversized frame width: the WILDZEN at 158mm, the MAXJULI at 154mm and the WISTON at 149mm. The KALIYADI and DEMIKOS list no frame size, so they are flagged as partial fits for wide heads."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

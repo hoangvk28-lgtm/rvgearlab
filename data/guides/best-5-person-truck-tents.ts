@@ -7,7 +7,7 @@ export const introParagraphs = [
   "One listing here is sold as a 5 person truck tent, and the others are bed tents for 2 or 3 sleepers. A truck bed cannot hold five, so the five-person claim points to a larger ground tent that attaches to a vehicle.",
   "Measure your bed and check your cab and bed configuration if you plan to use the bed. Picks were ordered by how directly they speak to five sleepers, then by bed-length range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

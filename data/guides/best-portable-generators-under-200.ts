@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars is the first price where a real gas inverter generator shows up beside the battery stations, and it changes the question. Do you need hours of power, or quiet, clean, indoor-safe power for small gear?",
   "The five picks run from about $100 to $200. Two are gas inverter generators with 1500W and 2450W, and three are battery kits and stations, and the notes explain who each suits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A four-point hitch resists sway at several contact points built into the head and frame brackets, so there is no separate bolt-on sway bar to set up. It is a weight distribution hitch first, which means it also levels the tow vehicle, and that shapes every buying decision below.",
   "The six picks are ordered by how clearly each listing states its ratings and what comes in the box. Because tongue weight rating decides whether a hitch rides smoothly or stiffly, each entry says plainly where the rating is stated and where you should confirm it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31cv2MHxAmL._SL500_.jpg";
 

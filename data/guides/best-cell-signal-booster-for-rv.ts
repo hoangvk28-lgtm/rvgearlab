@@ -6,7 +6,7 @@ export const mainKeyword = "best cell signal booster for rv";
 export const introParagraphs = [
   "An RV cell signal booster only helps if it fits how you travel, and parked boondocking rigs need different gear than a rig that must keep a signal while rolling. This hub roundup sorts boosters by antenna type, indoor coverage and installation burden so you can match a kit to your actual routine. We compared listing specs, antenna styles and warranty terms rather than headline claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51LQPSZn81L._SL500_.jpg";
 

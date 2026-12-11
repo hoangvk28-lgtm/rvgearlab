@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A foam cannon turns soap into thick clinging foam, which suits a tall RV because it dwells on the sidewalls longer than a bucket wash. The catch is that most cannon soaps clean and do not wax, so this page separates foam-ready soaps from true wash and wax products.",
   "Two soaps, Turtle Wax Pure Wash and Chemical Guys Maxi Suds II, name foam cannons directly. The other four are wash and wax products that wash by hose end or bucket, and each entry says how it fits a cannon workflow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4118x1Z8NUL._SL500_.jpg";
 

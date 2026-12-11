@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV extension cord is a different animal from a household cord: it needs TT-30 ends and heavy 10 gauge wire to carry 30 amps. Length matters too, since every extra foot adds voltage drop and a bulkier cord to store.",
   "Three 30 amp RV cords at different lengths make this shortlist, from 10 ft to 75 ft. A 50 amp rig needs an adapter or a different cord, and the picks here are strictly TT-30 to TT-30."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

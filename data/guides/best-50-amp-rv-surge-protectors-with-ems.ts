@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 amp RV draws up to 12000W across two hot legs, so a surge protector for that service needs both a joule rating and a way to cut power when voltage goes wrong. Five models are covered, from a Bluetooth smart unit to budget units with large displays.",
   "The units were compared on stated joules, auto shutoff, fault detection, display, ingress rating and warranty. Joules measure how much surge a unit can absorb, while cutoff and fault checks protect against bad pedestal wiring, so both matter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling opens up straight-aisle designs, awnings and longer-bed sizes that the sub-$100 models lack. The right tent here depends on your bed length, since each model is cut for a narrow size range.",
   "Five truck tents made the list, ranked by value and fit. Prices run from about $60 to $126, and each earns its place with a clear edge."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

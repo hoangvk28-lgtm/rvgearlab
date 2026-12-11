@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1000 lumen lantern lights a whole campsite table or a large tent, so the useful differences are the power source, the light color and whether it can charge a phone. Three of the four run on D cells or AAs, and one is rechargeable with solar.",
   "Four lanterns were compared on stated lumens, power source, runtime figures, water rating, light modes and extras. One lists up to 1200 lumens and is included as the closest higher-output match."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

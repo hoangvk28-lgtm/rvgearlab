@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No double bag on Amazon prints a 10 degree label, so this guide uses the closest cold-weather doubles: two bags labeled 0 degree and one that lists comfort at 30F. Each sleeps two adults, and each is meant for car camping rather than carrying.",
   "Only three listings were a genuine fit, so the choice comes down to weight, shell fabric and how the bag splits. We compared each on size, insulation weight and what the listing says about warmth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

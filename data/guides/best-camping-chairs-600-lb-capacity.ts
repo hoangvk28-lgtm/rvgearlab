@@ -6,7 +6,7 @@ export const mainKeyword = "best camping chairs 600 lb capacity";
 export const introParagraphs = [
   "A 600 pound camping chair is usually a wide directors or quad chair built for big and tall sitters. This guide compares five heavy duty chairs rated at 600 pounds or more by seat width, side tables and padding. Most picks are oversized, so check your storage space."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

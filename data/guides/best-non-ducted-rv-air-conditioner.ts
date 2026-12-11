@@ -9,7 +9,7 @@ export const introParagraphs = [
   "The six picks cover the range. The FOGATTI 16K is a non-ducted heat pump with a 14.25 inch cut-out and a 43 dB rating. The RecPro 15K is a heat pump that works ducted or non-ducted. The LAOFINA 18,000 BTU is the largest and also the most affordable high-capacity unit. The RecPro 13.5K is a cooling-only unit. The EROMMY is a 12V DC unit for vans and small campers. The Dometic Air Distribution Box is an accessory, not an air conditioner, and suits existing Dometic installs.",
   "We evaluated each unit on BTU capacity, heating ability, stated noise, power type, installation fit and price, using manufacturer specs and the issues owners report. The verdicts below rest on documented specifications and the weight of owner reports. Before ordering, measure your roof opening, note whether your ceiling uses a ducted or non-ducted setup and check the amp rating of your generator or shore connection, since these three facts decide whether any unit on this page is a straight swap. A unit that arrives and does not fit is expensive to return, since roof air conditioners are heavy and bulky and carriers often add large freight charges."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417gAerrmWL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV rooftop air conditioners are sold in a few size classes, and a unit actually labeled 20,000 BTU is rare. This guide ranks the largest units sold with 15,000 to 18,000 BTU labels, so a large trailer or fifth wheel can see what the top size class really offers.",
   "Because BTU labels are maker ratings and not directly comparable between brands, the ranking weighs noise, heat pump support, install type and power requirements alongside capacity. A bigger number only helps when the power supply and roof can handle it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41D6ubi4FPL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Extreme cold is not a fashion setting. Below zero, a boot needs a stated temperature rating, a removable multi-layer liner and a shell that keeps meltwater out, or your feet go numb long before the day ends.",
   "Every pick here states a cold rating or a heavy insulation system. They were ordered by how clearly the listing documents its warmth, how the liner and shell work together and how easy the boot is to cinch with gloves on."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

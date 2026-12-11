@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this shortlist mixes two kinds of product and labels them honestly. The SureCall Fusion2Go 3.0 is a cell signal booster, and the KUMA Connect PRO is a cellular router kit with its own antenna. The other four are antennas you add to something you already own: a Sierra Wireless dome for an RV55 router, a weBoost antenna for weBoost boosters, a TravlFi antenna for LTE routers and a WiFi-only eifagur. Knowing which bucket a product falls into is half the buying decision. Each product is placed in one bucket or the other.",
   "To compare the six we read their listing specs, grouping them by what each one connects to and placing each against a named sibling. An antenna cannot create a signal and cannot fix an amplifier that does not suit your carrier, so compatibility came first. Prices are described by position in the shortlist, with the step up tied to what the hardware adds. Compatibility came ahead of every other score because a mismatched antenna is a wasted purchase, however good its gain looks on paper. Scores are editorial assessments, not measurements."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51k6Cn0mFUL._SL500_.jpg";
 

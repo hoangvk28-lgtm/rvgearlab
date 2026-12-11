@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down earns its place on the trail by giving the most warmth for the least weight and packing smaller than any synthetic bag. The trade is that down loses loft when wet, so a down bag asks for a dry sack and a bit of care.",
   "Five down bags are compared here, from a short 1.3 lb ultralight to a 550 fill power bag with ISO ratings. Duplicate SYWSKW listings were counted as one pick, and several bags print no temperature figure, which is noted wherever it applies."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

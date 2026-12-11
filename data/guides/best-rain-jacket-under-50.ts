@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50, the question is not which rain jacket is best but which one is honest about what it does. Cheap shells range from a disposable-feeling non-woven layer to a proper hooded jacket with a drawstring hem and carry pouch.",
   "All six sit far below the ceiling. They were compared on stated waterproofing, windproofing, hood and hem adjustment, packability and the care limits the listings name."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

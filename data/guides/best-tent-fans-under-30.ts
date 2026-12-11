@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars opens up tent fans with different jobs: ceiling-style fans with big batteries, lantern fans that double as a light, a misting fan and a solar-charging unit. Pick by how you camp, since a fan that suits a family tent can be pointless in a hammock.",
   "Five fans make the list, ordered by how well each solves a common camping problem. The first is the best all-round fan to hang overhead."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

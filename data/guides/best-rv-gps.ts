@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV GPS is really a choice between a purpose-built RV navigator, a budget truck GPS with vehicle profiles, and your phone. The deciding features are whether you can enter height, weight and length, how maps update, and whether a campground and RV park directory is built in.",
   "This hub ranks six dedicated units and explains what separates them, without promising any route is safe. Any device can be wrong about a bridge or a restriction, so verify posted signs and clearances yourself regardless of which you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51WEIVw6+7L._SL500_.jpg";
 

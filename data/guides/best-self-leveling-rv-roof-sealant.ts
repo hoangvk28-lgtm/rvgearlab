@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A self-leveling sealant earns its name by flowing out flat, which makes it ideal for horizontal laps and a hazard on anything vertical. The useful comparisons are tube count per pack, color, stated elongation, and which roof membranes each listing names.",
   "This guide ranks six on those points. Self-leveling sealant is for horizontal joints only, so a pick here is wrong for sidewalls, and none of these products repairs soaked decking or a split membrane."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51zUtkieFVL._SL500_.jpg";
 

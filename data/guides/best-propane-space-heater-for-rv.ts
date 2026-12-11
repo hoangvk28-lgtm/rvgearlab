@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Propane heaters are popular for RVs because they run without shore power, but they burn fuel in the cabin, and that changes everything about how you use them. Carbon monoxide, oxygen use and moisture are real risks, and a heater listed as ventless is still not a sleeping heater.",
   "The six picks include two ventless wall heaters, three portable radiant heaters and one small outdoor heater. Use each only as its maker allows, keep fresh air coming in and put a carbon monoxide alarm in the cabin, and check your RV maker's rules and local codes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31OKvPkpb6L._SL500_.jpg";
 

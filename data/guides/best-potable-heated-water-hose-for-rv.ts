@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A heated hose is also a drinking-water hose, so the important question is what the listing actually documents about potable use. Only one of these names NSF/ANSI 61, and the others rely on lead-free, BPA-free or food-grade wording.",
   "Six hoses from 15 to 30 feet run from the Camco with NSF/ANSI 61 and CSA lead-free certification to RVGUARD units with a stated 47 degree F thermostat turn-on. Freeze ratings are conditional on insulation, wind and fittings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ZHPcHxF4L._SL500_.jpg";
 

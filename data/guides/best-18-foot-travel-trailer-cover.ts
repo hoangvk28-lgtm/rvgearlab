@@ -6,7 +6,7 @@ export const mainKeyword = "best 18 foot travel trailer cover";
 export const introParagraphs = [
   "An 18-foot travel trailer sits right on the boundary between cover size ranges, so the first question is whether to buy a 16-18 foot cover or step up to 18-20 feet. This list compares both, ranking each on fabric layers, wind strapping, ventilation and access panels. Overall length including the tongue and ladder is the number that decides fit, and each pick is described with its stated size range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51E0cWDGydL._SL500_.jpg";
 

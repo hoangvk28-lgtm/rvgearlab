@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget buyers can land a genuine 40 amp MPPT unit for far less than the brand-name Rover that most roof guides recommend. What the savings remove is easy to name: a rugged enclosure with published cold-weather behavior, a polished app, and in the cheapest case the high-voltage input that makes MPPT worth having. What stays is the part that does the work, a tracked charge into a 12 volt or 24 volt battery at up to 40 amps. For a trailer with a modest roof, that is often all the controller needs to be.",
   "We compared listings on the specs that decide whether a unit survives a real roof: the stated maximum PV input voltage, tracking claims, supported battery chemistries and how the settings are reached. Each pick below states its own 40 amp rating, and the ordering reflects who should stop at this price and who should step up. Where a listing leaves a spec unpublished, the entry says what to ask before ordering, so a gap never turns into a surprise on installation day or on the first frosty morning of the season."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31vARSSsdJL._SL500_.jpg";
 

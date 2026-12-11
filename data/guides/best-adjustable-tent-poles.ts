@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Adjustable tent poles are telescoping props for tarps, awnings and shelters, and the six sets here reach anywhere from about 6.7 feet to 9.2 feet. What separates them is the lock, the section count, the diameter and the tip cap.",
   "I compared height range, locking method, alloy and weight, plus how each set protects the fabric it holds up. Every set is sold as a pair or more, so the picks differ mostly in how heavy a load they are built for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

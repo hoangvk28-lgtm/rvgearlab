@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Eight-person instant tents are a narrow field, and the four listings here include a family cabin, a budget cabin, a 4 or 8 person dual-size model and an SUV tent. Capacity wording varies, so the first read is how many sleepers each really holds.",
   "They were compared on floor size, height, setup method and weather build, with notes where capacity is a maximum rather than a comfortable number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

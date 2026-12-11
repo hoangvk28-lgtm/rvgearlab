@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV vacuum has to fit a storage bay, run on the power you have and still pick up crumbs from tight spots. This guide sorts the picks by power source: a central vacuum kit, a wall-mounted cordless stick, a corded shop vac and three plug-in or 12V handhelds.",
   "None of these are RV-only products except the RecPro kit, so the entries say which are home or car vacuums and what that means for an RV."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417bhVg8ffL._SL500_.jpg";
 

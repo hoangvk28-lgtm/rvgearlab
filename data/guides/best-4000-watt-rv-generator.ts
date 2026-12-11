@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4,000 watt generator sounds like it would run a 30 amp trailer with room to spare, but the plug tells a different story: 30 amps at 120 volts is 3,600 watts, so about 400 watts, roughly 3.3 amps, of a true 4,000 watt generator cannot leave through the TT-30 plug and is only usable on the 20 amp outlets. That is the first thing to know before paying for the extra wattage. The second is that plenty of listings titled 4000W are rated at 3,200 running watts with 4,000 as a peak, which is a lower class.",
   "We kept only generators whose listing gives 4,000 as a rated or running figure, which excludes the many 4,000 peak models, and found five between $329.99 and $647. Two are WEN dual-fuel and gas models, and three are open-frame inverter generators that list 5,000 peak and 4,000 running watts. The picks differ more in fuel, noise, plug and support than in power, so that is how the comparison is organized."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ja7YiNicL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here come in two designs. The Bonuci, keenkee and ALLWIN are double roller catches, where two spring loaded rollers grip a spear shaped striker on the door, while the Helonge and Gnellkoor are push style latches built around a pull force rating or a travel focused design. Roller catches hold with a defined click, and push latches give a flush, no handle feel, so the choice shapes how the door feels in daily use.",
   "We compared each on how firmly it holds, how it mounts, how many pieces come in the pack and how well it suits a typical RV door. A latch that holds in a driveway but fails at highway speed is no use, so retention was the main test."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ymW34DA8L._SL500_.jpg";
 

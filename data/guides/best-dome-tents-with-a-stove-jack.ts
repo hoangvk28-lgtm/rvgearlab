@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dome tent with a stove jack lets you run a wood stove inside a freestanding shell, which changes the job completely: heat-safe fabric around the port, a floor you can leave out and enough wall area to keep canvas and nylon away from the pipe. Three domes qualify, from a 1 to 2 person backpacking hot tent to a 4 to 6 person family shell.",
   "They were ranked by how clearly each listing describes the jack, the stove position, the snow skirt and the waterproof rating. Stoves are sold separately on all three, so the picks are judged on the shell alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

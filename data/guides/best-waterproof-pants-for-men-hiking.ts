@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof pants for hiking come in two very different forms: true rain overpants and stretchy trail trousers with a water-repellent finish. The label often says waterproof for both, so the details behind the word matter.",
   "This list sorts the two types honestly. The 33,000ft overpants are the only sealed membrane option, while the other four are water-resistant or treated trail trousers that suit light rain and splashes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

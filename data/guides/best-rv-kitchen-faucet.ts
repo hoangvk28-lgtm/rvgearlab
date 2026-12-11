@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Most travel trailers and fifth wheels use a two-handle, 8 inch centerset layout with 1/2 inch threaded inlets, while a few newer rigs and many motorhomes with residential-style sinks take a single-handle, pull-down design. The six picks here split along that line: four 8 inch two-handle faucets in metal or ABS, one pull-down single-handle, and one centerset with a swivel brass spout. Spout height, body material and how the supply shanks connect are what separate them.",
   "We evaluated each listing for hole spacing, stated flow rate, materials, spout height and what ships in the box. Where a spec is missing from a listing, we say so as a buying tip rather than guessing, since a faucet that does not match your sink cutout is the single most common reason these get returned."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31OCKGtZYOL._SL500_.jpg";
 

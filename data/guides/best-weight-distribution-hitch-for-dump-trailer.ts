@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dump trailer is heavy, and its tongue weight can change as the load is placed or released, so a hitch must be sized to the loaded tongue weight rather than the empty one. This shortlist runs from a 10,000 lb CURT TruTrack to Equal-i-zer and Andersen kits rated 16,000 lb, with a replacement-parts entry and a switchable-sway Camco.",
   "Ratings are quoted from each listing. Before buying, weigh the loaded tongue weight, since dump trailers vary widely and none of these listings mentions dump trailers by name."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/318TnSnWXJL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids go through jackets quickly, so a good kids fleece is warm, easy to wash and forgiving about stains. Zippers and cuffs matter as much as the fabric, since kids put them on and take them off all day.",
   "The five picks cover mid-weight polar fleeces, a fleece-lined windproof jacket and a deeper 250 gram Columbia. They were compared on fabric weight, wind and water claims, pockets and care."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men's hiking pants under fifty dollars are a crowded field, and almost all of them promise stretch, quick-dry and sun protection. What separates them is how they back up those promises: a stated fabric blend, a named coating, a real inseam menu and pockets that close.",
   "Six pairs made the list, ranging from a Teflon-coated, vented design to a bare-bones straight-leg that costs next to nothing. Comparisons use the numbers each listing gives, and a vague claim is noted rather than repeated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

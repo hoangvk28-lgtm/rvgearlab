@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent sold for six people is really sized for a family day at the beach with chairs and a cooler, not six adults lying flat. The listed floor dimensions, pole thickness and how many sandbags and stakes come in the box tell you more than the headline person count.",
   "Five 6-person beach tents are compared here, covering spring-loaded instant models, a fiberglass-frame tent with snap-on setup and a budget arch design. They were judged on listed dimensions, fabric rating, windows, privacy and anchoring."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

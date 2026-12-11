@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That advantage only exists if the unit really is a tracker. Cheap controllers carry an MPPT sticker on hardware that behaves like PWM, and the tell is in the specifications. A genuine unit publishes a maximum PV input far above battery voltage, ideally with a working window and a tracking efficiency figure, while one that lists neither is very likely PWM with a new label. Every pick below was chosen because its own listing states an 80 amp rating and publishes real input figures that can be checked against the panels you plan to buy.",
   "We compared how completely each listing documents its tracking, then weighed the stated PV ceiling, battery profiles and expansion support. The shortlist runs from a modest 160 volt entry unit up to controllers that print their exact operating window by bank voltage. Use it to buy the harvest you are paying for, rather than the word MPPT in a title, and to decide which tier of documentation your own system actually needs, whether that is a bare ceiling or a full printed window with efficiency figures for both tracking and conversion."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/210OarEjEXL._SL500_.jpg";
 

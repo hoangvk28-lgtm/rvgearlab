@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The one measurement that matters is the fabric width, not the length of the awning box or the arms. Measure the old fabric along the roller, or the distance between the arms center to center, and order the matching size. Brands list the awning length and the finished fabric length separately, such as a 16 foot awning taking 15 foot 2 inch fabric.",
   "The fabrics here run from lighter 18.5 ounce vinyl to a 19 foot RecPro in 16 ounce three-ply material. They are picked for the tough layered builds, the UV claims and how clear the sizing is on the listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415wu2VHBWL._SL500_.jpg";
 

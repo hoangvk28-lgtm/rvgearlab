@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A four-person tent that you actually carry is a trade-off between space and weight, and most listings in this size will not list a trail weight. The things you can compare are the pole material, the waterproof coating, the doors and the packed size, which hint at how heavy a pack it will be.",
   "Five 4-person tents are compared here, from an aluminum-pole freestanding design to budget fiberglass domes. The comparison used listed dimensions, coatings, poles, vestibules and packed measurements, with attention to what each listing leaves unstated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

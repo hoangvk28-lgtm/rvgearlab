@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here are mostly folding tables made to hold 17 and 22 inch tabletop griddles, with stated load ratings from 200 to 350 lbs, plus one wheeled cart and one very small 2 foot table for a compact grill. Heights range from about 10 inches for the small table to about 32 inches for the tallest adjustable one, and folded sizes run from a compact 15.74 inch footprint to a 27 inch wide fold. None of these tables is a substitute for a level, firm piece of ground, so site choice still matters.",
   "We evaluated each listing for the griddle sizes it names, the stated weight capacity, height range, table dimensions, folded size and the extras that make a camp kitchen work, such as shelves, hooks and caddies. Because a hot griddle can be dangerous on an unstable table, we also weighed leg locks and adjustable rails."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HFwIfMpTL._SL500_.jpg";
 

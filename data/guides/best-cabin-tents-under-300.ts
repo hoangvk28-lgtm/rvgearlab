@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $300 the choice is between instant cabins that save time and large hand-built cabins that save money per square foot. Both work, but they suit different campers and different sites.",
   "Six cabins are ranked from the best instant-versus-size balance to the largest floor. Each is judged on stated dimensions, fabric rating, setup effort and what the extra spend delivers over a $200 cabin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Starlink compatibility is claimed by each maker and depends on the dish generation. This list has two generic mini routers that name Starlink, one Ethernet hub for the Starlink Router Mini and one TP-Link travel router that works behind any Ethernet source.",
   "Picks were ordered by how directly each listing names Starlink hardware. The satellite subscription is a separate cost and is not part of any product here."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21gdL2Ha5iL._SL500_.jpg";
 

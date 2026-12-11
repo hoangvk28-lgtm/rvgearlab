@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here run from a 10 quart personal unit to an 83 liter fridge-freezer, and most list a range of about minus 4 to 68 degrees Fahrenheit. What matters most for camping is how the unit protects your starting battery, how fast it pulls down, and how much of the space can actually run as a freezer.",
   "We evaluated each listing for compressor type, stated temperature range, battery cutoff options, power modes and size, and noted the extras that matter in a camp, such as wheels, apps and removable baskets. Where a listing leaves a spec out, check it before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zPOrmcAeL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backpacking stove is a small piece of gear that decides how well you eat in the backcountry. Fuel type, weight and boil speed all pull in different directions.",
   "At RV Gear Lab, we compared these stoves on fuel type, listed output, packed size and ease of use. Some are real ultralight options and others are car camping stoves, so we say clearly which is which."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

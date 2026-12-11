@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The pot you carry decides how you cook on the trail: fast boiled water, a one-pot dinner or something closer to real cooking. Material, volume and the stove it fits matter more than a long list of accessories.",
   "At RV Gear Lab, we compared these pots on listed capacity, material, handles and stove compatibility. Each one suits a different way of cooking, so we wrote the list around the stove you pair it with."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -6,7 +6,7 @@ export const mainKeyword = "best dual battery monitor for rv";
 export const introParagraphs = [
   "A real battery monitor counts amps in and out through a shunt, while a dual voltmeter only reads two voltages, and that difference is the whole purchase decision. This list covers both kinds, so you can see what the extra money buys. Watch the shunt amp rating against your inverter, since a 1,000W inverter on a 12V bank pulls roughly 83A, which is more than the 50A shunt here can measure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41V7qIM3PAL._SL500_.jpg";
 

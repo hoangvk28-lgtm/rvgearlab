@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy duty for camping means 12 gauge wire or thicker, an outdoor jacket and a 15 amp rating that can handle a space heater or a kitchen appliance. Five options are covered, four straight cords and one with a five-outlet hub.",
   "The cords were compared on stated gauge, amp and watt rating, jacket type, lighted ends, certification and length. A power strip option was included for campers who want multiple outlets at the end of the run."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

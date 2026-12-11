@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A slide-out roof is a small, flexing surface that sees water pooling and constant movement. That makes coating choice more about flexibility, primer and kit contents than about raw gallons.",
   "Five products are compared, from a full repair kit with primer and cleaner to single-pail coatings. Check that your slide-out roof material matches what each listing names, and do not use a coating to cover a failed seal or soft substrate."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vL8HVZcIL._SL500_.jpg";
 

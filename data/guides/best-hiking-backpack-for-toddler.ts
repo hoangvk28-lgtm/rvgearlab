@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Toddlers hike in bursts: they walk until they tire, then they want a ride. The best setup for that is a carrier that goes on and off easily, plus a small pack of their own so they feel part of the trip.",
   "Three options cover that range. Two are child carriers for the ride, and one is a tiny daypack for the walking part, so the comparison is about which job each does best."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

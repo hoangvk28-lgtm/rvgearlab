@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The trade-off is weight. Ladder racks rate in the range of 50 to 100 lb, far below a hitch platform, and the ladder itself has its own limit that the rack must respect. That points toward lighter bikes, and it makes the tube size and the clamping method important details, since a rack that slips on a round tube will not hold a bike for long.",
   "The six picks below are ordered by how clearly each states its fit and weight limits. Swing-away or pivoting arms matter because they let you use the ladder to climb to the roof without removing the bikes. Each pick is described by the numbers its listing gives, so you can compare tube fit and weight limits directly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31YKpCvwmcL._SL500_.jpg";
 

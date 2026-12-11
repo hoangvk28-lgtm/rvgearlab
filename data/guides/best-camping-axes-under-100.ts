@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camp axes top out quickly, and above about $65 the shelf has little new to offer in this price range. Only five tools qualify here, from about $38 to $80, and three of them also sit in the $75 guide, so this page asks a simple question: does spending the extra money change what the axe does?",
   "Each tool was compared on steel, handle material, sheath, extras and the job it does best. The answer is mostly no for splitting and yes for bushcraft toughness, and the pricier tactical axe is ranked for what it adds beyond a basic hatchet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

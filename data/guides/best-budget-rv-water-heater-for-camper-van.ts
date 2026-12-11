@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is the real shopping problem for a van, and it is why this shortlist spans very different technologies. Two Suburban tank heaters represent the traditional route and suit vans with a full-height wall opening. The Orbek tankless is the compact propane route. The ERFEI mini tank and the MQLPXI electric conversion kit cover vans that live mostly on shore power or a large inverter. Each route trades something away, whether that is wall space, battery capacity or propane use, and the sections below spell out which trade suits which build.",
   "Because van owners rarely have a 30 amp pedestal, the guide ranks each pick by what energy it demands rather than by sticker price. We compared fit, fuel and power in each listing, and ordered them by relative cost. Each section explains what the money buys, so a builder with a tight budget and a tighter wall can see which option is realistic before measuring anything. Start with the wall and the power source, then let the remaining picks sort themselves out. A van that suits only one of the five is a normal result in this category, not a sign something was missed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31C9-MLFxNL._SL500_.jpg";
 

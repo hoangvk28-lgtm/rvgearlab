@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit is a three part question: the bumper or frame dimensions, the wheel's lug count and bolt pattern, and the tire diameter. A carrier that lines up with two of those and not the third rattles loose or will not seat the wheel at all. That is why this guide starts from the mounting point rather than from price.",
   "We compared each carrier by the structure it attaches to, the bolt patterns and tire sizes stated, the construction material and the extras like locking hardware. The list runs from the tall aluminum bumper bracket down to the simple U-bolt side mount. Buyers on boat trailers should weigh corrosion more heavily, and travel trailer owners should weigh ground clearance."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41P5NfTredL._SL500_.jpg";
 

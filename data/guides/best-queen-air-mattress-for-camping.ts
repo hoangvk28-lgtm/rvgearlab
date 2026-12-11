@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Pump type matters more here than almost anywhere else, because a queen holds a lot of air. A built-in 110 to 120 volt pump is the quickest, but it needs an outlet, which most tent sites do not have. Two picks ship with a battery pump that works anywhere, and one lists a dual-power built-in pump, so power is the first filter.",
   "Height is the second filter. A 9 to 10 inch mattress is the normal camping height, while 18 inch models sit like a real bed and are easier to climb out of. Taller beds catch more wind in a tent and take longer to fill, so each pick is placed by who it suits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31YMXO0aU6L._SL500_.jpg";
 

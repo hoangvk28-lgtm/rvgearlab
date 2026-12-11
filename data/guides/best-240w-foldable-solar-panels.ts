@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two listings state a true 240W rating, and both are written around power station charging. Two 200W panels round out the list for buyers who would trade 40 watts for lower weight or a lower price.",
   "The group was compared on stated wattage, weight, folded size, connectors, expandability and the waterproofing each listing names, since a heavy 240W panel only helps if you will carry it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

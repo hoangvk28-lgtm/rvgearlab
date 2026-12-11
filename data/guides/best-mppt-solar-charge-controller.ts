@@ -7,7 +7,7 @@ export const introParagraphs = [
   "MPPT controllers earn their keep by converting spare panel voltage into extra charge current, but the label alone does not tell you how well a given unit does it. This guide looks at six listings that use the MPPT label, from a compact 10A portable-panel unit to a 100A multi-voltage controller, and flags where a listing gives real tracking figures and where it does not.",
   "This guide compares tracking efficiency claims, maximum PV voltage, battery chemistry support and extras like Bluetooth or low-temperature cut-off. Sparse listings are flagged plainly, with a recommendation to ask the seller for the missing numbers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Hwjy+SVyL._SL500_.jpg";
 

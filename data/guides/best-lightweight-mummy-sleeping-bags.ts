@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Ground insulation deserves a mention, since it often matters more than the bag. A sleeping bag's fill compresses under your body weight and does very little underneath you, so the cold of a camp floor, a truck bed liner or a thin cot pad creeps through regardless of the printed range. Pairing either bag here with an insulated pad is the cheapest way to gain real degrees of warmth, and it is worth budgeting a few dollars for one before you spend more on the bag itself.",
   "Think too about humidity. A bag stored in a damp RV bay or used in a tent with heavy condensation picks up moisture, and moisture takes away warmth. Synthetic fills cope better than cotton or down, which is one reason the two options here suit camper life. Airing the bag in the sun between trips and keeping it away from a leaky roof hatch extends its useful life considerably."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

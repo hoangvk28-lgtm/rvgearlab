@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Between $20 and $30 camping stoves gain safety features, regulators and fuel flexibility, such as a CSA-certified regulator, a remote hose or a cartridge-ejection system. Five stoves clear the bar here, all priced from $23 to $30, so the choice is about feature mix, not price.",
   "They run from a certified propane stove to a three-fuel folding stove. Always use them outdoors with the canister clear of the flame."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

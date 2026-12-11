@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Adventure travel asks one bag to do three jobs: clear airport security, carry gear on a day hike, and survive a week of being thrown on buses. That makes carry-on size, laptop access and a comfortable harness more important than raw liters.",
   "The five packs here range from a 40L carry-on with recycled fabric to a pack that folds into its own pocket. They are ordered by how well each handles the mix of flight and trail duty."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

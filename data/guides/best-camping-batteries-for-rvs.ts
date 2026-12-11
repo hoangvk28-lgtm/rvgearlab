@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV owners have two routes for battery power, a bolt-in 12V bank wired into the coach or a plug-in power station that runs gear through outlets. This short guide compares four options across both routes, from a 400Ah AGM pair to a 230Wh plug-in unit.",
   "Each was compared on capacity, how it connects, charging routes and what the listing says it can run. The picks are very different sizes, so match the pick to your daily watt-hours first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

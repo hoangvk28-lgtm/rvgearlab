@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A foldable panel with a controller in the box is the shortest path from sunshine to a 12V battery, because the controller sits between the panel and the battery and stops overcharging. All five here pair a panel with a PWM controller, so the choice comes down to wattage, fold and what the controller shows.",
   "Each kit was compared on stated panel wattage, controller type and display, cable length, weight and folded size, and warranty. PWM controllers are simple and cheap, so the guide also explains when the more efficient MPPT type is worth adding yourself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

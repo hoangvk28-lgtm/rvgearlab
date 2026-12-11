@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An instant tent with a porch has to do two jobs: lock up fast on pre-attached poles and give you an outdoor room for chairs, boots and bugs. Three tents here pair both, from a 20 ft Portal tunnel to a Naturehike that stretches to 285 sq ft with its screen porch.",
   "They were compared on how the porch is described, the stated setup time, the weather coverage and the floor under each roof. Prices run from about 180 to 480 dollars, and the main tradeoff is porch detail against cost."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

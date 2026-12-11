@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An accumulator tank holds a little pressurized water and smooths the pump's on and off cycling, which cuts noise and wear. The size on the label is the tank's total volume, and the usable water is much less because the air charge takes up space.",
   "Six picks run from 0.75 liter to 2 gallons, plus a pump and tank combo. No listing names a potable-water certification, so check any claim before you rely on one, and set the air precharge against your pump's cut-in pressure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KTP1FgSLL._SL500_.jpg";
 

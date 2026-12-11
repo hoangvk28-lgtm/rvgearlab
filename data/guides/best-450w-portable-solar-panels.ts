@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 450W panel is at the top of what portable listings offer, and the choices are mostly high-voltage models for stations that accept 40 to 60V. Few listings state 450W exactly, so this list is short and honest about it.",
   "Four panels were compared: three ZOUPW designs and one Callsun two-pack that is more of a fixed-mount alternative. Two near-identical Callsun listings and a mini USB panel were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

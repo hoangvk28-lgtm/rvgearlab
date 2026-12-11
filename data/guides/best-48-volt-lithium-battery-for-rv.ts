@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 48V lithium battery is not an upgrade for a typical travel trailer, whose house system runs at 12 volts. It belongs in a different kind of RV build: a large coach, a conversion with a 48V inverter-charger, or a fixed solar and backup system where the battery lives in a rack. At 48 volts the same 2,000 watts is only about 42 amps, so cables stay thin and a 5,120-watt battery can run an inverter that would need a very heavy 12V bank.",
   "We compared six 51.2V (48V class) 100Ah LiFePO4 batteries priced from $559.99 to $899.99, each rated at 5.12kWh. Cost per nominal kilowatt-hour runs from about $109 to $176, and the real differences are the communication ports, safety listings, BMS current, size and how you would mount a battery of roughly 90 to 100 pounds in a vehicle. Most of these are home-storage rack batteries, and we say so where a listing treats RV use lightly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41FK9EfjVBL._SL500_.jpg";
 

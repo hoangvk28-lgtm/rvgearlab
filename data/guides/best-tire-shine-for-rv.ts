@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Some formulas aim for a deep wet-look gloss that turns heads in a campground. Others deliver a satin finish and focus on conditioning the rubber, and a few do both with ceramic or polymer chemistry. Water-based versus silicone and polymer formulas also matter, because they behave differently on a tire and on the paint beside it.",
   "We compared each product by the finish it describes, the UV claims on the listing, the formula base and how it goes on. The list runs from the most conditioning-minded options to the high gloss sprays built for show."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41JNMsb-QCL._SL500_.jpg";
 

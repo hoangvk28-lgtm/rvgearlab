@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing in this set states 80 watts, so the list brackets the number with 65W, 90W and 100W banks. The 65W models charge most ultrabooks, the 90W model sits close to 80W, and the 100W model covers larger laptops, so the choice depends on the machine you carry.",
   "Each bank was compared on stated output watts, capacity, ports, cable included, display and airline suitability. All five are 20000 to 25000mAh, which stays under the common 100 watt-hour carry-on limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

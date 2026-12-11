@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A double sleeping bag is never tiny, so compact here means one that compresses into a carry bag and splits or rolls up easily. This guide covers three listings that use that language: the ETGLCOZY, the BISINNA and the AGEMORE.",
   "None of them prints a packed size, so the guide ranks on the features that make a double easy to move: a compression or storage sack, a splitting layout and washable fabric."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

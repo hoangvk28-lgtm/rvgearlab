@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifteen hundred dollars moves you out of the camp generator class and into 5,000 to 9,500 running-watt machines that can start two RV air conditioners or back up a house through a storm. The six here run from about $800 to $1,449 and nearly all burn propane or natural gas as well as gasoline.",
   "The ranking asks what the last $600 over a $800 generator buys: more running watts, tri-fuel flexibility, electronic fuel injection and a transfer-switch-ready outlet. The top spot goes to the best RV-friendly value, and the heavier home-backup units are placed by fuel and features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold-weather mummies earn their keep with a hood, a draft tube and enough insulation to hold a pad-supported night near freezing. Few listings pair those features with a stated temperature, and only two budget synthetics came through this search as true mummy fits.",
   "Both rely on synthetic fill and both include a stuff sack, but they approach cold differently, one with a 0 degree class label and one with a measured weight and pack size. Read the details below before assuming either is a winter bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

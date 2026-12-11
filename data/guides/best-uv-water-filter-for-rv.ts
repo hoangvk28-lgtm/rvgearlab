@@ -7,7 +7,7 @@ export const introParagraphs = [
   "UV treatment is a different job from filtering. A UV unit does not catch sediment or chlorine, it exposes water to UV-C light that targets microorganisms, so it only works well on clear water that has already passed a sediment filter.",
   "For RVs the power source matters as much as the light. This list leans toward 12V DC and compact under-sink units, comparing flow rate, lamp life and mounting, and notes that every unit still needs a prefilter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31l03GYQ65L._SL500_.jpg";
 

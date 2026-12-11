@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A family canvas tent trades packability for room, headroom and a heavier fabric that handles heat and wind. These four range from a compact 10 ft bell for 3 to 4 people to a 12 by 12 ft cabin lodge for up to 8.",
   "They were compared on stated sleeping capacity, floor shape, frame material and stove readiness. Prices run from about 140 to 1,000 dollars, so budget decides more than anything else."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

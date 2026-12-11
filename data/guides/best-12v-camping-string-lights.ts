@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True 12V string lights run from a car socket, a battery or a 12V adapter, which makes them safe to touch and easy to power from a van or RV. Few listings qualify, so this guide leads with the two real 12V sets and adds three cordless options for campers with no 12V source.",
   "The picks were compared on stated voltage, length, bulb count, power source and weather rating. The cordless sets are marked clearly as low-voltage alternates and not 12V."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

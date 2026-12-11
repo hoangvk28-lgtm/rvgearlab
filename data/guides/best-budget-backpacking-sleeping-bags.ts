@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A budget backpacking bag has to be small and light first, because a cheap bag that weighs 5 lb is just a car-camping bag in disguise. The four picks here stay around the 1.5 to 3 lb range or give you a choice of temperature option.",
   "Most budget bags are honest about being warm-weather bags, and one pick lets you choose a colder rating. Read the range on each listing, since a bargain bag can still be a poor match for a cold night."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

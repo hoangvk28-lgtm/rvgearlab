@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Toddlers need a bag short enough to keep them warm, a zipper they cannot get stuck in and a lining soft enough to relax on. Adult bags leave far too much empty space around a small child.",
   "These four are the smallest-cut bags in the batch, ordered by stated size, ease of zipper and weight. All are three-season bags, so expect mild nights."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

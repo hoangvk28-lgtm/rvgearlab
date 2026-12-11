@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar camping lantern charges in daylight and lights the tent after dark, so the panel, the battery and the brightness steps need to work as a team. A tiny panel on a big battery means a slow, weak recharge.",
   "Six solar lanterns made the list, from a 2000 lumen two-pack to an inflatable 75 lumen unit. Each was read for panel size, battery capacity, USB backup and weather ratings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

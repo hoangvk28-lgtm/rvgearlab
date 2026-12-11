@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 300 watt portable power station is the size you can carry from the tow vehicle with one hand, and in an RV it earns its place as a quiet backup for the small stuff: a CPAP, a laptop, a fan, phone and tablet charging, a few lights. The number on the box is the inverter rating, not the battery. Every pick here lists 300W as its rated AC output with a 600W surge, but the batteries behind that number range from 192Wh to 296Wh, which is the difference between a few hours and most of a night.",
   "We compared six units priced from $114 to $190 on the things that decide whether one is actually useful in a camper: stored watt-hours, listed weight, how many AC outlets and USB-C ports you get, cycle life, warranty and cost per watt-hour. None of them has a 30-amp TT-30 outlet or can run a microwave, roof air conditioner or an electric kettle, and we say plainly where a listing leaves a number out. If your loads climb past 300 watts, the 500 watt guide is the next step up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cbSLrOlwL._SL500_.jpg";
 

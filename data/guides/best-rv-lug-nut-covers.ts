@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Two decisions matter most. The first is size: heavy-duty and motorhome wheels often use 33mm nuts, while many trailers and campers use smaller nuts that match a 13/16 inch cover. The second is how the cover attaches: push-on covers grip the nut and pull off with a tool, while thread-on covers screw onto a threaded cap or the nut itself. Whatever you pick, measure the nut across the flats first.",
   "Covers should never be a reason to skip inspection. Lug nuts must be torqued to the wheel or chassis maker's spec, commonly around 95 to 120 ft-lb on trailer wheels depending on stud size, and retorqued after mounting at about 10, 25 and 50 miles. A cover that is hard to remove tends to hide a loose nut, so choose one you will actually take off during checks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51AmSlkWo4L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lightweight backpacking stove should weigh less than a candy bar and still boil a liter of water fast. These four screw onto a standard canister, fold small and cost less than most hiking boots.",
   "Weights run from 25 g to 2.6 oz where listed, and one listing gives no weight at all. Cook outdoors in open air only, and carry a lighter even if the stove has an igniter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

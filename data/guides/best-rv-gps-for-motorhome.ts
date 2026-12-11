@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Motorhome navigation spans Class A to Class C and everything in between, so the right unit depends on how much of your rig you can describe and how clearly you can read the screen. Some units are RV-specific and others only accept vehicle dimensions.",
   "The four picks here run from a 289 dollar Garmin to a 650 dollar premium unit and an inexpensive 9 inch navigator. Map updates and live traffic, rather than screen size alone, decide how fresh the guidance stays."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517F0UVsNUL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is where extension cords stop being thin 16-gauge cords and start being 12 and 10 gauge cords that can carry a full 15-amp load over 50 feet without overheating. The six here run from about $27 to $50 and split between 25 foot and 50 foot cords.",
   "The ranking asks what the extra $20 over a basic 16-gauge cord buys: thicker wire, lighted ends and cold-weather jackets. The top spot goes to the best gauge and length for the money, and the shorter cords are placed by the jobs they do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

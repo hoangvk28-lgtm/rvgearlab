@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 67W power bank gives a little more headroom than a 65W unit for MacBook-class chargers, and it keeps phones quick as well. The question for campers is whether the bank has a built-in cable, a wall plug or just ports, and how much capacity it packs.",
   "Four banks list 67W exactly, and two 65W banks are added as the nearest fit. They were compared on stated wattage, capacity, cable design, weight and safety marks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

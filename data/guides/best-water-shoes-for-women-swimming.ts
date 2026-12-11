@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Swimming is different from hiking: the shoe has to drain fully, grip a wet deck and stay on during water aerobics, laps or lake play. Weight and a secure closure matter more than thick rubber.",
   "Five pairs were compared on drainage design, wet traction, closure and upper material. Two sold for women specifically were included alongside unisex aqua socks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

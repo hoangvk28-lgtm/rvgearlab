@@ -9,7 +9,7 @@ export const introParagraphs = [
   "This RV Gear Lab comparison covers five full toppers: three 2 inch gel memory foam options from Linenspa, EGO and OLIXIS, a 1.5 inch egg crate from SINWEEK, and a bamboo fiber fitted pad from Niagara Sleep Solution. We evaluated them on thickness and bed fit, how each handles heat in a closed camper, certification and material information, and price. The goal is to match one pick to your sleeping position, your climate and the actual measurements of your bed.",
   "A final point on expectations. A topper improves feel, and it does not repair a mattress that has sagged or collapsed. If the factory bed has a body shaped dip, the topper will follow that dip. In that case, a new RV mattress is the right fix, and a topper is the add on afterward."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41M5eivUBkL._SL500_.jpg";
 

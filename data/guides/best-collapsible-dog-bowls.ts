@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The material decides how well a bowl holds up. Food-grade silicone is soft, easy to clean and safe in a dishwasher, while thicker TPE and firmer rims keep a bowl from sagging when it is full. Capacity matters because a big dog drinks quickly, and a 12 ounce bowl is a cup you refill several times. Rubbery smells can linger in cheap bowls, so pick a material you can wash hot.",
   "This list runs from small 12 ounce bowls to a 34 ounce bowl for large dogs, with options for a pair, a five-bowl set and macaron-colored silicone. Picks are ordered by how well the bowl keeps its shape when full, then by capacity and by how flat it folds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414zKEY3vaS._SL500_.jpg";
 

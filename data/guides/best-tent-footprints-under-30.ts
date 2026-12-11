@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars pays for a better footprint than the $20 tier: ripstop fabrics, PU3000 coatings, elastic corner loops and, in one case, a cut that matches a specific tent. The trade is that bigger sheets weigh more, so picking size first saves money.",
   "Five footprints fit the cap, ordered by value across typical tent sizes. Two are universal sheets, two are large sizes and one is brand-matched."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

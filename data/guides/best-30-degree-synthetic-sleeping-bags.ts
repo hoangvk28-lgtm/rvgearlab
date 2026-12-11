@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill is a good match for 30F camping, because it keeps most of its warmth when damp and shrugs off a wet tent wall. This list covers an extra-large CORE bag, a Kelty bag built for kids, and a Retrospec Dream 30 whose listing says insulated without naming the fill.",
   "Few listings combine a 30 degree label with a named synthetic fill, so the group is small and uneven. We say plainly where a listing leaves the fill or the fit unstated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

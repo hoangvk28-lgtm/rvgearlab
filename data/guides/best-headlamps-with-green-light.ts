@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Green light keeps your night vision better than white and spooks fish and game less, which is why anglers, trackers and hunters carry a green-capable headlamp. On a campsite it also keeps your eyes adjusted while you move around.",
   "Five headlamps made the list, from a white-and-green hunting lamp to a three-color model with a memory function. They were ordered by how well each listing describes its green beam, color modes, charging and head tilt."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

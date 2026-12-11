@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Pay attention to how each listing states its rating. One set lists a 20,000 pound figure, another lists an 8 ton gross vehicle weight rating, and others give dimensions and weight without a stated limit. Those numbers are not directly comparable, because they are measured different ways, so a rating is best used as a check against your coach's gross weight rather than as a ranking tool. The sections below use named picks to cover the situations that matter most, with concrete answers for coach weight, budget, retrieval and dual-axle layouts.",
   "One more consideration is how you plan to use and store them. Chocks live in a bay, a tongue box or a bag, and a set that is too heavy or awkward gets left behind. A rope, handle or eyebolt makes pulling a chock out from under a tight tire much easier, especially when the coach has settled onto it overnight. Decide how you will carry and retrieve the chocks, then match the set to that habit and to the weight of your coach. Chocks are a backup to the parking brake and transmission lock, not a replacement for them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/3177hIU-FGL._SL500_.jpg";
 

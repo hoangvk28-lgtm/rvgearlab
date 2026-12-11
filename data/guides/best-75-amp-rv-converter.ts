@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 75 amp converter fits rigs where the house loads and a large battery bank both need current at the same time. At 13.6 volts, 75 amps is 1,020 watts of DC output, which already exceeds the 950W and 1000W figures a couple of these listings print, so wattage fine print matters more at this size than at 45 or 55 amps. This guide treats the amp label as a claim to cross-check, not a given.",
   "We compared six 75 amp options from $69.89 to $319 on lithium support, adjustable voltage ranges, stated wattage, warranty and form factor. One is a full power center rather than a replacement converter, and one offers a 16.5 volt fixed mode that is useful for some batteries and a hazard for 12V electronics, so the picks differ more than their shared amp number suggests."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51cFgqolV6L._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv router";
 export const introParagraphs = [
   "An RV router has two jobs: bridge a weak campground Wi-Fi signal into a private network, and carry a cellular SIM when there is no Wi-Fi at all. This roundup covers both sub-types in five picks, from Wi-Fi 7 travel routers to a SIM-slot LTE unit. Each one is matched to the kind of connection it handles best."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Oak2z5XFL._SL500_.jpg";
 

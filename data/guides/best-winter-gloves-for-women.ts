@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's winter gloves are mostly sold as stretchy one-size knits, which makes lining, cuff length and how many fingertips work on a phone the real differences. Palm width and warmth claims also vary more than the photos suggest.",
   "The six pairs here were compared on listed lining, outer layer, touchscreen fingers and sizing guidance. All sit in the budget range, so the guide leans on practical wear: commuting, errands, dog walks and light outdoor days rather than ski-resort cold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

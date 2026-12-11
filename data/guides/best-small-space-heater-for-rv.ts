@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A small space heater for an RV has to fit a tight floor plan and stay within shore power limits. The useful numbers are wattage settings, footprint and the safety features the listing actually states.",
   "Four 1,500W heaters and two smaller units fill the list: three DREO models, JIBUFI, BZGG at 200 sq ft and the Amazon Basics Ceramic with a 900W low setting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WZB-QvgQL._SL500_.jpg";
 

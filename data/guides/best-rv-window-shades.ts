@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared each listing for stated sizes, blackout claims, mounting method and UV protection. A pleated shade that is described as opaque differs from one that says it is not a full blackout, so those wording differences guide the notes below. As always, measure the window first and match the closest size.",
   "A shade is also a security and comfort item, because closing it at dusk tells the campground that the rig is occupied and keeps your lamps from lighting up the whole interior."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Po-zl2nBL._SL500_.jpg";
 

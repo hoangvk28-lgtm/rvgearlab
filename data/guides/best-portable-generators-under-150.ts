@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $150 you can finally choose between a small two-stroke gas generator and a battery station with real AC output. The five picks run from about $59 to $140 and split into those two families.",
   "Gas wins on runtime and loses on noise, fumes and fuss, while batteries win on silence and indoor safety. The notes below explain which family suits which buyer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 400 lb tongue weight usually belongs to a trailer of roughly 2,700 to 4,000 lb (10 to 15 percent), which is lighter than anything in this list is aimed at. The lowest stated rating here is Blue Ox's 550 lb SwayPro, and the rest start at 1,000 lb, so every kit is rated above the load.",
   "Spring bar ratings are for the pair, and bars rated far above the load flex little and ride stiffly. The ranking follows the closest stated rating, with sparse listings below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+4rScA1wL._SL500_.jpg";
 

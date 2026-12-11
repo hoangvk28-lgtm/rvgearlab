@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A USB-C headlamp charges from the same cable as your phone and power bank, which means one less cord in the pack. Not every rechargeable headlamp lists USB-C, so the field here is narrower than it looks.",
   "Four headlamps state USB-C charging on their listings: two ultralight Nitecore models and two budget lamps. They were ranked by weight, listed runtime, water rating and what each says about the beam."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

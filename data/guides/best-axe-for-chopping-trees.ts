@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Felling a tree is a cutting job, not a splitting job. The head needs a sharp, wide bit that bites across the grain, and the handle needs enough length to swing from a safe stance.",
   "The six axes below range from a 24 inch Fiskars to 36.7 inch felling axes. They are ordered by how well they balance head weight, handle length and edge geometry for felling small to medium trees."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

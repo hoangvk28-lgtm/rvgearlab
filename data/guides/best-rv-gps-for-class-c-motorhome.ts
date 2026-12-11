@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Class C sits between a van and a bus, with a cab-over bunk that adds height and a rear overhang that clips curbs. A navigator should know both so it avoids low canopies and tight turns.",
   "This list mixes a large Garmin, two mid-range options and budget units with vehicle-size entry. Each one is judged on how much of your rig it lets you describe, what map-update policy it states, and how readable the screen is from a cab seat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51l2HjYLe+L._SL500_.jpg";
 

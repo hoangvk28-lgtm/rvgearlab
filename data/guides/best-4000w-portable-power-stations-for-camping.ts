@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true 4000W portable power station is a big, expensive box, and many listings reach a 4000W figure only as a short surge. Telling rated output from peak output is the whole job when shopping this size.",
   "Four stations made the list. One states 4000W of continuous AC output, while the other three reach 4000W or more as a peak or surge rating, so the order below follows how close each comes to a sustained 4000W."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

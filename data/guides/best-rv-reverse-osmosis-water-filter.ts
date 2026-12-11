@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Reverse osmosis pushes water through a membrane to cut dissolved solids, which is why RVers with very hard or salty fill water look at it. The catch is that RO needs steady line pressure and a drain connection, and it sends part of the water to waste. Five of the six picks here are home under-sink RO systems that suit a rig parked on full hookups, not a dry camp.",
   "The list is ordered by how clearly each listing states its NSF/ANSI 58 certification, its daily output, and what it takes to install. The last pick, the South Bend, is a hose filter whose title uses the letters RO; it is included with a clear note on what it is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41sAoWk5OCL._SL500_.jpg";
 

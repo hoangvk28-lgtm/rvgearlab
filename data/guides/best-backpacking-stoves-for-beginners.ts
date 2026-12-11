@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A first backpacking stove should light easily, screw onto a standard canister and forgive small mistakes. The four picks here are all canister-based and need no priming, pumping or liquid fuel handling.",
   "Two of them are plain stoves and two come with pots, so you can choose between building a kit and buying one in a box. Cook outdoors only, and read the canister thread before buying fuel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

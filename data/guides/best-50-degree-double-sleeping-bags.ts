@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Doubles with a literal 50 degree label are rare, so this guide builds around the one that prints it, a CORE bag for 50 to 70F, and adds the doubles and a linkable pair that sit nearest. The aim is a bed for two on warm and mild nights, not a winter camp.",
   "A 50F bag fits summer, desert nights and indoor sleepovers best. Each entry says what the listing prints, and where a figure is a comfort range instead of a rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

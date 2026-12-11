@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four truck tents earn a spot here for Gladiator owners. Two of them name the Gladiator outright, and the rest list it among compatible mid-size trucks, so fit comes down to your bed length and whether you run a topper.",
   "Measure your own bed and check the cab and bed configuration before ordering, because listings quote a bed range rather than a truck year. Picks were compared on stated fit, waterproof rating, interior size and how the tent attaches."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

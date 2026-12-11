@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, a cold weather bag means synthetic fill, flannel lining and a rectangular cut, not down or a trim mummy. The goal is a bag that stays honest about its temperature range while staying cheap.",
   "Only three bags clearly clear both the cold-weather and budget bar here, so the list is short on purpose. Each is a heavy car-camping bag that suits cabins, trucks and cool-season camps."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "LED lanterns have replaced fuel lamps at nearly every campsite, yet the category spans a 190 lumen collapsible to a 1000 lumen workhorse. The choice comes down to how much light you need and how you plan to power it.",
   "Five lanterns made the list, including a battery-guard 1000 lumen lantern, three collapsible designs and a solar-and-USB four-pack. Each was read for stated lumens, power options, water resistance and packed size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

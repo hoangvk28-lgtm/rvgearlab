@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget cooling gets cheaper by dropping features in a predictable order. Heat is the first to go: among these six, only the 15,000 BTU unit states a heating output, at 1,650W of electric heat. Detail goes next, so a couple of listings give no decibel figure or build information. Roof fitment rarely suffers, because the rooftop picks target standard vent openings. What survives almost everywhere is a remote control, a brushless or inverter-style motor, and a stated power requirement. That short list is the real baseline of the category at this price.",
   "Three buyers are well served by stopping under $550. A weekend camper with a 12V battery bank and a van or short trailer to cool gets everything needed from the 12V units. A shore-power owner who wants the most BTU per dollar can take the 15,000 BTU model and skip paying for brand extras. Someone replacing a failed unit on an older coach wants the lowest-risk swap at the lowest cost. Anyone who needs documented service support or a full heat pump belongs in the $800 and $1,000 guides linked at the bottom of this page."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zkzNG3lsL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are three ways to solve it. A retainer bar adds a rail across an existing corner shelf, an adhesive shelf or an over-the-door caddy adds new storage without screws, and a portable mesh tote carries everything to a campground bathhouse. Each choice depends on whether the problem is bottles sliding or too little storage.",
   "The six picks span all three approaches. We compared listings on stated mounting method, adjustable range, material and pocket layout, and we kept road vibration and textured RV walls in mind. The sections after the reviews tie each product to a specific shower layout."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HcEFXbSrL._SL500_.jpg";
 

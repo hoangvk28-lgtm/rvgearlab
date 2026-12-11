@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars buys a proper camp kitchen centerpiece. The Coleman Triton two-burner sits near the top of that range, while the rest are single-burner stoves that cost a fraction of it.",
   "This guide starts from the budget ceiling and asks what the extra money actually buys: a second burner, wind guards and finer simmer control, versus a cheaper single burner that does less. We compared stated output, fuel type and cooking surface."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

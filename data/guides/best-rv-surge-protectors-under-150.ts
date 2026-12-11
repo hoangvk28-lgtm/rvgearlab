@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred and fifty dollars is the top of the plug-in range, and it buys features rather than basic protection: automatic shutoff, thermal cutoff, an adjustable air conditioner delay and a live display. Four of the six picks add one or more of those.",
   "The question is whether the extra money over $100 earns its keep. For a 50A coach the answer is usually the new GEARGO Smart, and for a 30A trailer the RVShield adds heat protection that the cheaper units skip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

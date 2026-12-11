@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Going from $1000 to $1500 mostly buys capacity. Where the 1 kWh tier carries one day of fridge and laptop use, the stations here hold 1536Wh to 1843Wh and push 1800W to 2400W of AC.",
   "The five picks run from about $500 to $1500. The notes below show where the extra money earns its keep and where a cheaper pick covers the same needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

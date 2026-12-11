@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only three 50 amp surge protectors in this set pair a circuit analyzer with real surge absorption, so this is a short, focused list. A built-in analyzer checks the pedestal for open ground, reversed polarity and bad voltage before your rig takes the power.",
   "Each unit was compared on stated joule rating, how faults are shown, whether it can cut power, weather cover and warranty. All three fit 50 amp, 4-prong pedestals only, so a 30 amp rig needs a different product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

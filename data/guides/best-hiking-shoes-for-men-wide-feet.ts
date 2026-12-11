@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men with wide feet often get stuck choosing between a shoe that fits the heel and a shoe that fits the forefoot. The listings here state a wide fit or a roomy toe box so you are not guessing from a size chart.",
   "Three of the picks are NORTIV 8 waterproof shoes that differ in width wording and color, one is a barefoot-style slip-on, and one is a medium-width Merrell included as a comparison point. The ranking follows how clearly width is promised."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

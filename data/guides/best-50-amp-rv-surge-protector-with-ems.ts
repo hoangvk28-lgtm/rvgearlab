@@ -7,7 +7,7 @@ export const introParagraphs = [
   "EMS stands for electrical management system, and on a 50 amp rig it means the protector watches both 120 volt legs and actively disconnects the coach when something goes wrong, rather than only soaking up spikes. The term is used loosely in listings. Some products carry a full set of named fault protections, others simply add an automatic shutoff, and a few lean on a phone app to do the watching for you.",
   "We compared six 50 amp plug-in protectors from $104.47 to $169.99 that go beyond a plain surge absorber, looking at what each one says it cuts off, at what voltage, whether it resets by itself or waits for you, and whether you can see or control it from a phone. The unlucky detail for a 50 amp motorhome is that a nuisance trip while you are away can leave a fridge warming, so reset behavior matters as much as the cutoff itself. The classic Progressive and Power Watchdog models are covered in our motorhome guide, so the picks here are the other EMS-style options."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41DZzCNbkAL._SL500_.jpg";
 

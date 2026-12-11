@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rooftop tent under $1,000 is a budget buy in a category that runs to several thousand dollars, so the picks split between aluminum hard shells and inflatable soft tents. The trade-off is documentation, since cheaper models often leave out weight or rating figures you will want before bolting one to your roof.",
   "Five tents made the list, from an inflatable at the low end to a hard shell near the cap. They are ranked by structure, speed and the specs each one states, with the best all-round value first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

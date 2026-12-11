@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A family ski day creates a logistics problem: several pairs of skis, boots, helmets and snacks, and only two adults to carry them. The most helpful packs either carry several sets at once or give a big shared space for gear.",
   "Four bags fit that brief, and they do different jobs. One carries up to four pairs of skis, one is a shared boot pack and two are daypacks for the hill."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

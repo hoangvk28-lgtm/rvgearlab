@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent floor fills up fast with shoes, clothes, lanterns and cooking odds and ends, and a storage organizer is the cheapest way to get the clutter off the ground. The question is whether you want a standing shelf unit, a hanging pocket set or a strap that turns a tree or pole into a gear rack.",
   "Five organizers made this list, ranging from a folding camp cabinet to a simple tree strap. They were compared on listed shelf or pocket layout, stated weight capacity, material and how each is installed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

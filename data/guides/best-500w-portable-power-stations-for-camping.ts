@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At 500W the power station stops being a gadget charger and starts running real camp gear: a 12V cooler, a laptop, string lights and a fan can all share one box. The two numbers that decide fit are watt hours for how long it lasts and how quickly it refills before the next trip.",
   "Five 500W-class stations make the list. Two listings for the same 519Wh generic unit are counted as one, and one HOWEASY model is a 260W unit with a 500W peak, included as the nearest fit and flagged as such."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

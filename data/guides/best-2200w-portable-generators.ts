@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings state a 2200 watt rating, and both that do here describe it as starting or peak watts, not running watts. This short guide compares the two 2200W inverter generators so you can see how rated and surge numbers differ.",
   "They were compared on stated watts, engine size, weight, noise, fuel runtime and safety features. Treat both as small camp generators for lights, fans, chargers and a small appliance, and run them well away from tents and vehicles."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

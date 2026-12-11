@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few headlamp listings say the cell can be swapped by the owner, and none of the four here prints that claim. This list is built around the nearest fits: rechargeable lamps with a clearly stated battery size and a body that lifts off the band or sticks to metal.",
   "Each lamp was compared on stated capacity, runtime, water rating, weight and how the body detaches. The guide says plainly where a listing is silent about cell access so you can check before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

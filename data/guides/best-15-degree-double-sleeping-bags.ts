@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No double bag lists a 15 degree rating, so this guide brackets the target with a 20 degree bag and two bags labeled 0 degree. All three sleep two adults and are meant for car camping and cabins.",
   "Only three listings fit the niche. We ordered them by how closely their stated warmth matches 15F, then by shared width and bag weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

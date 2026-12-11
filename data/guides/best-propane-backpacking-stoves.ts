@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True propane backpacking stoves are rare, since most hiking stoves use butane-propane canisters. The five here either accept a 1 lb propane cylinder through an adapter or run on propane directly, and we left out canister stoves that the listing says do not fit propane.",
   "We ordered them by how clearly each page documents fuel fit and output. Use any gas stove outdoors only, never in a tent or vehicle, and keep it level on a stable base."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

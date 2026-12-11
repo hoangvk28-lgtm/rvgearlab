@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Noise figures improve at the same time. Decibel ratings span a real range: 43 dB on the TOSOT, the lowest in this guide, 45 dB on the 12V 11,000 BTU unit and 50 dB on the Arsenda. Build details also appear: a HIPS impact-resistant shell and R32 refrigerant on the FOGATTI, a complete install hardware kit with the TOSOT, and a UV-resistant shell on the Arsenda. These are the features that make a unit a long-term purchase rather than a seasonal one, and they are the reason a buyer pays more than the $800 shelf asks.",
   "Paying up to $1,000 is worth it for owners who use a rig through multiple seasons, for full-timers who need heat from the same roof unit that cools, and for light sleepers who want a stated noise figure below 50 dB. It is not worth it for a few weekends of summer camping, when a plain cooling unit does the job. Those buyers are better served by the cheaper guides linked at the bottom, where a capable unit costs half as much and the shorter list of features is a fair trade for the savings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41j77g6xV+L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "City water hookups, whether at a campground or a municipal-supplied site, usually arrive treated with chlorine and carrying some sediment or rust from old pipes. That makes taste, odor and sediment the main jobs for a filter. This list covers six ways to do that, from replacement cartridge sets to dual canisters and a high-end 0.2 micron system.",
   "Ranking rewards a stated micron pairing (a coarse sediment stage plus a fine carbon stage), a clear flow and capacity figure, and a design you can leave on the spigot for weeks. Items that only fit one existing system are noted as such."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410DC1qH4CL._SL500_.jpg";
 

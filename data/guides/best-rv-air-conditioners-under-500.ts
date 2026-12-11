@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This tier mixes three kinds of product. Home-style window units, such as the $169.00 Frigidaire and the $489.99 ARLIME, borrow a household design and need a window opening. Camping portables, such as the GETUHAND and the 3,400 BTU unit, roll out of a closet and vent through a hose. Real 12V rooftop units, such as the Treeligo at $472.22 and the 6,500 BTU truck unit at $417.99, are the only picks that mount permanently on the roof. Knowing which kind you are buying decides everything else: how you install it, what you plug it into and how much of the rig it can realistically cool.",
   "Stopping under $500 is the right call for a short list of rigs and buyers: teardrops, pop-up campers, camper vans, truck campers and small travel trailers where one compact unit covers the sleeping area. A second bedroom unit in a larger coach is another fit, where a rooftop unit already handles the main living area. Shoppers replacing a dead unit on a tight budget also land here. Owners of long travel trailers, fifth wheels and motorhomes will find that this budget cools a corner of the rig, not the whole thing. They should read the $800 and $1,000 guides before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wQdGVM1OL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Pick for what a well delivers. A strong sediment stage keeps sand and rust out of faucets and the water heater. An iron-aware media, such as the H&G filter in this guide, addresses the orange staining and metallic taste. A dual-canister system gives the sediment stage room to work without clogging in a week.",
   "One caution before any of this: a filter is not a safety test. Private wells can carry bacteria that an RV carbon filter will not address, so test the source if you plan to drink it. Picks below are sorted by how well they handle sediment and iron, which are the budget-friendly wins."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411bAfXiPrL._SL500_.jpg";
 

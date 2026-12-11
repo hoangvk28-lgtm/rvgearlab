@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An enclosed trailer behaves differently from a camper because its tall slab sides catch wind and truck wash. This guide focuses on hitches and parts that manage sway on that kind of box.",
   "The six picks mix complete weight distribution hitches with bracket kits and one noise fix. We ranked them by how much sway control they deliver on their own and how clearly the listing states ratings and fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ViCsDyHLL._SL500_.jpg";
 

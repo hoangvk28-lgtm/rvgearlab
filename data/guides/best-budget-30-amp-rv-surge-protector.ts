@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here all serve that 30 amp plug in some way. Three are straight TT-30 protectors or adapters that convert a 50 amp pedestal down to your plug. The others convert upward or add a display. We compared wattage handling, joule claims, shutoff behavior, conversion direction and warranty, and ordered the group by relative price.",
   "Budget buyers in this class tend to ask for the cheapest thing that will not embarrass them at a pedestal. That is a reasonable standard, and several of these meet it. The more interesting question is what the extra spend on the top unit actually changes in daily use, which the sections below answer pick by pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jMt65uKQL._SL500_.jpg";
 

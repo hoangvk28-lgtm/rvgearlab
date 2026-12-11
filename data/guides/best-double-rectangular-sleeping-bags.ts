@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular doubles are the standard way two people share a sleeping bag, and only two listings on Amazon fit the keyword cleanly: the ETGLCOZY XL Queen and the AGEMORE Cotton Flannel Double. Neither listing uses the word rectangular, so check the product photos for the cut before buying.",
   "Both are flat-cut queen doubles built for couples and families, so the guide compares them on the things that decide comfort: convertibility, temperature honesty and ventilation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

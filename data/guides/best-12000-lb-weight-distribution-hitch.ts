@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12,000 lb weight distribution hitch typically suits a trailer with a loaded tongue weight of 1,200 to 1,800 lb. Four kits here state a 1,200 lb tongue weight, one gives a range of 800 to 1,200 lb and one lists only a 1,000 lb class.",
   "The picks are ranked by how clearly their listings state 12,000 lb and a 1,200 lb tongue weight, with sparse listings below. A 12,000 lb trailer at 10 percent puts 1,200 lb on the ball, so a 1,200 lb rating has no margin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ZjOf+aK6L._SL500_.jpg";
 

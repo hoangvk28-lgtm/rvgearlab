@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A porch on an inflatable tent comes in two forms: a detachable or fixed awning that shades the doorway, and a screened living room that attaches to the sleeping area. All four picks here add outdoor space to an air-beam shell, at prices from about 200 to 340 dollars.",
   "They were ranked by how much usable porch the listing describes, whether it detaches, and how well the tent behind it is documented. Awnings are open to the weather, so each pick's porch type is spelled out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

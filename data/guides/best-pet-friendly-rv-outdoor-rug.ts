@@ -6,7 +6,7 @@ export const mainKeyword = "best pet friendly rv outdoor rug";
 export const introParagraphs = [
   "Pets bring hair, mud and the occasional accident onto the campsite, so a pet-friendly RV rug needs a weave that rinses clean and a soft surface for paws. The five picks here are reversible plastic straw rugs that shake or rinse off. They differ in size, from a 5x8 for a small pet zone to a 9x18 for a whole awning."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51qrghvmI6L._SL500_.jpg";
 

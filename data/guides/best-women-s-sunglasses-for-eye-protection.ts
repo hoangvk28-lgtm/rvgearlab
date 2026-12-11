@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For eye protection, the label on the lens matters more than the look of the frame. A good pair names UV400 or a UVA and UVB block, and a frame large enough to keep light from sneaking in around the edges.",
   "Six women's pairs were compared on how plainly each listing states its UV claim, lens size, polarization and hinge build. Frame styles run from oversized butterfly shapes to small cat-eyes, and coverage differences are noted for each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

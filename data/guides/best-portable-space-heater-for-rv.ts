@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable space heater for an RV is judged by where it gets power: shore power runs 1,500W, a battery runs a few hundred watts at best, and a 12V accessory plug runs under 100. The right pick depends on the circuit you have, not on the sticker.",
   "Two 1,500W-class heaters lead for shore-powered rigs, followed by a mini heater, a battery-powered unit and a 12V fan heater that can warm a small spot but not a cabin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41nR-w9wScL._SL500_.jpg";
 

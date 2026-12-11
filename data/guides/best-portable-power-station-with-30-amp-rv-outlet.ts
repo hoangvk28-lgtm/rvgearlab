@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A TT-30 outlet on a portable power station is the plug that matches a travel trailer's 30 amp shore cord, so you can run the trailer from a battery instead of a campground pedestal. The number worth understanding is that 30 amps at 120 volts is 3,600 watts, which means the outlet label alone says nothing about whether the station behind it can deliver that load. Some stations are built to supply the full 3,600 watts, while others have a TT-30 but cap continuous output lower, so a rooftop air conditioner plus a microwave can trip them even though the plug fits.",
   "We compared five stations that list a TT-30 or 30A RV port, all above 3,000Wh and priced from $999 to $1,949. Two are ABOK Ark3600 listings, two are BLUETTI Elite 300 bundles and one is a Pecron E3600LFP. The ranking weighs continuous watts against the 3,600W the plug can carry, price per watt-hour, recharge speed and what each bundle puts in the box, because two of the listings differ mainly in which accessory is included."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41F6UY6DsTL._SL500_.jpg";
 

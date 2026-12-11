@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Extra wide down bags are rare, so this guide holds three genuine picks and says so. Each pairs real duck or goose-style down with a cut wider than the usual 31.5 inch mummy, from a 33.5 inch shoulder to a 39.37 inch rectangle.",
   "Several synthetic doubles and wide bags showed up in the raw results and were dropped because they are not down. Compare fill power and the amount of down, then pick the width that fits your shoulders."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

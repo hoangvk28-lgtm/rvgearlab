@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A powered cooler is a compressor fridge that runs on your vehicle's 12V outlet or a wall plug, so food stays cold without ice. That means no soggy sandwiches and more room for groceries on longer trips.",
   "At RV Gear Lab, we compared these six on capacity, temperature range, cooling speed and the power options listed. They range from a 19 quart personal fridge to a 61 quart dual-zone for week-long overlanding."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "150W is the figure that matches what a typical cigarette socket can actually carry, which makes these small inverters the safest plug-in class for casual car camping. They run a laptop, a camera charger or string lights without tripping a fuse.",
   "Six 150W inverters were compared on listed continuous output, USB-C wattage, case material, size and cooling approach. Two PiSFAU listings appear because their ports and peak ratings are described differently."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

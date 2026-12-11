@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Off-grid camping puts the inverter at the heart of a battery and solar system, so efficiency, standby behavior and wiring matter more than a long list of ports. An inverter that wastes power at idle can quietly flatten a small bank overnight.",
   "Six 12V pure sine inverters were compared on continuous and surge watts, remote control, certification marks and connection options. Sizes run from 1000W to 4000W so each pick suits a different size of off-grid system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

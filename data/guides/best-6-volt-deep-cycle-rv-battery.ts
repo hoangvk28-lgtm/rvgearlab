@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The classic 6 volt golf-cart battery is still the workhorse of RV house banks, and the reason is plate thickness: a GC2 case holds tall, heavy plates built for hundreds of deep discharges at a price per amp-hour that lithium has not matched. The catch is that most flooded versions are sold in packs of four or six, not as a pair, and they need regular water top-ups and a vented box. That changes what you actually spend and what you take on.",
   "We compared six 6V deep-cycle options: four flooded packs from Trojan and U.S. Battery, plus two sealed batteries as the no-maintenance alternative. We worked out cost per battery from each pack, then per usable kilowatt-hour for a 12V pair at a 50 percent depth of discharge, because a bargain pack price can hide the fact that you need to buy more batteries than your RV can hold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51YpTjM4SnL._SL500_.jpg";
 

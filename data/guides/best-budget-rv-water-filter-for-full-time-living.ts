@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this shortlist weighs recurring cost as seriously as filtration. Two picks are external systems with brackets and replaceable cartridges built for permanent mounting. Four are inline hose filters, sold singly or in packs, that you swap on a schedule. The step between those groups is the heart of the decision.",
   "Full-timers also face moving water sources every few weeks, so a filter has to cope with whatever comes out of a new spigot. Pressure, sediment load and chlorine vary by park. We favored picks with stated capacities, spare cartridges and hardware that survives constant connecting and disconnecting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RyE3nnj4L._SL500_.jpg";
 

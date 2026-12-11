@@ -6,7 +6,7 @@ export const mainKeyword = "best generator for class a motorhome";
 export const introParagraphs = [
   "A Class A usually runs two rooftop air conditioners plus a residential fridge, so a small 30A camping inverter will trip the moment both compressors start. This list focuses on portable units big enough to carry that load, with attention to the outlet you can actually plug the coach into. Every listing here is a portable generator, not a permanently mounted set, so ventilation, exhaust direction and storage space are your job. Check the receptacle type before the watt number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/515v2n2TJQL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one bag in this list is sold under a men's label, and the rest are unisex mummies with enough length and shoulder room for bigger frames. The point is to find a mummy cut that fits a man's shoulders and height without paying for a size you do not need.",
   "The picks run from a 0F cold-weather synthetic to a 40F two-season Kelty, with a down option and a rugged polycotton bag in between. Each is judged on printed ratings, length and fit, so you can match a bag to a night instead of a label."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

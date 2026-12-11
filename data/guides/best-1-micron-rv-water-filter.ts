@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true 1 micron rating sits between the 5 micron sediment standard and the finest 0.2 micron media, and only a few RV listings state it directly. This shortlist separates those from the 0.5 micron and 5 micron options that shoppers often mix in.",
   "Picks were ranked on how plainly each product's title and bullets state the micron figure, which certifications are named, and whether you are buying a complete filter or a cartridge for an existing housing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41CejfEibJL._SL500_.jpg";
 

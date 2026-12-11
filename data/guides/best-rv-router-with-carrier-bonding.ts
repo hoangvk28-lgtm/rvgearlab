@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Multi-WAN means a router can hold several internet sources at the same time: a cellular modem, campground Ethernet, a Wi-Fi repeater link to a park network, and a phone tethered over USB. The router then decides which to use, shifts when one fails, and in load balancing mode spreads separate devices or sessions across links. That does not double the speed of one download, but it does keep your calls and uploads alive when a single link wobbles.",
   "Both picks here run on GL.iNet routers with strong multi-WAN controls and built-in VPN support. They differ in the cellular generation, the SIM options including eSIM, Wi-Fi standard and price. The sections below help you decide whether you want the feature-packed 5G model or the cheaper 4G unit, and how to set each up for dependable remote work."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31L1XUqMy5L._SL500_.jpg";
 

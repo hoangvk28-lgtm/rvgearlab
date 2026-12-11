@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Battery size and airflow are the two numbers that matter. A bigger battery, such as 6000 mAh, runs longer between charges, while airflow in litres per minute and pressure in pascals decide how fast a mattress fills and how firm it gets. Nozzle sets matter too, because the valve on a sleeping pad is not the same as the valve on a pool float. A pump that is rated for a queen but has a small battery will stall before the job is done, so match battery size to the biggest thing you inflate.",
   "These five pumps are all USB-rechargeable and compact. They are not for needle valves, such as balloons or basketballs, and each is picked to match a different use, from an everyday backpack pump to a bigger-battery unit for a queen mattress. Pair any of them with a tent mattress that has a standard valve for the quickest results."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316tIm1c7PL._SL500_.jpg";
 

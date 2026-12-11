@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar lantern with a bug zapper is a patio and tent-door tool: it lights the table and draws mosquitoes and flies toward a UV bulb and a charged grid. It works near the lantern, not across a whole campsite, so placement matters more than the voltage figure.",
   "Few listings combine a real lantern, solar charging and a zapping grid, so only three made the list. They were compared on the grid voltage and UV wavelength each states, the light modes, how they charge and the weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

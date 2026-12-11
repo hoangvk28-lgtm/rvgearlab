@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That trade shapes how this guide is organized. Every pick here is a genuine silicone product by its own title, split between roll-on gallons that coat a whole roof and self-leveling lap sealant packs that fill seams and vent flanges. Which form you want depends on whether the roof is failing everywhere or only at a handful of joints, and the two forms are priced very differently. Mixing the two up is the most common way a buyer ends up with six tubes and a leaking roof, or a gallon and a single dribbling vent.",
   "We evaluated five silicone products from the lowest-priced pack up to the most expensive gallon, reading each listing for surfaces named, application method and what the extra money adds. A budget buyer should leave knowing both which silicone to buy and whether silicone is the right chemistry for their roof at all, since a mistake here is hard to undo. Whatever the price tier, the permanence question comes first, so read the cons and the buying criteria before you pick a rung and carry the chosen can up the ladder."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OCg3Xw8UL._SL500_.jpg";
 

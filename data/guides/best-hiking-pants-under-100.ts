@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Nothing in this list comes anywhere near a hundred dollars, which tells you something useful: hiking pants have gotten cheap, and the interesting differences are fabric, venting, pockets and weather protection rather than price. So this guide treats the ceiling as generous and spends its effort on separating what each pair actually does.",
   "Four are everyday stretch cargo pants and two are packable rain pants, because wet-weather coverage is where hikers most often find a gap in their kit. Men's and women's cuts are both represented, and each is labeled in the pick name."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

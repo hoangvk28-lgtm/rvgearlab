@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping mug has one job in the morning: keep coffee hot and survive being dropped, packed and dunked in a sink. The material decides almost everything, from how long the coffee stays warm to whether you burn your lip.",
   "These six cover enamel, ceramic, double-wall steel and neoprene-sleeved designs. We compared stated capacity, weight and lid design, and what each one does to heat, because a mug that loses warmth in ten minutes defeats the point of a camp coffee."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

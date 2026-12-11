@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium battery for travel trailer";
 export const introParagraphs = [
   "A travel trailer battery lives on the tongue, and every pound there reduces tow vehicle balance. Lithium cuts that weight sharply, but the box size, BMS rating and capacity vary widely across listings. We compared five picks on tongue box fit, weight, usable energy and price, then ranked them by how easily a typical trailer owner can swap one in without modifying the battery box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31bYbEH+6FL._SL500_.jpg";
 

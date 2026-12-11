@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20000mAh solar bank is the multi-day option for hikers and campers: roughly four phone charges, plus a panel that adds a trickle in the sun. Water rating, flashlights and wireless charging separate the useful ones from the toys.",
   "Six 20000mAh solar models made the shortlist, from a four-panel IP67 bank to a featherweight IP65 pack. They were compared on stated panel layouts, ports, built-in cables, lights and weather ratings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

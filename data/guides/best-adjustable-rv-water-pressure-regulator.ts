@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An adjustable regulator earns its price at the second campground, when the spigot delivers something very different from the first. The real questions are how you turn it, how the setting holds and whether you can trust the dial.",
   "We evaluated six adjustable models by comparing their adjustment method, gauge range, filtering and any lead-free statements in the listings. The ranking favors units that make a repeatable, accurate setting easy with the faucet running."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BclPCGeOL._SL500_.jpg";
 

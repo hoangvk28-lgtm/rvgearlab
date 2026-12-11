@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dual-battery controller charges two batteries, typically a house bank and a starter or second bank, from one solar array. This guide compares true dual-output solar controllers with a DC-DC charger that takes solar and alternator input, because the two are easy to confuse on listings.",
   "This guide keeps them in one list but explain what each unit actually is: a dual-output MPPT, dual-output PWM controllers with a charge priority, a programmable PWM and a dual-input DC-DC charger. Where a listing leaves out how the second output works, this guide says to check the manual."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ic2l3y83L._SL500_.jpg";
 

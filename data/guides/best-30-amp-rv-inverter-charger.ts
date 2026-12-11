@@ -6,7 +6,7 @@ export const mainKeyword = "best 30 amp rv inverter charger";
 export const introParagraphs = [
   "A real 30 amp RV inverter charger combines an inverter, a battery charger and an AC transfer switch that passes shore or generator power through at 30A. Plenty of listings that mention 30A are only a solar controller or a standalone transfer switch. We kept the one product that is actually a 3000W inverter charger with a 30A single-leg transfer switch. The sections below show how to judge pass-through rating and charger output yourself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31S8p07qEWL._SL500_.jpg";
 

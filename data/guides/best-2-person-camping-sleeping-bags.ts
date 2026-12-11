@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person bag shares body heat and packs into one sack, but it can also be unzipped into two singles when you want your own space. The key variables are the printed temperature range, the width and length, and whether the zippers actually split the bag.",
   "Few listings are clear on cold-weather performance, so the three double bags here are described by the ranges they print. All three are mild-weather bags in the 30 to 65 degree F zone, and none is a winter bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

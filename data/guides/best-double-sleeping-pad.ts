@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The pads here range from a 3 inch ultralight air pad with chambers shaped to two bodies to 6 inch thick pads with tubular air columns. Most have a built-in foot pump, so there is no separate pump to carry, and several include pillows. Warmth is a separate question, so this guide cites an R-value only where a listing states one, and none of the six does.",
   "Width, thickness, weight and inflation are what separate them. Picks are ordered by comfort for two adults first, then by packed size and weight for people who carry the pad on their backs. Couples with different sleep styles should lean toward the thicker pads."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31h3xVaDXNL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The decision to take this step usually follows a specific failure of a smaller unit: a 45 or 55 amp converter that never quite finishes a charge between campgrounds. At 75 amps with 10 amps of loads running, 65 amps goes to the bank. A 200Ah bank at half depth needs about 100Ah, which is close to a two-hour bulk phase before the taper begins.",
   "Most of the units here are PM3-75 or WF-9875 style, the two common 75 amp layouts. A couple add lithium-friendly claims, and several describe their stage voltages directly. We compared the six on fit language, charging profile and heat handling, so you can pick the box that matches your cutout and your battery chemistry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IwulDYjAL._SL500_.jpg";
 

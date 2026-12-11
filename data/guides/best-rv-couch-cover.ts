@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for stated dimensions, fabric blends, how each cover stays in place and the care instructions. Pet protection and machine washability were weighted heavily, because those are the reasons most RV owners buy covers in the first place.",
   "A cover is also the cheapest way to change the whole mood of the living area. A fresh color on the sofa lightens a dated interior without touching the cabinets, the floor or the walls."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31yjw3vcplL._SL500_.jpg";
 

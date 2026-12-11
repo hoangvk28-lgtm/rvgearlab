@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent traps heat the moment the sun hits the fabric and holds it long after dark. The best tent fans hang from the ceiling loop, move air quietly and carry enough battery to last through a night of sleeping.",
   "Six fans made the list, from a 24,000mAh model with timers to a 7,200mAh ceiling fan with remote and lights. They were compared on hook and hanging design, stated battery runtime, quiet claims and how much tent space the body takes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

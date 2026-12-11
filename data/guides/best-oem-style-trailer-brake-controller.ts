@@ -7,7 +7,7 @@ export const introParagraphs = [
   "OEM style can mean three different things when you shop for a trailer brake controller: a unit that looks like it came with the truck, a genuine factory module for one specific model, or a wiring harness that plugs into the factory connector under the dash. This guide covers all three and keeps them labeled so you do not buy the wrong kind.",
   "Two picks are dash controllers, two are Ram-specific factory-style modules, and two are GM-fitment harnesses. Which one suits you depends on your truck, so the sections below start with the question that decides it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411bWORLTZL._SL500_.jpg";
 

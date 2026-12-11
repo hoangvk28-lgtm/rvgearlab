@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six feet sits on the line between two tent size families, so a 6 ft box can fall inside a 5.5 to 6 ft range or a 6.0 to 6.3 ft range depending on the truck. The four tents here state one of those two ranges in the listing, which lets you match the number to your own measurement.",
   "They are compared on listed bed range, interior size, waterproof coating, awning and tunnel extras, and price. Two of the four stop exactly at 6 ft, one starts at 6.0 ft, and one covers 5.5 to 6 ft with a power tunnel, so the right choice depends on where your box actually measures."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

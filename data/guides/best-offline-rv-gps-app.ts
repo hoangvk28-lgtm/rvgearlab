@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Offline navigation for RVs usually means a dedicated GPS unit with preloaded maps, because phone apps need data or large downloads. This guide compares five offline navigators and one GPS tracker that is not a navigator, so no listing here is a phone app.",
   "Each navigator works from satellite positioning without cell service, according to its listing. Routing is only a tool, so verify road signs, bridge clearances and legal restrictions along your route."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51fZziu+6jL._SL500_.jpg";
 

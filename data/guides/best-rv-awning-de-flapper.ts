@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The clamps here come in two families. The rubber-gripper types hold the fabric between corrugated rubber and strap down with hook and loop, while the knob-screw types lock the clamp by twisting a screw tight. A bulk pack of clips sits in a third category, built for fabric hold-down and for hanging things from the awning.",
   "Picks are sorted by how firm the grip is, how wide a range of fabric thickness each clamp covers, and how fast it goes on. A de-flapper is no substitute for retracting the awning in real wind, so these are for light breeze and gusty evenings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41C-MfMBLRL._SL500_.jpg";
 

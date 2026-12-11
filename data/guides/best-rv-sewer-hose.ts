@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Buying a sewer hose starts with one question: do you need a complete kit or only an extension? A complete kit such as the Camco RhinoFLEX 20ft includes two hose sections, a clear elbow with an adapter and storage caps, while an extension only lengthens a hose you already own.",
   "This hub explains the choice between kits and extensions, then ranks six picks by stated material thickness, cold flexibility, collapsed length and connection style. Gravity sewer hoses are not made for pressurized macerator discharge, and a quoted length may be combined sections, so read how each listing counts feet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51oxxXzHvsL._SL500_.jpg";
 

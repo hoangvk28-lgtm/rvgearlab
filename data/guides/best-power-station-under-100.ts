@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 you are buying a small power station, not a whole-home generator. These units run phones, laptops, lights and small fans, and they are the cheapest way to get an AC outlet on a camping trip.",
   "The six here hold between about 90 and 192Wh, and most are rated at 100W of AC output. They are ordered by usable capacity, battery chemistry and extras, with honest notes on what 100W can and cannot run."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

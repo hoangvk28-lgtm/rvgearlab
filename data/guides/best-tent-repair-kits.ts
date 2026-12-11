@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent repair kit earns its place in the gear bin the first time a branch or a zipper snag opens a tear in the wall. Most kits are peel-and-stick tape, so the real choice is the width, the fabric face and what the adhesive is meant to bond to.",
   "We compared five self-adhesive kits by roll or patch size, fabric type and the surfaces the listing says it bonds to. Mesh-screen patches are left to their own guide, since screen mesh needs a different repair."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

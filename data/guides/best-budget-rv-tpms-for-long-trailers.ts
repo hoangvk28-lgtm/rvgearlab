@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is the filter used here. We looked at each kit's stated reach, whether a booster ships inside the box or must be bought separately, and how many sensors it can manage as the rig grows. Pressure windows matter too, since long trailers often run heavier tires.",
   "Prices climb with reach and capacity. The entry pick leans on a bundled repeater, the middle of the field adds booster kits with 120 foot claims, and the top kit gives a large display with a wide pressure window. Place the repeater with a clear path to the rear axle, whichever kit you take."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41bsRx1+7qL._SL500_.jpg";
 

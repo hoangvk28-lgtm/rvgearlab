@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Compact in this category usually means one thing in practice: no gauge dome sticking out. A bare regulator body fits behind a pedestal, under a low spigot and in a glove box, while gauge models stand taller and snag on hoses.",
   "None of the listings give exact dimensions, so this ranking leans on design: the slimmest body first, gauge units last. Each entry says plainly what the listing does and does not tell you about size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/5188lLUL8nL._SL500_.jpg";
 

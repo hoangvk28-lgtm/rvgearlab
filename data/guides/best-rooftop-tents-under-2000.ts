@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $2,000 you reach the best-equipped aluminum hard shells, with winter liners, panoramic windows, integrated luggage racks and digital control panels. The premium shows up in comfort and weight, so check what you will use.",
   "Six hard shells are ranked by build, comfort features and how well each handles four-season trips. Only one is truly light, while most trade weight for features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

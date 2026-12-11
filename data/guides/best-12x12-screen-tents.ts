@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12 by 12 ft screen tent is a gazebo with mesh sides, large enough for a dining table plus a lounge corner. At this size the differences are in the extras: how the walls close, where a lantern hangs and how much frame you carry.",
   "Four tents were compared on stated size, mesh and fabric, panels and anchoring. Prices run from a budget enclosure to a premium pop-up with convertible panels, so the order shows what each upgrade adds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

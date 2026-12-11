@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A heater is the whole point here. Cold water from a bucket is fine in July, but a warm rinse after a chilly evening or a muddy day is what turns a camp shower from a gimmick into something you actually use.",
   "Every kit below pairs a rechargeable pump with an immersion heater and a collapsible bucket. We compared them on heater wattage, how the temperature is monitored, pump runtime and what comes in the box, since those decide how warm and how long a shower you really get."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

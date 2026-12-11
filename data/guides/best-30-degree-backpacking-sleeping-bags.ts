@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two listings fit a 30 degree backpacking brief well enough to rank: a Kelty down bag that is purpose-built for the trail, and a VENTURE 4TH 3-season bag stated for 30 to 70F. They sit at opposite ends of price and pack size.",
   "That makes this guide a straight choice between a lighter, more packable down bag and a roomy synthetic bag that costs far less. We compared fill, weight, packed size and stated range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

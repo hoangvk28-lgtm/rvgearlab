@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for stated sheet dimensions, pocket depth, fabric type and what is in the box. Microfiber is the common fabric here because it packs small, dries fast and resists wrinkles, which suits a small washer or a laundromat.",
   "Because RV beds are often tucked against a wall, a sheet that stays in place matters more than a decorative one. The elastic and pocket design are what keep a mattress corner from popping loose every time you climb across it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51o2J2igxeL._SL500_.jpg";
 

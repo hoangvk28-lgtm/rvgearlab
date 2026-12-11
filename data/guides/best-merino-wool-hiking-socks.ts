@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That blend is where this shortlist gets interesting, because the six socks below take quite different paths. Some load up on cushioning and arch support, one pairs wool with cotton for a softer feel, and several arrive in multipacks that change the cost per pair. We compared fiber content, cushioning zones, sizing ranges and pack counts rather than marketing labels.",
   "One honest note up front: a socks-only comparison cannot replace a fitting. Foot shape, boot volume and sock height shape comfort as much as fiber does, so use the sizing details in each pick as a starting point."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51+OrIriwKL._SL500_.jpg";
 

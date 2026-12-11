@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1000 watt portable power station is the first size that can run a real appliance in an RV: a coffee maker, a small induction hot plate on low, a 700W microwave on its low setting, or a compressor fridge plus a laptop and router all at once. It is also where marketing gets slippery, because the label means 1000W of continuous AC output, while the 2000W figure on the same box is a surge that lasts a moment. A microwave sold as 1000 watts usually pulls more than that from the wall, so it can still trip the inverter.",
   "We compared five stations priced from $280 to $600 that list 1000W of continuous AC output: four with about 1000Wh of LiFePO4 or similar storage, and one solar bundle. We looked at stored watt-hours, listed weight, number of AC outlets, USB-C wattage, cycle rating, recharge time and cost per watt-hour, and we flag every number a listing leaves out. None of them has a TT-30 outlet, so none can stand in for a 30-amp RV shore connection. If your loads reach past 1000 watts, the 1500 watt guide is the next step."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/317mMSggfvL._SL500_.jpg";
 

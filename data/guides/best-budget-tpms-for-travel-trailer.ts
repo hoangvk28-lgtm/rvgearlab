@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The shortlist follows that common layout. We compared kits by how well they cover four wheels plus a spare or tow vehicle, whether flow-through sensors are available for quick top-ups and how the display copes with a long drive. All sensors are external and screw on.",
   "The price ladder runs from a very cheap four-sensor set to a ten-sensor GUTA with temperature range from winter to desert. Think about whether you tow a second vehicle or only care about the trailer, and pick the rung that fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51xe9ZgYu0L._SL500_.jpg";
 

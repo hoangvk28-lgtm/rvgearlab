@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A friction sway bar is a sliding bar that links the ball mount to the trailer frame and resists sideways motion. Every pick below is a mounting part for that system, either an adapter plate for the ball mount or a replacement sway ball, and none of them is the friction bar itself.",
   "That distinction drives the ranking. Each entry says what the part attaches to, what it needs from you, and the checks to make before you order, since a part that fits the wrong ball mount is the most common mistake in this category."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417nki7s5IL._SL500_.jpg";
 

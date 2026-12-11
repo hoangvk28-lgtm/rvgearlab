@@ -6,7 +6,7 @@ export const mainKeyword = "best hail resistant rv vent cover";
 export const introParagraphs = [
   "No RV vent lid is rated against a specific hail size, so the best protection is a thick, impact-resistant plastic lid with a strong hinge and a rod frame. All four picks are 14 inch universal roof vent lids that fit Ventline before 2008 and Elixir from 1994. They differ in reinforcement, pack count and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31DqcgPeMEL._SL500_.jpg";
 

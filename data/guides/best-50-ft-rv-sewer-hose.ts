@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty feet is the longest hose in this cluster and is only needed for distant seasonal sites or large park layouts. One hose here is a true 50 footer, and the other five show shorter kits and a clear swivel fitting you might use to build a longer run.",
   "The picks are judged on stated length, wall build and what comes in the box. A single 50 foot hose avoids joints, while shorter kits bring elbows and caps but need extra sections."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51PZ0z3p0DL._SL500_.jpg";
 

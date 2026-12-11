@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 budget moves hammocks from tree-hung slings to freestanding stand hammocks that work in a backyard, on a deck or on a campsite with no trees. The five here run from about $32 to $150 and include three steel-stand models rated for 450 to 600 pounds.",
   "The ranking asks what the extra budget over a $50 hammock buys: a stand, a bigger bed and a higher weight rating. The top spot goes to the best stand hammock for the money, and the tree hammocks are placed by weight and shelter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Walkie-talkies keep a group in touch at a big campground, on a trail or between a tent and a car when cell service drops. The details that matter are channel count, battery life and how many radios come in the box.",
   "At RV Gear Lab, we compared five rechargeable sets by pack size, channels, charging setup and who each is for. Listed range claims describe open ground, and trees, hills and vehicles cut real range a lot."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

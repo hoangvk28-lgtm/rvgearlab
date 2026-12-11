@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery for travel trailer";
 export const introParagraphs = [
   "A travel trailer battery lives in a tight tongue box or a front compartment, so the first question is not amp hours, it is whether the case fits and whether the trailer's converter can charge that chemistry. We kept this roundup to four 12V picks that match common trailer loads: a fridge on DC, lights, a water pump, a furnace fan and the occasional inverter run. Two are lithium, two are lead acid, and each one carries a real fit or charging catch you should know before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qLYCRMdTL._SL500_.jpg";
 

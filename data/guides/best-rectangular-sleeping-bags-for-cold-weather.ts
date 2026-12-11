@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rectangular bag gives you room to move, but the open cut loses heat faster than a mummy, so cold weather asks more of the details. Draft tubes, a hood and a clear rating matter more here than a big number on the label.",
   "The four bags here run from a 20F Coleman to a flannel-lined XXL that prints three temperature figures. Each is read for what the maker actually claims, so cold-weather campers know which label is a comfort figure and which is only a limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

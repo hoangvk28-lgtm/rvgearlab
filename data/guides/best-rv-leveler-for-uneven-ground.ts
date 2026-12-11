@@ -6,7 +6,7 @@ export const mainKeyword = "best rv leveler for uneven ground";
 export const introParagraphs = [
   "Uneven campsites ask a leveler to lift tires by several inches without slipping or sinking. This guide compares three levelers, one set of stackable blocks and two drive-on ramp sets. We evaluated them on lift height, load capacity, and how well they cope with sloped ground."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31V8zTGGV3L._SL500_.jpg";
 

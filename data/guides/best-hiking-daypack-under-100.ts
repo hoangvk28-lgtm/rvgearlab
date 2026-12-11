@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A daypack under $100 is easy to find, and every pick here costs well under that ceiling. The more useful question is what you actually carry: a quick water-and-snack bag, or a roomy 40L that holds layers, lunch and a camera.",
   "These five run from a 14L ultralight foldable to a 40L pack with a rain cover. They are ranked by how well each handles a full day on the trail."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

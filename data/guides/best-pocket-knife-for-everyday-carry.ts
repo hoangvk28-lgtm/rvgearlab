@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An everyday carry knife earns its spot by being light, easy to open one-handed and comfortable at a desk, a workshop or a campsite. The best ones are knives you forget you have until you need them.",
   "The six picks run from a slipjoint three-blade to an assisted flipper and a glass-breaker pocket knife. They are ordered by how well each carries day to day, with blade steel and lock type as tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

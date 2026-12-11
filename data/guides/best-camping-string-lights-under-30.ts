@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $30, 30 ft string lights are a solved problem for the camper with a power post or a generator, and a small step up for anyone who wants solar. Five sets here run from about $17 to $25, so the real differences are waterproof rating, how many bulbs share the 30 ft, and whether the cord needs an outlet.",
   "Each set was compared on ingress rating, certification, bulb type, dimming and how it hangs from an awning, a tree or a camper rail. The ranking favors the set that gives the most protection for the least money, not the cheapest cord."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

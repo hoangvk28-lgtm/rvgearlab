@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable headlamp with a green mode saves a pocket of spare batteries and keeps your night vision on a dark trail. The details that matter are the charging port, how bright the green runs and how long a charge lasts.",
   "Five rechargeable models are compared, from a 600 lumen hunting lamp to a dual-color Energizer. Each was ordered by green beam strength, charging convenience and the runtime its listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

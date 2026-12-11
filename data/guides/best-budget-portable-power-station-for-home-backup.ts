@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This shortlist leans on large LiFePO4 stations in the roughly 1,800Wh to 2,300Wh class, with a mid-size 1,024Wh unit and a compact starter kit at the bottom. Four of the six bundle or pair with a 200W panel, which turns a one-night cushion into something that refills during a multi-day storm. All of them recharge from a standard wall outlet, which is the path most households will actually use. Because each step up the list mostly adds watt-hours, the main decision is how many hours your own essentials really need.",
   "We compared the picks by what they can run and how long, using stated capacity, continuous and surge watts, and the recharge window between outages. Cost sits in the background as a band, because the useful question is what each step up in price adds: more hours, a faster comeback, or a panel in the box. The order below runs from the strongest overall value to the leanest entry. That framing keeps the comparison honest, since a cheaper unit that runs out in the dark is no bargain at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Rscin7aaL._SL500_.jpg";
 

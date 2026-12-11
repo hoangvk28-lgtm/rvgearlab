@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20 foot heated hose sits between the common 15 and 25 foot sizes, and only a handful of models are actually titled 20FT. The rest in this guide are nearby lengths, so the true size is flagged on every pick.",
   "The shortlist puts the real 20 ft hoses first, then adds a 25 ft and a 30 ft option for campsites where the reach comes up short. Each is compared on freeze rating, thermostat type and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41i3iZlCepL._SL500_.jpg";
 

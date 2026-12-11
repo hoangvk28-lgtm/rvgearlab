@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ultralight stakes trim ounces from a pack, and the weight per stake runs from 8 grams to about 14 grams, with one set giving only an under-an-ounce figure. The trade is holding power, since lighter stakes are thinner or shorter.",
   "We compared six lightweight sets by per-stake weight, material, length and the pull loops or cords that help you find and remove them. Heavier steel stakes were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

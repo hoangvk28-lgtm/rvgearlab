@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lantern with a flashlight head solves two night jobs with one battery: lighting the camp and walking to the toilet block or checking the car. The best of these keep the beam and the area light independent so one does not drain the other.",
   "Five lantern-flashlight combos made the list. They were ranked by the stated beam output, how many side-light modes each offers, the battery capacity and what the listing says about weather protection and carrying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3000 watt portable power station is the first class that can plausibly stand in for a generator at a campsite: it can run an RV roof air conditioner on a hot afternoon, a microwave and a coffee maker together, or a fridge, TV and laptop all at once. Three of the six here also have a built-in 30-amp TT-30 outlet, the plug an RV shore cord uses, which is the detail most competitor roundups skip. Be careful with the label: several 3000W stations on Amazon are really 2000W continuous with a 3000W peak, and we left those out.",
   "We compared six stations from $899 to $2,599 that list 3000W as the rated AC output, and checked stored watt-hours, TT-30 availability, AC input speed, expansion, cycle rating and warranty, noting plainly where a listing leaves a number out. The batteries run from 2,042Wh to 3,072Wh, so even at 3000W the runtime is short: about 40 minutes at full load, and hours at a normal camper load. If you only need 2000W, the 2000 watt guide is cheaper."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41caMbsZjuL._SL500_.jpg";
 

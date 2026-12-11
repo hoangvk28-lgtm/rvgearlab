@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 60W portable panel is the sweet spot for a weekend camper who wants phones, a power bank and a small power station kept topped up without hauling a suitcase. It is a charger, not a power plant, so the ports and the weight matter more than the headline number.",
   "Four panels rate a place here, each sold as a 60W unit with USB and DC output. They were sorted by listed port speeds, folded size, cell efficiency and the weather rating each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

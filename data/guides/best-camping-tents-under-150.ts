@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling buys real family space. Most of the tents here stand tall enough to walk around in, carry a rainfly with a porch or vestibule, and fit two air mattresses, which no sub-$75 tent can claim.",
   "Six tents are ranked, from a two-person dome near the bottom to a 14 ft long two-room cabin near the top. Each is judged on stated floor size, wall height, fabric rating and how smoothly it sets up, with the best overall balance first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

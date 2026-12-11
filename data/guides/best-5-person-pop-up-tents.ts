@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pop-up tent opens in seconds, but most pop-up tents are sized for fewer people than the label suggests. Danny Walker built this list around the floor dimensions the listings give, since five campers need more than a 4 person floor can offer.",
   "Four pop-up tents made the list, ranging from a 4 person model to 4 to 10 person size families. Each is described by its listed dimensions and notes where it falls short of a true 5 person fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

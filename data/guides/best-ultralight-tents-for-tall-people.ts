@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For a tall camper, the number that matters most is inner length, and it is the one many listings quietly shorten. A tent that sleeps two at 6.8 ft can still leave a 6 ft 4 in sleeper curled up, with a sleeping bag pressed against wet fabric.",
   "Five tents are ordered here by stated interior length, with the roomiest first, and weight is treated as a trade-off rather than a headline. Dimensions given in the listing, not marketing sizes, set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

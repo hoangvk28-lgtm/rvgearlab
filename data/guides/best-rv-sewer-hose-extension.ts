@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sewer hose extension adds feet to the hose you already own, so the first question is how much reach you need and which fittings it must mate with. The six picks here run from 3 foot connectors to a 15 foot extension and include one complete kit for comparison.",
   "Most listings pair with standard 3 inch bayonet hoses, and some name specific brands. The sorting rests on stated length, wall thickness and whether the extension carries its own caps."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41VbKGO0wFL._SL500_.jpg";
 

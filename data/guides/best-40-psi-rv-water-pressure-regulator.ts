@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 40 to 50 psi range is the standard target for RV plumbing, which most travel trailers are built to handle. This shortlist compares five regulators that state a 40 psi floor or a 40 to 50 psi band.",
   "Each product was read for its stated pressure, material, lead wording and any adjustment feature. A regulator label alone does not confirm your RV's plumbing limit, so measure with a gauge under flow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hOYf87xmL._SL500_.jpg";
 

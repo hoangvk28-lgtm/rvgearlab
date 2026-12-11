@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The reason supports matter at all is gravity. A sewer hose has to slope continuously downhill, a commonly cited guide is about a quarter inch of drop per foot, or the waste stops flowing and pools in sags. Over 40 feet that is roughly ten inches of fall from outlet to inlet, and an unsupported hose will droop, trap waste and eventually clog or split at the low spots.",
   "Two supports are compared: a telescoping Camco Sidewinder rated for 15 feet and a polypropylene Kohree accordion for 20 feet. Because a 40 foot route needs more than one, the guide focuses on how to combine them: two Kohree supports reach exactly 40 feet, while mixing the two brands reaches about 35. The sections below work through each combination so you can see exactly how many of which support your run needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410KonpHTBL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable flashlight turns camp lighting into a charging routine: top it up from a power bank or car and skip the battery aisle. The details that matter are battery capacity, USB-C versus older ports, whether the battery can be replaced and which modes are on offer.",
   "Six USB-charged lights are compared, from a telescopic camping light with a 12,000mAh battery to single and multipack flashlights. Twin 2-pack listings share bullet text, so the write-up treats them separately only where their details differ."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five products here are not all the same kind of sink. One is a powered hand-wash station with a stand, one is a sink set with a dish rack and a cutting board, one is a lidded prep tub and two are straightforward folding basins. Capacity, folded height and whether the water can be drained without tipping decide which one belongs in your kit.",
   "We evaluated each listing for capacity, folded dimensions, drain design, material and extras. We then grouped the picks by the job they do best, from hand washing to dish drying to marinating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Xe-NA3zwL._SL500_.jpg";
 

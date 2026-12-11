@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars gets you a real camp cot, but the range is wide: a $27 recliner-style cot at the bottom and a twin-size steel cot at the top. The questions are width, weight rating and whether a mattress pad is included, since these decide whether you sleep or toss.",
   "Six cots clear the cap. Prices run from about $27 to $47, and moving toward the cap adds wider surfaces, higher weight ratings and included padding."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here are mostly ice-based rolling chests, from a 50 quart design with all-terrain wheels to a 70 quart roller with 10 inch never-flat wheels. One, the Antarctic Star 68QT, is a powered 12V fridge on wheels, which is a different product that needs a power source but needs no ice. We keep that distinction clear so you can compare like with like. Ice life claims in each listing are manufacturer figures, so they work best as a way to rank the picks.",
   "We evaluated each listing for wheel size and terrain claims, telescoping handle quality, stated ice life, can capacity and how the lid doubles as a seat or tray. Weight when loaded matters even with wheels, since you will still lift the cooler into and out of a vehicle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oyOuulKVL._SL500_.jpg";
 

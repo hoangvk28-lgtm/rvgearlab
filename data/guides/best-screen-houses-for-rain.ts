@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screen house is mostly mesh, so rain protection depends on the roof and on whether you can add sidewalls. Roof coatings, slope and anchoring decide whether the room stays livable in a shower.",
   "Five models are compared on named waterproofing, panels and wind kits. A matching sidewall set is noted where one exists, since closing the mesh is the biggest upgrade for rain."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

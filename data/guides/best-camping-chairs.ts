@@ -6,7 +6,7 @@ export const mainKeyword = "best camping chairs";
 export const introParagraphs = [
   "Camping chairs trade off weight, padding and capacity, so the best one depends on whether you carry it far or park it next to the RV door. This hub roundup covers lightweight packable sets, a fully padded oversized pair and budget classics with built in coolers. We compared stated capacity, weight and storage features rather than relying on marketing words."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

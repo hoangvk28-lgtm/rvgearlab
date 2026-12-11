@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That $31.90 gap is the cost of integration, and the other pairs show the same pattern across the shelf. The Fastway e2 builds two-point sway control into a 4,500 lb trunnion hitch at $474.17, while the CURT 17422 short trunnion bundles the 17200 friction kit at $443.07. Integrated systems remove a part to install and adjust, which matters more with every hookup. Friction kits cost less and let an owner dial damping up or down, which is why both approaches survive on the same shelf and why the choice is personal. Neither route is wrong, and the spread in this guide lets a buyer price both.",
   "Stopping under $475 makes sense for buyers who want sway control included in the box, not bought later, and who tow travel trailers that justify the protection. A weekend owner of a mid-size trailer gets full control for under $370, while a buyer of a lightweight trailer can look at the Fastway's built-in system or the $274.65 clamp-adjusted kit. Heavy fifth-wheel and toy-hauler owners, and anyone who wants every part rated on the listing, should read the $500 guide before choosing, since a heavier trailer deserves a fully documented kit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+rZ-qkNpL._SL500_.jpg";
 

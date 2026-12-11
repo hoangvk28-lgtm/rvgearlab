@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five campers fit a 4 to 6 person air tent at a comfortable middle setting, which is why every pick here carries that rating. Danny Walker focused on layout, fabric weight and the weather notes each listing includes, since the cheaper air tents warn about heavy rain while pricier ones talk up heating options.",
   "Four tents made the list, each sold as a 4 to 6 person air-beam tent. Capacity ratings assume sleeping bags, so the shortlist leans toward the models with the stated floor space and the most useful layouts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -6,7 +6,7 @@ export const mainKeyword = "best 10x20 rv outdoor rug";
 export const introParagraphs = [
   "A 10 by 20 foot rug covers the ground under a full-length awning, so the weave, the edge finishing and the way it folds matter more than at smaller sizes. Every pick here is sold at exactly this size and is reversible. They split into plastic straw weaves and one heavier HDPE mesh, which changes how they drain, lie flat and pack away."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51mKfzKlJcL._SL500_.jpg";
 

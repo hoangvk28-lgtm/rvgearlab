@@ -6,7 +6,7 @@ export const mainKeyword = "best rv vent insect screen";
 export const introParagraphs = [
   "Wasps, mud daubers and other flying insects love the warm, sheltered openings behind an RV's water heater, furnace and refrigerator vents, and a nest in the wrong place can choke an appliance. A stainless mesh screen is a cheap fix, but the vent openings come in several sizes and a kit that misses yours is wasted money. This shortlist focuses on screens sized for appliance vents, from multi-size kits to single-purpose refrigerator screens."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51oBnd568fL._SL500_.jpg";
 

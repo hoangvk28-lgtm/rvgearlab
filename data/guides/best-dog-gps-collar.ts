@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here include four fence systems and two trackers. Three of the fences state no subscription, one tracker requires a paid membership for its cellular service, and another tracker states no monthly fee and works with an Apple app. Battery claims vary, from a stated three months on one tracker to a rechargeable cell on the fences, so we report only what each listing says. Always read the current listing for subscription terms, since a plan can change after a model launches.",
   "We evaluated each listing for the type of product, the stated range or boundary size, the correction modes, the waterproof rating, the battery details and the subscription terms. A fence works only in open outdoor areas, and the listing for one system says it needs a large property, so we noted any minimum size or limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Rbhi1RuEL._SL500_.jpg";
 

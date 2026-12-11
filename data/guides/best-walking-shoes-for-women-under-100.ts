@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred-dollar ceiling is generous for walking shoes, and every pick below lands well under it. That leaves room to be choosy about what a shoe actually adds: a women-specific last, a heel crash pad, a lightweight sock-style knit or a lace-up with real structure.",
   "These six cover different walking habits, from trail-adjacent daily miles to errands and long days on your feet. Each listing was compared on cushioning, stability, fit design and how convincingly it describes the sole, and the weaker spec sheets are flagged in the cons."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

@@ -6,7 +6,7 @@ export const mainKeyword = "best 6500 watt inverter generator";
 export const introParagraphs = [
   "Six thousand five hundred watts is where a 50A rig with two air conditioners starts to feel comfortable, but the label rarely means continuous output. Of these four, only two list 6500 as a rated or running figure, while the others reach it only at peak or on gasoline alone. We ranked them by stated running watts, then fuel flexibility, weight, and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51KrrFrL8ML._SL500_.jpg";
 

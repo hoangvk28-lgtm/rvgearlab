@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Connectivity is the first question. A Wi-Fi monitor depends on the campground network, which is often weak or absent, while a cellular 4G monitor works anywhere a carrier has signal and keeps working when the park Wi-Fi drops. Every pick here is a cellular unit, and most include a long service period so there is no separate plan to set up.",
   "After connectivity comes the alert path and the backup. Look for text, call or email alerts, a rechargeable battery that keeps the unit alive during a power outage, and clear terms for ongoing service. Picks are ordered by how complete the alert system is, with the service terms called out for each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rws-OV7IL._SL500_.jpg";
 

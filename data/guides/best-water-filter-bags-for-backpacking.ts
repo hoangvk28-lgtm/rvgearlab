@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings fit this exact need, so this guide is honest about it. One pick is a complete gravity set with its filter, and the other two are collection bags that attach to a filter you already own.",
   "We ordered them by completeness and by what each page states about threads and materials. Buy the bags only if you already own a compatible 28 mm threaded filter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

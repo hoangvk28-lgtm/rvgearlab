@@ -9,7 +9,7 @@ export const introParagraphs = [
   "The three picks are PlugSaf, Ficstar and POWGRN, each with a different strength. PlugSaf sells in 15, 30 and 50 foot sizes with a plated finish. Ficstar is a 30 foot cord that spells out its 6/3 plus 8/1 AWG wiring and adds 90 degree heads. POWGRN is a shorter 25 foot cord at a lower price. Lines sold in several lengths count as one pick here, which is why the list is short: few cord lines meet this need and state their specs clearly.",
   "We evaluated each cord on stated wire gauge, plug and receptacle type, weather and temperature claims, certification and length options, drawing on listed ratings, certifications and owner comments. The scoring leans on documented specifications and the pattern of owner feedback. If your rig has a 30 amp inlet, a 50 amp cord with a 14-50 plug will not fit directly, so confirm your inlet before reading further."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

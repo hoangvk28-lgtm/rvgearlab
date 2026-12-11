@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Formaldehyde and bronopol based products control odor but are hard on septic systems and campground plants, and California banned formaldehyde in holding tank additives. Enzyme and bacteria products are the gentler route, though enzymes digest solids and rely mostly on fragrance for odor, and they can take up to 24 hours to act. How the product is dosed matters too, since liquid, powder and drop-in forms each suit a different routine.",
   "We compared the six on chemistry, how they are dosed, the tank size they treat and what the listing says about septic safety. The list ranges from a mineral powder to enzyme liquid and two styles of drop-in, so you can match the product to how you actually camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+4oEpuvtL._SL500_.jpg";
 

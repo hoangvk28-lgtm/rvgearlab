@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Vents, vent pipes and skylights leak at the flange where the fixture meets the roof. The flange has a flat base and a vertical collar, so the sealant type has to match each part.",
   "The six picks are ranked by whether the listing names vents and fixtures, which roof materials it states, and how it levels. Self-leveling sealant belongs on the flat flange only, and silicone should not be assumed to accept later coatings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ahatSjeML._SL500_.jpg";
 

@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Because several of these sets double as everyday cold-weather wear and pajamas, they are also useful for RV living, not just the trail. A set that works for a cold morning at the campsite, a chilly night in the coach and a full day of hiking gets used far more often than a specialist garment, and that spread of use is part of how we weighed value. The sections below match each set to a specific kind of hike, temperature and budget.",
   "A note on expectations: base layers are the quietest part of a hiking kit, and the best ones are the ones you forget you are wearing. Judge a set by how it behaves when you are hot and wet, not by how soft it feels in the bag. Fit, stretch and fabric weight deserve more attention than the logo, and a plain set that matches the weather will out-perform a fancy one that does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

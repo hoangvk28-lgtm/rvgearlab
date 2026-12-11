@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent sold for ten people almost never sleeps ten comfortably with gear, so the number on the box matters less than the floor plan behind it. Instant frames add another wrinkle, because the pre-attached poles set how tall and how wide the walls can be.",
   "Four tents are covered here, each judged by stated dimensions, how many air beds the listing says fit, and whether a divider, blackout fabric or a screened porch is part of the package. Where one listing covers a whole size family, that is noted in the pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

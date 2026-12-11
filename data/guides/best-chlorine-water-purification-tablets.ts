@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Chlorine tablets are the lightest water treatment you can carry, and sodium dichloroisocyanurate (NaDCC) is the usual active ingredient. They kill bacteria and viruses when given enough contact time, but they leave the water cloudy and do not filter out grit.",
   "Only three listings here are clearly chlorine-type tablets, since the other popular brand is iodine-based and is not covered. Each is compared on tablet size, count, wait time and what the listing says about standards."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

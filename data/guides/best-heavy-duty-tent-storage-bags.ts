@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A heavy duty storage bag is worth buying when the contents are bulky, sharp or heavy, such as canopy frames, long poles and steel stakes. Fabric weight, reinforced stitching and zipper quality decide whether it lasts a season or ten.",
   "Four bags were compared that name heavy-duty construction, from a wheeled nylon roller to long 600D Oxford pole bags. They are ranked on listed material, size and how they carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

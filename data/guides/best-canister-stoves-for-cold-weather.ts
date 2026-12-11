@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold weather is hard on canister stoves because the fuel loses pressure as it chills, and the flame drops. The stoves that cope best use a regulator or an inverted canister to keep the output steady.",
   "Only three stoves in this lineup are real canister stoves with cold-weather features. Fuel canisters appeared in the results too, but they are covered as a criteria tip, not ranked as stoves."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

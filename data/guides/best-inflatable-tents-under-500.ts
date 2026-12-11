@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $500 inflatable tents reach family-camp size. Floors run past 130 sq ft, stove jacks are standard and some tents add electric pumps, so the decision is about size and the features you will use in the cold.",
   "Six tents are ranked from the best overall balance down to the specialist options. Each is judged on stated floor, beam material, fabric details and setup effort."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

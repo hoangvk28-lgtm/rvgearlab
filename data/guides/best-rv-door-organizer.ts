@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Doors in RVs differ from house doors in a way that matters here: many are thinner, hollow or sit in tight frames. Hook fit, weight rating and how much the organizer sticks out into the room are the numbers that separate a useful one from one that jams the door or tears away on the first bumpy highway.",
   "Every pick was evaluated by its stated size, pocket depth, door thickness range, load rating and how it handles the shaking that a moving coach gives it. Organizers that state a door thickness or a weight limit ranked above those that make only a general claim."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GsFWpeLrL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 220W portable panel suits high-capacity stations that can take well over 200W of solar, and the picks here run from an EcoFlow bifacial to budget 40V panels. Voltage varies widely, so matching it to your station matters more than at lower wattages.",
   "Six panels were compared on stated voltage, weight, folded size, IP rating and ports. Prices span roughly $180 to $400."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

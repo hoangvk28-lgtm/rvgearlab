@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable battery fan is a personal cooler you can move from the tent to the picnic table to the car. Weight, battery size and a hook or stand decide whether it earns a spot in the pack.",
   "Six fans were picked across rechargeable and D-cell designs, from a 10,000mAh slim fan to a 20,000mAh unit with a power bank. Each was read for stated runtime, noise claims and how it hangs, stands or sits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A wall-mounted heater frees floor space in a small RV and keeps the heater out of the way of people and pets. The six picks run from a 250 watt panel to 1500 watt fan heaters, so the first choice is how much heat the space needs.",
   "Each listing is compared on stated wattage, coverage and controls. Panel heaters heat slowly and silently, and fan heaters warm faster and run louder."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OtNcltnHL._SL500_.jpg";
 

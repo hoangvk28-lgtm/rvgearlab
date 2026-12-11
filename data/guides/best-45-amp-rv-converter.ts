@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Forty-five amps is the size many mid-size travel trailers and smaller fifth wheels left the factory with, usually as a WFCO 9845 deck-mount converter or a WF-8945 module inside a power center. It is enough to run a pump, a furnace blower and lights while still sending real current to a battery, but only if the unit holds that output when the campground voltage sags. At 45 amps and 13.6 volts it moves around 610 watts of DC, so heat and low-voltage behavior matter more than the badge.",
   "We compared six 45 amp units from $69.90 to $293.67, sorting them by what the listing actually says about replacement fit, charge profile and cooling. Three are named-brand legacy parts from WFCO and Progressive Dynamics, one is a generic 9845-AD copy, one is a WF-8945 board with a lithium switch, and one is a low-cost multi-mode VEVOR. The picks below spell out which of those jobs each one does so you can match it to what is on your wall."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zGUopucOL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lightweight camping tent earns the name in the numbers: a stated weight, a small packed size and aluminum or fiberglass poles that do not add bulk. Some listings print the weight and some only say lightweight in the title, so the list separates the two.",
   "Four tents made the cut, from a 4.4 lb solo clip tent to a 5.5 lb two-person with aluminum poles. They were ranked by how clearly each listing states weight, floor size and weather rating together."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

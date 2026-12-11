@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An alcohol stove kit bundles the burner with a stand and sometimes a fuel bottle, so you can start cooking out of the box. Few listings on Amazon describe a true kit, and several lean on vague branding.",
   "Only two genuine kits are described well enough to compare here. A propane-and-butane stove also appeared in the results, but it is not an alcohol stove, so it is left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

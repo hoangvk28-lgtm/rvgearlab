@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hikers is the awkward number for backpacking tents. A true three-person tent weighs more than a two-person, and the floors are often snug, so what matters is real floor width and who carries what.",
   "Five picks cover true 3-person tents and models sold in 2 and 3 person sizes. Ratings and floor sizes are called out so you can see how each fits three sleepers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

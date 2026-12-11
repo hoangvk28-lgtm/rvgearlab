@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred dollars is where deep cycle batteries jump from weekend size to full-time RV capacity. The six picks here include two 200Ah and 300Ah lithium batteries, a 100Ah dual-purpose AGM and a 100Ah lithium for under $140.",
   "The list ranks each battery on stored energy per dollar, then on protection, expandability and cold-weather behavior. The step from $200 to $300 mostly buys a lot more amp-hours, so capacity leads the ranking."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

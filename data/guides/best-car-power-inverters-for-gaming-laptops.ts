@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Gaming laptops ship with large power bricks, often well past what a slim 65W USB-C charger delivers, so a car inverter for one has to be sized by the brick rather than the laptop. That pushes the choice toward 500W units that can clamp straight to a battery.",
   "No listing here names gaming laptops, so this list is sized by watts and connection style. It pairs three 500W inverters that include battery clamps with one 300W plug-in that carries a 65W USB-C port, for lighter portable gaming machines."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

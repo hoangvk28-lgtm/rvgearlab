@@ -6,7 +6,7 @@ export const mainKeyword = "best catalytic heater for large rv";
 export const introParagraphs = [
   "A large RV loses heat faster than a small camper, so a catalytic heater here is judged on top-end BTU output and how much floor area it can realistically cover. Catalytic units burn propane flamelessly, run without a fan and need no electricity, which suits dry camping in a big coach. These three picks are compared on output, ignition and how they are installed or carried."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ZGfzTGcOL._SL500_.jpg";
 

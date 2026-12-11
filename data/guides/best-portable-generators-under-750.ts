@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seven hundred fifty dollars covers the RV class: 3000 to 4500 running watts, a 30A outlet and, at the top, dual-fuel operation with a remote start. The six picks run from about $400 to $750.",
   "Most of what you pay above $400 buys noise reduction, convenience and a longer warranty, not more power. The notes show which extras are worth the money and which are not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

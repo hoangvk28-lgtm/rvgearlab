@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3-season mummy covers spring, summer and fall, so the best bags balance a comfort range around 30 to 50F with low weight. This list includes one down bag and three synthetic mummies, all with listings that name a season or a temperature figure.",
   "We compared the bags on stated range, weight, fit and the details each listing names. Prices stay modest, which keeps the focus on honest trade-offs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

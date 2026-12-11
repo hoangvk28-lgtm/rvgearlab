@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill keeps insulating when it gets damp and costs less than down, which is why many first bags use it. Only two listings in our search fit this need cleanly, and both are Kelty Cosmic mummies at different temperature labels.",
   "Treat this as a short comparison between a 20 degree women's cut and a 40 degree regular cut. Both print real weights, which is the detail that makes them easy to plan around."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

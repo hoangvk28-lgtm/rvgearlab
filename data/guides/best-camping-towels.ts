@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping towel needs to dry fast, pack small and still soak up a shower or a lake swim. Microfiber does all three, which is why every pick here is some form of it.",
   "At RV Gear Lab, we compared these five towels by size options, absorbency claims, packed size and extras like carry bags and hang loops. Cotton towels stay damp for a day at camp, so a quick-dry towel is a real upgrade."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

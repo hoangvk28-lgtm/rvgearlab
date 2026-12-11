@@ -6,7 +6,7 @@ export const mainKeyword = "best extra wide zero gravity chair";
 export const introParagraphs = [
   "A standard zero gravity chair can pinch broad shoulders or hips, which is why an extra wide seat matters for long afternoons at the campsite. This guide compares five oversized recliners on seat width, weight rating, lock design, and cushion thickness. We evaluated the listings against what a larger camper actually needs from a folding chair that has to ride in an RV storage bay."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars gets you out of the foil-bag tier and into bivy sacks that are made for sleeping: ripstop shells, a mesh bug bivy and oversized survival bags. The right pick depends on whether your biggest worry is rain, bugs or pack weight.",
   "Five choices sit under the cap. They are ordered by how well each one works for real camping, with the best all-round shell first and the emergency kits after it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

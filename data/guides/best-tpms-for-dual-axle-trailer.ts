@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dual-axle (tandem) trailer has four tires, and the front and rear axle can carry different loads, so per-axle alarm values are a useful feature. This shortlist leads with kits that state separate alarm values or independent alarms for dual axles.",
   "Two of the picks are large kits with ten sensors, and one TireMinder kit includes only two transmitters, which is noted. Pressure ranges are quoted only where the listing gives them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+KMcA842L._SL500_.jpg";
 

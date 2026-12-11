@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A macerator hose is a small-diameter discharge hose that carries ground waste under pressure, and it is not a gravity sewer hose. Mixing the two up is the common mistake, so compatibility and inner diameter matter more than length.",
   "Five picks are 1 inch or 1 and a half inch hoses made for Thetford Sani-Con replacement, plus one gravity hose kit included to show what not to buy for a macerator. Each listing says whether the quoted length is extended or collapsed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510kypqQuPL._SL500_.jpg";
 

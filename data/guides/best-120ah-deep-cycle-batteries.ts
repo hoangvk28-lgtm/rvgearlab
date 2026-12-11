@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 120Ah battery sits in the middle of the deep cycle range, giving about 1536Wh at 12V in lithium form. It suits a mid-sized camp bank or a trolling motor, but the choice between a 75 lb AGM and a roughly 20 lb lithium pack changes how you carry, charge and mount it.",
   "Four 120Ah batteries made the cut: one AGM, two 12V lithium packs and one 24V lithium pack. They were compared on listed weight, BMS current, ports, voltage and how clearly each listing states its capacity."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

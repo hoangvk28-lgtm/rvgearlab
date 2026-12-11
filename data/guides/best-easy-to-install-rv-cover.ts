@@ -6,7 +6,7 @@ export const mainKeyword = "best easy to install rv cover";
 export const introParagraphs = [
   "A cover that takes an hour and two ladders tends to stay in the storage bag, so install effort is the real feature here. These two picks are both built around getting the strap system under and over the rig with one person, using toss bags, labeled panels and elastic hems. We compared fabric, strap layout and access doors, and kept only complete covers that match the title."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31UZP6RCoJL._SL500_.jpg";
 

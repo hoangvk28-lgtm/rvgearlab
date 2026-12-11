@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars buys real construction details that cheaper winter boots skip, such as seam-sealed membranes and branded insulation. Only five women's mid-calf pairs are on the shelf here, between about $40 and $50, and few good options sit higher than that on a budget.",
   "Each pair was compared on waterproofing method, insulation, shaft height, closure and sole. The ranking favors the pair that seals out water best, then sorts the rest by insulation and fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

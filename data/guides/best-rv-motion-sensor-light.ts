@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are two main approaches. Stick-on rechargeable lights use a built-in battery and a magnet, so they go on the step edge in seconds and come off for charging. Hard-wired 12 volt fixtures draw power from the coach battery and never need charging, but they take a wiring job and a place to screw them down.",
   "The four picks below are ordered by how versatile they are around an RV. Detection range, battery life or wiring needs, waterproofing and brightness are the specs that actually change how a light behaves in daily use. Each pick is described by the figures its listing states, so you can compare range, lumens and weather rating directly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Qa1nEIAML._SL500_.jpg";
 

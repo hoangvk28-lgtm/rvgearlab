@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular sleeping bags are bulky by design, and very few listings promise a low weight. Only one of the three bags here prints a weight at all, a 6 lb carry weight, so lightweight in this guide means the lighter-duty, standard-size picks and not ultralight gear.",
   "If you need a truly light bag for the trail, a mummy or a down model is a better path. These three suit car campers who want a rectangle that is easier to carry than an oversize canvas bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

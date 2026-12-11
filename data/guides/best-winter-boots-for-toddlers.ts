@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Toddlers need winter boots they can walk in, not just stand in: a flexible sole, a wide toe area, a closure small hands can manage and enough warmth to last a snow day. Waterproofing is the line between a snow boot and a cozy fall boot.",
   "Five pairs were compared on listed insulation, shell, closure and sole. Three are real snow boots, and two are warm ankle boots for chilly, mostly dry days, so each entry says which kind it is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

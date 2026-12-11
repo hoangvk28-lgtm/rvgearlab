@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping removes the weight limit, so a good bag here is judged on room, warmth you can read on the page and how easily it fits the vehicle. Few listings target this use directly, and only two genuine sleeping bags came out of the search, so this is a short list.",
   "The other results were a foam mattress pad and a mylar emergency bivy, which are not sleeping bags and were left out. The two picks below are a 0 degree single and a queen-size double."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

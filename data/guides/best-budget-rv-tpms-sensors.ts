@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide is written around that sensor side. Every pick here uses screw-on external sensors, which means you can fit them in a few minutes in a campground with no tire shop visit. The shortlist runs from a very cheap four-sensor kit up to a GUTA unit built to follow a tow vehicle plus several trailers.",
   "Budget does not mean the same thing at every rung. The entry picks cover a single trailer axle pair or a small camper, while the dearer kits add a higher pressure ceiling, extra wheel slots and a wireless pairing routine. Read the sensor count and pressure range first, then pick the display style you can live with."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cqnYujSFL._SL500_.jpg";
 

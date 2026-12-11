@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Between $150 and $300 you reach instant-pitch SUV tents and screened tailgate rooms that cost far more at premium brands. The tradeoff is weight, since the frames that open in a minute are heavier than pole tents.",
   "Five tents made the list, ranked by setup speed, floor size and extras such as a movie screen. Prices run from about $103 to $286."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

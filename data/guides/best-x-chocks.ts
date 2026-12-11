@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The key measurement is the gap between the two tires on your tandem axle. An X-chock only works within a fixed range of gaps, and it must be measured with the trailer parked on level ground. Most of the units here list a 3.5 to 12 inch range, while one lists 3 to 10 inches, so a rig with an unusual gap can rule a pick out. A tape measure at ground level beats a guess from memory every time.",
   "We compared the six on the stated spacing range, the build material, the tools and accessories included, the grip design and the warranty. They come as sets of two, one for each side of the trailer, and they all work the same way, so details and fit decide the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51f5DWI+YNL._SL500_.jpg";
 

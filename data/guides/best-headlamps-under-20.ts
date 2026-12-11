@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars is a generous headlamp budget, and the picks range from a $8 rechargeable to a motion-sensor model near the cap. Several arrive as two-packs, so one purchase can light a pair of campers.",
   "I ranked the six by usable features per dollar, then by runtime, beam style and water rating. The notes explain where claimed lumen figures overstate real use and which headlamps pair a red light with the white one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Instant tents keep the poles attached to the body, so a family of five can go from bag to shelter in about a minute. Danny Walker sorted this short list by what each listing says about floor size and carry weight, since five people stress an instant tent's floor and ventilation more than its setup trick.",
   "Three tents made the list: a 4 or 5 person model, a 5 to 6 person model and a Coleman size family that includes 6 and 8 person versions. Each is described by the exact dimensions its listing gives, so plan from floor area rather than the person count alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

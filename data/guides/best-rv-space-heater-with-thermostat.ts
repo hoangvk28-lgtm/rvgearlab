@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A thermostat is what lets a space heater hold a set temperature instead of blasting until you turn it off. The five picks here are four 1500 watt and 750 watt heaters from DREO, OLIXIS and Good Housekeeping, so the choice comes down to thermostat precision, noise and where the heater sits.",
   "Each listing is compared on how it describes temperature control, its stated safety features and its footprint. Heaters that name their sensor or temperature range ranked above ones that only say thermostat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41s5nIlULzL._SL500_.jpg";
 

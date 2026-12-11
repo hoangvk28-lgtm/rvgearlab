@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An instant tent trades poles for a frame that stays attached to the fabric, so pitching becomes one unfold and a few stakes. That convenience comes with bulk, and sizes run from a four-person to an eight-person tent.",
   "Three tents are covered here, chosen for different jobs: a tough four-person X-frame, an established-brand family tent and a tall cabin. The picks differ in size and packed bulk more than in how quickly they go up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

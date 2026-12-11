@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dome tent with a porch trades a little pack weight for a bug-free front room where boots, chairs and a cooler can sit out of the rain. Danny Walker built this list around how big that porch really is and what you can do with it, because a porch that sleeps one person is a different tool from one that is only a gear closet.",
   "Three dome tents carry a true attached screen room, so the list stays short on purpose. Clear bubble tents that only look like domes were left out, and each pick was compared on porch footprint, interior headroom and the weather features the listing spells out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

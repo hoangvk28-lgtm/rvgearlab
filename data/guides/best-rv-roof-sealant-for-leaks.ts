@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Stopping a roof leak is a speed and conditions problem. You want to know how fast the sealant sets, how long before rain can touch it, and whether it suits the joint that is leaking, because a self-leveling bead on a vertical seam just runs away.",
   "This guide ranks six on those leak-repair mechanics. Sealant treats a joint, not wet decking or a torn membrane, and one pick here, the Dicor Roof Guard, is a protectant spray rather than a leak sealant, so its entry says so directly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vWMHmxcZL._SL500_.jpg";
 

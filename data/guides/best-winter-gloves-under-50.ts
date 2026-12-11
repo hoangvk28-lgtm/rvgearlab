@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A winter glove under $50 can handle commutes, dog walks and snow shoveling, but the warmth and weather protection vary a lot between a thin fleece liner and an insulated waterproof glove. Reading what each layer does matters more than the price.",
   "Six pairs were compared on stated insulation, outer shell, touchscreen fingers, palm grip and cuff. Every pair sits far below the ceiling, so the real choice is how much cold you need to handle and whether you need waterproofing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 45W foldable panel is a backpack-size charger for phones, power banks and small stations, and it lives or dies on weight and port choice. Two of the four picks here are true 45W panels, and two are 60W panels with a 45W USB-C port, flagged as the nearest fit.",
   "The list compares stated wattage, USB-C power, DC connectors, folded size or weight, and the waterproof rating, because small panels often hide a fragile junction box behind a high IP number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

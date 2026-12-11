@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hiking rain jacket has to do more than keep the rain out. It needs to vent when you climb, stay light in a pack and keep a hood on when the wind picks up.",
   "These five jackets were compared on stated waterproof levels, seam construction, ventilation, weight and fit. The list holds five rather than six because the search returned the same Columbia jacket twice in different colors."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

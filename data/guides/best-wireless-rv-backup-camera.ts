@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The catch is the radio link. A trailer's metal skin, the distance from truck to rear bumper and nearby wireless devices all affect how reliably the picture arrives. Brands advertise very different ranges and different bands, and the best ones use digital transmission with dual antennas to hold the picture steady.",
   "This guide is limited to wireless camera systems and orders them by signal approach, battery capacity and mounting. It leaves wired kits out, so every pick here trades the cable run for battery charging and a radio link you should check against your own rig length."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51UHkZqGi1L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is the range where a camp shower becomes a system: a 6000mAh pump with a display, a bucket that folds flat, or a pop-up tent with its own solar bag. The five picks run from about $30 to $50 and cover three different ways to get a private, warm rinse.",
   "They were compared on battery size, rated runtime, temperature display, spray heads, heating and privacy. The ranking favors the kit that makes a shower easiest for the money, with the heated kit and tent set scored as step-up options."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

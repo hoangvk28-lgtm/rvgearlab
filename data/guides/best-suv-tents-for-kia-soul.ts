@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The Soul is a compact box-shaped hatchback, so a rear-hatch tent for it is judged first on the year range in the title and second on what the shelter adds. The listings cover different spans, one reaching back to 2008 and another aimed only at the Soul EV.",
   "Four hatch tents are compared. Each was read for its model-year range, the entry layout and fabric claims, and its stated setup modes, with the EV listing flagged as a variant-specific fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 amp RV runs on a single 120 volt leg with a 3,600 watt ceiling, so every amp counts and a brownout hurts. This guide compares six 30 amp units on how they handle faults, shutoff, and load monitoring.",
   "Only some of these are full EMS products. The entries below separate units that name voltage and wiring-fault protection from ones that only absorb surges or display data, and they flag what to confirm when a listing is silent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Dpu+Z9E3L._SL500_.jpg";
 

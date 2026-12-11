@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for stated dimensions, fabric, waterproofing and hanging hardware. The sections below explain how each pick fits a narrow stall and how to match one to your shower.",
   "Because the shower is so small, the curtain is also the most visible decor in the bathroom. A light, textured or striped fabric makes a cramped stall feel wider, while a heavy dark print makes it feel closed in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51uPBBUIWsL._SL500_.jpg";
 

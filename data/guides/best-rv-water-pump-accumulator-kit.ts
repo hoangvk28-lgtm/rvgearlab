@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pump and accumulator kit saves you from matching parts: the pump supplies pressure and the pre-pressurized tank smooths cycling so the pump runs less and faucets pulse less. This shortlist compares four 12V kits plus two standalone 0.75 L tanks for owners who already have a pump.",
   "Each kit was read for flow, shut-off pressure, tank volume and what ships in the box. The tank's air precharge must be set below the pump's cut-in pressure, so check the figure on your pump."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41UhThDxsfL._SL500_.jpg";
 

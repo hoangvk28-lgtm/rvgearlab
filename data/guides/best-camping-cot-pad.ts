@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Pads differ in what they are made of and how they stay put. Memory foam gives the most cushion, quilted and microfiber toppers are lighter and roll up smaller, and a thin foam mat adds the least bulk. Staying put matters because a pad that slides off the fabric in the night is useless, so corner ropes, elastic straps and sleeves are worth checking.",
   "Cot size is the other deciding detail. Most folding cots are about 75 by 25 to 30 inches, and a pad that is wider than the cot hangs over the sides and slips. Picks are ordered by cushion first, then by how well they anchor and how easily they pack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ArnzqB6kL._SL500_.jpg";
 

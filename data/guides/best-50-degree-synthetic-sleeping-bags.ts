@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill is the forgiving choice for warm, damp summer nights, and a 50F rating is plenty for most of them. This guide has three picks: the Kelty Rambler 50, the CORE 50 Degree XL, and the Kelty Cosmic Synthetic 40 as a warmer-margin option.",
   "Listings that name both a 50 degree label and a synthetic fill are few, so each entry notes exactly what the page prints. The goal is a short list you can trust, with the cold margin spelled out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Walking in sandals is a different job from lounging in them. Miles of pavement punish thin soles and loose straps, so the best women's walking sandals pair cushioning with a real closure and a tread that grips.",
   "The six pairs here cover athletic strapped sandals, a lightweight hiker, a dressy strappy flat and a budget flip-flop. Listings were compared on midsole feel, strap design, traction and how each handles an all-day outing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

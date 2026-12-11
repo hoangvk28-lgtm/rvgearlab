@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1000 watt solar array is the point where an RV stops topping up a battery and starts running real loads. On paper it harvests about 4 kilowatt-hours on a four-hour sun day, and with typical system losses of roughly 25 percent (our estimate, not a listing claim) a realistic figure is closer to 3 kWh. The part most shoppers miss is the charge controller: a 1000W array on a 12V battery can push roughly 70 to 83 amps, and a 40A controller will quietly cap the output near 576W.",
   "We compared six kits and panel packs priced from $269.99 to $579.99 on how they reach 1000W (two huge panels, five mid-size ones or ten small ones), whether a controller is included and how big it is, what the listing says about weight and roof footprint, and cost per watt. The spread is more than 2 to 1, and the picks below explain what the extra money buys."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51EAjRmCgnL._SL500_.jpg";
 

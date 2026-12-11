@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The decisions that matter are length, whether you want warm decorative color or plain white working light, and how the strip is held up. A 13 foot strip suits a short awning, while a 25 foot run reaches across a full-length patio with room to spare. Waterproof rating is the other big separator, because a strip near a rolling awning sees rain, dew and road spray.",
   "Picks are ordered by how complete the kit is out of the box and how much control it gives you over color and brightness. Every strip here is cuttable at marked points, so a kit that is slightly long can be trimmed to fit instead of being coiled up behind a corner."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51S2js4-dzL._SL500_.jpg";
 

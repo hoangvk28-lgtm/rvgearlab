@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What separates a useful pair from a frustrating one is how it goes on and how it breathes. Leg openings that unzip let you pull the pants on over boots, an elastic or drawstring waist adjusts over layers, and a pair that packs into its own pouch is a pair you actually bring. Waterproof ratings matter, but fit and closures decide whether you wear the pants at all.",
   "This shortlist includes a brand-name water-repellent hiking pant, two lightweight waterproof shells, a zip-leg shell and two baggy cargo-style rain pants. We compared ratings, weights, closures and cuffs against each listing, and we separate waterproof claims from water-repellent finishes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31t0CTfN7bL._SL500_.jpg";
 

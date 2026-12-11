@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Skylights and vents sit on curved flanges and corners, so tape needs to flex and stay bonded through heat and cold. The right pick depends on flange width, corner shape and the roof material underneath.",
   "Six tapes are compared, from Buck and EternaBond to white butyl rolls. Never apply tape over a wet, dirty or structurally damaged skylight frame, and plan to clean the area first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51-XVY+eCzL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V/24V controller covers two common bank voltages and lets you upgrade later without replacing it. This guide covers six units that handle both, from budget 30A PWM units to a 120A multi-voltage MPPT.",
   "This guide compares how each detects voltage, which chemistries it names and what array each can take. Lead-acid-only listings are labeled as such."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31LtAd+WMKL._SL500_.jpg";
 

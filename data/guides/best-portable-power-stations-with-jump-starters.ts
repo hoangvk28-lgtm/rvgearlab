@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A jump starter that doubles as a power station gives you a dead-battery fix and a place to plug in a laptop or a light, all in one lead-acid or lithium box. They are smaller than a true camping power station, so the watt rating and battery size matter.",
   "Six units made the list, from a 155Wh lithium pack with a 10,000A truck rating to lead-acid boxes with 400W AC outlets and tire compressors. They were ranked on the jump rating, the AC output and the extras each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

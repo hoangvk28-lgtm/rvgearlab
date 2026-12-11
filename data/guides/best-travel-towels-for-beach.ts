@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach towel that doubles as a travel towel has to do two jobs at once. It must lie flat on sand without collecting it, and it must pack down small enough to leave room in a carry-on or a day pack.",
   "These six are ordered by how well they balance that sand resistance and packability. Size, fabric blend, extras such as straps and bags, and how many towels come in the box set the tie-breakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

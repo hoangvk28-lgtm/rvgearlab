@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling is generous for hiking packs, and the six here land well below it. That headroom matters because it is the difference between a frameless 40L daypack and a true internal-frame pack that can carry a multi-day load.",
   "The list splits cleanly into one overnight-capable frame pack, three 40L-class day bags, one compact 20L pack and one huge expandable. Pick by how many days you plan to be out, not by the biggest liter number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

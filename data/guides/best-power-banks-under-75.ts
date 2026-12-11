@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is where a power bank can charge a laptop. The four picks here run from about $46 to $67 and include a 100W USB-C bank, two huge 70,000mAh banks and a LiFePO4 bank with a real AC outlet.",
   "Few good options sit at this price beyond these four, so each one fills a different role. The notes explain which you need and what each trades away."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

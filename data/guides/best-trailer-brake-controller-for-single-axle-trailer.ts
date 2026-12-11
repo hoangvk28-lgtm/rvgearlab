@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A single-axle trailer has just two brakes, so the controller is working with the lightest electrical load it will ever see. That changes the buying question: you are less likely to need an eight-brake rating and more likely to need a clean, correct hookup.",
   "Four controllers and two vehicle harnesses made this list, sorted by how well their listings describe small-trailer use. Check the stated axle range on every one, because one title here says 2-4 axles while its own bullet says 1-4."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41yrcnAxhkL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "So the question for these six picks is how convincingly each one describes its lithium behavior. Two give a clear mode selection, two add Bluetooth to adjust settings, and two are plain boards that name lithium types in the title.",
   "Cold is the other trap. Lithium should not be charged below freezing unless the battery has a heater or BMS protection, and a budget controller usually cannot read the battery temperature. Whichever pick you choose, the battery's own BMS is the real low-temperature safeguard."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415I8KTKnXL._SL500_.jpg";
 

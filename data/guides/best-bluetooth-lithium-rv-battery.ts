@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Bluetooth on a lithium battery only helps if the app works where you park, and that is rarely checked. Every battery here pairs with a phone app for voltage, current and state of charge, but the useful question is what happens when the phone is out of range or the app is closed. The BMS should keep protecting the cells on its own.",
   "We ranked these on usable watt-hours per dollar, BMS current, stated low temperature behavior and case size, because a Group 24 case and a Group 27 case are not interchangeable in a tight battery tray. Prices run from $142.99 to $499.99, which works out to about $112 to $166 per kWh for the 100Ah and 125Ah units and about $124 for the big ECO-WORTHY."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41I1aG07jHL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A whole-rig exterior cleaner has to handle road grime, bugs, bird droppings and streaks across fiberglass, paint, vinyl and decals without stripping wax. The first choice is whether you want a plain wash, a wash and wax in one, or a separate streak remover for the sidewalls.",
   "The five picks cover a concentrated wash and wax, a two-bottle wash and wax kit, two plain washes and a streak remover. Each is compared on yield, wax and decal statements and application style, and none replaces a separate treatment for oxidation or heavy mold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41iiSMENSML._SL500_.jpg";
 

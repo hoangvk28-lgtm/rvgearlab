@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 8 inch drop is the territory of lifted trucks and tall receivers pulling lower trailers, where a standard 4 to 6 inch drop leaves the trailer nose high. Five hitches here share that drop, and they differ in bracket choice, shank size and rating.",
   "Four are Andersen models with a friction cone and tension chains, and one is a Weigh Safe True Tow. The entries focus on bracket size and head angle, because with a tall drop the bracket choice decides whether the setup works at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31VaiPMFIFL._SL500_.jpg";
 

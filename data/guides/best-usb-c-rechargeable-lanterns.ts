@@ -7,7 +7,7 @@ export const introParagraphs = [
   "USB-C means a lantern recharges from the same cable as a phone, a laptop or a power bank, so one charger covers the camp kit. It also tends to charge faster than Micro USB, which matters when the sun is not cooperating.",
   "Five USB-C lanterns made the list, from a 55 gram pocket light to multi-packs for a household. They were compared on the charging backups each listing names, battery size, light modes and the weather protection stated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

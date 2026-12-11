@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys a trail shoe that will carry you through day hikes and campsite chores, and the gap between $21 and $46 shows up in waterproofing, insole cushioning and outsole depth. The six here run from about $21 to $46 and are all low-top shoes.",
   "The ranking asks what the last $20 buys: a lined waterproof upper, a removable insole and deeper lugs. The top spot goes to the shoe that best balances protection and comfort near the cap, and the cheaper pairs are placed by the trail they suit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

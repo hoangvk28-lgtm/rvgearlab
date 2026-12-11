@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Non-sag, also called non-leveling, sealant holds its shape where you put it, which is what you need on roof edges, sidewalls, termination bars and around vents. A self-leveling sealant slumps off a vertical face and leaves a gap exactly where the leak starts.",
   "This list is limited to sealants described as non-sag or non-leveling. They are ranked on the joints each listing names, the roof materials it states, and the tube count and color, since matching a color to your roof saves a repaint."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31nR3ESYFvL._SL500_.jpg";
 

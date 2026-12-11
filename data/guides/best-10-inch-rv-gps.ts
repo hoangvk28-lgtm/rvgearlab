@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10 inch screen is the largest size sold for dedicated RV navigators, and it only helps if the routing underneath fits your rig. This guide compares five 10 inch units: one true RV navigator and four truck navigators that route by vehicle size and weight but are not RV-specific.",
   "Two listings are marked renewed in the title, so condition and warranty differ across otherwise identical models. Routing is only as good as the maps behind it, so always check road signs, bridge clearances and legal restrictions along the route."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51l2HjYLe+L._SL500_.jpg";
 

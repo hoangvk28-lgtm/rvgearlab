@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 is more than enough for a good camping chair, and every pick here sits well below that ceiling. The real decision is between a featherweight aluminum chair you can carry anywhere and a roomier steel-frame chair for the campsite.",
   "The six chairs run from a 2 pound backpacking seat to a classic cup-holder quad chair. They are ordered by how much comfort and portability each gives for the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

@@ -6,7 +6,7 @@ export const mainKeyword = "best inverter generator with remote start";
 export const introParagraphs = [
   "Remote start sounds simple until you stand in a cold RV wondering whether the fob will reach a generator parked 30 feet away behind a slide. We compared five remote start inverter generators on stated fob or app range, rated watts, the RV outlet, noise and price, and we flag what the listings leave out, like how the start behaves with a dead battery or in a cold morning."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51V3x5AqkmL._SL500_.jpg";
 

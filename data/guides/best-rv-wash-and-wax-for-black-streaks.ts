@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Black streaks run down RV sidewalls from the roof, where dirt and runoff carry residue over the gelcoat. A plain wash and wax often smears them, so the product has to be named for streaks or paired with a streak remover.",
   "The picks include a four-piece kit with a dedicated streak cleaner, two RV wash and wax bundles, a heavy-duty degreaser and a general RV wash. Each is compared on what the listing says it cleans, and the guide separates washing from restoring."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41YDUnOdWHL._SL500_.jpg";
 

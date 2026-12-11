@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide looks at the LAN side, meaning the WiFi your own devices join, and treats the internet source as a separate input. Three of the six picks have a SIM slot and act as their own source. Two are plain home routers that wait for an Ethernet feed from a cellular modem or a campground jack. One is a pocket hotspot. Each lands differently depending on how long your rig is and how many screens run at once.",
   "Two numbers deserve scepticism: the advertised speed and the advertised client count. A 5 GHz band is quick but loses range at the first metal wall, while 2.4 GHz is slower and carries farther through a cabin. Client counts are ceilings, not promises. The ordering below runs from the most expensive pick to the least, with notes on what each step buys."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31odyfWiH5L._SL500_.jpg";
 

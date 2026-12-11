@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For a camping headlamp, runtime on the mode you actually use matters more than peak lumens. Six distinct models are compared here, from a 70 hour rechargeable to a 20 hour AAA headlamp with spare-cell flexibility.",
   "They were compared on stated hours at each level, power source, charge time and water rating. Some listings quote enormous lumen numbers, which this guide treats with caution."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

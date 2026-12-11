@@ -6,7 +6,7 @@ export const mainKeyword = "best rv range hood vent cover";
 export const introParagraphs = [
   "A range hood vent cover is the small exterior flap that keeps rain, wasps and road dust out of your stove exhaust, and the cracked plastic originals on many trailers rarely last past a few summers. This list compares aluminum and ABS replacements by the measurements that decide fit: rough opening size, adjustable depth and how the flapper stays shut on the road. Each pick is judged on what the listing states, so a cover that publishes its opening size ranks above one that only says it fits most RVs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KDD8aXoWL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 you can carry a real backpacking sleeping bag, but the money goes to weight, packed size and zipper quality rather than to warmth. Most bags at this price are rated for warm to mild nights, so the first job is matching the bag to the lowest temperature you expect.",
   "All five picks here weigh or pack in the ultralight to compact range, and they are ordered by how far each stretches that budget on packability and comfort. Treat any temperature numbers as generous unless the rating method is named."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

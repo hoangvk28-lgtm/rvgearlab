@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A foldable solar panel with USB ports skips the power station and charges a phone, power bank or small light directly. The useful details are how many ports, how much each delivers and how the panel behaves when a cloud passes.",
   "Six panels were compared on port layout, stated amps, efficiency, weight and waterproof rating. Prices run from about $17 to $75."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

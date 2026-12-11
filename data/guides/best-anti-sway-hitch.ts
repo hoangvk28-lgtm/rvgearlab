@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Shopping for an anti-sway hitch means sorting complete systems from parts that only support one. This list shows both, so you can see where a full kit earns its price and where a cheap adapter is enough.",
   "We evaluated listings for named sway components, stated weight ratings and fit, then ranked complete kits first. Parts that need a separate bar or an existing hitch are labeled plainly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/315WPNES0CL._SL500_.jpg";
 

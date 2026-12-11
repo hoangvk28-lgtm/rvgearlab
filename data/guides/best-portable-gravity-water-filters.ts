@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable gravity filters trade time for effort: you hang a bag, wait and collect clean water with no pumping. The two that stand out on Amazon are a 10 liter group system and a small straw-and-bag set.",
   "Countertop stainless systems in the same search are home units, so they are left out. What remains is a short list, with a clear split between hauling water for a group and filtering for a pair."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

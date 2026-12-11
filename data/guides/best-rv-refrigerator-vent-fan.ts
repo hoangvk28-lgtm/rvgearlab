@@ -6,7 +6,7 @@ export const mainKeyword = "best rv refrigerator vent fan";
 export const introParagraphs = [
   "An absorption RV refrigerator sheds heat through its back vents, and in summer a 12V cooling fan behind the vent can keep the cooling unit in its working range. This list covers fans that mount at the side vent and spin to push hot air out, ranked on size, temperature control and weather protection. Fans that sit inside the fridge on the evaporator fins are a different product and are left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51lLU-+idzL._SL500_.jpg";
 

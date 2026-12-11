@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids pop-up tents are play shelters that spring open in seconds and fold flat into a bag, which is why they work as a backyard fort and a bedroom hideout. Danny Walker compared these five on size, what comes in the box and what the listings say about materials, since a tent that kids actually play in beats one that looks good on the shelf.",
   "These are play tents, not sleeping shelters for a night in the woods, so each pick is described by its theme, play area and extras. Ages and sizes come from the listings, and we recommend checking the age range before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

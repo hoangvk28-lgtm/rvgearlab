@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Plug-in UV units are a different tool from pocket UV pens. These five are point-of-entry systems that clamp onto a plumbed water line at a cabin, tiny home or camp building, and they need 120V power. Hikers who want a portable UV unit should look at a UV purifier pen instead.",
   "All five list a 12 GPM flow, so the picks come apart on pipe size, lamp type, spare parts and what the listing promises about service. A UV lamp treats microorganisms but does not remove sediment, so a sediment filter belongs upstream."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

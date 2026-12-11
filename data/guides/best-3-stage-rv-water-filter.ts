@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A three-stage RV filter gives you three jobs in a row: a sediment screen, a carbon stage and a finishing stage. Whether that finishing stage is a second carbon, a 0.2 micron cartridge or a 0.01 micron membrane is the single biggest difference between the kits below.",
   "We sorted these by that third stage, then by flow, fittings and what the listing documents. One entry is a replacement cartridge set, because the long-term cost of a three-stage setup is the cartridges, not the housings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412ZtL0j6nL._SL500_.jpg";
 

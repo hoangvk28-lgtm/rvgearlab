@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sunlight and ozone attack sidewall rubber long before tread wears out, and a rig parked for a season takes the worst of it. A properly sized, opaque cover is the cheapest way to slow that cracking, which is why storage is where tire covers earn their keep. Most owners only think about covers once they notice fine cracks radiating across a sidewall, and by then the rubber is already compromised. Putting covers on at the start of storage costs far less than replacing a set of RV tires early.",
   "We compared these six on how much of the tire they shade, how they size to tire diameter, and how they hold in wind. Material weight, closure style and set size decided the order, with the widest size coverage ranked first. Fit and fastening matter as much as fabric, which is why the picks are separated by diameter range and closure style. Measure your own tire first, since the best cover on paper does nothing if it does not wrap the full sidewall."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wMkNInOHL._SL500_.jpg";
 

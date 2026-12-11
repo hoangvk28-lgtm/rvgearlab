@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Alcohol stoves are only as good as the fuel you pour in, and the options range from liquid ethanol to gel and solid tablets. Each behaves differently, burns for a different time and suits a different stove.",
   "Three fuels are described clearly enough to compare here. A collapsible solid-fuel stove also showed up in the results, but it is hardware and not fuel, so it is left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

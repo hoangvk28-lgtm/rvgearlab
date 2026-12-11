@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here include four soak-and-wear evaporative vests, one vest and collar set that uses frozen water inserts, and a five-pack of thin mesh vests. Stated cooling times run from about 30 minutes for the ice inserts to up to 60 minutes for one evaporative vest, and all of those depend on weather and activity. Sizing is by chest girth, and the listings use different charts. A vest should sit snugly but let your dog breathe and move, so we stress measuring before ordering.",
   "We evaluated each listing for the cooling method, the fabric, the closure and fit, any harness compatibility, sun protection and stated cooling time. Because a vest is not a substitute for shade, water and rest, we treated all of them as a comfort aid and noted how to fit them correctly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51TO7dRyT4L._SL500_.jpg";
 

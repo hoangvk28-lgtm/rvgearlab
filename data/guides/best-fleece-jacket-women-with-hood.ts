@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A women's hooded fleece can mean anything from a waterproof softshell to a teddy-fleece cardigan, so the useful sort is by weather. This guide separates a rain-ready lined softshell, a trail-friendly polar fleece, a long cool-weather layer and two cozy sherpa hoodies.",
   "Each pick is compared on hood adjustability, lining, pockets and described temperature range. Where a listing is mostly a style description, the cons say so, so you know when you are buying for trail use and when for the couch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

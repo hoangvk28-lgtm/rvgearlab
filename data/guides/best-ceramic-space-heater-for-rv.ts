@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A ceramic heater uses a PTC element that limits its own temperature, which is why it is the common choice for small RV cabins. The useful differences are wattage steps, whether there is a real thermostat, what the plug and tip-over protection are, and how large the housing is.",
   "This guide ranks six ceramic heaters on those points and does not cover oil-filled, radiant or propane options. Even a ceramic heater needs clearance from fabric, and none of these should be left running unattended."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ywxlKeySL._SL500_.jpg";
 

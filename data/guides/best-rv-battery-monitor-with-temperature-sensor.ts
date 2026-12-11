@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery monitor with temperature sensor";
 export const introParagraphs = [
   "Battery temperature matters more than most RVers expect. LiFePO4 cells should not charge below freezing, and a hot compartment shortens the life of any battery. A monitor that shows temperature alongside state of charge catches both problems early. The three picks here all mention temperature in their listings, but they do it in different ways, so read each description before you pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41C7gevyKGL._SL500_.jpg";
 

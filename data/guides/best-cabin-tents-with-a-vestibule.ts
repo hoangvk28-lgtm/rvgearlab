@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A vestibule is the covered space outside the inner door, and in a cabin tent it decides whether wet boots, packs and coolers sleep in the tent with you. I judge these tents by how that space is built before anything else.",
   "Five tents stay here, each with a vestibule or porch named on its own listing, sorted by how much real covered space and weather protection it describes. Two colour versions of one blackout tent are counted once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

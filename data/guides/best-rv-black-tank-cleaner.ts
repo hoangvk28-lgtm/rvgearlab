@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A black tank cleaner has to solve one of three problems: stuck waste on the sides, dirty sensor probes or odor and buildup between trips. Picking the right type matters more than picking the strongest label.",
   "This list covers four enzyme-style liquids, a sensor-focused cleaner and a rotary tank rinser wand, with each pick tied to a different tank problem."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31XzWgpOxCL._SL500_.jpg";
 

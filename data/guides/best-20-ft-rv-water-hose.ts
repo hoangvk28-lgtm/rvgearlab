@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty feet is an unusual size for RV drinking hoses, and most listings jump from 15 to 25 feet. This guide offers the one true 20 foot hose, a cut-to-length garden hose, and five popular 25 footers with their actual lengths stated.",
   "The ranking weighs how each hose handles the extra reach: weight, storage space, fittings and drinking-water wording. A 25 ft hose gives margin on pedestals, while a 20 ft hose is a tighter fit for a known site."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ROLY+VjsL._SL500_.jpg";
 

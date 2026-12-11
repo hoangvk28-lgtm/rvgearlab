@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pop-up canopy folds into a long, heavy bundle, and the stock bag is often the first thing to rip. A replacement has to match the folded length and width, and wheels decide whether one person can move it alone.",
   "Five bags built for instant pop-up canopies were compared here, three with wheels and two carried by hand. Each was judged on the folded size it lists, fabric weight, pockets and how the carrying system works."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

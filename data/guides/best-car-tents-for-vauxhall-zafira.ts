@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only two listings target the Zafira name, and one of them uses the Opel badge for the same van family. That leaves a short list, so the useful question is whether you want a rear hatch tent or a side tent.",
   "Both picks are described plainly here, including what each listing names and what it does not. Each was compared on attachment style, fabric detail and the space it creates."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

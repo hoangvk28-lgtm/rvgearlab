@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hikers need a rechargeable headlamp that is light on the head, bright enough for the trail and tough in rain. Black Diamond makes the premium pair here, while sofirn, Curtsod, Staaricc and Lepro cover lower price points.",
   "Six rechargeable headlamps are compared. Where a title claims 99,000 lumens, the write-up leans on mode lists, battery and water rating instead, since those are the useful figures for a hike."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

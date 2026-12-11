@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3 season tent is built for spring, summer and fall: plenty of mesh for airflow, a rainfly for showers and poles that handle moderate wind, but not heavy snow loads. That makes ventilation and rain protection the specs to judge, since they decide comfort in the three seasons these tents are meant for.",
   "Four tents that label themselves 3 season or 3 to 4 season were compared on stated waterproof rating, floor design, ventilation and setup. Tents sold as 4 season were left out, because a winter build is a different category."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

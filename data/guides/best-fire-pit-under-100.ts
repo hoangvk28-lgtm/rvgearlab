@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 you can get a real wood-burning fire pit, but the price shows up in the steel thickness, the coating and what is in the box. Knowing where the corners get cut is the difference between a pit that lasts a few seasons and one that warps after the first big fire.",
   "These six pits all come with a spark screen or mesh lid, and most include a poker. They are ordered by bowl size, frame reinforcement and extras, so a buyer can see which ones stretch the budget furthest."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

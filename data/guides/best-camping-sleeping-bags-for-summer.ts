@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Summer camping needs a bag that does not cook you, and the right pick is often a thin bag that opens flat. This guide covers four low-cost options with printed ranges that start between 43 and 55F: the Wind Tour, HTMEYBG, MalloMe and ECOOPRO.",
   "Each one is judged on how well it vents, how light it is, and whether its range is stated. They are summer and early fall tools, not shoulder-season insurance."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

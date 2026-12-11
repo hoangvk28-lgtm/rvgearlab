@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twelve volts is the language of RV, van and tent-camp electronics, so a 12V deep cycle battery drops into lighting, fridges and inverters without a converter. The real choice is between a heavy AGM and a lighter lithium LiFePO4, and between one big battery and a pair.",
   "Three batteries cover that choice: a 200Ah AGM, a 100Ah lithium in a Group 31 case and a two-pack of Group 24 100Ah lithium batteries. They were compared on capacity, size, weight, charging profile and the temperature limits each listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

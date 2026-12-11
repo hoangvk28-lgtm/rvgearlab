@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rain turns a simple shade into a test of seams, coating and anchoring. A canopy that sheds a light shower can still leak at the stitching or pool water on a flat roof.",
   "Six shelters are included, mixing one pop-up canopy with tarp-style canopies on poles and one hammock rain fly. They were ranked by the waterproof claims on each listing and by how well the design sheds water."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

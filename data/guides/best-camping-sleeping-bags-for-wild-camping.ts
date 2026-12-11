@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wild camping means carrying everything in and sleeping wherever the route ends, so weight, pack size and a bag that tolerates damp matter more than lounge room. No listing here targets wild camping by name, so these are the nearest budget fits, and each one has a clear limit.",
   "Four bags are compared on stated weight and packed size, printed temperature figures and shell features, with an emergency Mylar bivy included as a backup layer, not a main bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men's walking sandals range from closed-toe leather hybrids to open water sandals. The right pick depends on terrain, toe protection and how much cushioning your feet want after a few miles.",
   "Six pairs were compared on footbed cushioning, strap and lace security, outsole traction and toe coverage. Closed-toe and open-toe designs are both included and labeled."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

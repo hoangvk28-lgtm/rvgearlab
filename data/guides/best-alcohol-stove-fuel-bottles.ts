@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An alcohol stove fuel bottle has one job: carry liquid fuel without leaking and let you pour a small, controlled amount into the burner. Capacity, pour spout design and cap seal matter more than looks.",
   "Five bottles are compared here, from a 0.3 liter Trangia to 1 liter and 750 ml aluminum bottles. These are unpressurized bottles, so they are for liquid fuel only, not for gas canisters or pressurized stoves."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $1000 budget puts you in the 1 kWh class where a power station can run a fridge, a laptop desk and a CPAP at once. The five picks here cost from about $400 for a bare unit to $939 for a two-panel bundle.",
   "Across that range the battery size barely changes, near 1024 to 1070Wh. What you pay for is charging speed, cell life, bundled solar panels and smart backup features, and the notes spell out which of those deserve your money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

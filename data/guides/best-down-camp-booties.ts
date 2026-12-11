@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The category is simpler than slippers: most booties have no hard sole, so they live inside the tent and the bag. That makes weight, fill and sizing the whole story. A pair that weighs a few ounces and packs into a pouch the size of an apple is easy to justify, and a pair that is too small compresses its own insulation.",
   "All three picks here are true down booties: two Naturehike styles and one sleeping bootie from AUDIFU. We compared fill, stated weight, comfort ratings, sizes and pouch details."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316DKqs81ML._SL500_.jpg";
 

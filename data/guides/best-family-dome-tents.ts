@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Family camping asks one thing of a dome tent above all: enough floor and standing height for everyone's gear and air mattresses. Danny Walker sorted this list by what the listing says about bed fit and wall height, since the person count on the box rarely survives a real packing job.",
   "Three domes made it, covering a nine-person fiberglass dome, a mainstream Coleman with taller walls, and a very light two-person dome for a parent and one child. Picks were judged on room, weather features named in the listing and how quickly they go up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

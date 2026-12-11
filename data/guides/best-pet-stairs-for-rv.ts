@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks cover two styles. Ramps give one long, gentle slope with a non-slip surface, and stairs give a short run of steps that take less floor space. Capacities run from lighter dogs to 350 lbs, and heights run from a 19.5 inch four-step plastic stair to a 20 to 25 inch adjustable folding stair for taller vehicles. Only one listing mentions RV travel by name.",
   "We evaluated each listing for the ramp or step design, the stated height range, the weight capacity, the traction surface, how the stairs fix to the vehicle, and the folded size. Where a listing is for a couch or a car, we say so rather than imply it is an RV product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51gpYr7LHxL._SL500_.jpg";
 

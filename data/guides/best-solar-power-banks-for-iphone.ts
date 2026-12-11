@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An iPhone can fast charge over USB-C and over Qi wireless, so a solar bank for iPhone should offer at least one of the two. Three models are compared here, from a 10000mAh pocket bank to a 20000mAh unit with Lightning, USB-C and USB-A cables.",
   "The three were compared on USB-C wattage, wireless pads, built-in Lightning cables and capacity. A panel on any of them is a slow top-up, so the cable and wattage set the ranking."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

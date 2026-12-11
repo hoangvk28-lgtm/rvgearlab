@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lantern that charges from the sun but also accepts a cable or AA cells will rarely leave you in the dark. The best ones pair a modest solar panel with a dependable second route.",
   "Five lanterns made the list, from a 1000 lumen Westinghouse to a four-pack with solar, USB and AA power. Each was read for charging routes, brightness steps and weather ratings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lightweight hiking pack with a bladder is a different animal from a heavy frame pack: it trades capacity for easy sipping and a low carry weight. What counts is how big the bladder is, how well it stays leak-free and how much gear fits around it.",
   "Five packs fit the brief. One is sold without a bladder, which the entry says plainly. The rest range from a 12L ultralight to an 18L pack with a 3L reservoir."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV tire pressure monitors differ in three ways that matter more than screen size: the pressure range they can read, how many sensors come in the box, and whether the signal reaches a long rig. This overview ranks six picks on those points and says which entry is an add-on, not a kit.",
   "Heavy RV tires often run well above the pressures a car system reads, so each entry states the listed range. Where a listing leaves out sensor type or range, the entry says to confirm it before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417j4vS8zZL._SL500_.jpg";
 

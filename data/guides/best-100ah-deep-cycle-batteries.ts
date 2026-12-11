@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100Ah battery is the most common size for a camper, van or portable power build, because it runs a fridge and lights for a day or two. Within that size there are two very different families: heavy sealed AGM lead-acid and light LiFePO4 lithium.",
   "Four 100Ah batteries were compared, two of each type. The comparison covers listed dimensions, discharge ratings, temperature ranges, cycle claims and the charger each type requires."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

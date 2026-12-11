@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A footprint is the cheapest way to protect a tent floor from rocks, twigs and wet ground, and a good fit matters more than a fancy fabric. The sizes on this list run from 33 by 80 inches up to a 118 by 118 inch cloth, so the first decision is matching the footprint to your floor.",
   "We compared six footprints by listed size, fabric and coating, weight and attachment points. Where a listing ties a footprint to a specific tent, that tie is noted, and where a listing is a size family, the pick is described that way."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The right RV water hose comes down to three checks: length, inner diameter and how the listing words its drinking-water claim. A hose that says lead-free is making a material claim, while one that names NSF/ANSI 61 points to a specific standard.",
   "This hub explains how diameter, certification wording, fitting metal and cold-weather flexibility fit together, then ranks six hoses from 10 to 50 feet. No listing guarantees taste or safety, so flush a new hose before first use and confirm that the fittings, not only the hose, meet your needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51VoAse9iWL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach shoe lives in a gritty, hot, wet environment, so sand control and a protective sole matter more than rock traction. A snug ankle, a drainage design that lets sand out and a sole thick enough for hot ground separate a good beach shoe from a pool shoe.",
   "Six unisex and women's pairs were compared on ankle fit, drainage, sole and upper material. They range from a barefoot-style trail shoe to a basic aqua sock, and each entry says what it does best on sand."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

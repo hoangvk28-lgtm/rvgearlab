@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dog first aid kit helps you handle cut paws, ticks and other trail surprises long enough to reach a vet. The best kit depends on how far you hike and how many pets travel with you.",
   "At RV Gear Lab, we compared six kits by piece count, contents, case style and extras like manuals and tick tools. Kits do not replace veterinary care, so use them for first response and for slowing a problem until you get help."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

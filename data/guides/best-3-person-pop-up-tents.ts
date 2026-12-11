@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three-person pop-up tents sit in an odd spot, because the models labeled for three are often listed as 3 or 4 person, and the floor swings from a pentagon cabin to a narrow dome. Reading dimensions matters more than reading labels.",
   "Five tents are compared on stated floor, height, fabric detail and ventilation design. Most are listed as 4 person tents, which is within one person of this size and gives breathing room for gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

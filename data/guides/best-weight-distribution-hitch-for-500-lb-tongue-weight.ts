@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 500 lb tongue weight typically belongs to a loaded trailer of roughly 3,300 to 5,000 lb (10 to 15 percent). No kit here is rated that low: the lowest stated tongue weight is 1,000 lb, so every pick is oversized, and the ranking follows how small the oversize is.",
   "Spring bar ratings are for the pair, and bars rated far above the load can ride harshly. Two listings give conflicting figures and are flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KQM87hItL._SL500_.jpg";
 

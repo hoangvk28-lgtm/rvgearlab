@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A stove jack is a heat-resistant port in the tent wall that lets a stovepipe exit safely, and only a handful of cabin-style tents include one. The tent around the jack matters just as much, since fabric, ventilation and floor space decide how comfortable a winter camp feels.",
   "Three tents earn a place, each with a jack named on the listing and a real cabin-style layout of upright walls and a roomy floor. Pyramid shelters and ultralight tarps with jacks were left to their own guides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

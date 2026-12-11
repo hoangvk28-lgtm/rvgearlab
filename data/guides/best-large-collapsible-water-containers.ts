@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Large is relative with collapsible jugs, because a full 5.3 gallon container already weighs about 44 lb. Only one listing here, the Alaeseje, reaches that size per container, and the rest reach large capacity through pack counts of 2 gallon jugs.",
   "That is useful in practice: several mid-size jugs are easier to lift than one huge one. This guide ranks the picks by total water, handles and how easy each is to fill and pour."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV generator has one job at camp: keep the fridge, lights and an air conditioner alive when shore power is far away. The numbers to read are running watts, the RV outlet type and how loud the engine is at 23 feet.",
   "Six gas generators are ranked here from a 3,000-watt inverter to a 4,800-watt unit, with two near-identical Oxseryn listings counted as a single line. They were weighed on listed rated watts, RV receptacles, runtime and safety features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable string light removes the AA cells, but it adds a charging step, so the real question is how the battery fills. Solar-only strings depend on sun, while strings with a USB port recharge from any power bank.",
   "Six strings made the list, from an 18 ft solar Luci to a 39.4 ft remote-controlled TuoPuLife. They were sorted by battery size, charging route, length and weather protection, with a note wherever a listing leaves a number out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

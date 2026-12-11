@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20 liter container holds about 5.3 gallons, which is roughly 44 pounds of water when full, so handle, spigot and wall strength matter more than at smaller sizes. Collapsible jugs fold flat when empty, which is why they suit car campers and emergency kits.",
   "Five 20L listings are compared here on material, spigot design, handle and what is in the box. Two are two-packs, so the cost per container is lower than the sticker price suggests."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

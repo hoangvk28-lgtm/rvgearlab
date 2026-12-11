@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars buys a first aid kit with hundreds of pieces, and the difference between a $9 case and a $30 case is the container, the dressing sizes and whether the kit is built for a backpack or a truck bed. The six here run from about $8 to $30 and range from 110 to 348 pieces.",
   "The ranking asks what the last $20 buys over a basic 110-piece kit: a tougher case, a bigger piece count and a second small kit to carry. The top spot goes to the most useful kit for camping, and the metal job-site kits are placed by who needs them. Treat any kit as a starter set and add your own medications."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

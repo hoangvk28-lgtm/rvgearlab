@@ -12,7 +12,7 @@ export const introParagraphs = [
   "Prepare the surface like you mean it. Old sealant that is cracked or lifting should be removed, dirt and chalky residue washed away and the final wipe done with alcohol so that no oil remains. Tape cannot bond to dirt, and most repairs that fail early failed because of preparation, not because of the tape itself.",
   "One more consideration is resale and inspection. A tidy, well applied repair with straight edges looks professional to a buyer or technician, while a sloppy patch with wrinkles suggests problems. Take your time with placement and trimming, since a clean job also lasts longer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41kSCal2g+L._SL500_.jpg";
 

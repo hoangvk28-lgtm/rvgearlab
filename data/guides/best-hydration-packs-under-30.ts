@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars lifts hydration packs from the bare basics to packs with helmet clips, ice-pack sleeves and wider fit ranges. The five picks here cost about $16 to $25 and weigh between 8.5 oz and 1.1 lb, so the real choice is between a feather-light running vest and a roomier hiking pack.",
   "They were compared on pack volume, weight with the bladder, fit range, insulation and extras such as clips and reflective trim. The notes explain what the extra $10 over the under-$20 tier adds in practice, and where cheaper packs are still the better buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

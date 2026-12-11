@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A slide-out has several different surfaces: a fabric topper, rubber seals, the room's exterior skin and the roof above it. No single cleaner on Amazon is clearly labeled just for slide-out seals, so this guide sorts picks by which of those surfaces each product actually lists.",
   "Awning and fabric cleaners cover the topper, rubber roof cleaners handle the rubber side, and a multi-surface spray covers vinyl and canvas. One pick, a tank treatment, sits outside the exterior job and is included for owners who also want to refresh the black tank."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41R+AfxFnvL._SL500_.jpg";
 

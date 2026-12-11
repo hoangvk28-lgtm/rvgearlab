@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy trailers punish a controller that brakes late or on a timer, because the weight behind you keeps pushing when the truck slows. The usual advice is to favor proportional braking, boost adjustment and a controller rated for the full brake count, and this list is built around those points.",
   "No listing below states a trailer weight rating, so none can promise a particular load. We ranked on controller type, axle range and adjustment features, and we kept the two time-delay units at the bottom for lighter work."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fhKtKYusL._SL500_.jpg";
 

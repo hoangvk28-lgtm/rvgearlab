@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V tent fan skips the built-in battery and draws power from a vehicle outlet, a deep-cycle battery or a power station's DC port. That suits long camps where a recharge cycle is a nuisance and a 12V source is already running the fridge or lights.",
   "Only three listings in this price range are truly built around 12V DC input, so the list is short on purpose. Each is a hanging ceiling-style fan, and they differ mainly in blade diameter and whether a 110V plug is also supplied."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

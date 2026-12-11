@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sand pockets are flaps sewn into the hem that you fill with beach sand, so the tent carries its own ballast. Nothing separates from the shelter, which makes setup quick and cuts down on lost sandbags.",
   "Four shelters were compared on pocket count, frame type, stated dimensions and extras such as sidewalls and stakes. Color variations of the AMMSUN and Oileus were counted as one pick each."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

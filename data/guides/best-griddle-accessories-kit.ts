@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Kits here run from 16 pieces up to 39 pieces, and bigger is not always better. A camper with a small rig has limited drawer space, so the extras in a 39 piece set such as extra covers and oil bottles may not earn their keep. The question is which tools you will actually reach for at a campsite. A good rule is to buy the smallest kit that includes a scraper and a long spatula, then add a press later.",
   "Picks are ordered by how complete and well-organized the contents are, and by the quality of the stainless steel and handles. All six are stainless steel and suit a flat top, a griddle plate or a cast iron surface."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517Vxl1IpwL._SL500_.jpg";
 

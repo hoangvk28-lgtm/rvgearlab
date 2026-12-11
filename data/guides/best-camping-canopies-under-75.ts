@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only three 10 by 10 pop-up canopies sit under $75 that are worth recommending, so this is a short list on purpose. Money at this level buys a steel frame and a 210D Oxford top, and the real differences come down to leg shape, ballast and how easily one person can raise it.",
   "The three are ordered by how much usable shade and setup help you get near the cap. Pricing moves often, so the ranking leans on frame design, included anchors and packed size rather than on exact price gaps."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

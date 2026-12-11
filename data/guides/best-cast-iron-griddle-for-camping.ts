@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The picks here include simple plates that sit over your own heat source and two units that bring their own burners. A plate costs little and stores flat, while a complete propane unit adds portability and a stand-alone cooking station. The common thread is that heat is held by iron, not thin steel.",
   "Size and weight are the practical limits, because cast iron is heavy and the plate has to match the burner under it. Seasoning is the other half of ownership, and every pick here is either pre-seasoned or coated so it can cook on day one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31vUd2zL1sL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The catch is that black is the hardest color to find among RV roof products. The mainstream lap sealant lineup is built around white, beige, gray and almond, because those tones match common EPDM and TPO roofs and reflect heat. This guide sorts the tubes that actually come in black from the ones that only look similar on the shelf, and it flags two white or multi-color products that belong here as honest contrast picks. Two Kohree self-leveling tubes, the Geocel 4500 bonding sealant and the Dicor 351CSB-1 cap sealant are the true black options, priced from $10.00 to $28.99.",
   "Just as important is the shape of the job. Self-leveling sealants are made for flat, horizontal surfaces, since they flow out and settle on their own. Cap or trim sealants are made for vertical joints around windows, doors and edges. Using the wrong type is the most common reason a repair fails within a season. We evaluated each pick on color availability, which roof materials its listing names, whether it levels or stays put, and how much material you actually get for the money, working only from published specifications and what buyers report, with no claim of bench work on our part. The tables further down match a tube to a specific roof."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Kj-8SQIOL._SL500_.jpg";
 

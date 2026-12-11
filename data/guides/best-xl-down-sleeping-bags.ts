@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An XL down bag gives big and tall sleepers the length and width that a standard mummy cuts off, but the label XL means different sizes from seller to seller. The only way to judge is to read the printed dimensions in inches.",
   "Few listings target XL down directly, so this guide covers four bags that publish a size or a down weight. One is a hybrid down and synthetic blend and one does not print its dimensions, and both are flagged where that matters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

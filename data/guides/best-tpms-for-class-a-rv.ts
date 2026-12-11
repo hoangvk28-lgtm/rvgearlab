@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Class A motorhome puts six or more heavy tires under one rig, often with a towed car behind. This guide is built around that setup: dual rears, high pressure and a long signal path.",
   "We compared each kit on sensor count, stated psi ceiling, sensor access for inner duals and warranty terms, then ranked them from the most complete motorhome fit to the cheapest six-tire option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517uhG+fLRL._SL500_.jpg";
 

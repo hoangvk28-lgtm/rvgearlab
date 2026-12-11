@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A soft cooler trades the long ice life of a hard cooler for light weight, shoulder straps and the ability to fold away. For day hikes, beach trips and car camping side duty, that trade is worth it.",
   "At RV Gear Lab, we compared these five soft coolers by capacity, insulation layers, leak protection and carrying design. They range from a tough waterproof RTIC to a plain lunch tote so you can match the bag to the outing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

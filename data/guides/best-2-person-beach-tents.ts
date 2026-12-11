@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person beach tent is a personal sun shelter, not a base camp, so the numbers that matter are open size, packed weight and how fast it pops up. Many listings say 1 to 2 or 2 to 3 people, which really describes two adults sitting with a bag or two adults and a small child.",
   "Five tents are compared, four spring-open pop-ups and one arch-frame tent. They were compared on listed open dimensions, weight, fabric, windows and the stakes and sandbags in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Enzyme black tank treatments break down waste and toilet paper biologically, which is why they are sold for routine maintenance, odor control and sensor trouble. The real choice is between a daily dose product, a periodic deep-clean and a sensor-focused formula.",
   "This guide ranks four tank treatments on that job. Two Biokleen listings in the set are exterior black streak removers, not tank products, so they sit at the bottom with a plain note, and none of these products can repair a damaged sensor."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31XzWgpOxCL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Black streaks form when dirt and roof runoff dry in vertical lines down the sidewall, so the winning product is the one that releases that film with the least scrubbing. The practical differences are spray versus gel, whether you must rinse, and how long you leave it on.",
   "This guide ranks six streak removers on those mechanics only. It does not cover awning fabric or general washing, which belong to the broader cleaner guides, and none of the listings tells you a product is safe on every decal."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ZYi0RMy1L._SL500_.jpg";
 

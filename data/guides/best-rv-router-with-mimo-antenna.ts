@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Most routers sold to RV owners hide their antenna details behind marketing phrases. What separates a good MIMO setup from a bad one is concrete: the stream count (2x2 versus 4x4), whether the antennas are built in and well placed, whether the housing survives rain and sun, and whether the unit can sit outside, above the roof line, where the signal is cleaner than it is inside a metal-skinned coach.",
   "This shortlist is built around that logic. Real 4x4 MIMO routers with a documented outdoor rating are rare, so the guide centers on one pick that states its antenna layout, weather rating, SIM support and power method clearly, then explains how to judge any other MIMO router you meet. The buying criteria, evaluation notes and decision tables below let you test your own situation against it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21UgRVNeppL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best budget rv battery monitor";
 export const introParagraphs = [
   "A cheap battery monitor only helps if it measures current through a shunt, because voltage alone misreads state of charge on lithium. The five here cost $18.59 to $59.99, and they differ in shunt rating (100A to 500A), screen type and alarms. Pick by the biggest load you run, not the price, since an undersized shunt reads wrong or overheats."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31fJudCHUCL._SL500_.jpg";
 

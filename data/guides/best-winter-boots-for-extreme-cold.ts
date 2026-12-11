@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Extreme cold is a rating problem first: a boot either states a comfort temperature and a named liner, or it does not. Past that, the shell has to stay waterproof, the topline has to seal in heat and the tread has to hold on packed snow and ice.",
   "Six boots were compared on listed temperature ratings, liner construction, shell and height, and traction. Five state a rating or an insulation weight. One has no rating at all, and its entry says so, since a fur lining without a rating is a cold-weather boot, not an extreme-cold one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

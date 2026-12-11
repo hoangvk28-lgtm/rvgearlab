@@ -6,7 +6,7 @@ export const mainKeyword = "best rv surge protector for low voltage";
 export const introParagraphs = [
   "Low voltage, not lightning, is what quietly kills RV air conditioners and fridges at crowded campgrounds. When a pedestal sags below about 104 volts, compressors overheat while the surge protector sits there looking busy. We looked for models that name their low-voltage cutoff, then compared amp service, joule rating, and price so you can match protection to the way you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-Ou7g1qtL._SL500_.jpg";
 

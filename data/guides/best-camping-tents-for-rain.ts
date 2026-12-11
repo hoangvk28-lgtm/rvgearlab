@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rain finds a tent through the seams, the floor edge and the zippers long before it soaks through the fabric. A tent for rain needs a full rainfly, sealed or taped seams and a floor that sits above a puddle line.",
   "Five tents are ranked here by the rain features each listing names, the size they cover and how fast they pitch before the clouds open. Tents with no stated seam or fly detail were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

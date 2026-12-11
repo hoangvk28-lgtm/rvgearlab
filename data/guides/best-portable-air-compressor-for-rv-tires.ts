@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A big motorhome or fifth wheel tire holds far more air than a car tire, so airflow and cooling decide whether a compressor finishes the job. If you air down on a gravel road and need to refill four, six or ten tires afterward, CFM and duty cycle matter more than the maximum psi on the box. Airing down on a rough road improves traction and ride, but every tire then has to come back to full pressure before you reach pavement. With six or more tires on a motorhome, a slow pump can eat an hour of a trip.",
   "These four portable compressors are ordered by how well they move air into large-volume tires, how they handle heat on a long fill, and whether the kit reaches every wheel. Two heavy dual-cylinder units lead, with lighter pumps ranked behind them for smaller tires and trailers. The figure that tells you how long that takes is airflow under load, not the maximum psi printed in the title. Heat management decides whether the compressor keeps working through the last tire."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51wHOrYpXvL._SL500_.jpg";
 

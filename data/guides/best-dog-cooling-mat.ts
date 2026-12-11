@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The common approach here is a cool-touch fabric rated by a Q-Max value, which describes how cool the surface feels on first contact. A higher Q-Max means a cooler first touch, and most listings here claim a value above 0.5. The cooling effect fades as the mat warms up from the dog's body, so a mat is a comfort aid and not a substitute for shade, water and ventilation.",
   "Picks are ordered by size, thickness and how well the mat stays put on the ground. A mat that slides on grass or a hard floor gets ignored, so a non-slip base is worth checking, and the mat should fit the dog stretched out. Cooling mats are not protection against heat stroke."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51TsC1M7ScL._SL500_.jpg";
 

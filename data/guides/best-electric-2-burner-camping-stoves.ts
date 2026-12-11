@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Electric two-burner cooktops are a hookup-camping tool: they need 120V from shore power, a generator or a large inverter, and they leave no flame or fuel to carry. Only three listings here are true electric two-burner units, so this is a short, honest list.",
   "Wattage is the whole conversation. Divide the listed watts by 120 volts and you get the amps each unit pulls, which decides whether it runs on a campground outlet or trips a breaker. The picks are ordered with that in mind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

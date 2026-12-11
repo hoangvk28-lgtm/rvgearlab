@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No solar bank lists exactly 36000mAh, so this guide sits around that figure with a 38800mAh unit just above it and a 20000mAh crank bank below. Larger 49800mAh and 80000mAh options are included for campers who would rather have extra capacity than too little.",
   "Five banks were compared on stated capacity, solar panel setup, extra charging routes such as a crank, built-in cables and rugged details. The panels are best viewed as a slow emergency top-up, so wall charging before the trip remains the plan."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

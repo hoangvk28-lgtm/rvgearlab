@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Very few rechargeable lanterns state a 3000 lumen output, and that figure is a peak, not what you will run all evening. Listings in this class pair the big number with a power-bank battery so the same unit can top up a phone.",
   "Two lanterns state 3000 lumens or more, and a third at 2800 lumens is included as the nearest fit. They were sorted by the stated peak output, battery capacity, dimming range and the water-resistance rating each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

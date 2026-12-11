@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV wheels collect brake dust, road film and tar, and the right cleaner depends on the wheel finish. This guide ranks five wheel and tire cleaners by what finishes they list, and one awning cleaner that is a different product altogether.",
   "Foaming sprays cling to the wheel longer, while non-acid formulas appeal to owners with clear-coated or chrome wheels. Each pick is described by the surfaces it lists, so no cleaner is assumed safe on a finish it does not name."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31QWJrpjrjL._SL500_.jpg";
 

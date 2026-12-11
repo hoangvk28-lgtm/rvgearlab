@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, an insulated jacket has to pick its battles. You can get weather resistance, a hood or low weight, and rarely all three in the same coat.",
   "The six picks run from the top of the budget to well under half of it. They cover softshells, a ski parka, a puffer and a bomber, so you can match the jacket to how you actually use it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three people and a wood stove is a tight combination, because the stove, its clearance zone and three sleeping pads all need floor space. The right hot tent for three is one whose listing names a 3 to 4 person capacity and a floor wide enough to keep sleepers away from the stove.",
   "Three tipi-style hot tents fit that brief. They were compared on stated capacity, floor diameter and peak height, fabric, weight where listed, and the way each handles stove heat and snow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

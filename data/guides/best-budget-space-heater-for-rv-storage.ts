@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A low setting and a thermostat that cycles on and off are the two features that matter. A heater that idles at a modest output and kicks in only when the air drops is right for a parked rig, while a high-output comfort heater running flat out in an empty coach is wrong in almost every respect, from the power bill to the fire risk.",
   "The six picks below span a thermostatic infrared panel, a cabin-rated portable, three ceramic towers and a tiny desktop fan heater. We placed each by how well its listing supports a low-and-cycling role, and we say plainly where a pick is a poor fit. Remotes, oscillation and noise figures count for very little on an unattended heater."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lcn26x3uL._SL500_.jpg";
 

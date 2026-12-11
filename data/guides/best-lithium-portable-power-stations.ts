@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Almost every portable power station is lithium, but the chemistry inside changes lifespan, heat tolerance and price. LiFePO4 cells usually list thousands of cycles, while ordinary lithium-ion packs cost less and list far fewer or none.",
   "Six stations are compared here, from a 1,843Wh LiFePO4 home-sized unit to a 2.3 pound lithium box. Where a listing names its chemistry, the guide says so, and where it does not, it flags the gap so you know what you are buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

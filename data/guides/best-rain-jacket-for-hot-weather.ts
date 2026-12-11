@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot rain is a different problem than cold rain. A shell that traps sweat turns a warm shower into a steam bath, so ventilation, thin fabric and low weight matter more than a bomber build.",
   "None of these listings claim to be summer-only. They were ranked by the cooling features they actually state, such as underarm zips, back vents, breathability numbers and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

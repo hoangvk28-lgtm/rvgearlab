@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screen room turns a family tent into two spaces: a bug-free lounge for meals and games and a sleeping zone for the night. These three tents all attach one, from a 4 by 8 ft screen room on a 6-person tent to a 6 by 8 ft room on an 8-person model.",
   "They were compared on stated screen room dimensions, floor length, center height and setup time. Two of the three sell in a 6/8/10 person line, so picking the right size matters as much as the brand."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

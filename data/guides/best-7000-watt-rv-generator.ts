@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 7000 watt label on a generator box usually describes a short burst, not what the machine holds for an afternoon. In this group the same number sits next to running ratings that range from 5,500 to 6,300 watts on gasoline, and one listing does not publish a running figure at all. For an RV that matters, because a 15,000 BTU air conditioner asks for a large starting surge and then keeps drawing for hours, and only the running number tells you whether the rest of the coach can stay on.",
   "We compared four generators sold as 7000 to 7500 watt units, priced from $699.99 to $1,299.99. We read each listing for running versus peak watts, which RV outlet it carries, what fuels it burns, its weight and what it says about carbon monoxide shutoff and warranty. Anything that reaches the headline number only through a boost mode is flagged, and where a listing is silent on weight, noise or runtime, we say so rather than guess."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41EH-da0UdL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The arithmetic shows it quickly. The Envig works out near $6.50 per 1,000 gallons on its stated capacity, which is a figure no other listing here can match. Two named standards come with the $23.99 AQUA CREST. The Purevua charges $119.99 for the finest micron figure on the page, and the three-cartridge system charges $79.99 for separate stages that can be replaced one at a time. Anyone who wants a certificate should not pay for a housing, and anyone who wants fine filtration should not pay for a name. Each purchase should match one specific goal.",
   "Stopping at $120 is right, in the end, for buyers who want fine filtration documented on the listing and who plan to keep the system several seasons. It is also right for budget-minded owners who read the numbers and refuse to pay for adjectives, because every pick here carries at least one concrete figure. Owners who need a named microbial standard, a flow figure on every pick or an ultrafiltration membrane will find that none of these listings goes that far, and the system guide linked below covers the closest options."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zcqa2dFeL._SL500_.jpg";
 

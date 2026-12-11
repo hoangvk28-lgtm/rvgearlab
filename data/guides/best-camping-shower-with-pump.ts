@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pump turns a bucket of water into a usable shower. The right one has enough battery for the whole trip, a flow you can control, and a body that survives a splash or a dunk.",
   "These six pumps range from compact 6000mAh sets to a 10,000mAh waterproof model. We compared stated runtime, charge ports and flow settings, and noted which kits include a bucket and which ones leave you to bring your own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Removable fittings let you clean, replace or swap an end without buying a whole new hose. Three of the six picks are full 15 and 20 foot kits with detachable elbows or wyes, one is a wye fitting alone and two are branded kits with clear elbows.",
   "Each listing is compared by how the fittings attach and what comes in the box. Wye fittings, 4-in-1 elbows and caps count as extras because they affect what you can connect."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51-Qw5kOw2L._SL500_.jpg";
 

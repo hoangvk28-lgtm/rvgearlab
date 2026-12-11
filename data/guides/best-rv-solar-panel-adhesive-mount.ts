@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Only certain panels make sense for bonding. Rigid framed panels are heavy, stiff and designed to sit on brackets with airflow underneath. A flexible panel is thin and light, bends with a curved roof and has no frame to catch wind, so it suits adhesive mounting. The trade-off is heat: a panel stuck flat to the roof has no air gap beneath it, so it runs hotter than a ventilated one, which can trim output on hot days.",
   "This guide covers one flexible pick, the Solarapex 200W, and compares it against the alternatives an adhesive-minded buyer would otherwise consider, mainly rigid framed panels on brackets. We looked at weight, thickness, flex range, sealing rating and system voltage, and we describe how to choose and apply an adhesive. The decision is whether a low-profile, drill-free install is worth the heat and permanence trade-offs for your roof."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41CXrXrT9TL._SL500_.jpg";
 

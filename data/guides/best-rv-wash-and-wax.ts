@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wash and wax products clean and leave a thin protective layer in one pass, which is convenient but not the same as a dedicated wax or paint correction. They split into two camps: foaming concentrates you dilute in a bucket, and waterless sprays you wipe with towels.",
   "This hub ranks six picks across those subtypes and shows how to choose by wash method, water access and protection claims. None of these should be treated as an oxidation remover, since a wash-and-wax is a maintenance product for a sound finish."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31HZHmoxi8L._SL500_.jpg";
 

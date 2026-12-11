@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hanging a lantern frees the table and lights the site from above. The best hanging solar lanterns pair a secure hook or handle with a panel that actually charges and a weather rating that handles rain.",
   "Five lanterns made the list, from camp-built models with magnetic bases to decorative flame-style lanterns. Each was read for hanging hardware, charging routes and weather ratings, with honest notes where a model is more patio than trail."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

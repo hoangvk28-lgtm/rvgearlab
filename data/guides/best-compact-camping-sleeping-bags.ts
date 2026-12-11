@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A compact camping bag is one that stuffs into a small sack and leaves room in the trunk or pack. This guide covers three warm-weather options that print their packed size and weight: the WERTYCITY, the REDCAMP and the ECOOPRO.",
   "All three are summer-only bags with ranges that start around 55 to 59F, so the guide is honest about the trade: you gain pack space and lose cold-weather margin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

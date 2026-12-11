@@ -6,7 +6,7 @@ export const mainKeyword = "best rv solar battery maintainer";
 export const introParagraphs = [
   "A solar battery maintainer is not a charger for a dead bank. It exists to offset self-discharge and small parasitic drains while an RV sits in storage, so the right panel size depends on the battery and the drain. Most stored RV batteries lose a few amp-hours a week, and a small panel behind a window or on the dash can cover that. These five picks run from 7.5W to 30W, and the sizing notes show how to match panel watts to what your battery actually loses."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/614mYNhhsqL._SL500_.jpg";
 

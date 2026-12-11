@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A family tent is judged by headroom, floor size and how fast two tired adults can pitch it. Instant cabin tents win on time, while larger dome and cabin tents win on space.",
   "The six picks run from a 6 person dome to a 10 person cabin. Each is ordered by how well the listing backs up size, setup and weather claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here cover four approaches. One is a wood-fired oven for an 11.25 inch pizza, one is a multi-fuel oven that runs on pellets or propane and lists a 720 degree figure, one is a two-layer wood-fired oven with a large internal area, and two are accessories that turn a grill or stove into an oven. Stone sizes run from 11 to 12 inches, and every heat number here is a maker claim that depends on wind and fuel. Because there are no independent tests behind these numbers, we compare the picks by what they include and how they are built.",
   "We evaluated each listing for fuel type, stated pizza size, stone and peel included, thermometer, weight and folding design. Because open flames and wood pellets are restricted at many campgrounds during dry weather, we also point out where a propane option gives you a fallback."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wdSEidlLL._SL500_.jpg";
 

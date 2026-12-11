@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hood changes what a softshell can do. It turns a light layer into a real rain and wind shell, but only if the hood adjusts, fits over a cap and does not block your view when you turn your head.",
   "Six men's hooded softshells are compared on hood style, lining, waterproof claims and pocket layout. Detachable, drawcord and brimmed hoods are called out so you can pick the hood design that suits how you actually use it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

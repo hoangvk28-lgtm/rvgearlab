@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wide feet are punished by winter boots, since thick socks use up the little room a standard width has. Boots that list a wide fit, a roomy toe box or an adjustable closure help avoid pressure on the forefoot.",
   "This list puts stated wide-fit boots first and notes where the other picks only offer adjustable closures. Ordering reflects how clearly each listing documents room for wider feet and thick socks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

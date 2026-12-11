@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The things that matter are how much power each port can deliver, how many ports there are, whether the outlet mounts on the surface or sits recessed in a hole, and what input voltage it accepts. USB-C Power Delivery, or PD, can push 30 to 36 watts, enough to charge a tablet quickly, while older 5 volt ports top out far lower. The five picks range from a plain two-wire dual port to a four-port outlet with a voltmeter.",
   "We evaluated each listing by stated wattage per port, port mix, mounting method, input range and built-in protections. Where a listing leaves out a spec, we say so, because a USB outlet that cannot fast-charge may not do what you expect."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41II5hf4VHL._SL500_.jpg";
 

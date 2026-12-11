@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50A MPPT controller passes about 600W on 12V and 1200W on 24V, so the PV voltage window and the amount of documentation are what separate these units. Two listings give 150V or 100V caps, one gives a 23V cap and one covers several amp sizes in a single listing.",
   "This guide quotes stated limits only and flags the listings you should question before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cYcQtUxGL._SL500_.jpg";
 

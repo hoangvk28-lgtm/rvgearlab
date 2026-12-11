@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two backpackers can share one tent and split the load, which is why a 2 person ultralight shelter should weigh close to 4 pounds before you split it. The tents below were compared on listed weight, packed size, fabric denier and what the listing says about waterproofing and wind.",
   "Five tents are ranked. Two give the lightest stated weights, one gives a minimum trail weight for the stripped-down setup, and two budget options are described honestly where the listing leaves weight out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

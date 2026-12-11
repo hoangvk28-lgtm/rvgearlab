@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is where tent footprints split into two camps: big universal sheets that fit many tents, and brand-matched cuts made for one specific model. Most of the money above $30 buys the matched fit, not better fabric, so know your tent before you shop.",
   "Five footprints fit the cap. They are ordered by how many campers each one suits, with the universal sheet first and the most tent-specific pick last."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

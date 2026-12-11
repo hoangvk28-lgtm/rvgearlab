@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A -40°F hose is aimed at the coldest regions, but listings often quote different ratings in the title and the text. This guide compares hoses at -40°F and -45°F and flags the ones that disagree with themselves.",
   "The picks run from 25 to 50 feet, from about 76 to 170 dollars. Each is described by what its own listing says about rating, certification and build."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ljFbpPkcL._SL500_.jpg";
 

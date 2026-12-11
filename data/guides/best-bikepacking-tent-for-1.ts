@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Solo riders can chase every ounce, since the tent only has to shelter one person and one bike's worth of space. A good solo bikepacking tent folds short, weighs near 3 to 4 pounds and stands up in wind.",
   "The picks here run from a budget freestanding solo to premium ultralight tents with bike-specific features. They are ordered by how well each listing proves weight, waterproofing and design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

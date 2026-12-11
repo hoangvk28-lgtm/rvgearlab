@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Affordable backpacking bags save money by skipping down and trimming ratings, so the useful question is which one lists the weight and range you need. All five picks here cost under about $60, and their stated comfort figures sit in mild territory, from 46 to 77 degrees F.",
   "Duplicate listings were merged and the bags ranked on listed weight, packed size, printed temperature range and fit. The result favors honest numbers over bigger promises."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

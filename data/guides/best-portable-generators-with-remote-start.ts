@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Remote start lets you fire up a generator from the couch, the tent or the cab of a truck, which matters in rain, cold or when the unit is parked a long way off. The key fob range and the safety features around remote operation matter more than the feature name itself.",
   "Six generators with a key fob or wireless remote made the list, from a 4000 watt quiet dual-fuel unit to a 13,500 peak watt home-backup machine. They were compared on stated fob range, running watts, fuel flexibility, noise and RV outlets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

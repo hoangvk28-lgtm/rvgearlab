@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter changes the stove problem: cold canisters lose pressure, wind steals heat and hands get clumsy. Only a couple of listings talk about freezing weather directly, so this guide mixes a hose-fed canister stove with wood-burning stoves that do not rely on gas at all.",
   "Five picks are ranked by how much each one does for cold-weather cooking, from the hose-fed Cafelite to a hot tent stove built for heating. Every one of them burns fuel and makes carbon monoxide, so cook outdoors or in a vented setup only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

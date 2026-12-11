@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Forty feet is another in-between size, so only one hose in this guide is labeled 40 ft and the rest are 50, 35 or 25 feet. The guide compares those lengths honestly and ranks them by certification wording, fittings and storage extras.",
   "A long hose is heavy and costs pressure, so each pick is weighed against how much reach you really need. Real lengths are named so a buyer who needs 40 feet knows which listing delivers it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/511oucx2V6L._SL500_.jpg";
 

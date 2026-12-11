@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12 volt RV battery can mean two different things, and buying the wrong one is the most expensive mistake in this category. A house battery runs your lights, water pump and fridge for hours and is built to be discharged deeply. A starting or dual-purpose battery is built to deliver a few hundred amps for seconds and does not like being drained, which is why a high cold cranking amps number on the label says nothing about how long the battery will power your trailer overnight.",
   "We compared six 12V batteries priced from $149.99 to $539.99 and sorted them by job and by BCI group size, Group 24, 27M, 31 and 34M, because the case has to physically fit the tray. For each one we estimated the cost per usable kilowatt-hour, assuming 80 percent usable for lithium and 50 percent for lead-acid, so you can see what each dollar buys beyond the label."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41r-fMH1IVL._SL500_.jpg";
 

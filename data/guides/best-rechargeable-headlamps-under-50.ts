@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 you can get a USB-charged headlamp with a wide beam, a big battery and a decent water rating. The traps are inflated lumen numbers in titles and odd battery claims, so the useful numbers are battery mAh, charge port and weight.",
   "Six rechargeable headlamps made the cut, from a Coast XPH30R near the top of the budget to a wide-beam single near the bottom. Where a title makes an unrealistic brightness claim, the guide leans on the battery, modes and ratings instead."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six 1024Wh stations in the 1800W class are close in capacity, so the differences are in how fast they charge, how much surge they can start and what you can add later. An 1800W rating covers a kettle, a microwave or a small space heater, one at a time.",
   "These six were sorted by charge time, surge and UPS switchover, port count, expandability and the warranty each listing states. All hold about 1024Wh, so runtime at high loads is short for every one of them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

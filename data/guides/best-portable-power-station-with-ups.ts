@@ -6,7 +6,7 @@ export const mainKeyword = "best portable power station with ups";
 export const introParagraphs = [
   "UPS on a power station means it should switch to battery when wall power drops, quickly enough that a router, CPAP or computer keeps running. Every listing here claims a switchover between under 10ms and 20ms, but the claim only matters if the unit can pass the load through in an RV where shore power sags and trips. We compared five units by stated transfer time, continuous output, bypass capacity and weight, and left out one popular unit that lists no UPS at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg";
 

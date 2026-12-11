@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter bag listings love big numbers, and a 0 degree label on a flannel rectangle rarely means you will sleep comfortably at 0 degrees. This guide sorts five cold-weather bags by what each listing actually prints about comfort, limit and size.",
   "Nothing here is an expedition bag. These are car-camping and cabin-style winter bags for nights down to the 20s and 30s, and the notes below say where each one stops."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

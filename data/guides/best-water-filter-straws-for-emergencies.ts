@@ -7,7 +7,7 @@ export const introParagraphs = [
   "In a storm, flood or power outage, the useful thing about a filter straw is that it needs no electricity, no fuel and almost no space. The questions that matter in a kit are how many straws you get, how long they last in storage, and whether you can restore flow when they clog.",
   "Three packs are compared here, since few listings combine multiple straws with clear lifespan or testing details. They treat bacteria and parasites, so they do not cover viruses or chemical contamination after a flood."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

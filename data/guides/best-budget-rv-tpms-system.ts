@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six systems below were compared as bundles. We looked at what sits in the box, how the display is powered, how many wheel positions it can track and whether a booster is included or has to be bought later. All of them use external sensors that screw onto the valve stem, so setup is a driveway job.",
   "Price steps in this guide mostly reflect bundle size. The entry system gives you a bright screen and six sensors with the bare minimum of extras, while the top pick adds a large display, extra sensor capacity and a signal booster. Decide how many wheels you need and how long your rig is, then pick the bundle that covers both."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51BVVxRSauL._SL500_.jpg";
 

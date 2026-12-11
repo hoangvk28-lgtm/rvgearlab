@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar lantern with a phone port gives you light and a small power bank from one device. Five models are compared here, from inflatable LuminAID units to a collapsible flashlight-lantern.",
   "Each was compared on lumen output, battery capacity, phone ports, solar recharge time and weight. Charging a phone takes power from the same battery as the light, so plan for both."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

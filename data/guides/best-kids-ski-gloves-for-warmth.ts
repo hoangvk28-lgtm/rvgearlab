@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Warmth in a kid's ski glove comes from three things working together: the lining, the shell that keeps it dry and the cuff that stops cold air creeping in. A great lining in a leaky shell still leaves cold hands.",
   "Five pairs are compared here, ordered by how clearly the listing describes thermal insulation and waterproofing. Fleece-only gloves sit lower, since they warm well in dry cold and less well in wet snow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only the Sierra Designs listings in this set state 800 fill power, so the guide leads with two of its bags and then adds two lower-fill down bags as the nearest fits. Fill power measures loft per ounce, and 800 is the figure ultralight backpackers look for.",
   "The two Sierra bags also print ISO comfort and limit ratings and exact trail weights, which most down listings skip. The BUERTS and Naturehike follow at 680 and 650 fill power, so expect them to be heavier for the same warmth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

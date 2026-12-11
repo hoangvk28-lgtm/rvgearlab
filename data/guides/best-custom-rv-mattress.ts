@@ -6,7 +6,7 @@ export const mainKeyword = "best custom rv mattress";
 export const introParagraphs = [
   "RV beds rarely match a standard mattress size, which is why made-to-order foam is often the only clean fit for a rounded corner, a van platform or an odd bunk. This guide covers four genuine custom or cut-to-size options, compared on thickness, foam type and cover. Measure your platform twice, including corner radius, before you place any order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412k3zSIfKL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping string lights hang from awnings, trees and tent lines, so rain and dew are a given. The weather rating, the controller and the power source decide how long they last.",
   "Four sets made the list, three solar and one rechargeable reel. They were sorted by stated waterproof rating, length, battery size, runtime and controls."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

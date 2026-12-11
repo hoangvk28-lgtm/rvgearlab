@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only three listings in our search fit a light, pack-friendly filter, and they are very different. Two are squeeze systems that pack flat, and one is a pump kit.",
   "We ordered them by flow and by how well each page supports a lightweight claim. The pump is the heavy outlier and is included as the group option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

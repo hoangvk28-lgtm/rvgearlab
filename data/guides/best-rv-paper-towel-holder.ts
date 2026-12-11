@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here take different routes to that result. The Winproper and SetSail use a damping mechanism to hold back the roll, the Smipam and urezorgear are open arm under cabinet racks sized for jumbo and mega rolls, the Mystozer clips on magnetically to a fridge or metal wall, and the Camco is an old favorite that mounts under a cabinet or slides off its bracket to stand alone.",
   "We compared mounting methods, roll compatibility and how well each one keeps a roll from spinning on the road. A holder that tears one handed but unspools in transit has failed the RV test, so resistance mattered as much as looks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31F+3QxkvML._SL500_.jpg";
 

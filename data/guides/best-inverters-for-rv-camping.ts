@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV inverter works from the house battery bank, so the right size depends on what runs in the coach: a laptop and TV, a microwave, or a full kitchen. The jump from 500W to 3000W also changes cable gauge, fusing and battery needs more than any spec on the box.",
   "Five 12V inverters from 500W to 3000W were compared on pure sine claims, continuous and peak ratings, outlets, remotes and protections. A generator was left out because it is a different product, not an inverter that converts battery power."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

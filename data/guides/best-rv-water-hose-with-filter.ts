@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hose with a filter is rarely one product: it is a drinking water hose plus an inline filter, sometimes sold as a kit. This guide ranks two complete kits, three filters and one certified hose to pair with them, so you can see where each piece fits.",
   "Filters change flow and need replacement, so each listing is judged on what it states about filtration layers, certification, flow and hose protection. A filter listing does not turn any hose into a filtered hose, so the pairing advice matters as much as the product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ArDnmRqPL._SL500_.jpg";
 

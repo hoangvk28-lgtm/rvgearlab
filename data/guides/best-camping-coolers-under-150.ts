@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 cap covers the biggest coolers in this price class, up to 150 quarts, and the five picks here range from $46 to $140. The jump from the $75 tier is about size and ice time, not new features.",
   "Moving up the range adds a bigger body, a longer rated ice life and sturdier hinges. The notes explain what that is worth for your trip and why a smaller pick can still be right."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

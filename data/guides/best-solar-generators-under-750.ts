@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seven hundred fifty dollars is the tier where a solar generator can run a household fridge, a window air conditioner for an hour or two, or a full RV weekend. Two of these picks bundle a 200W panel, and three are bare stations with bigger batteries.",
   "The five here cost from about $499 to $700. Compared with the $500 tier, you gain 1800W to 2400W of AC output, UPS switchover and faster charging, and the notes explain when those upgrades matter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

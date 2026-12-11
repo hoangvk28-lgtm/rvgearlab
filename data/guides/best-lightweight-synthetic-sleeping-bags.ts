@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic bags give up some weight to down, yet they stay warm when damp and cost far less. A lightweight synthetic should print its weight, and only three bags in the search results clearly do while staying under about 3 lb.",
   "Heavier synthetic bags in the results, at 3.9 lb and 4 lb, were left out because they are not light. The three below span a 1.7 lb summer envelope to a 40F mummy with a compression sack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

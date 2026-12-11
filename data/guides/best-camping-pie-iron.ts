@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six pie irons here vary in size from a 4 by 4 inch square to an 8 by 4.4 inch double head, and in what comes in the box. Some are pairs so two people cook at once, one comes with a bag and one is a lightweight single piece with a non-stick coating. Handle length and the way the handles attach decide how comfortable the iron is to use and to pack.",
   "We evaluated each listing for material, cooking head size, handle length, whether handles detach and what comes in the set. We then matched the picks to the number of cooks and the kind of fire."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hvZ9PLlHL._SL500_.jpg";
 

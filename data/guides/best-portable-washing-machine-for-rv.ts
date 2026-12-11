@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this guide leans on the twin-tub design. A twin-tub has one tub for washing and a second tub that only spins, so there is no heavy drum motor and no built-in water valve to plumb. You fill it with a hose or a bucket, move the clothes across by hand and run the spinner to shed most of the water. The result is a machine that weighs little, draws modest power and works wherever you can plug in and reach a drain.",
   "The six picks below span the whole range, from a collapsible mini washer that stores flat to a twin-tub paired with a compact dryer. We compared listings on load size, stated motor wattage, timer layout, footprint and how each one handles water in and out. The sections after the reviews explain how to match a machine to your power supply and your tank limits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31iSUMCBjEL._SL500_.jpg";
 

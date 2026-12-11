@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is the first budget where a wheeled cooler is possible, and the five picks run from about $43 to $75. The big names here are Coleman rolling coolers rated for five days of ice, plus a compact job-site cooler and a soft bag.",
   "The extra money over the $50 tier buys capacity, wheels and a longer ice rating. The notes explain which of those matters for your trip and which is just more cooler than you need."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

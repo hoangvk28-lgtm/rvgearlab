@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $20 a multi-tool can be a legitimate camp and glovebox tool, as long as you read past the tool count. Six models here run from about $10 to $16, and what separates them is whether the blade locks, whether the steel is named and whether the pliers are worth carrying.",
   "Each tool was compared on lock design, steel, tool count, weight and sheath. The ranking puts a locking blade and named steel ahead of a bigger count, because a 24-in-1 tool with a loose blade is a worse camp tool than a 14-in-1 that locks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

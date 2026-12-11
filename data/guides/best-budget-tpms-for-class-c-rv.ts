@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That shapes the shortlist. Each pick here either ships with six sensors or scales to more, and the sensors are all external screw-on types that sit on the valve stems you can reach. Range is less of a worry than on a trailer, because the display sits in the same vehicle as the tires.",
   "The price ladder is short. Entry picks cover six wheels with solar and USB charging, while the top pick adds ten sensors, a big seven inch display and a booster. Decide whether you tow a toad behind the coach before you choose, since that changes how many sensors you need."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51lcWqZBztL._SL500_.jpg";
 

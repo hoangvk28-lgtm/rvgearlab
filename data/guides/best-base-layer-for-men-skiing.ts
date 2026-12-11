@@ -9,7 +9,7 @@ export const introParagraphs = [
   "This guide covers five long john sets. The Cuddl Duds Heavyweight at $26.24 is the only one that states a fabric weight, 235 GSM. The mock neck set at $19.99 states a 90 percent polyester and 10 percent spandex blend. The romision crew neck set at $16.99, the Roadbox set at $14.99 and the Runhit set at $14.99 round out the budget end. Several listings are written with hunting in mind, so we paid attention to how each one behaves under ski gear. Everything here comes from listing details and wearer comments, and none of it is presented as a personal field trial.",
   "Keep in mind that thermal underwear is a system, not a single garment. Pair these sets with an insulating mid layer and a waterproof shell, and match the weight to the temperature you expect. A heavyweight set that feels perfect at minus ten Celsius can be miserable on a bright spring day, which is why the sections below map each pick to a specific kind of ski day."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover all three. The Brizphex, Aimkeoulee and ZHIYUEJING hang on a cabinet door or wall, the Cesun and funest are small floor standing bins with lids for the bathroom or kitchen corner, and the Coghlan's is a 29.5 gallon pop up can for the campsite. Footprint, lid design and how the bin behaves while the rig is rolling separate the good ones from the rest.",
   "We compared each on capacity, mounting method, lid closure and odor control, always asking one practical question: what happens to this bin when the RV hits a pothole. A bin whose lid pops open while driving ends up on the floor, so closure matters as much as size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41e+z3CAiTL._SL500_.jpg";
 

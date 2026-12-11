@@ -6,7 +6,7 @@ export const mainKeyword = "best rv solar panel for battery charging";
 export const introParagraphs = [
   "A panel's nameplate watts only tell you half the story when the goal is charging a house battery. What matters is how many watt-hours reach the battery on a normal day, and whether the controller can handle that current at your battery voltage. We sorted four options by that yardstick, from a 20W trickle kit to a 200W panel, and spelled out what each one realistically adds per day at 3, 5 and 7 sun hours."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51XqY445ZSL._SL500_.jpg";
 

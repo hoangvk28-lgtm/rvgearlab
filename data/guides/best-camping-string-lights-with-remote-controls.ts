@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A remote lets you change modes or set a timer without crawling to the end of a string hung over a tent or awning. This list compares six remote-equipped string lights, from reel-style rechargeables to battery fairy lights.",
   "Each was judged on string length, what the remote controls, how it charges and how it stores. Where the listing is silent on a spec, the guide says to check rather than guess."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

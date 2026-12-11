@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover the useful range. The BLACK+DECKER and BELLA are full 12 cup programmable brewers for hookups or a generator, the Cuisinart and Elite Gourmet 5 cup models are small drip machines for one or two people, and the Tastyle and Elite Gourmet single serve machines brew one cup at a time with a smaller draw. Most listings do not state wattage, so the label on the appliance is the number to check.",
   "We compared each on capacity, brewing style, carafe type and how it fits a camper counter, with power draw as the filter on every choice. Match the wattage on the label with your inverter's continuous rating, and do not rely on the surge number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4177Pg-DiWS._SL500_.jpg";
 

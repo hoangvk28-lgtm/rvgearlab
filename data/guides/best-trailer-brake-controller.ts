@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A trailer brake controller is the dash-side box that tells your trailer's electric brakes how hard to grab when you press the pedal. This list starts with four actual controllers and ends with two wiring harnesses, because the harness is the part many first-time buyers forget and the part that decides whether the install takes ten minutes or an afternoon.",
   "Picks are ordered by how complete the answer is for a typical electric-brake travel trailer. Controllers rank above accessories, controllers that state their braking type and axle range rank above vague ones, and anything sold as a copy of a Tekonsha model is labeled as a third-party clone so nobody mistakes it for the original."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41h5ElCbw8L._SL500_.jpg";
 

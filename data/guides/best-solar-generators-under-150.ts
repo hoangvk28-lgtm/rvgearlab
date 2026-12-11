@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar generator is a power station sold with a foldable panel, and $150 buys the smallest kits. The five here run from about $114 to $140, with 88 to 155Wh batteries and 30 to 40W panels, which is enough for phones, a tablet, lights and a small fan.",
   "Moving toward the cap adds panel size, AC output and a longer cable, and the notes explain what each step adds. None of these runs a fridge or a heater, and a 30W panel recovers only about 100Wh on a clear day."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

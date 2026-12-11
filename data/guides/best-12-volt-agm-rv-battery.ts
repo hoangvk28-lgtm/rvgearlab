@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sealed AGM batteries share a chemistry, but the six here are built for two different jobs. Some are true deep-cycle batteries made to supply steady current for hours. Others are dual-purpose batteries that trade some usable capacity for engine-cranking power, and a cranking rating on the label tells you nothing about how long they will run a fridge and water pump overnight.",
   "We compared six 12V AGM batteries priced from $180.49 to $296.30 by amp-hours, BCI group size, cold cranking amps where claimed and an estimated cost per usable kilowatt-hour at a 50 percent depth of discharge, the usual limit for protecting lead-acid life. The spread in that last number is large, from about $247 to $619, and it explains why the cheapest label is rarely the cheapest battery."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31hWBJ9YLXL._SL500_.jpg";
 

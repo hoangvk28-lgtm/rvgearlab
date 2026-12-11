@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is enough to move from heavy aluminum poles to carbon fiber or a folding design that packs into a carry-on, and the question is which upgrade suits how you hike. The five here run from about $40 to $52 and span carbon, 7075 aluminum, tri-fold aluminum and a wooden stick.",
   "The ranking asks what the last $10 to $15 over a $40 pole buys: lighter carbon, a shorter folded length or a classic wood stick. The top spot goes to the pole that best balances weight and strength near the cap, and the others are placed by how they pack and what they cost."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

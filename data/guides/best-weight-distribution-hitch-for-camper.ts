@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camper trailer puts a large share of its weight on the ball, so a hitch is sized by loaded tongue weight, commonly 10 to 15 percent of the loaded trailer weight. This shortlist runs from a 13,000 lb Blue Ox TrackPro to a CURT round bar, a CURT TruTrack and two premium ProPride 3P versions.",
   "Ratings are quoted from each listing. Where a listing states only a gross rating or nothing at all, the description says so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31wGHXdb8DL._SL500_.jpg";
 

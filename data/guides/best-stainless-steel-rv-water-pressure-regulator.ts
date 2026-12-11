@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Stainless steel pressure regulators are rare, and most RV regulators are brass, so the first job is sorting what is actually stainless. The pressure setting also matters more than the material, because your RV's plumbing has a pressure limit set by the maker.",
   "Three picks here name stainless steel and three are brass. Do not pick a PSI from the label alone, and measure pressure with a gauge while water is flowing, since static and flowing pressure differ."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41bt4OsOAmL._SL500_.jpg";
 

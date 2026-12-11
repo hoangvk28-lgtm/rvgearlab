@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Five picks are portable controllers built around a 3-axis accelerometer: the Queencar, Vorlexa, WOOFIXING, TICANEE and BildeeMait. The Queencar and Vorlexa sit at the top, the WOOFIXING and TICANEE form a middle band, and the BildeeMait is the cheapest by a wide margin.",
   "The trade is clear. A budget portable unit buys easy installation and phone control, while a dash-mounted controller buys a physical knob. These picks show where that line falls."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xjolqIK3L._SL500_.jpg";
 

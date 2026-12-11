@@ -8,7 +8,7 @@ export const introParagraphs = [
   "It helps to know what a coupler lock does not do. A receiver or hitch pin lock stops someone removing a hitch or accessory from a vehicle's receiver, which is a different theft. A stored trailer needs the coupler lock, and it should be paired with a wheel or hitch lock if the trailer will sit unattended for long.",
   "The six picks below range from a full two-lock kit to simple latch pin locks. The fit comes first: coupler sizes, lip width and pin diameter differ, so a lock that does not match your coupler is just an expensive paperweight. Each write-up repeats the sizes a listing names, so you can compare them against your own coupler."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51nXpZiUBDL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 8-person SUV tent is rarely an exact count. These listings use size families such as 5-8 and 5-9 persons, and the floor measurement tells the real story of how many beds fit.",
   "Three tailgate tents are compared here by footprint, coating and the vehicle types each names. The 5-9 listings are treated as covering eight in the loose sense of the label, and the 5-8 listing as the closest to the number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 80A MPPT controller handles about 960W on 12V and up to 3840W or 4160W on 48V, and the useful differences are PV cap, input wattage by voltage and ingress rating. This guide compares six listings from 100V to 150V caps, with IP21 and IP30 ratings stated on two of them.",
   "This guide quotes only stated numbers and flags the near-duplicate POWLAND listings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31g-FD5he7L._SL500_.jpg";
 

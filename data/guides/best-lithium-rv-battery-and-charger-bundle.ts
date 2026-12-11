@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium rv battery and charger bundle";
 export const introParagraphs = [
   "A bundle only saves money when the charger actually matches the battery, and 12V LiFePO4 expects about 14.6V at the top of charge. This guide compares four battery and charger sets on charger amps, estimated 0 to 100 percent time, size and listed warranty. Three of the four list a 100Ah battery, and one pairs a 50Ah battery with a charger whose title states 18.4V, a number worth verifying before you plug it into a 12V system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410AtkM+MKL._SL500_.jpg";
 

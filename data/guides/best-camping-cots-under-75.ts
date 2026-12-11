@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $75 budget adds what cots under $50 lack: weight ratings of 500 lb or more, lighter aluminum frames and padding that comes with the cot. The six picks here run from about $47 to $66, and two of them weigh under 7 lb.",
   "They are ordered by what you get for the money. The extra $10 to $20 over a budget cot buys capacity or portability, depending on which pick you choose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

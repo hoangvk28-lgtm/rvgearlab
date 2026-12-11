@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five sets here split into two groups. Four are full camp kitchen kits of 15 to 16 pieces or more, with tongs, spatulas, knives and ladles in a zipper bag or roll. One is a tiny stainless knife, fork and spoon set in a buckle case for eating rather than cooking. Material and storage design decide which one fits a given trip.",
   "We evaluated each listing for piece count, material, how the tools are secured in the bag, weight and whether the set can hang. We then matched the picks to the kind of camper who would use them, from an RV cook to a hiker who just needs something to eat with."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41O8gC03eCL._SL500_.jpg";
 

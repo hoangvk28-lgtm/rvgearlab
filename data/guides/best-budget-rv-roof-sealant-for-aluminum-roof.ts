@@ -8,7 +8,7 @@ export const introParagraphs = [
   "So this guide sorts picks by whether the listing names aluminum, and by the form it comes in. Two are roll-on gallons built to coat a whole panel, two are broader flat-roof coatings, and one is a silver caulk tube made for metal roofing. Each form answers a different repair, from a few worn screw heads to a full recoat across a long sheet. Reading the form first saves money, because a silver tube and a white gallon are not substitutes and nobody needs to buy both for a single weeping rivet.",
   "The comparison runs from the cheapest tube to the most expensive gallon, and we evaluated what each rung adds. For an aluminum roof the useful questions are how far the product stretches with panel movement, how much surface prep it expects, and whether it makes sense to buy a single tube or a gallon for the job you actually have. Start with the job, a handful of fasteners or a whole sheet, and let the budget ladder below tell you where that job sits so you never overpay for coverage you will not use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312vkwI78fL._SL500_.jpg";
 

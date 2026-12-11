@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable lantern pays for itself after a few trips, and many double as power banks for a phone. The difference is in battery size, charging routes and how the brightness steps work in practice.",
   "Six lanterns made the list, from a 1800 lumen unit with a 4400mAh power bank to a lantern-flashlight two-pack with a red light. Each was read for battery capacity, brightness modes, water resistance and charging method."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A kids bottle takes more abuse than an adult one: it gets dropped, thrown in a bag and left in a hot car. The lid has to be easy for small hands, leak-proof and simple to wash.",
   "These five cover insulated steel, a two-pack and a plastic option. They are ordered by lid design and durability, with price and size as tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot tents advertise 6, 8 or even 10 person capacity, but a stove, pipe clearance and sleeping pads cut that number sharply. For six people the useful numbers are floor diameter or length, peak height and whether the listing sells the tent as a 4 to 6 or a 6 to 8 person model.",
   "Six tents were compared here on stated capacity, dimensions and fabric, covering bell, teepee and inflatable shapes. Stoves are not included, so each tent needs a separately approved stove and a CO alarm."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Moving the cap from $20 to $30 buys longer reach, better jackets and a flat-plug cord that tucks behind furniture. The six picks here include 30 and 50 foot outdoor cords, a 25 foot three-outlet flat plug and a 30 foot indoor flat plug.",
   "The extra $10 does not buy thicker wire, since every pick is still 16 gauge and 13 amps. What it buys is reach and weather protection, and the ranking leads with the cord that gets the most of both."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids outgrow shoes fast, so the right hiking pair balances protection, easy on and off, and a price you will not mind replacing. Toe caps, grippy soles and closures a child can manage alone matter more than any fancy tech.",
   "This list runs from a waterproof leather shoe built for real trails to low-cost sneakers for park paths and camp days. Each is placed by trail capability first, then by how simple it is for a child to wear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

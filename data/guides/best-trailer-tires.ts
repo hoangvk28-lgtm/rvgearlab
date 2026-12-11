@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Two picks arrive already mounted on rims with a 5 lug on 4.5 inch bolt pattern, which turns a tire swap into a bolt-on job. The other three are tire only, and they split between bias and steel belted radial builds, so the decision comes down to how fast you tow and how long the trailer sits.",
   "We ordered these by combining construction, load range and how complete the package is. Radials with higher load range sit at the top for highway work, and the rim-included sets sit in the middle for convenience, with the plain bias tire last."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vmvU0QntL._SL500_.jpg";
 

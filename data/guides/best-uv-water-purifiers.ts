@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A UV pen treats a liter in about 90 seconds with no pumping and no tablets, as long as the water is clear. Four SteriPen models make up this guide, and the real differences are battery type, weight and how the pen tells you it worked.",
   "Picks are ranked by what a trip demands: travel days with no outlet favor replaceable batteries, thru-hikes favor low weight, and gadget fans get a display. Every pen here needs clear water, so a pre-filter or a coffee filter is part of the kit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most RV regulators sit at 40 to 50 psi, so a 30 psi unit is a deliberate choice for low-pressure plumbing, older fittings or accessories such as drip lines and misting kits. This shortlist leads with the regulators that state 30 psi and adds the closest alternatives.",
   "Each product was compared on its stated pressure, thread type, material and flow figure, with the rule that a label alone does not make a regulator right for your RV. Check your manufacturer's plumbing limit and measure under flow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418vK-Jr1AL._SL500_.jpg";
 

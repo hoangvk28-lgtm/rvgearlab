@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 amp RV outlet delivers up to 3600 watts at 120 volts, so a generator with that plug can feed a travel trailer directly through its power cord. The catch is that the plug shape and the running watts decide what actually works, and not every unit that says 30A can run a full-size air conditioner.",
   "Each generator was compared on stated running and peak watts, outlet type, CO and low-oil protection, runtime, weight and fuel tank size. The list leans toward units whose listings name a TT-30R RV outlet, and flags the one that lists an L5-30R twist-lock instead."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

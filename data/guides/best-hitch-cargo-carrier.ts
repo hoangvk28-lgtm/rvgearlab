@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The basket is only half of the story. Every listing here quotes a 500 lb capacity, but that number is the basket's structural limit and not what your receiver can carry. A common Class III 2 inch receiver is rated for roughly 500 lb of tongue weight at best, and the carrier's own steel counts against it, so loading to the full 500 lb is rarely wise. A hitch extender or adapter cuts the rating again.",
   "The six picks are ordered by size, frame style and what comes in the box. Look at the basket dimensions, the shank angle for ground clearance and whether a waterproof bag, net or straps are included."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OHXPGKasL._SL500_.jpg";
 

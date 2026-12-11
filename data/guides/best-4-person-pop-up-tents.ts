@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Because the three are priced within about $15, the choice is about shape and features, not money: a square floor with a faster pitch, a vestibule for muddy gear, or a skylight and the lowest price. The sections below tie each detail to a type of camper so you can decide quickly.",
   "One last practical note on pop up tents. Folding them back into their round bag is a learned skill that frustrates nearly everyone the first time, so watch the maker's diagram or video before you leave, and practice once at home. A tent that cannot be repacked cleanly at a campsite ends up stuffed in the car in a rumpled heap, which is a poor way to finish a good trip. If the fold-down defeats you, ask a friend to hold one side while you twist, or search for the maker's short video, because the method is simple once you see it done."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "EternaBond is a brand of aluminum-backed butyl-adhesive roof tape, and most buyers searching for it want to know which width, color and source to buy. The cheaper 4 inch tapes on the market are butyl-based alternatives, and a butyl putty tape like Dicor is a different product for sealing under hardware.",
   "This hub ranks six picks across those subtypes and explains the trade-offs. No tape performs on a wet, dirty or structurally damaged surface, so clean and dry the area first, and use sealant or a repair for any damage tape cannot bridge."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51jKbg553VL._SL500_.jpg";
 

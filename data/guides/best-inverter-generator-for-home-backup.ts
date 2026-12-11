@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most home backup advice starts with a wattage number and stops there. A power outage is not a peak, it is a 24-hour day: the refrigerator cycles all night, the furnace fan or a window air conditioner runs in bursts, the sump pump kicks in when the rain does, and the generator has to be refueled at 3 a.m. if the tank cannot last. A rough profile we used for sizing, labelled as an estimate that you should replace with nameplate numbers, is about 900 watts average across the day with short peaks near 2,500 to 3,500 watts when motors start.",
   "We compared six dual-fuel inverter generators from $675.90 to $1,899 against that profile, using only what the listings publish: running and starting watts, tank and runtime claims, the 120V or 240V outlets, and noise figures. Dual fuel is the common thread because propane stores for years and lets you switch when gasoline is scarce, and the picks below spell out which size answers which kind of outage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "13 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51cs60X1ZjL._SL500_.jpg";
 

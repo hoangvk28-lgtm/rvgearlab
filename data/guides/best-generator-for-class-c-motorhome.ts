@@ -6,7 +6,7 @@ export const mainKeyword = "best generator for class c motorhome";
 export const introParagraphs = [
   "A Class C usually has one or two rooftop air conditioners and limited storage, so the generator has to be big enough to start an AC and small enough to fit a compartment or rear carrier. The three picks here range from 1,900 to 4,000 running watts and from 42 to 61.29 lb. Measure the space you have, then check the running watts, not the peak number, against your AC."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Jk9fiVu0L._SL500_.jpg";
 

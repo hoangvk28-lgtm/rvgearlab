@@ -7,7 +7,7 @@ export const introParagraphs = [
   "XL sleeping bags give tall and broad hikers the length and shoulder room that regular bags lack, but the extra fabric adds weight. This guide compares four synthetic XL bags on printed dimensions, weight and temperature range, so you can see what the extra room costs.",
   "None is an ultralight bag, and only one prints a carry weight. Match the printed length to your height first, then check the cold end of each range against the coldest night you plan to camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

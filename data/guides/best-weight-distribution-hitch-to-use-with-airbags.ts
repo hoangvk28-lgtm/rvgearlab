@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rear airbags or helper springs level the back of a truck, but they do not return load to the front axle, so a weight distribution hitch is still needed for steering and braking feel. No listing here states that it is made for use with airbags, so each description sticks to its own ratings.",
   "Only VEVOR 10000 lb is a complete kit; the other four are spring bars and retainers for CURT hitches. Air pressure changes alter how a weight distribution hitch sets up, so tension must be checked again after any pressure change."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uKUTDbFFL._SL500_.jpg";
 

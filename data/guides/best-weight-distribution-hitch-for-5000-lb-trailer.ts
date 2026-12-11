@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A loaded 5,000 lb trailer typically puts 500 to 750 lb on the ball (10 to 15 percent). Every complete kit here is rated well above that, with stated tongue weights of 1,000 to 1,200 lb, so the practical question is how much oversizing is acceptable before the spring bars feel stiff.",
   "Picks are ranked by how closely their stated ratings approach a 5,000 lb load, with unstated ratings placed lower. Two entries are parts (washers and retainers), not hitches."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uKUTDbFFL._SL500_.jpg";
 

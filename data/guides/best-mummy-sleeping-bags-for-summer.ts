@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A summer mummy has a different job than a winter one: it needs to pack small, shed heat and still handle the 45F dawn that often follows a 75F afternoon. The four bags here run from about 43F comfort to 25F and use the mummy shape for compactness.",
   "They are compared on printed ratings, weight, insulation and how well each one vents on warm nights. Note that none of these is a pure hot-weather bag, so each entry names the chill it can handle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

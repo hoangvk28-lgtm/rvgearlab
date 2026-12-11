@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys a simple wood-burning steel fire pit, but not a smokeless or stainless one. The five picks run from about $40 to $48 and span 17 to 32 inches wide, so the real choice is between a small carry-in pit for a campsite and a larger square pit that stays on the patio.",
   "They were compared on bowl size, weight, spark screen or lid, ash handling and storage. The ranking favors the pit that adds the most safety hardware for the money, and the notes flag where a lower price means a thinner screen or a smaller bowl."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

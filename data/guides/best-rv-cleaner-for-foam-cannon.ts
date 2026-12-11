@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A foam cannon needs a soap that is built to be diluted and sprayed, and an RV adds fiberglass, decals and black streaks to think about. This guide ranks six cleaners and marks which ones actually list foam cannon, foam gun or hose-end use.",
   "Some picks are made for foam cannons, one is a wash and wax bundle with hose-end adapters, and two are specialty cleaners for awnings and bathrooms that fit a different step. Each is compared on its listed dilution, surfaces and application method instead of assumed foam performance."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31f+rNNaruL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The best cooler depends on what you pack and how you carry it. A 52 quart hard cooler feeds a family, while a soft or collapsible bag is easier to haul on a hike.",
   "At RV Gear Lab, we compared these four on capacity, style and how they handle ice. We included both hard and soft options so you can match a cooler to the way you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

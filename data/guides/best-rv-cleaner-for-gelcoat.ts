@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Gelcoat is the glossy fiberglass skin on most RV sidewalls, and it fails in a predictable order: dirt and streaks first, then dullness and chalking, then oxidation that needs polishing. The right product depends on which stage your RV is in, since a wash, a streak remover and a cleaner wax are different tools.",
   "The six picks cover each stage: a wash soap, two streak removers, two cleaner waxes and a polish. Each is compared on what its listing says it removes and which surfaces it names, and none replaces a proper compound for heavy oxidation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Y5Q5qbUJL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best 2500 watt inverter generator";
 export const introParagraphs = [
   "A 2500 watt label can mean 1900 running watts or a 2500 watt burst that lasts seconds, and that gap decides whether your RV air conditioner starts. Every generator here advertises 2500 starting watts, so we sorted them by what the listing actually states about running output, runtime at stated loads, noise distance and weight. Treat the number as a ceiling, not a promise, and read the outlet panel before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41H-QDANxVL._SL500_.jpg";
 

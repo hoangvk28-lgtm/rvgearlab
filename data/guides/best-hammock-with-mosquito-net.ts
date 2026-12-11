@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four picks here show three net styles. Two use an auto pop-up design that holds the net away from your body, one is a reversible net hammock that flips between open and bug-protected, and one is a simple lightweight net hammock with a stated capacity of 265 lbs. Capacity claims range from 265 to 500 lbs, which is a bigger spread than most buyers expect. Some sellers list the same design in a single and a double width, so the dimensions in the listing are worth reading closely.",
   "We evaluated each listing for net style, how the net opens or zips, stated capacity, fabric, weight and the straps in the kit. We also noted whether you can convert to an open hammock, since a net you cannot remove limits you in warm, bug-free weather. Features that sound alike, such as net and mesh, were separated into what each one actually does."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414tYIgB15L._SL500_.jpg";
 

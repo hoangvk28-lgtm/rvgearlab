@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A small tent holds heat in a small volume, so a compact heater with modest BTU often does the job. The three heaters here are all hand-sized and run from a small propane or butane tank.",
   "We sorted them by tank type, stated output, ignition and any extras like a hardshell case or cooking surface. Every one burns gas, so the ventilation notes below apply to all three."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

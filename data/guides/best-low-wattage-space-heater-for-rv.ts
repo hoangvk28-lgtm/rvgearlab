@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A low-wattage heater is for rigs where power is the constraint: a 15-amp pedestal, a small generator or an inverter. At 120V, 500W draws roughly 4 amps and 800W roughly 6.7 amps, so the arithmetic is simple, but only if the listing's wattage is trustworthy.",
   "This guide ranks six heaters from 250W to 800W and flags a listing that contradicts itself on wattage. None of them can heat an RV cabin quickly, so they suit personal zones, bunks and desks, and none should be left running unattended."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fKCEXfCrL._SL500_.jpg";
 

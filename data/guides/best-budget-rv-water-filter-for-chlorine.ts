@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There is a second chemistry trap that most listings skip. Some municipal systems disinfect with chloramine, a chlorine and ammonia compound, instead of plain chlorine. Plain carbon removes free chlorine readily and does very little about chloramine, which needs catalytic carbon and longer contact. A filter that promises less chlorine taste can leave a chloraminated hookup tasting exactly as before, and none of the budget picks below claim chloramine removal.",
   "The cost of a filter that works hard on chlorine is flow. A tighter, denser element slows the hose, and a tired campground tap or a weak RV pump shows it at once. We read every listing for media type, stated chlorine claims, flow and service life, and kept six picks that cover single, dual and multi-pack budgets without promising more than the product states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41K+AAOpydL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars is the first budget where a surge protector comes from an established RV-power maker and carries a real warranty. The six picks include Progressive's 30A and 50A smart units, two GEARGO analyzers and two cheaper units with a display.",
   "Compared with the $50 tier, the extra money buys fault reporting and a longer warranty more than extra joules. The ranking leads with the 50A Progressive and shows where the cheaper picks still make sense."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

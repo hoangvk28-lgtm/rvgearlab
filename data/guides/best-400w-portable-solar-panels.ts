@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 400W portable panel pushes the upper limit of what one person can carry, so weight and fold shape matter as much as output. This list covers a blanket-style panel, two-panel sets and rugged ETFE foldables.",
   "Six panels were compared on stated weight, folded size, ports, kickstands, voltage and weather rating. Prices run from about $240 to $470."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

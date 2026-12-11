@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RCD is the UK name for what US campers know as a GFCI, the device that cuts power in milliseconds when current leaks to ground. At a wet campsite that protection matters, so this guide ranks six cords and strips that carry GFCI protection, with one UK-style hook-up unit listed last as a reference for readers who camp abroad.",
   "They were compared on cord gauge, length, outlet count, GFCI behavior and weather rating. Wire gauge and outdoor jacket ratings decide how much power a cord can carry safely, so those lead the comparison."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

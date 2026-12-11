@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inline regulator is the simplest way to protect an RV: it screws onto the campground spigot, the hose screws onto it, and everything downstream sees a safer pressure. That also means the body hangs off the spigot, so its weight, length and the angle of the hose matter more than they do with a regulator installed at the coach inlet.",
   "This list ranks inline units by how well they sit on a spigot and how much adjustment they give you, from compact screw-adjust bodies to a gauge-equipped model with an elbow. Where a listing is thin, the entry says so plainly rather than guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31IFGW1sMzL._SL500_.jpg";
 

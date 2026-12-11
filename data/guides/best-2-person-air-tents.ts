@@ -9,7 +9,7 @@ export const introParagraphs = [
   "The three picks cover different situations. The catnaoa is a 2 to 3 person hand-pump tent that stands 77 inches tall at the center. The OUTZATA uses the same 87 by 87 by 77 inch shape with an electric pump and a stated 3000mm PU coating. The JOYTUTUS is an inflatable truck-bed tent for short 5.0 to 5.2 foot beds that also works on the ground and inflates in about 30 seconds. Ordering them is less about which is best and more about where you sleep.",
   "We evaluated each tent on pump type, size, headroom, fabric, stated water rating and extras, from the specs sellers publish and the feedback buyers post. This comparison is built from published specifications and owner feedback, not hands-on use. Because an air beam can leak, practice inflating any new tent at home before the first trip, and keep the repair patch that comes with it in the same bag as the pump. Also pitch the tent in the yard once to check the stakes, guy lines and window zippers, because finding a missing part at the campsite is far harder than finding it on the lawn."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

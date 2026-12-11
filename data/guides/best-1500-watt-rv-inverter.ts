@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1500W inverter is where an RV inverter stops being an accessory and starts being a part of the electrical system. At 12V it pulls about 125A before conversion losses, roughly 140A once they are counted, and that is more than a typical single battery can supply and more than thin cable can carry safely. On the AC side, 1500W is about 12.5A at 120V, which a standard 15A circuit can carry.",
   "We compared six 1500W models priced from $59.99 to $139.99, where the price spread is mostly waveform and cabling. Every listing gives the same headline number, so the useful differences are what ships in the box, how the unit is controlled, and which ones state pure sine plainly versus modified sine. Where a listing leaves something out, we say so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51sEKRuWYGL._SL500_.jpg";
 

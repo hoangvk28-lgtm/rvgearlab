@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The right RV inverter generator depends on what your rig asks of it, and most buying lists skip that question. A van or pop-up with no air conditioner needs about 2,000 to 3,000 watts and a small box that fits a bay. A travel trailer with one rooftop air conditioner needs enough starting margin to kick the compressor, and a 30 amp coach can never use more than about 3,600 watts anyway (30 amps times 120 volts), so a bigger engine buys margin, not extra usable power.",
   "We compared six units from $399.99 to $799.99 on what their listings say about 30A outlets, rated and starting watts, weight, runtime and the air conditioner starting claims they make. The sections below work as a decision tree: pick your rig type first, then your air conditioner situation, then the generator. Several listings leave out noise or runtime, and we say so instead of guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KmhthYkFL._SL500_.jpg";
 

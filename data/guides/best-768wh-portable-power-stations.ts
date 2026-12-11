@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings hit exactly 768Wh, a size that sits between a weekend phone-and-lights box and a station that can run a fridge for a day. Two models state 768Wh, so this list pairs them with two smaller step-down units for lighter trips.",
   "The two 768Wh stations come first, followed by a 293Wh and a 288Wh unit. They were ranked on stated capacity, rated output, port count and what the listing says about battery chemistry and protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

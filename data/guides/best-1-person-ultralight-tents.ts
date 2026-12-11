@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Solo ultralight tents come in many forms, from a mesh half tent to a pole shelter with an extra-long floor. Here the weight wording ranges from a clear 1.5 lbs to a plain 3 lbs.",
   "Four picks made the list. They were compared on listed weight, floor length, waterproof ratings and setup effort, with an honest note wherever the weight was not stated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

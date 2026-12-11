@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six kits here take three approaches. Some are empty sets of bottles in a hard or canvas case that you fill with your own blends, one is a pre-filled spice rack of organic herbs, and two are shaker sets from OXO with snap-together containers. The right choice depends on whether you want to fill your own containers, whether you carry liquids such as oil, and how rough your transport is.",
   "We evaluated each listing for container count, lid type, case material, leak protection and size. We then matched the picks to the way you cook, from a backpack stove to an RV galley."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wGRrbzXxL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A survival saw has one job: turn standing deadwood into shelter poles and firewood without a chainsaw or axe. That makes weight, a reliable lock and blade reach more important than any feature list.",
   "The six saws below range from an ultralight pocket blade to a frame saw that unfolds to 21 inches. They are ordered by how well each balances pack weight against real cutting ability."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

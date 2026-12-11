@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Propane water heaters work anywhere you can carry fuel, but a tank and a tankless unit behave very differently. A tank keeps a reserve and recovers slowly, while a tankless unit heats on demand and needs 12 volts for its controls.",
   "Only three picks made this list, one tank and two tankless units. Never trust a headline flow rate without a stated temperature rise, and follow the maker's venting and install rules."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/514TLfNQdfL._SL500_.jpg";
 

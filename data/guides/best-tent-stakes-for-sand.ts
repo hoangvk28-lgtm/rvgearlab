@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sand is the hardest ground to stake because it has no cohesion: a stake does not bite, it only displaces grains. That makes length and surface area far more important than strength, and it is why a stake that is perfect in clay can pull out at the first gust on a beach.",
   "Six stake sets are ordered here by how directly each suits loose sand, with the purpose-built beach designs first and general-purpose sets after. Length, profile shape and weight per stake decided the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

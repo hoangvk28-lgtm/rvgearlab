@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A first aid kit under $20 gets you bandages, wipes, gauze and tape for cuts, blisters and scrapes, and it does not get you trauma gear. Six kits here run from about $3 to $18 and from 20 to 300 pieces, so the useful question is how much of that count is real wound care.",
   "Each kit was compared on case protection, compartment layout, contents, weight and size. The kit with a waterproof case and organized contents ranks first, and larger piece counts are weighed against how bulky the kit becomes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

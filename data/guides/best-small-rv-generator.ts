@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Small in an RV generator should mean something you can lift into a bumper bay or a truck bed, not a unit that only produces a few hundred watts. The listings here run from 46 to 56 pounds where weight is stated, yet their rated output ranges from 2,900 to 3,600 watts, which is enough for one rooftop air conditioner in many small trailers but not for an air conditioner, microwave and water heater all together. The honest question is how much output you need, because the same body size can hold very different engines.",
   "We compared six compact generators priced from $262.18 to $554.99 on rated rather than starting watts, whether the 30A outlet is a TT-30R that fits a trailer cord directly, stated noise, tank size and weight. Two are WEN models, and the rest are AIVOLT, PowerSmart, Pulsar and Oxseryn. Weight and noise are missing from some listings, so we say so instead of guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Q6Dab5ADL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's hiking sun shirts vary more than people expect. Some zip up like a light jacket with real pockets, while others are simple crew-neck tees, and each suits a different kind of day.",
   "The six picks here were compared on trail-specific points: pocket placement, collar height, hem length under a pack belt, thumb holes and how quickly the fabric sheds sweat. Fit notes are taken from what each listing says about cut."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Complete electric systems are still uncommon, and they are priced in the thousands of dollars, not the hundreds. That puts them in a different category from drive-on levelers, jack pads and manual stabilizer jacks. A complete system includes jacks at the corners and tongue, a controller, a sensing method for knowing when the trailer is level, wiring and mounting hardware. What separates one from another is the number of lift points, the type of sensor, how it connects to the rest of the trailer's controls, and how hard it is to install.",
   "This guide covers the Lippert Ground Control TT, the full 5-point automatic system that fits the category. Only one true automatic system fits this search, so the real comparison is against drive-on levelers, stacked blocks and manual jack kits. The decision is less about picking a brand and more about whether push-button leveling is worth about $3,500 for the way you travel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41pqTG3VE-S._SL500_.jpg";
 

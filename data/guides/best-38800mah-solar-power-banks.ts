@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four 38800mAh solar banks are on the market in this exact capacity class, and they differ mostly on fast-charging output, water protection and whether a cable is built in. Each has a small solar panel that works as an emergency trickle, so wall charging before the trip still does the real work.",
   "The four were compared on stated output, ingress rating, port layout, flashlight modes and what ships in the box. Capacity is the same on all of them, so the list is really about what you get for the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A standard mummy is about 30 inches across at the shoulders, which pinches broad sleepers and anyone who rolls. Wider cuts trade a little heat efficiency for room, and the five bags here run from a 32 inch OneTigris to a 40 inch Londtren.",
   "Two are true mummies built wide, one is a big-and-tall Coleman, and two are wide hooded bags that sit close to the mummy category. Each entry says which it is, so you can pick the shape that fits your shoulders and your temperature range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

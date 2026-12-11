@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Electric-over-hydraulic (EOH) brakes use an electric actuator to push hydraulic fluid, so the controller has to drive that actuator properly, not just a set of drum-brake magnets. None of the listings below promise EOH support in plain terms, which makes this guide as much about the questions to ask as about the products.",
   "We compared listings on control method, axle and brake counts, boost and override options, and how clearly each seller describes the trailer brake type. Treat every pick as a controller that may suit an EOH setup only after the maker or your actuator manufacturer confirms it in writing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wuhSENP4L._SL500_.jpg";
 

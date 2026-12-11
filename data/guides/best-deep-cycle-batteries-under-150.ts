@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A budget under $150 splits deep cycle batteries into two camps. Small AGM and gel batteries from 35Ah to 55Ah cost about $75 to $130, while a 100Ah lithium battery now sits at roughly $139. The cheapest lead-acid units store the least and last the fewest cycles.",
   "I ranked the six by usable energy per dollar, then by weight, cycle life and protection features. The lithium 100Ah leads because it stores the most and weighs the least, while the small AGM units show where corners are cut at the bottom."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

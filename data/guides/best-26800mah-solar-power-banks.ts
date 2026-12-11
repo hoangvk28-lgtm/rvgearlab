@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No solar power bank listing names exactly 26800mAh, so this guide covers the nearest capacities, from a 20000mAh unit up to 49800mAh models. Every pick has a small built-in solar panel, which is best read as an emergency trickle rather than a way to fill the cell.",
   "Five banks were compared on stated capacity, charging speed, wireless pad, built-in cables and rugged details. Capacity closest to the 26800mAh target counted first, and the extras decided the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

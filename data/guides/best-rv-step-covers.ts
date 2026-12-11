@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit is the whole game here. Stair width and depth vary between assemblies, so a cover sized for 23 inch treads hangs off an 18 inch step and one sized for 18 inches leaves bare metal at the edges. Attachment is the second decision, since springs and grommets make a cover removable while adhesive makes it permanent.",
   "This list ranks six covers by how well each matches common step dimensions and how securely it stays put. Every product is a surface treatment for steps and not a structural part, so none changes the weight rating or height of the assembly beneath."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/518XNFTu5xL._SL500_.jpg";
 

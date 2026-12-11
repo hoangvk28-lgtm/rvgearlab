@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bad back changes what a good camping chair looks like. A tall, supportive backrest, a seat you can stand up from without a struggle and a little padding matter far more than saving a pound of pack weight.",
   "The four chairs here are all steel- or aluminum-framed folding chairs with a high back. They are ordered by how much real back and lumbar support each listing describes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

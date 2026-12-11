@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A water shoe that squeezes the forefoot gets worse once feet swell in warm water. For men with wide feet the key questions are how much toe room the shoe gives, whether a closure lets you open the fit and whether a wide size is offered.",
   "Only a few listings say wide outright. Three name a wide size or wide toe box, and the other three are adjustable, so the list is split between true wide fits and shoes that can be loosened. Each entry says which it is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

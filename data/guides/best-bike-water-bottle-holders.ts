@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good bottle cage holds your bottle through washboard gravel and then lets go when you reach for it. Material, bottle size and whether your frame has mounting holes decide which holder works.",
   "At RV Gear Lab, we compared five holders by material, weight, mounting method and bottle fit. Four use the standard frame bolts, and one straps to a handlebar for bikes without mounts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $50 budget moves camping fans from basic hang-and-blow models into oscillating floor fans, canopy ceiling fans and two-packs. The five picks here cost about $25 to $50 and mostly carry 12000mAh to 20000mAh batteries, so the interesting question is what the extra money buys over the thirty-dollar tier.",
   "They were compared on battery size, oscillation, airflow, mounting and extras like remotes and lanterns. Rank one goes to the fan with the most useful features for the money, with the cheapest and the priciest noted for specific jobs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

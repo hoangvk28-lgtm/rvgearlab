@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A four season tent under $200 is a budget answer to a hard problem, so the label deserves a skeptical read. What counts is a snow skirt, a double wall, strong poles and a stated waterproof rating, not the words four season in the title.",
   "These six cover solo, two-person and four-person needs. They are ordered by how much real winter-facing detail each listing backs up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

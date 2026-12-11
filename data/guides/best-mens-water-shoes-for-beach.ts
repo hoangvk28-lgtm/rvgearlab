@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good beach water shoe has to do three things at once: shed sand and water, shield your soles from shells and hot sand, and stay on in the surf. Most of the options are unisex slip-on designs, so fit and sole thickness matter more than styling.",
   "These six unisex water shoes, all listed for men, were compared on sole protection, drainage, how the upper holds the foot and how they pack for a beach bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

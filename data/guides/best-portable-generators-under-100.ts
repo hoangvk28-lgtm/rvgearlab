@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 there are no gas generators, only compact battery stations that people call portable generators. They hold 89 to 192Wh, enough to charge phones, run lights and keep a laptop alive, and none will run a fridge or a heater.",
   "That is a small pool, so the five picks below are chosen to be genuinely different: one for the most watt-hours, one for LiFePO4 cells, one for DC gear, one for pocket size and one for emergencies with no sun and no outlet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

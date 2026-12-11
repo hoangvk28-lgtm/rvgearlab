@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hood turns a sun shirt into full head-to-wrist cover, which is why it is the pick for women who burn on the scalp, neck and ears. The trade-off is heat, so the details around the hood matter as much as the UPF number.",
   "These six women's sun hoodies were compared on hood design, thumb holes, ponytail openings, pockets and how the fabric handles heat. All are long-sleeve pullovers aimed at hiking, fishing and beach days."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

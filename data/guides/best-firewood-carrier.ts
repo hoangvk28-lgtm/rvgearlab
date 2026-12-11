@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six carriers here are all canvas slings or totes, but they differ in size from about 39 inches long to 44, and in how you carry them. Some have leather handles, some have a shoulder strap, and one stands up on its own as a tote. The right choice depends on how many logs you haul and how far the woodpile sits from your fire ring.",
   "We evaluated each listing for fabric weight, dimensions, handle design and extras like straps and pockets. Because many states restrict moving firewood over long distances, use a carrier to move local wood only, and check campground fire rules before lighting a fire."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BSx0V7hzL._SL500_.jpg";
 

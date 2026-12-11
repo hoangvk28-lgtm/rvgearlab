@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A truck bed tent only works if its length matches the bed, and the Ram 1500 has been sold with more than one bed length. Each tent here names Ram or Dodge Ram in its listing, and the sizes below cover the shorter bed lengths those listings call out.",
   "Four tents are compared on listed bed range, interior size, waterproof rating, awning and vent features. Vehicle fit was taken only from listings that name Ram, and every buyer should still measure their own bed before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three numbers do most of the work. The first is the total capacity of the rack, the second is the per-bike weight limit where one is stated and the third is the receiver size. Hitch receivers are 1.25 or 2 inches, and a 1.25 inch receiver carries much less tongue weight than a 2 inch one. All of these racks need a 2 inch receiver, and a hitch extender reduces the weight the receiver can carry because of the leverage it adds. If you tow a trailer or drive an RV, the rack also affects clearance and departure angle.",
   "We compared the five on total capacity, the per-bike limit, tire width, the loading ramp, the fold and tilt features and theft protection. The list runs from the ramp-equipped two-bike rack to the one-bike rack approved for RV use. Where a listing does not state a per-bike limit, we say so and suggest dividing the total by two."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51n2szhSd4L._SL500_.jpg";
 

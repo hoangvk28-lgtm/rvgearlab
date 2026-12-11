@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable tent fan lives or dies on its battery. Capacities on this list run from 4000mAh to 40000mAh, and that spread decides whether the fan lasts one evening or several nights.",
   "We sorted six battery-powered fans by stated capacity, runtime claims, charging method and extras like power-bank output, then wrote each pick around what that battery lets you do. Runtime numbers below are the listings' own claims, not measured results."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

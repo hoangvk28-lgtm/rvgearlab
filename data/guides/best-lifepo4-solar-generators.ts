@@ -7,7 +7,7 @@ export const introParagraphs = [
   "LiFePO4 (also called LFP) cells matter for solar generators because they tolerate thousands of charge cycles and heat better than older lithium types. Every pick here states LiFePO4 or LFP in its own listing, and they span a pocketable 256Wh unit to a home-scale 3.6kWh machine.",
   "Each unit was compared on stated chemistry and cycle life, continuous output, capacity, whether solar panels are in the box and weight. Prices range widely, so the guide ties each model to a clear job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

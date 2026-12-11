@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are two sizes to match. On the jack side, you need the nut or fitting shape, whether a 3/4 inch (19 mm) hex, a slotted shaft or a side hole. On the drill side, you need the drive style, usually a 1/4 inch quick-connect hex shank or a 1/2 inch square drive. A mismatch on either end leaves the adapter in the toolbox. Check the end of your jack before you shop, and take a photo for reference.",
   "We compared the six by the jack fit each states, the tool-side drive, the material and the extras in the kit. The order runs from the universal slotted kit through the 3/4 inch hex sockets to the 1/2 inch drive adapters for ring-type jacks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21xzM8nkRWL._SL500_.jpg";
 

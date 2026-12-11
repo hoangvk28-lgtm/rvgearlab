@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 60A controller passes about 720W on a 12V battery, 1440W on 24V and 2880W on 48V, so it is the point where RV roofs and small cabins overlap. Five of the six picks are MPPT and one is PWM, and this guide shows how to decide whether the MPPT premium is worth it at 60A.",
   "This guide quotes each listing's stated PV limits and efficiency and flags the parallel-version units that let you add controllers later."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31OgiksE9cL._SL500_.jpg";
 

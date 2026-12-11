@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No rooftop tent here names the Crosstrek, so these are universal crossbar-mount tents. A small crossover has a modest roof and rack rating, so the dynamic load figure in your rack manual matters more than any other number.",
   "Check the rack manual, measure the crossbars and pick the lightest shell that sleeps your crew. Four hard shells were compared on shell material, size, setup and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

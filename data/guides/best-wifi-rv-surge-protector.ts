@@ -6,7 +6,7 @@ export const mainKeyword = "best wifi rv surge protector";
 export const introParagraphs = [
   "A WiFi RV surge protector lets you watch voltage and amps from your phone, but the feature is only as good as the app and the hardware behind it. Listings rarely state cutoff thresholds, joule ratings or offline behavior, so this guide separates what is documented from what you must ask. Five options cover 30A and 50A, from a replaceable module Power Watchdog design to cheaper GEARit and GEARGO units, with one listing that mixes WiFi and Bluetooth language."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312sQGCcUnL._SL500_.jpg";
 

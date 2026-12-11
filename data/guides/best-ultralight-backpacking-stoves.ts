@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An ultralight backpacking stove is judged in grams first and features second. The five picks here run from a 25 g titanium burner to a budget burner with a built-in igniter, and Danny Walker's advice is to pick the weight class that matches how much you actually cook.",
   "Every stove below burns canister fuel, which is sold separately and must be bought in the thread type the listing names. Light it outdoors only, in open air and away from the tent, because burning fuel releases carbon monoxide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

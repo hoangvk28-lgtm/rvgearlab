@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The differences between ramps come down to how much lift they deliver, how much weight they are rated to hold, how well the base grips the pavement and how easy they are to carry. A ramp that lifts too little leaves the flat tire dragging, and one that slides on gravel is a safety problem. A pair of ramps lets you work on either side of the trailer without repositioning the tool.",
   "We compared the four ramps by lift height, capacity, base design, material and storage features. The order puts the most feature-rich ramp first and the lighter, lower lift option last. Where a listing says little about its base, we say so plainly rather than guess."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xU9wumjlL._SL500_.jpg";
 

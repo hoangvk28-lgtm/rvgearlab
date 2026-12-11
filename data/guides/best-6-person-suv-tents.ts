@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six sleeping bags in a tent that bolts onto your SUV is a tight puzzle, so the listed footprint and ceiling height matter more than the 6 on the box. These are the SUV tents rated for six that I would shortlist, and each solves the crowd in a different way.",
   "Only three genuine 6-person SUV tents came out of the search, since two identical UNP dome listings were folded into one pick. I compared them on listed dimensions, setup effort, ventilation and the vehicle fit each seller describes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

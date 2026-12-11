@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty-amp service gives an RV about 3,600 watts at 120 volts to share between everything running inside, and an air conditioner is usually the biggest load. The right unit is the one that starts reliably while the fridge, converter and a microwave also draw power, which is a different test from raw cooling BTU.",
   "The six picks are a mix of 115V rooftop units and 12V DC alternatives. Each is judged on its stated amp draw or power source, capacity and heat, so you can see which ones spare your breaker and which ones lean on a battery bank or a soft start."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31-qtUdS87L._SL500_.jpg";
 

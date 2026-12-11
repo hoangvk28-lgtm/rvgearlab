@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A blackout instant tent combines a pre-attached frame that pitches in about a minute with a dark fabric that keeps morning light from waking a family at 6 a.m. Three tents here pair the two ideas, from a 6-person model to a 14 by 10 ft 10-person.",
   "They were ranked on how clearly each listing states the blackout claim, the setup time, the floor size and the rain rating. Prices run from about 160 to 280 dollars, so the real choice is size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

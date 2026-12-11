@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach tent lives in wind, sand and strong sun, so anchoring and sun protection matter more than headline person counts. The tents below range from open canopy shelters to pop-up cabanas with a floor, and they anchor with sandbags, stakes or both.",
   "Five tents made this list after a comparison of listed UPF rating, anchoring hardware, frame diameter, floor extension and packed size. Capacity claims were read against actual dimensions, since a six person label rarely means six adults on towels."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

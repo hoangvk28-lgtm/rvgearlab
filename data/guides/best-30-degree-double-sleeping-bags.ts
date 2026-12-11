@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Couples who camp near freezing want a double bag with a lower end of about 30F, a width that lets two adults turn over, and a weight they can still lift into the car. Three listings meet that brief: an AGEMORE flannel double, a VENTURE 4TH double stated for 30 to 70F, and a colder-rated TETON Mammoth.",
   "We compared them on stated range, shared width, weight and how each splits or opens. With only three real fits, the guide also explains what to check on any double."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

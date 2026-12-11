@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Battery life is the whole point of a camping fan, yet listings love to quote a single heroic hour count. These six fans give stated hours for specific speeds, which makes it possible to match a pack to the nights you plan.",
   "The list runs from a 40,000mAh unit with a stated 136 hours to a 12,000mAh clip-on with 65 hours. Pack size, speed range, remote reach and extras were compared, with each stated runtime read against the speed it applies to."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

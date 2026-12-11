@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV WiFi antenna improves reception of a nearby WiFi signal or attaches to a router or hotspot. The details that decide fit are the connector, the band and the gain, and a mismatch means it will not work at all.",
   "The six picks include a receiver system, two simple antennas, a PC-style antenna, a cellular external antenna and a 4G hotspot. WiFi gear improves what you can receive, while cellular gear needs a SIM or plan, and the guide keeps those two separate."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31luUnqlcaL._SL500_.jpg";
 

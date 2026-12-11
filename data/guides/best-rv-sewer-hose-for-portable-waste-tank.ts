@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable waste tote sits close to the RV, so you need a short, flexible hose with the right ends rather than a 20 foot kit. The fitting at the tote end and the length decide whether the setup is clean or messy.",
   "The five picks run from 3 to 20 feet. Quoted length is stated as one piece or combined, and all five are gravity hoses, not macerator hoses."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51seUq+QgyL._SL500_.jpg";
 

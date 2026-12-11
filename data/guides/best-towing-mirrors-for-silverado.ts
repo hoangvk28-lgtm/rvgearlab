@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide sorts six options by the year ranges their own listings state, from 1999 through 2024. They include full replacement mirrors with signals and heat, a manual pair for trucks without any wiring and clip-on extensions that fit over the factory mirror. Each listing also states that features only work if the truck was built with them.",
   "Read the year range first, then the function list. If your truck has no signal wiring in the door, a signal mirror will fit and simply not light, so match the features to what the original mirror had. Every year range below is quoted from that listing so you can compare it with your own truck's build year."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41EM3YmxO7L._SL500_.jpg";
 

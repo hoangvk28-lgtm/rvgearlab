@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hiking and travel bottle has two jobs: carry water on a trail and fit a bag in an airport. That favors bottles that are light, leak-proof and easy to pack when empty.",
   "The five picks here range from a collapsible silicone bottle to triple-wall steel and Tritan plastic. They are ordered by how well each suits both uses, with weight and insulation as tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

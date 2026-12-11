@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backyard hammock is judged by a different yardstick than a trail one: how it hangs, how much lawn it claims and how comfortable it is for an hour of reading. The first decision is whether you have two trees at the right spacing or need a stand.",
   "Six hammocks are ordered here by how fully each solves the hang problem for a home yard, with stand models first and strap-and-tree models after. Bed size, stated weight rating and the hardware in the box did the sorting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six products here are two true kits and four basins. The Adventure Ready kit packs soap tablets and roll-up bottles, the Sea to Summit kit includes a 10 liter sink with a scrubber and towels, and four collapsible basins from 9 liters to a three-size set cover the container side. Soap, scrubbers and towels can be added to a basin yourself.",
   "We evaluated each listing for what is included, basin capacity, folded size, drain features and weight. We then grouped the picks by how self-contained they are, so you can decide how much to buy and how much to assemble."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31aMVC3Cj4L._SL500_.jpg";
 

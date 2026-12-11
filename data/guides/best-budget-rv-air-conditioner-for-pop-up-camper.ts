@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Because pop-up roofs vary so much, treat every unit below as a candidate to confirm with the camper maker. The questions are how much weight the roof or wall can carry, where a unit can physically sit without fouling the lift mechanism, and what power the campsite or the battery can supply. This guide ranks five units by the specs that answer those questions, from a featherweight 12V unit to larger shore-power models for big hybrids. A few of the larger units are included deliberately, because expandable and hybrid pop-ups with rigid roofs do exist, and those owners shop in the same budget range.",
   "We evaluated the five units from the entry of this budget range to a name-brand pick, reading each listing for stated weight, mounting method, noise and power source. The ranking uses product specs and mechanisms rather than popularity. Each pick is placed against its neighbors so you can see what a step up buys, and which pop-up owner should stop before the heavy end of the list. Where a listing leaves out a weight or a mounting detail, we flag it as a buyer tip to settle before ordering, not something to guess."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31VGALxXF0L._SL500_.jpg";
 

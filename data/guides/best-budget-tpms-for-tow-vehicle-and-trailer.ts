@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This list is built around that tow-and-trailer pairing. We compared how each kit labels positions, how it handles a truck that sometimes drives alone and whether the display can be told to ignore trailer tires when the camper is parked. Pressure range, sensor count and power sources round out the comparison.",
   "Price tracks capacity. Entry picks cover four tires or six, while the top kit watches a dozen sensors across multiple trailers. Pick by how many tires you tow with, then check the range against your overall length."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41UtwlDMZSL._SL500_.jpg";
 

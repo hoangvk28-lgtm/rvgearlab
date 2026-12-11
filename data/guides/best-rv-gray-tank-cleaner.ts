@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Gray tank trouble is a different problem from black tank trouble. The odor and sensor drift come from grease, soap scum and hair coating the walls, so a product built for toilet waste is not automatically the right shortlist.",
   "This list is filtered to treatments whose listings address gray water directly, either as a dedicated gray formula or as a stated black and gray product. None of them can promise disinfection or sensor repair, so the ranking leans on what each listing says it breaks down and how you dose it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51WFs3ii2gL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An air tent is only as quick to set up as its pump, and pump specs matter more than they look. Pressure in PSI, battery size and nozzle fit decide whether a pump finishes the job or stalls halfway up the beam.",
   "We compared five pumps by maximum pressure, power source, included nozzles and what the listing says about air tents. One hand pump is included for campers who want a battery-free backup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

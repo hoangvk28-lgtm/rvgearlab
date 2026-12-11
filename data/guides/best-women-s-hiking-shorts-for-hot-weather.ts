@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot-weather hiking shorts need to move sweat off the skin, stay light on the thigh and not ride up on a climb. Sun protection matters too, and only some listings give you an actual UPF number.",
   "Six pairs were compared on listed fabric, UPF claims, waistband, inseam and pockets. They run from a UPF 50+ pair with three zippers to a cheap bermuda and a running short with a built-in liner."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

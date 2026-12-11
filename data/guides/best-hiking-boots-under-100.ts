@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars is enough for a boot that keeps rain out and grips wet rock, but it rarely buys leather that lasts a decade. The useful question at this price is which corners each brand cut, so this list sorts boots by what they spend the money on: brand-backed technology, lightweight builds or the lowest possible outlay.",
   "Every boot here sits at or below the ceiling. Picks were compared on described waterproof construction, midsole cushioning, outsole traction, toe protection and how plainly each listing explains its materials."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

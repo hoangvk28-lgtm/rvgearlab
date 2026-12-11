@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A three-person bikepacking tent is rare. It is a premium shelter shared among three bikes, so the tent has to be light enough to split and roomy enough to justify being a group tent.",
   "Only three genuine three-person bikepacking tents appear here, all from Big Agnes. Each is ordered by weight, fabric and the way it carries gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

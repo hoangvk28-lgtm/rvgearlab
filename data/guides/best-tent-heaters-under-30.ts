@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $30 there are only three heaters worth recommending for a tent, and none of them is a set-and-forget answer. Two are electric and need a power hookup, and one burns propane, which means ventilation and a carbon monoxide alarm are not optional.",
   "The guide is short on purpose. It ranks the three by how safely and usefully each one can warm a camp space, and it says plainly what each cannot do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

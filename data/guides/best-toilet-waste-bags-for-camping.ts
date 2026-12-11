@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six sets here are 8-gallon liners that fit 5-gallon buckets and most folding frames. They split into thick polyethylene bags, a bag-plus-gel combo and compostable-claim bags, and are ordered by leak resistance and how much each set covers. Pack counts range from 12 bags up to 120.",
   "Disposal rules shape the choice too. Compostable-claim bags still go in the trash unless local rules allow otherwise, so read the listing and your campground policy before relying on a bag's green label."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51v-wJjcMqL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this guide judges packs by size, thickness and how they freeze, not just by claims. A thin pack chills a lunch bag fast, a thick one holds cold in a large chest, and a pack you fill yourself with water freezes at a different point than a sealed gel. Block ice still lasts longest in a big chest, so we note where a pack wins and where it does not. Because freezer space is limited, the number of packs per set matters as much as the size of each one.",
   "We evaluated each listing for pack dimensions, thickness, fill type, stated freeze time and how many packs come in the set. Leak resistance, material safety statements and the use cases the maker names were weighed as well."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Ld5dfTS4L._SL500_.jpg";
 

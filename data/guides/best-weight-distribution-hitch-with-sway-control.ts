@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Weight distribution levels the load, while sway control resists the side-to-side motion a trailer can develop; many kits now bundle both. This shortlist focuses on the weight distribution side of six kits that include some form of sway control, from integrated four-point friction to a bolt-on friction bar and a clamp-adjusted system.",
   "Sizing starts with loaded tongue weight, usually 10 to 15 percent of the loaded trailer weight, then the stated gross trailer weight. Hardware cannot fix a tongue weight that is too low, so the load must be right before any sway system helps."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31cv2MHxAmL._SL500_.jpg";
 

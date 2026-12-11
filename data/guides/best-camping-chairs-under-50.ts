@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is where camping chairs change from heavy steel loungers to light aluminum frames you can carry on a trail. The five picks cost about $15 to $40, so the budget covers a true backpacking chair at the top and a basic quad chair at the bottom.",
   "They were compared on frame material, carried weight, stated capacity, packed size and seat comfort. The ranking favors the chair that gives the most weight savings and strength for the money, with the cheaper picks scored on what they leave out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

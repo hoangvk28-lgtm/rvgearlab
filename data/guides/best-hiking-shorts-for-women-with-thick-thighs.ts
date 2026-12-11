@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For thicker thighs, the trouble with hiking shorts is rarely the waist. It is the leg opening that rides up, the short inseam that leaves skin rubbing, and woven fabric with no give.",
   "These five picks are separated by how they handle that problem, from an A-line curvy cut to long 8 inch inseams and a stretchy biker style. Each listing speaks to coverage or fit, and the guide flags where it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

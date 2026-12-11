@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50A controller passes about 600W on a 12V battery or 1200W on 24V, which is a big RV roof. At this size the PWM versus MPPT choice can move real money, and this guide includes two PWM units and four MPPT-labeled ones so you can see what each listing actually states.",
   "This guide quotes only the limits in each listing, flags the 23V-capped unit that cannot take series strings and points out the listings that mix terms, so you know what to ask the seller."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NOF9lyLLL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 16,000 BTU label sits between the 15,000 and 18,000 BTU classes, and the listings under it vary in how they state cooling. This guide leads with units whose own titles and specs say 16,000 BTU and flags the ones with conflicting details.",
   "The six picks include two TOSOT heat pumps, two FOGATTI cooling-only units, a Gidrox heat pump and a portable DOMANKI. Prices run from about 590 to 1,600 dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41YDVqPAaqL._SL500_.jpg";
 

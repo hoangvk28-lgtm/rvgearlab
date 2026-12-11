@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Four picks are proportional controllers: the VulcanTech 90160, the briidea, the Timilge 8508211 and a second VulcanTech 8508211. The 90160 sits at the top on price, the briidea and CURT kit sit in the upper middle, and the pigtail is the cheapest.",
   "The aim here is a complete setup, so each pick is placed in the role it plays in a travel trailer install."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41gwFWjaZiL._SL500_.jpg";
 

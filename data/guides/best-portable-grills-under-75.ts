@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is the first tier where size stops being the main limit. The five picks here run from about $43 to $70, and they cover charcoal, propane and a plug-in electric grill.",
   "Over the $50 tier you gain cooking area up to 319 square inches, a lid thermometer and a cover. The notes explain what that is worth and where a smaller, cheaper grill is the better call."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty meters is about 98 feet, so the cords here at 30 feet (about 9 meters) and 25 feet fall well short of a literal match. They cover the common middle distance from a post to a table, and the guide explains what to change if you truly need near 100 feet.",
   "Each cord was compared on printed length, gauge, plug type, amp rating, jacket and safety listing. Four are 16/3 household cords, and one is a 30 amp RV cord for pedestal hookups."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inverter generator is the camping-friendly kind: it makes clean power for phones and laptops, throttles its engine to the load and weighs far less than an open-frame job-site unit. What separates them is how many running watts you get per pound and what safety features come built in.",
   "Six gas and dual-fuel inverter generators from 1900 to 3400 running watts were compared on output, weight, runtime, noise figures and carbon monoxide protection. Every generator must run outdoors, well away from tents and campers, no matter which one you pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

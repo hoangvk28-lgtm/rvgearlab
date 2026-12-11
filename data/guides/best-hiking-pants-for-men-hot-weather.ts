@@ -7,7 +7,7 @@ export const introParagraphs = [
   "When the trail temperature climbs, a hiking pant has to do the opposite of what a winter shell does: stay thin, move air and block the sun. The six pairs here lean on light fabric, roll-up or zip-off legs and stated UPF ratings, which are the features that matter above 85 degrees.",
   "Prices are all modest, so the real separation is in fabric weight, whether the legs convert and how the pockets close. Where a listing is quiet on a hot-weather feature, the cons say so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

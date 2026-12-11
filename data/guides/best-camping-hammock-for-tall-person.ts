@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tall campers get cramped fast in a standard hammock. A hammock that is long enough lets you lie on a diagonal, which flattens the bed and keeps your feet from pushing up.",
   "The five picks are all long or wide enough to give tall sleepers room. Compare the stated lengths, since manufacturers measure the fabric differently."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

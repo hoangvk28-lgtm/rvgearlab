@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most 110W portable panels look alike on paper, so the useful differences are bifacial design, real weight, waterproof rating and whether the cable set suits your station. One listing is tied to its own brand of stations, which changes who should buy it.",
   "Four panels were compared on stated wattage, weight and folded size, ingress rating, connectors and extras such as USB ports and kickstands. Each is explained with the buyer it fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

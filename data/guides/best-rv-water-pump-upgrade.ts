@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An upgrade should change something you can feel: more flow for a tankless heater or several fixtures, less noise at night or a gentler pressure. The tradeoff is that a stronger pump draws more amps and pushes more pressure into plumbing built for less.",
   "This guide ranks five picks by what they upgrade, and keeps like-for-like swaps to the sibling replacement guide. The wassermann 4008 is a stock-spec pump, so it is a baseline rather than an upgrade."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/519Wc9jnr4L._SL500_.jpg";
 

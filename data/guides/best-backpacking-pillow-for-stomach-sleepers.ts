@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Stomach sleepers need the opposite of what most camp pillows deliver. A tall, puffy pillow bends the neck backward all night, so the right backpacking pillow is thin, soft and easy to flatten.",
   "Here the picks are ordered by how well they stay low. One true flat pillow leads, then compressible foam, then air pillows that let you control loft by how many breaths you put in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

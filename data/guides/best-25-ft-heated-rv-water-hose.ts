@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 25 foot heated hose is the middle-length workhorse for sites where the spigot sits a car length or two from the rig. All six picks here are titled 25FT, so the comparison centres on rating, bore size and price.",
   "The list moves from -45°F braided-jacket hoses to -20°F budget options, with notes on which build suits a regular winter camper and which suits an occasional one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51wFhObXKKL._SL500_.jpg";
 

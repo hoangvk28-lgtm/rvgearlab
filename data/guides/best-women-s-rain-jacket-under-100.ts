@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's rain jackets under $100 split into two camps: light, packable shells and longer, lined coats. Each solves a different problem, and the listings show which is which through weight, lining and seam wording.",
   "These six cover both camps. They were compared on stated waterproofing, seam construction, listed weight, cut and how easily each packs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

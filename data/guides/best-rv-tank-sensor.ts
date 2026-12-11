@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover three approaches. Stick-on external sensors, including a wireless app-based system and a pair of peel-and-stick strips, read the tank level through the plastic without touching the contents. A pair of replacement monitor panels give you the dashboard display, and a bag of traditional probe sensors serves as a cheap replacement for the screw-in type. Which one fits depends on whether you need new sensors, a new panel or both.",
   "We evaluated each listing for sensor type, how it mounts, what tanks it reads, power source and what reads out the level. Because a sensor is useless with the wrong panel, compatibility notes carry extra weight in this comparison."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+VvjOtJLL._SL500_.jpg";
 

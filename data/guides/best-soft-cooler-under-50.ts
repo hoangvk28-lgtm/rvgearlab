@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A soft cooler under $50 is the right tool for a day outing. It costs little, folds flat and holds a surprising amount, as long as you pack it with ice packs and do not expect days of cold.",
   "These six are all collapsible bags in the 30 to 50 can range. We compared stated insulation layers, hold times and extras like pockets, because small differences in liner and zipper decide whether it leaks in the trunk."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

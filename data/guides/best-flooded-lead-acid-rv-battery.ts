@@ -6,7 +6,7 @@ export const mainKeyword = "best flooded lead acid rv battery";
 export const introParagraphs = [
   "Every listing here is a multi-battery pack, so the headline price covers four or six batteries, not one. That changes the math: per battery the Trojan T-875 works out to about $243, the T-105 about $254, the Crown about $305 and the T-1275 about $377. Voltage matters too, because 6V and 8V batteries must be wired in series to power a 12V RV."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zeP-tfA5L._SL500_.jpg";
 

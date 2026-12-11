@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The price of that simplicity is attention. Water has to be boiled separately and poured in a slow, steady circle, and each cup takes a minute or two of your time. The six brewers here run from a stainless cone to an insulated mug with a built-in filter, from a collapsible silicone dripper that folds to a pancake to a 34 oz glass carafe that makes up to eight small cups.",
   "We evaluated each listing for filter type, material, folded size, capacity and what it needs to sit on. We then matched the picks to the kinds of trips where each fits, from a day pack to an RV table."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/319vdGnZlOL._SL500_.jpg";
 

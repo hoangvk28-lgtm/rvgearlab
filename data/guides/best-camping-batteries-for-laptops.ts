@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A laptop needs far more power than a phone, so the right camping battery depends on your charger's wattage and how many charges you want. Six options span three USB-C power banks, one 100W-class bank, and two small stations with AC outlets.",
   "They were compared on watt-hours, USB-C PD output, AC availability, size and weight. Check your laptop charger's label first, since a 65W laptop and a 140W laptop need different banks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

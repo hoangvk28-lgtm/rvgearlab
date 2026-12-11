@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Quiet at a budget price comes from two things: an inverter that slows the engine whenever demand is light, as it usually is overnight, and a small enough engine that there is little to muffle. Both choices cost output, so the quietest unit on this list is also one of the lowest-output machines in it. Buyers who need a rooftop air conditioner running through a warm night have to weigh that before shopping on decibels alone, since a bigger unit at part load can sound no louder than a tiny one working flat out.",
   "Six inverter units were compared on listings and specs, from a lightweight 1900-watt model up to dual fuel 3800-watt machines with propane options, and ranked them by how credible and how low the noise claim reads, then by output, outlets, safety shutdowns and weight, because a quiet unit still has to be lifted into a bay. Prices sit in bands rather than figures because a printed price goes stale within days. The right pick depends on how close your neighbors sit, how much you need to run and when your campground starts its quiet hours."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Q+uhUBExL._SL500_.jpg";
 

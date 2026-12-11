@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $20, a camping shower means a 5-gallon solar bag: fill it, leave it in the sun and hang it from a branch. Four options are worth buying here, from about $10 to $14, and all of them rely on gravity rather than a pump or battery, so pressure is gentle.",
   "They were compared on rated heat-up time, temperature feedback, hose and shower head hardware and whether the price covers one bag or two. The ranking rewards the set that gives the most dependable warm rinse, and the notes say plainly what a bag at this price cannot do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

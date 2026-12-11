@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 8-person family tent is really a four-to-six person tent with room for gear, and the right pick depends on what you do with the extra space. A porch, a divider or a tall ceiling each solve a different problem.",
   "Five tents made the list: three Portal and Timber Ridge tunnel tents, a UNP cabin and a CAMPROS divider tent. Each lists its floor or porch dimensions so you can compare them in feet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

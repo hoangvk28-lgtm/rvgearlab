@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here come in two forms. Some are a tent that attaches to a separate cot, giving you a cot and a tent you can also use on their own, and others bundle a mattress, sleeping bag and pillow in a bigger set. Cot widths run from about 30 to 31.5 inches and lengths from 76 to about 79 inches, so a taller sleeper needs to read the dimensions. The comparison focuses on features you can check on the listing, since a tent cot is a purchase you make before you can try it.",
   "We evaluated each listing for how the tent and cot go together, setup time, cot height and height modes, waterproofing numbers, frame material, size and what comes in the box. Capacity figures are mentioned where stated, and where a listing does not state a weight limit, we say so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QVp0CJlnL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Four numbers decide whether a mount suits your set: the VESA hole pattern on the back of the TV, the screen size range, the weight rating and the wall behind it. The picks here cover patterns from 75 by 75 millimetres up to 400 by 400, weight ratings of 33 and 44 pounds, and two very different ways of dealing with road vibration.",
   "The list was built by comparing each mount's stated pattern range, capacity, reach and lock design against typical camper TVs, which are generally small, light and mounted on thin panelled walls. Wall backing came into the ranking because most listings spell out the board thickness they need."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vTdbsTp-L._SL500_.jpg";
 

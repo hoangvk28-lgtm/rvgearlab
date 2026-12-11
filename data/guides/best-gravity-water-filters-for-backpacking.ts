@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A gravity filter hangs from a branch, lets water fall through a hollow fiber cartridge and fills your bottles while you set up camp. It trades weight for effortless output, which is why it suits groups and base camps more than ultralight solo trips.",
   "Five systems are compared here, from a 1 gallon solo set to a 10 liter group system. None of the listings states virus removal, so these are bacteria and protozoa filters for typical backcountry water."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

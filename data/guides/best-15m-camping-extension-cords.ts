@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifteen meters is about 49 feet, and only one listing here reaches it. The other five are 15 foot cords (about 4.6 meters), included as the nearest options for campers who want a compact hookup length and a clear rating.",
   "Each cord was compared on printed length, gauge, amp and watt rating, plug type, jacket and safety listing. The 50 foot pick uses a 2-prong plug, so that difference is called out below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

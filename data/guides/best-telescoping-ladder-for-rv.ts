@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The risk with a telescoping ladder lives in the sections. Each rung joint relies on a lock, and a ladder that is not fully locked can collapse under a boot. The mechanism, the stated capacity and any certification are therefore more important than the headline length, and they are the first things to read on a listing. Do not rely on the headline length alone, since sections overlap and the usable reach is shorter.",
   "We compared the six by the locking mechanism, the weight capacity, the certification claims, the collapsed size and the special features such as stabilizers or receiver fit. The order runs from the receiver-specific ladders to general-purpose telescoping ladders and one short step ladder."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21ii9aKcysL._SL500_.jpg";
 

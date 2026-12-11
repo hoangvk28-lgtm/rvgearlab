@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared six 30 amp options by what they actually do when power goes bad: cut the circuit, report faults, alert your phone, and stay serviceable after a surge. The two top units are priced like appliances, the middle unit sits at a reasonable mid-range, and the bottom three cost a small fraction of the reference unit. Their feature lists overlap more than the price gap suggests.",
   "The honest finding is that cutoff behavior and basic analysis have reached the bargain bin, while replaceable surge modules, polished wireless apps and long track records have not. Decide which of those missing items you will miss, then follow the ladder down until the next step stops adding something you use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/319aC-3RXcL._SL500_.jpg";
 

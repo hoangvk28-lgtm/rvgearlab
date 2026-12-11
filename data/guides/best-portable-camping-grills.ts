@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable grill changes a camp dinner from reheated foil packets to burgers and fresh vegetables. The decision comes down to fuel, because propane starts fast and charcoal is cheaper and lighter.",
   "At RV Gear Lab, we compared these six grills by fuel type, listed cooking area, burner output and packed size. The list spans a stand-up propane cart to a foldable charcoal grill so you can match the grill to how you travel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

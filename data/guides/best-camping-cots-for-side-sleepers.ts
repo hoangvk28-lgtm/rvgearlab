@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleepers need width to turn and padding to cushion the shoulder and hip, and most basic cots offer neither. A narrow bare-fabric cot is the quickest way to wake with a sore shoulder.",
   "These picks pair wide cots of 28 to 31 inches with memory foam pads of 2 to 3 inches. Width and padding set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

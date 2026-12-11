@@ -6,7 +6,7 @@ export const mainKeyword = "best 5500 watt inverter generator";
 export const introParagraphs = [
   "A 5500 watt label can mean 5500 running watts or 5500 peak watts for a few seconds, and that gap decides whether your RV air conditioner starts at all. We sorted these four by what each listing actually states for continuous output, then checked the RV outlet and CO shutoff. Only one pick lists 5500 rated watts, so read the running figure on every card before you compare prices."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51nt2LhZpUL._SL500_.jpg";
 

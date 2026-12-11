@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30A controller passes about 360W on a 12V battery or 720W on 24V, which covers most small RV roofs. This is also the size where PWM versus MPPT becomes a real choice: MPPT costs two to four times as much but recovers extra energy, so this guide compares both types here.",
   "This guide includes two MPPT units, a built-in-panel PWM, a compact PWM, an MPPT-labeled budget unit and a lead-acid-only PWM, quoting only what each listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Zj3QUgB1L._SL500_.jpg";
 

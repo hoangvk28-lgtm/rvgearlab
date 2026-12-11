@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Class C motorhome usually runs six tires on one chassis, so a six-sensor kit covers the rig without a toad. This shortlist includes two TST 507 flow-through kits, a VESAFE ten-sensor kit with a booster, a TST display-only monitor and two LETOURWM budget kits with different psi ranges.",
   "Check your tire's maximum cold pressure, since two picks state only 87 psi, and whether your valve stems are metal if you choose flow-through sensors."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51AXxZCU4aL._SL500_.jpg";
 

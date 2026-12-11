@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four-season is a generous label on inflatable tents, so this list leans on what each listing actually states: a waterproof number, a stove jack, a pump and an honest note about severe weather. Four tents qualify, from a 3 to 4 person automatic-pump model to an 8 to 12 person stove-ready family cabin.",
   "They were ranked by rating and stove readiness first, then by size and kit. Two listings themselves say not to use them in extended heavy rain or severe storms, and that candor shapes the picks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 40 to 50 psi band is the conservative end of what RV plumbing accepts. It leaves 10 to 20 psi of headroom under the 60 to 65 psi most makers cite, which is why older coaches, pop-ups and anything with mystery plumbing do well with it.",
   "All six picks here claim that band, but they do not all deliver it the same way: one listing contradicts its own title, and only one carries a gauge to prove the number. The ranking weighs how clear and verifiable the 40 to 50 psi claim is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41O9hU-x19L._SL500_.jpg";
 

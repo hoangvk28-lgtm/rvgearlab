@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit is the first rule. A life jacket is sized by the dog's girth, measured around the chest at the widest point, not by weight alone, and it should be snug enough that it does not ride up over the head. A jacket that is too loose can slip off in the water, and one that is too tight restricts breathing. A top rescue handle is essential, and a front float that supports the head helps nervous swimmers. Try the jacket on at home first, since a dog that panics in a new vest is harder to manage near water.",
   "The five jackets here run from a rugged Oxford fabric jacket in sizes up to XXXL to a budget ripstop vest with a leash ring. None of the listings names a safety certification, so treat them as flotation aids and keep a dog under supervision in the water at all times."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41N0o02rA4L._SL500_.jpg";
 

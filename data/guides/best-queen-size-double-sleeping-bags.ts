@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A queen-size double is built to match the footprint of a queen mattress or an air bed, so couples can sleep without climbing over a zipper. This guide compares four, from a 94 by 62 inch TETON to a flannel-lined KingCamp, and ranks them by size, printed ratings and how well they hold heat.",
   "TETON sells the same bag in standard, canvas and queen versions, and those lines are treated as one pick. Ratings are brand figures, so read the cold end as a limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

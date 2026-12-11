@@ -6,7 +6,7 @@ export const mainKeyword = "best 72x80 rv mattress";
 export const introParagraphs = [
   "The 72 by 80 inch RV king is a long, narrow bed that a regular king cannot replace, so size labels matter. This guide compares five mattresses sold in that size by thickness, build and warranty. Choices run from a 12 inch plush hybrid to an 8 inch foam bed for low platforms."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41I6U9UfsIL._SL500_.jpg";
 

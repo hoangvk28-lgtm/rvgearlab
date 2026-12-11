@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True 240V from a portable power station is still rare. Most units output 120V only, and the ones that reach 240V do it by pairing two units or by switching a single unit's output mode.",
   "Only three listings state 240V use, so this is a short list on purpose. Each pick was compared on how it gets to 240V, what that costs in extra hardware, and how much capacity sits behind it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

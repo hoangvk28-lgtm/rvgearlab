@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lightweight tarps trade thickness for portability, so the numbers that matter are pounds, tie-out points and the waterproof rating. A tarp under two pounds can still shelter two people if it has the right loops.",
   "Four tarps qualify by listing a low weight and a waterproof fabric. Plain poly tarps in the same price band were left out because they weigh far more per square foot."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach tent has one job: keep sun and wind off you for a few hours. Under $30 the real differences are how well the tent holds down in a breeze, how much floor it gives you and whether the fabric actually states a UV rating.",
   "Five shelters are ranked from the best overall value to the more specialized. They cover a compact family tent, a tall cross-frame model, a 7.5 ft canopy, a baby pop-up and the cheapest 2-6 person shelter, with anchoring and size as the main yardsticks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

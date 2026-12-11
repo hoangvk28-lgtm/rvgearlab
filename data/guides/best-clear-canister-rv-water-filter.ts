@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A clear canister lets you see sediment loading and cartridge seating without opening the housing, which is why RVers who monitor water quality like them. Only a few products on Amazon pair a clear body with a stated cartridge format, so this list is short and specific.",
   "Each pick was read for how the listing describes the housing, the cartridge standard it takes, and what ships in the box, since the real cost of a canister is the compatible cartridge and the fittings to mount it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418wjpG1s3L._SL500_.jpg";
 

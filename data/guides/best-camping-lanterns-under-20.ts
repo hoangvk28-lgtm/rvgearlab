@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars is the top of the lantern bargain bin, and the extra ten dollars over a $10 lantern buys a bigger battery, a solar panel or a pocketable build. The six here run from about $10 to $20 and use three power types: rechargeable USB, solar hybrid and plain AA batteries.",
   "The ranking asks what the last few dollars add: brightness you can trust, runtime that lasts a weekend and a design that packs small. The top spot goes to the lantern with the most useful features at the cap, and the cheapest two-packs are placed by the number of lights they give."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

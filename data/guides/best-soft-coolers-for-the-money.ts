@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A soft cooler is one of the easier camp items to overspend on, since the cheapest and the most expensive bag both carry a few days of drinks at the picnic table. The real question is which features earn their price and which are just branding.",
   "Value here means capacity per dollar, a leakproof liner and a carry system that survives a season, with only one name-brand pick for comparison. Each pick is placed against its neighbors so the trade-offs are clear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 200W power station is the entry size for camp power: enough AC for a laptop charger, a fan or a small speaker, small and light enough to ride in a daypack. The real limits are watt hours, which set how long it runs, and the AC rating, which sets what it can start.",
   "Six small stations are lined up here, from a 4-pound 128Wh unit to 192Wh LiFePO4 boxes and a solar kit with a panel included. One listing is rated 100W with a 200W surge, so it appears as the nearest size and is labeled that way."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

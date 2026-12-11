@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 15 foot heated hose is the most common size for pedestal hookups, long enough to clear a bumper and short enough to draw little power. Because every maker sells one, the useful comparison is rating, fittings and whether the cable is self-regulating.",
   "These six hoses are all titled 15FT, ranked by cold rating, build detail and price. The picks run from under 40 dollars to just over 60, so the guide shows where the extra cost buys real features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Aj2TL3UjL._SL500_.jpg";
 

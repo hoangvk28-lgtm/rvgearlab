@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Many F-150s leave the factory with an integrated trailer brake controller, so the first step is checking whether yours already has one, usually a module in the dash with a gain control, rather than shopping for a new box. Most of the products here replace a failed factory module or connect an aftermarket controller to an older F-150.",
   "The list splits by model year: three replacement modules for 2015-2020, one for 2011-2014, and two adapters for pre-2009 trucks. Match your year, cab features and part number before buying, since the listings themselves tell you to."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cgKn9pIdL._SL500_.jpg";
 

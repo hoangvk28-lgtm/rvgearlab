@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Shopping this category means understanding what a plug-in tank does well. It sits near the sink and gives hot water within a few minutes of switching on, it holds a reserve so a short rinse never competes with the pump, and it needs only a standard outlet plus two water connections. It will not drop into the wall cutout the old gas heater leaves behind, so think of it as an addition or a rebuild, not a like-for-like swap. That framing keeps expectations realistic for a first-time installer and avoids a surprise when the old door opening turns out to be irrelevant.",
   "All six picks share the same power class, so the choices come down to tank size, build materials, protections and extras such as a diverter valve or included hoses. The comparison below ranks them by relative price inside this shortlist and ties each step up to something concrete, so a buyer can see what the extra cost actually buys instead of paying for a bigger label. Anyone comparing near-identical 2.5 gallon tanks should focus on the liner material, the protections named and what ships in the box, because those are the differences that last. Capacity is the other lever, and it is the easiest one to size from your own habits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/315We2G43iL._SL500_.jpg";
 

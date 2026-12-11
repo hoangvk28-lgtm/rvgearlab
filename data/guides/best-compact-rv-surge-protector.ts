@@ -6,7 +6,7 @@ export const mainKeyword = "best compact rv surge protector";
 export const introParagraphs = [
   "A compact surge protector plugs in at the pedestal, so size matters for plug clearance and for theft, but joules and fault coverage matter more. The five picks here range from 1050 to 26,000 listed joules and from $19.79 to $249.99. We ranked them on stated fault detection, weather rating, replaceable parts, and the honest joule figure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312sQGCcUnL._SL500_.jpg";
 

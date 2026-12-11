@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Finally, consider how and where you camp. A flat, gravel-lined pad calls for a short lift, and a rough forest campsite may need more. A weekend owner who levels once a trip can live with a basic ramp, while a full-timer who levels every few days will appreciate a kit with mats, a bag and handles. The sections below match each leveler to a specific habit, axle layout and budget, and each recommendation names a product from the list above.",
   "One practical tip applies to every kit here: approach the ramp straight on, slowly and with a spotter. Turning the wheel while climbing can push a ramp sideways, and rushing the last inch means overshooting level. Mark the final position of your tires with a piece of tape on the ground or note a landmark so you can repeat the result at your favorite sites."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fwJICMEML._SL500_.jpg";
 

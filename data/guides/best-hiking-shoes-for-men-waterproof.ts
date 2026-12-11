@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A waterproof hiking shoe is only as dry as its weakest seam, so the useful comparison is membrane, tongue and toe construction, not the word waterproof on the box. Low cuts also leave an open collar, which no membrane can seal.",
   "These five shoes all name a membrane on the listing. They are ordered by how complete the weather protection is, then by weight and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

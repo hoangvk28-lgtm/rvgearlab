@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tandem-axle trailer typically carries four brakes, which is twice the electrical load of a single axle and the point where a too-small controller starts to struggle. This guide looks at six controllers through that lens: does the listing clearly cover four brakes, and how does it handle the heavier work?",
   "Picks are ordered by how well they cover a two-axle trailer with room to spare, then by style. Before you buy, count your brakes and make sure the listed range includes four."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41h5ElCbw8L._SL500_.jpg";
 

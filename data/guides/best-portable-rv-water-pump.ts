@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable pump skips the built-in plumbing and moves water from a jug, tank or stream. Six types here: two cordless battery pumps, two 12V submersibles and two manual sink pumps.",
   "Picks were ordered by flow and by how clearly each listing states its power source. These are not on-demand pumps with pressure switches, so the guide does not compare them with fixed RV pumps."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410APOY7urL._SL500_.jpg";
 

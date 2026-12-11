@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here range from a 14 inch tabletop grill with 196 square inches of cooking area to a 354 square inch model with a raised warming rack. Several use porcelain or enamel finishes that resist rust, a couple add a lid thermometer, and the Weber Go-Anywhere uses a rectangular body with a two-piece grate that lets you add coals. Cooking areas are stated in square inches on almost every listing, which makes comparison easy. A good lid and a decent vent are worth more than extra cooking area on a small grill.",
   "We evaluated each listing for stated cooking area, grate material, vents and heat control, ash handling, lid locks, folding or tabletop design and weight where listed. Because small grills run hot and sit on tables, we also noted features that keep the firebox stable and easy to clean."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/313HsrQ8bVL._SL500_.jpg";
 

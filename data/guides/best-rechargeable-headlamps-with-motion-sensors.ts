@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A motion sensor lets you wave a hand in front of the lamp to turn it on or off, which helps when you are covered in bait, soot or sunscreen, or wearing gloves. The feature also misfires, so a way to lock it matters.",
   "Six rechargeable models with a stated motion sensor are compared. They were ordered by how they handle sensor control, the water rating, pack size and the battery or charge details each listing gives."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

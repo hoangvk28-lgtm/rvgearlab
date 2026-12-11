@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Summer camping calls for a blanket that is light, dries fast and does not trap heat. It is mostly a ground layer for the lawn, the beach or a picnic table, not a warm wrap.",
   "The five picks here are waterproof or sand-resistant mats from small pocket sizes to an 80 by 80 inch beach blanket. Weight, size and how well each handles damp grass set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

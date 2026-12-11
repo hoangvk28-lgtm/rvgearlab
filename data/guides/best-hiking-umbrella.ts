@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Weight and pack size matter on the trail, since an umbrella that rides in a side pocket must be light enough to forget. Models for hiking list their weight in ounces, and the best also clip to a backpack strap so both hands stay free for poles or scrambling.",
   "The five umbrellas here were evaluated by canopy coating, stated weight and folded size, rib material and wind claims, and how they open and close. They are split between two true hiking designs and three compact rain-and-wind travel umbrellas that also suit campsite and van life."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31sZxWzpe1L._SL500_.jpg";
 

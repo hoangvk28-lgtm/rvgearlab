@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12 by 12 ft screen house gives about 144 square feet, enough for a long table, a lounge area or two cots. At this size, frame stability and the way the roof sheds water matter more than the mesh.",
   "Six rooms were compared on stated dimensions, center height, panels and organization features. Three are true 12 by 12 ft, one is 12 by 11, one is 12 by 10 and one is a larger 15 by 13.8 ft model for crowds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

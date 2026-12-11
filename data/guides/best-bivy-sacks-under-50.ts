@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is enough for a proper ultralight bivy, a reusable emergency bag or a Tyvek cover. Only four options fit the cap while staying genuinely useful, so the list is short and each pick has a distinct job.",
   "The order reflects how well each one serves a camper who sleeps outdoors, with a mesh bivy shelter first and the bulk emergency pack last."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

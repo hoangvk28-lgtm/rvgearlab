@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $200 cap does not mean you need to spend $200, and this is the guide where that becomes clear. One name-brand down jacket sits near $150 with a stated 650 fill power, and the four other jackets here cost between about $40 and $96 and all use synthetic fill.",
   "Rather than padding the list, the ranking asks what extra money over $100 actually buys. The answer is mostly down insulation and a brand-tuned shell, not more pockets or bigger hoods."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

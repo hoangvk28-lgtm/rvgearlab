@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent heater under $150 is mostly a safety decision, because the cheapest heaters sold for tents are outdoor patio units that were never meant to sit near nylon. The six here range from about $70 to $126, and only some are made for enclosed spaces.",
   "The ranking starts with which heaters have a safety system and an indoor rating, then weighs heat output and runtime. The top spot goes to the best-equipped heater under the cap, and heaters meant for open-air use are placed and labeled that way."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

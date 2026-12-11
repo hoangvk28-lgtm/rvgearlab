@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sleeping bag budget of $150 is where the choice changes from thin 30F bags to heavy winter bags with canvas shells, flannel liners and 5 to 6 pounds of fill. The five here run from about $50 to $130 and all but one are built for cars, cabins and hunting camps, not backpacks.",
   "The ranking asks what the last hundred dollars buys: real winter insulation, extra length for tall sleepers and a build that survives years of use. The top spot goes to the best value at the cap, and the cheaper mummy is placed as the lighter, three-season alternative."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Those other facts are build details, and the listings name several. Forged steel round bars and grease zerk fittings appear on the CURT 17063, the CURT 17499 lists a welded head with cast pieces and forged trunnion bars, and the Husky lists hardened trunnions with a factory-torqued ball. Over a long ownership, parts that are forged, welded and torqued at the factory are what keep a hitch tight and its setup repeatable. That is what a buyer pays for above the $300 line, and the guide ranks it explicitly, kit by kit, using only what each listing prints.",
   "Stopping at $600 is right for owners who tow regularly, who plan their purchase from the numbers, who expect to keep a hitch for years and who want printed build details rather than adjectives. Skip this tier if you have a very light trailer, since a rated kit costs under $200, or if you want a fully documented tongue rating on every part. Weekend owners should read the $300 and $400 guides linked at the bottom before spending this much, since those tiers deliver rated kits for far less and fit lighter trailers well."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31s--HTl6ML._SL500_.jpg";
 

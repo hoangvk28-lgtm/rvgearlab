@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof is a loose word on pop-up listings. A camping tent with a rainfly and a floor is one thing, while a canopy with a coated roof and open sides is a shade shelter that sheds rain from above. This guide sorts pop-ups by what each one actually does when it rains.",
   "Five shelters are compared on named fabric coatings, sidewalls, wind stabilization and floors. One is a true sleeping tent, one is a clear sports pod and three are canopies, so the order reflects who each rain claim really serves."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

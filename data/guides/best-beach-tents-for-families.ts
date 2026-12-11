@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A family beach tent has to hold chairs, a cooler and a pile of towels while keeping small kids out of the midday sun. Interior size, a front floor or porch and enough airflow decide whether the tent feels like a base camp or a hot box.",
   "Five family-sized tents are ranked by listed interior dimensions, floor extension, ventilation and anchoring. Person counts were treated as marketing and checked against the actual width and depth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

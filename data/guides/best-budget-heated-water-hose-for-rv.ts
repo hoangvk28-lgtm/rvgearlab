@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The control scheme comes in two flavors. A self-regulating cable varies its output along the whole length as the ambient temperature changes, so it draws less over a cold night. A thermostat-controlled cable switches the whole length on and off at a setpoint. Both keep water moving, but they behave differently on a power bill and in a hard freeze.",
   "The potable rating is the line you do not cross. A heated garden hose and a heated drinking water hose are different products. Six picks, judged on listings and product specs, are ordered by how much each step up buys beyond the bare minimum of a heated, drinking-safe hose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RqpphkRmL._SL500_.jpg";
 

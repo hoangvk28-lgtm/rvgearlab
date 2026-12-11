@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 200 watt label describes a panel rated under laboratory conditions, not what lands in your battery. The simple arithmetic is rated watts times peak sun hours: 200W over 3, 5 and 7 hours is 600, 1,000 and 1,400 watt-hours before any losses from heat, angle, shading and the controller. Treat those numbers as a ceiling, then expect less.",
   "We compared six 200 watt options from $119.77 to $269.99 and split them by what you actually get in the box. Some are two 100 watt rigid panels with brackets and a controller, some are a single flexible panel, one is a foldable suitcase, and one has no controller at all. The picks below flag which ones reach 200W with what is included, what controller sits between the panel and the battery, and which mount to the roof without extra purchases."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hH3UbUtML._SL500_.jpg";
 

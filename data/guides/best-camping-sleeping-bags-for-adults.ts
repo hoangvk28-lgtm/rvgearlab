@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Adult camping bags vary widely in warmth, width and weight, and the number on the label is not always the one that matters. The comfort rating, the length and the zipper design tell you more about a good night.",
   "These five run from a light 3-season envelope to a cold-weather XXL. Stated temperature ranges, draft control and fit set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

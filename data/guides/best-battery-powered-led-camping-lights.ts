@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Battery-powered LED camping lights range from a pack of small bulbs to a big rechargeable lantern. The right one depends on whether you want to swap cells or recharge, and on how much light you need.",
   "Four picks made the list, covering a 12,000mAh lantern, a dimmable pair, a pack of AAA lanterns and a battery rope light. They were sorted by lumens, battery type and size, runtime and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

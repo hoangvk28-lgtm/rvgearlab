@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sixteen inches is where a tent stake stops being a peg and starts acting like an anchor. At that length the stake reaches below the dry, loose top layer of sand or soil, which is the reason people buy them.",
   "Four 16 inch stake sets are compared on steel type, pack size and the tools around them. Anything shorter than 16 inches was left for the regular long stake guide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

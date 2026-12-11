@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Moving the cap from $75 to $100 buys very little in camp showers, because the best heated and tent kits already cost $50 to $70. The five picks here run from about $33 to $70, so the extra headroom goes mostly unspent and the real choice is between a faster heater and a bigger bucket.",
   "They were compared on how quickly each kit makes warm water, what safety cut-offs it carries, how large its bucket or tent is and how long the pump battery lasts. The ranking favors the heated kit with the clearest safety design, with cheaper pumps shown as the sensible alternative."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

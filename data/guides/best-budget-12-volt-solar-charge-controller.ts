@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is how the six picks below are arranged. A sealed 10A unit handles one panel, a compact lithium-ready 30A board suits two or three, a 20A unit with a wide battery list suits a van, and two cheap 30A boards cover lead-acid trailers. At the far end a 100A unit exists for those planning a much larger system.",
   "Every pick works on a 12V battery, and several also accept 24V. If you are certain your bank stays at 12V, a unit that is 12V-only, such as the Wanderer Li, can be smaller and simpler."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BfWJYdLHL._SL500_.jpg";
 

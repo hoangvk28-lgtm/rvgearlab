@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Titanium canister stoves are the gram-counter's tool: the metal is light, strong and does not corrode. Four true titanium canister burners are compared here, from a 25 gram bare burner to a regulated stove with an igniter.",
   "The picks are ordered by what you get for the weight. A bare burner like the BRS-3000T is lightest, while the regulated and remote designs add control and stability. Use any of them outdoors only, with the connection checked before lighting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

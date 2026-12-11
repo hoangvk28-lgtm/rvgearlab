@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3 person inflatable tent is a small footprint with an air-beam frame, which means a couple or a parent with a child can pitch it alone with a hand pump. Danny Walker built this list around floor space and carry weight, because that is where small air tents differ most.",
   "Every pick here lists 3 people within its capacity range, from a 2-3 person model to a 3-5 person one. Larger 4 to 6 person air tents were left out, and each remaining tent was compared on dimensions, canopy or skylight extras and how the listing describes setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

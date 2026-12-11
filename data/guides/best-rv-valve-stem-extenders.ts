@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a dual-wheel motorhome the inner valve sits behind the outer wheel, and checking it without an extender means a fumbling chuck or a trip to the shop. A good extender moves that valve to a spot where a gauge and an inflator hose actually reach, and it has to seal at 80 to 110 psi to be worth fitting. Inner dually valves are the ones owners skip, which means those tires quietly run low. A set of extenders turns a ten-minute wrestling match into a thirty-second check.",
   "The six sets below split into braided flexible hoses and short rigid brass or copper rods, and they are ranked on leak resistance, mounting security and how well each length fits a typical dual spacing. Flexible kits lead for ease of reach, and rigid rods cover cases where a short extension is enough. Length, material and mounting all matter, because a poor extender leaks or vibrates itself loose. Your wheel spacing is the first thing to measure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510jI48RA0L._SL500_.jpg";
 

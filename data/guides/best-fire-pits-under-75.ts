@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars stretches past plain steel bowls into smokeless designs and big 32 inch tables. The five picks here run from about $18 to $74, and they cover three jobs: a packable smokeless pit, a large patio bowl and a mini pit for a table.",
   "They were compared on bowl size, airflow design, weight, accessories and storage. The ranking favors the pit that gives the most distinctive feature for the money, and the notes point out what the extra $25 over the under-$50 tier adds in practice."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

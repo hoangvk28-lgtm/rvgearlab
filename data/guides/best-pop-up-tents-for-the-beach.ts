@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach pop-up is a sun shelter that opens in seconds and holds on sand if you anchor it properly. Danny Walker compared these five on listed size, UPF protection and the sandbags and stakes each one includes, since sand and wind decide whether a tent stays put.",
   "Every pick is rated for 2 to 4 people and lists sun protection, though the sizes differ. Picks were judged on stated dimensions and anchoring kits, with prices left out of the prose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

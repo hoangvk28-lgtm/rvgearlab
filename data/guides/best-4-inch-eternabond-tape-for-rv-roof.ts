@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four inches is the common middle width for RV roof tape. It covers most seams and vent flanges with a comfortable overlap, without the cost of a 6 inch roll.",
   "Six 4 inch by 50 foot rolls are compared, from the black EternaBond system to white butyl tapes. Check width on each listing, because one title and its bullet text disagree."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51e4wu9CllL._SL500_.jpg";
 

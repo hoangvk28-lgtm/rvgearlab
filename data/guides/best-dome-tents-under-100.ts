@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At a hundred dollars domes grow up. Four-person floors, instant pop-ups and detachable flies are all available, and the best choice depends on how many sleepers you carry.",
   "These six domes are ranked by overall value, from a 4-person family dome to an instant pop-up and a budget two-pole starter. Each is judged on stated specs, how it pitches and where it saves money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The best pocket layout on a hiking short is one that holds a phone securely and does not bounce when you climb. Zipper pockets win on security, cargo pockets win on capacity, and deep side pockets win on speed.",
   "Five pairs were compared on listed pocket counts, closure types, inseam, fabric and sun rating. Prices stay between roughly $10 and $25, so the real differences are in layout and fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

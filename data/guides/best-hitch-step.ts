@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Receiver size is the first filter. All four steps here fit a standard 2 inch receiver, and none fits a 1.25 inch one, so check the receiver before comparing anything else. A hitch step also loads the receiver in a way a towing hitch does not, with a person standing out at the end, so the rated step capacity is a real number to respect. A quick look at the receiver label will tell you the size and the tongue weight rating.",
   "We compared the four by the stated step capacity, the number of steps and their size, adjustability, the locking pin and the bumper protection each describes. The order runs from the heavy-duty folding two-step to the simple one-piece bump step. Where a listing gives no capacity, we flag it so you can ask the seller before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41t7+nyLX+L._SL500_.jpg";
 

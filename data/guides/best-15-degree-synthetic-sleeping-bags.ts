@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic insulation keeps working when damp, which is why paddlers and wet-climate hikers choose it for 15F nights. This list covers the Sea to Summit Hamelin and Hamelin Women's, the Boab 15 Degree Short, and a budget Retrospec Dream 15.",
   "We ordered the bags by documented warmth features, then by weight and fit. The Retrospec listing says insulated but does not name its fill, so it is included as a budget alternative rather than a confirmed synthetic."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

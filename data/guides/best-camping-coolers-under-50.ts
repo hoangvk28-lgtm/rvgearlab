@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is where coolers start to be rated in days rather than hours. The five picks run from about $32 to $50, and they split between a hard 30 quart chest, a small marine cooler and soft totes with stiffer walls.",
   "What the extra money buys over the $20 and $30 tiers is thicker foam, better lids and a clearer ice rating. The notes below show which pick turns that budget into the most cold per dollar."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

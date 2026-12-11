@@ -6,7 +6,7 @@ export const mainKeyword = "best lifepo4 battery monitor for rv";
 export const introParagraphs = [
   "A LiFePO4 battery hides its charge in a flat voltage curve, so a voltmeter tells you almost nothing between 20% and 90%. A shunt monitor counts amps in and out instead. We compared five shunt monitors by shunt rating, voltage range, display or app, alarms and price, and we call out the setup steps that decide whether the percentage you see is correct."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KiVa2nGBL._SL500_.jpg";
 

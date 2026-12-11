@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A side sleeper's pillow has to fill the gap between ear and shoulder, which is usually 4 to 6 inches. That is why a flat travel pillow often fails on the ground.",
   "This list sorts pillows by how tall and wide they sit under the head. Loft, surface area and how easily they pack decided the order, with two bigger foam pillows leading."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

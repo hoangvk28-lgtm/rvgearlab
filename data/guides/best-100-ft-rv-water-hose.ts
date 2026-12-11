@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100 foot hose is an extreme reach tool for sites where the spigot is far from the rig, so weight, coiling and pressure loss matter more than at short lengths. This guide ranks four true 100 ft hoses and two shorter alternates, labeled with their real lengths.",
   "Each pick is compared by bore, fittings and drinking-water wording, since long runs lose pressure and weigh more full. Treat a 100 ft run as a last resort and keep a shorter hose for normal sites."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51U4sNwtfEL._SL500_.jpg";
 

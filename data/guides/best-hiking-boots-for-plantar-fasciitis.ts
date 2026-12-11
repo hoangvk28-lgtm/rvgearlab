@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Plantar fasciitis turns a simple trail day into a countdown to the next sore step, and the boot you pick either feeds that problem or helps manage it. This list starts with the three orthopedic-style boots whose listings spell out plantar fasciitis arch support, then adds one lightweight alternative for readers who want a plainer work-and-trail boot.",
   "Boots were compared on what the listings actually describe: molded or contoured arch support, insole cushioning, midsole shock absorption, toe box width and ankle height. None of this replaces advice from a podiatrist, so treat the picks as footwear options to bring to that conversation, not as treatment."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

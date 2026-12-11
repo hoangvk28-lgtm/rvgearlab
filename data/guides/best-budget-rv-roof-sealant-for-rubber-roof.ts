@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide keeps both jobs in view. Of the five picks, one is a self-leveling lap sealant tube meant for horizontal rubber seams, and four are liquid rubber coatings that range from a quart to a gallon. We evaluated them on whether the listing speaks to rubber or EPDM roofs, how each is applied, and what a budget buyer gets at each step. That split keeps the comparison honest, because a quart, a tube and a gallon are not rivals and should not be ranked as if they were, whatever the shelf layout suggests.",
   "Rubber-specific advice matters because mixing brands on one joint is a known failure mode, and layering a flowing sealant over a non-sag one is discouraged. The ladder below runs from the cheapest tube through a small can to the most expensive gallon, and each rung is tied to a real mechanism, so a buyer can pick the job first and the product second. Pick the repair first, then read down the ladder to see what the money buys at each rung and where a thriftier choice is plainly enough for the roof in front of you."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21zX9N4YUEL._SL500_.jpg";
 

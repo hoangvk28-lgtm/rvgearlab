@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Campsite habits matter too. Families who arrive late and pitch in the dark value a pop up or clip system that goes together by feel. Families who stay a week value a taller peak and a porch, because living in a low dome gets old by day three. Families who split a trip between the RV and a short hike value weight above everything else, and for them every pound in the carry bag counts.",
   "A last note on labels: tent capacity numbers are generous by design. The industry habit is to count people lying on their backs with nothing else inside, so a family that wants to stash bags, shoes and a lantern in the tent should shop one size above the number printed on the box. That is why the roomier pop up and the three pad Night Cat lead this comparison for families, and why the slimmer domes are framed as budget and light travel choices."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

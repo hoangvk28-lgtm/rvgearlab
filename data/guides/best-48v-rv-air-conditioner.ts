@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 48 volt system is a different electrical world from 12V or 120V. It promises lower current for the same power, but only a few air conditioners are built to plug straight into a 48V battery bank, and the real checks are starting current, cable gauge and what your battery's output can sustain.",
   "Four picks here list a 48V DC supply in the title or specs. Two others are alternating-current units that appear for contrast, since a 48V owner with an inverter may still consider them, and each is judged against the question 'what does it demand from my power system'."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fGhLq1poL._SL500_.jpg";
 

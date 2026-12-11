@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person dome is the simplest shelter in camping: curved poles, a mesh inner and a fly. The differences between models come down to floor length, peak height and how much weight you carry.",
   "Three domes stay on the list because each one states a two-person size and the specs that matter, from pole type to waterproof coating. They run from a budget 1/2 person pack to a name-brand family-range dome."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

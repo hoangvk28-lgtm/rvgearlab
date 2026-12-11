@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter changes what an inflatable tent needs: a stove jack or chimney window, a fabric that stays supple in the cold and ventilation that still works when everything is zipped. Four tents here list a stove port, from a 4 to 6 person catnaoa to a Qeroo cotton canvas model.",
   "They were ranked by stove readiness, fabric type and how clearly each listing states waterproofing and size. Stoves are never included, and a couple of these tents describe snow or storm use loosely."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

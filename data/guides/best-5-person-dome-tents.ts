@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Because the group is small, the decision comes down to what kind of camping you want to do. A traditional family tent suits most trips, a bubble tent suits stargazing at a fixed site, and a budget dome suits a casual weekend. The sections below tie each situation to a named pick so you can decide quickly.",
   "One last tip before you read on: check the poles and the stake points in any photo before you buy, and plan to seam-seal and groundsheet any tent you intend to use more than a few nights a year. Those two small steps matter more than the difference between most tents in this price range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

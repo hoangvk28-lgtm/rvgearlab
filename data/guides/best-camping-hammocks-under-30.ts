@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars covers a complete hammock with straps and, in some cases, a bug net. The picks here span $15 to $28, and the real choices are net or no net, single or double and how much weight each one is rated for.",
   "None of these is a four-season setup, so treat them as warm-weather sleeping and lounging hammocks. The notes explain what the extra money buys as you move toward the cap, and where the cheapest options cut corners."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

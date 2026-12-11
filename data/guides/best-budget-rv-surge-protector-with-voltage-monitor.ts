@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The useful range for most RV appliances sits between roughly 104 and 132 volts, which is where energy management units typically cut power. A display that shows voltage lets you see the drift toward either edge long before a unit disconnects, and it lets you decide whether to run the air conditioner or the microwave. A screen that shows only a good or bad light gives you far less warning, so what the readout shows matters more than whether a display exists.",
   "All six picks here carry a voltage display and a pedestal analyzer. They split on what else the screen reads, whether it shows error codes or only lights, and which service they fit. The 26000J 50A sits at the top of this shortlist on price, the TOWTAMER pair and the Display Screen 30A fill the middle, and the 16000J 50A is the entry pick. Joule claims are noted but never used to rank the monitors."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414nv8rI75L._SL500_.jpg";
 

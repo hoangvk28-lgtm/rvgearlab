@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars is only a little more than twenty, so this list repeats little of the cheaper tier. The new picks include a 4000mAh headlamp with a motion sensor, a waterproof diving-style lamp and a kid-friendly lightweight model.",
   "I ranked them by runtime and features per dollar, then by comfort and water rating. The extra $10 over the $20 tier buys battery size and weatherproofing more than brightness."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

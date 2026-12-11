@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars is plenty for a camp hatchet, because the job is kindling, small splitting and tent stakes rather than felling trees. Six hatchets here run from about $10 to $19, and the differences are length, head weight, handle material and whether the blade cover locks.",
   "Each hatchet was compared on overall length, head weight, handle shock absorption, hammer back and sheath. The ranking favors a 14 to 16 inch hatchet with a ready edge, and the 10 inch models are placed as pack-friendly kindling tools."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular 3 season bags are roomy, easy to zip open and cheap, which fits car camping from spring to fall. The catch is that many list a comfort figure close to 50 degrees F, so temperature honesty matters.",
   "Five bags are compared on printed temperature ratings, size, fill and extras. Three describe a rectangular cut outright, and two are included as nearest fits with sizes that point to a rectangle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

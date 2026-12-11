@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lead worries RVers for two reasons: old plumbing in campgrounds and brass fittings in the RV itself. A filter can help with the first only if it names lead reduction, and the second only by using lead-free parts.",
   "Each product was read for how it uses the word lead, whether that means reduction or just lead-free materials, and which NSF standards the listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41InXGLnDfL._SL500_.jpg";
 

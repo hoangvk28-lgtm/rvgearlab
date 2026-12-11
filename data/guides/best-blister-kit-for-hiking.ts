@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That split shapes this guide. The Promifun Moleskin Strips are the prevention tool, a flannel backed adhesive pad you place over a hot spot before it blisters, while the Compeed pads, the Promifun Hydrocolloid Pads and the ZBQIEX Hydrocolloid Pads are gel dressings that treat blisters that have already formed. The Rescue Essentials Blister Kit is a small assortment aimed at temporary care for hot spots caused by walking, a handy pocket add on.",
   "We compared each on what job it does, how many pieces and shapes come in the pack, and how long it stays on through sweat and water. The key rule from trail experience is simple: moleskin goes on intact skin before trouble starts, and a hydrocolloid pad is what goes on a blister, not moleskin on a raw broken one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RY8+92ZlL._SL500_.jpg";
 

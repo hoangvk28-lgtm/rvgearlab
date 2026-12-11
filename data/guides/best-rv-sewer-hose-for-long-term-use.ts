@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Long-term sewer hose use is hard on a hose: it sits on gravel, bakes in sun, freezes and gets run over, so material and fittings matter more than the kit extras. The questions are what the wall is made of, how long the run is, and whether you can repair or extend it cheaply.",
   "This guide ranks two long-run kits, one extension and three add-ons on that long-stay angle. Only one pick, the AVERONR, carries material language aimed at hard use, and the Camco extender and coupler are accessories, so each entry states what it actually is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jWuxhnwML._SL500_.jpg";
 

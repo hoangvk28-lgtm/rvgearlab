@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are three styles here. A mechanical latch, such as a T-style arm, physically hooks the door open, a magnetic catch holds it with a magnet and a rubber bumper stops the door from banging against the body or the catch. Magnets are quick to use but can release in a strong gust, so the wind exposure of your usual campsite matters. Look at the weather where you camp most before choosing between magnet and latch.",
   "We compared the six on the holding method, the mounting hardware, the stated sizes and the materials. The list starts with the strongest mechanical hold and finishes with a household magnetic stop and a replacement bumper that suit lighter duty."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41mJ--hzq8L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Compact mummy bags usually sit in the ultralight tier, and few budget listings name both the shape and a packed size. This guide has two picks: the Nature Link, a true mummy at 2.87 lb with a printed 42 to 55F range, and the Sportneer, a hooded wearable bag with a printed pack size.",
   "The Sportneer's listing does not use the word mummy, so it is the nearest fit rather than a perfect one. The guide says plainly where each bag helps and where it falls short."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

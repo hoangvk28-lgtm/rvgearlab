@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thru-hiking shorts do a different job from a day-hike pair: they get worn for weeks, washed in streams and loaded with a phone, snacks and a map. That makes pocket closures, waistband comfort under a hip belt and sun cover matter more than style.",
   "Six men's cargo-style shorts were compared on the details the listings give: inseam, pocket count and closure, UPF claims, water-repellent finish and waistband design. None of the listings names thru-hiking directly, so the ranking follows trail-ready features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

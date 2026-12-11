@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screen house is a mesh room for sitting, dining and keeping bugs off your food. Sizes run from a solo 10 foot square to a 13 by 13 ft room, and the biggest differences are the doors, floor treatment and how hard the frame is to assemble.",
   "Six models were compared on stated dimensions, door type, floor design and weight. They cover pop-up, color-coded pole and classic builds, so the picks suit different levels of setup patience."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

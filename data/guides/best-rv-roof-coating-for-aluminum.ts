@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Aluminum roofs shed paint and coatings that were designed for rubber membranes, so the substrate line on the label matters more than the brand name. Some products on this list are aluminum-pigmented roof coatings, while others are white elastomeric or liquid rubber coatings that list metal among their surfaces.",
   "The ranking rewards listings that state a metal or aluminum use and give a coverage figure you can price a roof with. A coating only maintains a sound roof, so seams, screws and wet insulation need attention first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NPxmeTyPL._SL500_.jpg";
 

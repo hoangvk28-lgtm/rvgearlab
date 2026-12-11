@@ -7,7 +7,7 @@ export const introParagraphs = [
   "TPO is a lighter, glossy membrane that many newer RVs use, and not every rubber roof cleaner says it is safe on it. Because TPO reacts differently to solvents and abrasives than EPDM, the first thing to check is whether the listing names TPO at all.",
   "Only a few of the six picks name TPO in their listing. The rest are rubber roof or general RV cleaners, so this guide marks which picks state TPO compatibility and which do not, and it leaves any unstated compatibility in the cons."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/313Q0joNrYL._SL500_.jpg";
 

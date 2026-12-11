@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Road vibration shapes the design. Items that sit loose on a shelf slide when the rig moves, so the best organizers have walls, dividers or lips that hold food in place. Stacking and folding matter too, because cabinet height is limited and a trailer sits in storage for months.",
   "The four picks here cover the main approaches: a can rack for drinks and tins, clear bins with dividers for packets, foldable shelves that double usable height and adhesive bins on the cabinet door. We compared listings on stated material, stacking design, dimensions and how each one handles movement. The sections after the reviews match each to a pantry layout."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fOYdeX5mL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifteen feet is the length that covers most campground sewer risers without buying a two-hose bundle. The six picks include Camco, DUMPMAN, SheeChung and three OUTPRIZE extensions, so the main choice is between complete kits and extension-only sections.",
   "Each listing was sorted by what it includes, since a hose without an elbow or caps can cost more once accessories are added. Stated mil thickness and compressed length were the tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51f4hZumoNL._SL500_.jpg";
 

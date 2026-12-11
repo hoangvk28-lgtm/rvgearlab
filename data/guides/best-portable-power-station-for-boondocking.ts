@@ -6,7 +6,7 @@ export const mainKeyword = "best portable power station for boondocking";
 export const introParagraphs = [
   "Boondocking power is a 24-hour budget, not a spec-sheet contest. A 12V fridge, a laptop, lights and a phone can eat 600 to 1,000Wh a day, so the useful question is how many sunny hours you need to refill what you used. The five stations here split into two camps: two 2,000Wh-class units that can carry a real camp, and three sub-300Wh packs that cover electronics and a small cooler. Check the output ports and the solar input cap before you trust any capacity number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ahRUIq3IL._SL500_.jpg";
 

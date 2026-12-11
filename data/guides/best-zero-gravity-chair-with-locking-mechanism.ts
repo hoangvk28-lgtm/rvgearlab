@@ -6,7 +6,7 @@ export const mainKeyword = "best zero gravity chair with locking mechanism";
 export const introParagraphs = [
   "The lock is the part of a zero gravity chair that stops you from sliding back to upright, so it deserves more attention than the fabric. This guide compares five folding recliners on lock design, weight rating, and comfort extras. We evaluated each listing for how the recline is held and how easy it is to adjust."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

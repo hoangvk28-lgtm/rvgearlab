@@ -6,7 +6,7 @@ export const mainKeyword = "best travel trailer cover";
 export const introParagraphs = [
   "A travel trailer cover only works if the length range matches your trailer and the straps hold in wind. This roundup covers 9-layer non-woven covers across 24 to 34 feet, plus one 420D oxford cover. Each pick lists vents, wind straps and extras so you can match a cover to your storage conditions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HPhgBraUL._SL500_.jpg";
 

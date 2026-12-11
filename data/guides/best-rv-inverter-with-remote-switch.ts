@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter with remote switch";
 export const introParagraphs = [
   "A remote switch matters because most RV inverters live in a battery bay or under a bed, and leaving one idling can waste several watts all night. We chose two inverters that include a remote and one add-on remote for owners who already have a compatible inverter. The key question is compatibility: remote ports are brand specific, so a remote that fits one inverter can be useless on another. We spell out which pick suits which situation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51OwO8qqdbL._SL500_.jpg";
 

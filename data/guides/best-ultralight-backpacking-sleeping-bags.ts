@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True ultralight bags are scarce on Amazon at a sensible price, so this guide is short and picks the nearest fits. One prints a real weight under two pounds, one is a hooded mummy that skips weight details, and one calls itself ultralight at over three pounds.",
   "We ordered them by how well the listing backs the ultralight claim with numbers. Treat all three as warm-weather or three-season bags, and put your money into a pad if the nights run cold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

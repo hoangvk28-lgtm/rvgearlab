@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The other four picks tell a different story. The $239.99 spring bar kit, the clamp-adjusted WFLNHB at $274.65 and the chain-style Fastway Connect at $199.00 each print a headline number, a towing figure of 12,000 lb, a 1,000 lb kit class or no figure at all, and none of them states a tongue weight. A hitch rated in the wrong unit is easy to over-trust, so this guide keeps the three kinds of number apart: gross weight, towing capacity and tongue weight. Each pick below is described in whichever of those terms its listing uses.",
   "Stopping at $300 is the right choice for owners of mid-size travel trailers who want sway protection and weight distribution at the lowest credible cost, and who know their tongue weight. The tier is a poor choice for anyone with a heavy fifth-wheel-style trailer, anyone who needs a published tongue rating on every kit or anyone who wants a recognized maker behind the hitch. Those buyers should read the $400 and $500 guides linked at the bottom, where ratings are printed more fully and round bar and trunnion designs from established makers begin to appear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QbuWYLpDL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Bushcraft means working with wood, not just cutting it. A good saw handles green limbs, makes square notches and processes firewood into usable lengths without binding or folding.",
   "The six saws below are ordered by how well each does real camp woodwork: blade length, tooth pattern, locking and handle comfort. Packed size and price settle the ties."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

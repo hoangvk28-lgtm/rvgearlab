@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lightweight headlamp matters most when you wear it for hours, since a heavy lamp tugs on the forehead and the neck. Only one listing here states an exact weight, so the others are judged on their stated build and size.",
   "Five rechargeable headlamps are compared, from a 1.87 ounce pair to an aluminum 1,000 lumen lamp that detaches from its band. They were ordered by stated weight, modes, battery and water protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

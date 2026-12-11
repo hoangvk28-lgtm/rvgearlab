@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV owners reach for portable panels when the roof is shaded, when a power station needs more charge than a roof array provides, or when the rig is parked in the trees. The panel that suits you depends on the wattage you need and whether the battery bank is a power station or a 12V house battery.",
   "Six picks made the list, from a 480W bifacial panel to a 5W battery maintainer. They were sorted by listed wattage, bifacial design, folded weight, connector and cable set."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

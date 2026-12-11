@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inflatable solar lantern is a bag of air that packs flat and glows when filled, which is why it shows up in kayak bags, bug-out kits and ultralight packs. The trade is a smaller battery than a rigid lantern, so output and runtime vary a lot by model.",
   "Five inflatables made the list, from a 600 lumen floater to a budget two-pack. They were sorted by stated brightness and run times, how each charges, what the material and IP rating say about rough use, and the extras such as magnets or phone ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

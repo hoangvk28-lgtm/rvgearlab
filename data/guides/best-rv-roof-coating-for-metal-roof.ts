@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A metal roof moves with heat, and its seams and screw heads are the usual leak points. A coating must grip the panel, flex with the movement and leave the fasteners sealed.",
   "The list below separates coatings that name metal in the listing from general-purpose ones, then compares chemistry, coverage and cure. A coating cannot replace panel repair, so address rust and loose fasteners first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rC13r2SZL._SL500_.jpg";
 

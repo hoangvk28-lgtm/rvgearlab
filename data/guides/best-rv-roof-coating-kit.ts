@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A roof coating kit saves the guesswork of matching a cleaner, primer and coating from different brands, so the question is which kit includes the pieces your roof needs and enough coating for its size. This guide lines up six kits from 3.5 to 8.5 gallons by what each box contains.",
   "Four BEEST and Liquid Rubber kits name EPDM and TPO roofs and a primer, while the Dicor kit pairs a 4 gallon acrylic coating with a cleaner, tape and an applicator set. None of them repairs rotted decking or failed seams."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vL8HVZcIL._SL500_.jpg";
 

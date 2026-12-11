@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The trade is that the phone has to be nearby and the app has to be good. Three picks here come from one brand with different pressure ranges and app features, one adds Apple CarPlay and data export, and one is a conventional display kit included as the no-phone alternative. Every sensor screws onto the valve stem.",
   "Prices separate by capacity and software. The cheapest option is a plain display, the mid tier gives you app control of six wheels, and the top pick adds eight sensors, a repeater and a very wide pressure window. Settle on how many wheels you need and how much app polish you want."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Z9OoEe3KL._SL500_.jpg";
 

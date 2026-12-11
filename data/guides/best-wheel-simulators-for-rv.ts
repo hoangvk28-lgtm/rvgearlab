@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide is built around the common 16 inch, 8 lug configuration with a 165.1 mm (8 x 6.5 inch) bolt circle. Within that, the main decision is how the simulator mounts. Bolt-on designs use lug nut extenders and a tightening tool, while snap-on designs press onto clips and need no tools at all. Always confirm the wheel size on the sidewall before you compare designs.",
   "We compared the six by their mounting method, material, the set quantity and the fitment notes on each listing. The order runs from the full bolt-on sets to the single-piece and snap-on options. Where fitment lists are long, we quote the years so you can match your own chassis."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510O-WSNgbL._SL500_.jpg";
 

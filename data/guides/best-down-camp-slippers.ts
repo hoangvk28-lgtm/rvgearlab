@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Down is the classic fill because it packs small and holds a great deal of warmth for its weight, and the three picks here are all genuinely down-filled: one goose down bootie at 700 fill power, one duck down camping slipper with a rubber sole, and one light duck down sleeping bootie. Down lofts best and weighs least when dry, so keeping it off damp ground matters more than with synthetic fill. The main split in this guide is between booties for the tent and a slipper with a sole for the campsite.",
   "We compared fill type and fill power where listed, outsole material, weight, sizing and how each slipper handles being worn outside. The picks run from a feather-light booty meant for a sleeping bag to a sturdier slipper meant for the campsite."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31vqGD-vpKL._SL500_.jpg";
 

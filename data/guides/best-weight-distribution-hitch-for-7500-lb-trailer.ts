@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A loaded 7,500 lb trailer typically puts 750 to 1,125 lb on the ball. Two Blue Ox SwayPro kits here are rated exactly 7,500 lb and 750 lb tongue weight, one for standard couplers and one for underslung couplers.",
   "The rest of the list is a round bar Fastway e2 rated 10,000 lb, an under-rated Fastway, and two TruTrack accessories. Two entries are accessories, not hitches."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+4rScA1wL._SL500_.jpg";
 

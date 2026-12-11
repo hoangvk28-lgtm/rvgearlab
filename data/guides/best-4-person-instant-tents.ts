@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four people is the most common camping group, and an instant tent promises to keep the pitch to about a minute. Floor size varies a lot between models labeled for four, so the numbers matter more than the label.",
   "Five tents were weighed on stated dimensions, packed length, floor fabric and weather protection. They run from a budget cabin tent to a premium X-frame design, so the order reflects how much each extra feature is worth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

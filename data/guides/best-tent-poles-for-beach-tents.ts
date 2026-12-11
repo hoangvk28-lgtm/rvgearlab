@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Beach tent poles fight sand, wind and a constant tug on thin fabric, and a bent or lost pole can end the day early. The six sets here cover generic rods, brand-fit poles and a very long spare.",
   "I compared material, length, tip protection and which tent each set is made for. Because beach tent poles are model specific, each pick states what it fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

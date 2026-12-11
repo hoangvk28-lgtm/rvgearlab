@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Gravity filters are the lazy hiker's choice: hang the bag, wait and drink. Weight is where they differ, because stainless countertop systems weigh pounds while hiking kits weigh ounces.",
   "Only three listings here are genuinely light and portable, and this guide covers them. The big stainless Berkey and Purewell systems in the same search results are home units, so they are left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

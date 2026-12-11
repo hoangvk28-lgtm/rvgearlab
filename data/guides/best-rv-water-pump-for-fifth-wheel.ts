@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifth wheels have more fixtures and longer plumbing runs than small trailers, so flow matters more than raw pressure. The pump also has to match your plumbing's pressure limit, not just fit the footprint.",
   "The six picks run from 3 to 4 GPM, and a Camco kit rounds out the list for winterizing. Check each model number against your old pump, and verify your RV maker's pressure limit before you choose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/313vISEayhL._SL500_.jpg";
 

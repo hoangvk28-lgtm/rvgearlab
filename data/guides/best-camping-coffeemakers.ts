@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping coffee maker is either a pot you set on a flame or an electric brewer that needs a powered site. Knowing which your campsite supports narrows the choices fast.",
   "At RV Gear Lab, we split this list by power source and then compared listed capacity, materials, filters and cleanup. Stovetop pots lead because they work anywhere, with plug-in brewers kept for RV and powered sites."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable in this context means a soft start you can move between rigs or fit without climbing onto the roof. Only one pick, the SoftStartUp, is described as a true plug-and-play unit, and the rest are compact kits that still need wiring.",
   "The list starts with the plug-in option, then compares the wired kits that are small, cheap and easy to reuse. Prices run from about 55 to 600 dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/313lSEpASnL._SL500_.jpg";
 

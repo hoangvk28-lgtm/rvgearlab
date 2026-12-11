@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Off-grid camping with a solar generator means phones, lights, a laptop and a small fan, charged from a foldable panel rather than a wall. Because the panel does the refilling, panel wattage and battery size matter together, and weight matters for carrying them both.",
   "Four small kits are compared, from a 292Wh Jackery with a 40W panel to 88Wh pocket stations. They were weighed on watt hours, panel wattage, weight and ports, with the one panel-free station flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

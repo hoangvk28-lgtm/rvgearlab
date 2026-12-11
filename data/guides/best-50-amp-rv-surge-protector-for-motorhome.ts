@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 amp motorhome carries two 120V legs, about 12,000 watts of potential load, and an expensive set of roof air conditioners, a residential-style fridge and a lot of electronics. A bad pedestal can send over-voltage, an open neutral or a swapped leg into all of it. A good 50 amp protector does more than absorb a spike: it checks the pedestal for faults and shuts the power off before they reach the coach.",
   "We compared six 50 amp protectors from $68 to $370 on what faults each listing says it detects, joule ratings with a caution about how comparable they are, whether it plugs in at the pedestal or is wired into the coach, weather and theft exposure, and monitoring options. For a motorhome the biggest choice is not brand but where the protector lives, and that is the first decision below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ensq4+TmL._SL500_.jpg";
 

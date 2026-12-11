@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few double sleeping bags carry a genuine cold rating, so this list is short. Four distinct bags remain after collapsing duplicate listings, and only some of them print comfort numbers close to the 0 degree class.",
   "Each bag is judged on width and length for two adults, listed fill, weight and what the temperature figures actually say. The 0 degree name on a double is best treated as a limit-style label and not a comfort promise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backpacking tent earns its place by balancing weight against livable space, and the honest way to compare is with the numbers on the listing: packed weight, floor area, peak height and how the seams are sealed. Cheap tents often skip one of those figures entirely.",
   "Six tents were chosen from two-person freestanding models to a solo budget shelter, covering the major price tiers. Where a listing gives a weight, floor size or waterproof rating, those figures are used, and where it does not, the gap is noted."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

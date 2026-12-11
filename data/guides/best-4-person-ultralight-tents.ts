@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four-person tents seldom stay light, and the listings here confirm it. One comes from an ultralight line, one quotes a weight for its smaller model and one is simply named Ultra.",
   "Three picks made the list. They were compared on weight wording, pole material, floor space and how the fly handles rain, with a note wherever the listing does not give a four-person weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

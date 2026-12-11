@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We read each listing for the specifics that describe weather performance: the IP rating, the cover design, the housing material and any third-party listing. Six units made the cut, split between 30 amp and 50 amp, from a Wi-Fi equipped unit at the top of the price range to a plain ABS-housed protector at the entry end. Marketing words like waterproof appear on every page, so we gave more credit to numbers and materials.",
   "No budget protector turns a pedestal into a sealed vault, and the cover only works when you close it. Treat the ratings as a reason to pick one unit over another, not a license to leave a connection submerged. The sections below show which picks earn the most trust in rain, snow and dust, and what each step up the price ladder adds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Lh4IoWZYL._SL500_.jpg";
 

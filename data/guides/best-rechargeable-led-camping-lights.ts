@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rechargeable LED light replaces a drawer of AA cells with one USB cable, and the best ones add stepless dimming and a magnet. The numbers that matter are battery size, stated runtime and the lumen figure at each step.",
   "Six lights made the list, from a 5000 lumen magnetic light to a four-pack of small tent bulbs. Each was read for lumens, battery size, charge time and how it mounts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

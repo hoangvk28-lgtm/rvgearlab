@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under-bench RV air conditioners hide the unit in a storage bay or under a bench seat, and almost no listings use that term. Only one pick here is titled under-bench, so this guide compares it with an under-vehicle 12V kit, two other 12V options, a slim rooftop heat pump and a portable unit.",
   "Because installs differ so much, each pick is judged on what the listing states about voltage, mounting and size. Capacity labels are treated as maker ratings and not compared across brands, and 12V DC and 115V AC units are never treated as interchangeable."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41aFPLgygpL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $150 an instant tent stops being a gimmick. You can find pre-attached six-person frames, hydraulic poles with a 3500mm shell and even one-person self-locking designs, so the choice depends on who is camping and how much room they need.",
   "Six tents are ranked from the best overall value to the most specialized. Each is judged on stated floor size, rain rating, frame style and what you give up for the speed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

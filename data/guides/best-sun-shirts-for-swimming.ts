@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A swim shirt does more than block sun. It stays put in water, dries fast and does not rub at the armpits or collar after an hour of strokes, which is why rash guard details matter more than the fabric name.",
   "Five men's swim and rash guard shirts are compared here, from a short-sleeve KPSUN to a 4-pack of long sleeves. Fabric, seams, sleeve length and the way each shirt handles water guided the ranking."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

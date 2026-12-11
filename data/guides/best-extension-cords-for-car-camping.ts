@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping usually means one power source, the 12V cigarette lighter socket, so the useful extension cord is a 12V lighter extender rather than a household cord. Four lines are covered, from a 6 ft cord to a 26 ft one, with gauges from 16 down to 12 AWG.",
   "The cords were compared on stated wire gauge, length, amp or watt rating, fuse or LED protection and whether the female socket has a cap. A vehicle socket is usually fused around 10 to 15 amps, so most of what matters is staying inside that limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

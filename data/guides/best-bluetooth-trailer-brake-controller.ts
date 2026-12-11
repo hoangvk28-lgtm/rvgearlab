@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Bluetooth trailer brake controllers move the settings screen to your phone, which changes what you should look at: the app, the pairing steps, and where the hardware physically lives. Three of the five picks here are CURT Echo models that share a design but install in three different places.",
   "We compared the listings by install location first, then by how much each says about its app and profiles. The two lower-priced entries are third-party 51180-style units, and they are placed after the CURT originals because their listings say less about the app experience."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/318NLoTFUZL._SL500_.jpg";
 

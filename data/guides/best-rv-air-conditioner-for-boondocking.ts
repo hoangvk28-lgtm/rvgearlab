@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Boondocking turns an air conditioner into a battery question. The unit that cools best on shore power can be the wrong choice if it needs an inverter, draws hundreds of watts overnight or cannot hold a set point without cycling.",
   "The picks are ranked by what the listing says about power source and draw, battery runtime, noise and mounting. Runtime and wattage figures are manufacturer claims and depend on ambient heat, insulation and your battery bank, so the guide treats them as comparison points rather than promises."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qLbYGjcQL._SL500_.jpg";
 

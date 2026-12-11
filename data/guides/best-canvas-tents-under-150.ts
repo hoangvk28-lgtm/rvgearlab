@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling is where true poly-cotton canvas starts to appear, but only in smaller formats like a 10 foot bell tent or a one person bushcraft shelter. Everything else at this price is a thin fabric dressed up as canvas.",
   "Three tents are here, and they are ranked by how much real canvas, floor area and setup ease you get for the money. Few good options sit under this price, so the order matters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

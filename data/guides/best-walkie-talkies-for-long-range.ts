@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Long-range walkie talkies promise miles, but the real range is set by terrain, antenna and battery. A hilltop to hilltop link can reach far, while a wooded camp may reach a fraction of a mile.",
   "These five are ordered by how well they deliver usable range through build quality, channel options and features like weather alerts. Range numbers in listings are best-case claims, so judge each radio by its overall design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

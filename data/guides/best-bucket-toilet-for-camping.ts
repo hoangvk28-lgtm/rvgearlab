@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Five of the six here are snap-on seats for standard 5-gallon buckets, and one is a folding stool-style kit with bags included. They are ordered by sturdiness, lid design and extras, with price held in mind throughout. A seat that weighs under a pound and stacks inside the bucket makes a very compact emergency kit.",
   "Remember that the seat is only half the system. A bucket toilet also needs a liner bag and an absorbent gel, so plan those alongside the seat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hE1HuaDjL._SL500_.jpg";
 

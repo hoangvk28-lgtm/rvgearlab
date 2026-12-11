@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill is forgiving: it keeps insulating when damp and tolerates machine washing, which suits three-season trips. Only two of the four bags here name their insulation outright, so that detail carries weight in the ranking.",
   "Duplicate listings of two models were collapsed. The comparison weighs the named fill, the printed temperature range, listed size and weight, and practical extras like ventilation and draft control."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

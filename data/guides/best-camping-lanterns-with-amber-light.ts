@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Amber light is the soft, low-glare color of a campfire, and it is easier on eyes in a dark tent than a white beam. Three of the lanterns here state an amber setting outright, and two more are warm-glow lanterns that sit close to it.",
   "Five lanterns were compared on the color they state, dimming, battery type, weight and weather rating. The listings that only say warm are marked as nearest fits rather than true amber."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

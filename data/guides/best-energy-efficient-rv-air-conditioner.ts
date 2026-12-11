@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Energy-efficient RV air conditioning is mostly about stated power draw, and only one pick here, the Xenjum, is a true RV rooftop unit. The rest are portable and window air conditioners that a camper or small rig might use with shore power.",
   "The list leads with the 12V Xenjum, then compares portable and window units on inverter technology, eco modes and size. Prices run from about 169 to 700 dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31VGALxXF0L._SL500_.jpg";
 

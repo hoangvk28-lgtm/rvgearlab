@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A kit is a pair of valves and a short hose or tube that connect the heater's inlet and outlet, and installing one once makes every winterization quicker afterward. The picks here differ in valve material, in hose length, in whether they come as a full kit or a lone valve and in the thread type. Getting the match right matters more than the brand, since an ill-fitting kit leaks at the water heater, which is a hard place to reach.",
   "We evaluated each listing by what is in the box, stated tank size, hose type, valve material and thread. Where a listing describes itself as an aftermarket part, we note it, since you should compare part numbers before ordering. Because the kit lives in a cramped access panel, we also weighed how easy each one is to operate with cold hands in the fall."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31y6AKKfq7L._SL500_.jpg";
 

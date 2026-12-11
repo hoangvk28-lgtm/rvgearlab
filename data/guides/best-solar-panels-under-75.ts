@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is the tier where 100W panels are common, so this guide is about picking the right kind of 100W panel. The five picks run from about $31 to $60 and include a frameless 24V panel, a rigid 12V panel, a kit with a controller and two smaller panels.",
   "More watts alone does not make a better panel at this price. The notes explain which are good for a roof and which are better for a bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide covers grills with cooking grates, which is a different job from a flat-top griddle. Grates let fat drip away and give a seared, smoky edge, while a griddle fries and steams. The four picks here are two two-burner units, one three-burner unit and one single-burner folder for small rigs.",
   "The decisions are burner count, total BTU, the cooking area in square inches and how the unit folds. A grill that is too big will not fit a storage bay, and one that is too small cannot feed a family, so each pick is placed by who it suits best. Fuel economy matters too, since a bigger burner set empties a 1 pound cylinder in a single long dinner."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41yvElxYe8L._SL500_.jpg";
 

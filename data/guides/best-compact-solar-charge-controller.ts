@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Compact controllers matter when the wiring bay is small, a van wall has little depth or you simply want a small unit near the battery. This guide covers six, from a tiny 4.5A epoxy-sealed PWM to a 20A MPPT that Renogy says is 53% smaller than the previous generation.",
   "Few listings state exact dimensions, so this guide calls out size claims and tells you to measure your bay before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31rthQ-IpBL._SL500_.jpg";
 

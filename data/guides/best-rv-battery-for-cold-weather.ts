@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery for cold weather";
 export const introParagraphs = [
   "Cold weather exposes the biggest weakness of lithium: most LiFePO4 batteries will discharge in the cold, but they will not safely charge below freezing. That one fact decides which battery belongs in a winter rig. We selected four options that handle it differently: two with built-in heaters, one with a low temperature cutoff only, and an AGM that tolerates cold but has less usable power. Read the charging limits before the price, because a battery that refuses to charge on a frosty morning is dead weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ABGrp5+wL._SL500_.jpg";
 

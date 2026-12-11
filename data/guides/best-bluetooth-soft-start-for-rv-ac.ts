@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Bluetooth soft start adds a phone app to the usual benefit of cutting compressor inrush, so you can watch the AC start and see faults without climbing on the roof. Three of the six picks here state Bluetooth outright, and the rest are included only where the listing supports the comparison.",
   "The shortlist runs from about 80 to 400 dollars. It explains which units are RV-specific, which are made for home and RV, and where a cheaper non-Bluetooth kit still makes sense."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41L6j3lVH1L._SL500_.jpg";
 

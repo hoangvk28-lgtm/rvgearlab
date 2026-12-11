@@ -6,7 +6,7 @@ export const mainKeyword = "best quick dry rv rug";
 export const introParagraphs = [
   "A quick-dry RV rug has to let rain and spills drain through instead of soaking in, because a wet rug left rolled up grows mold. All five picks are woven plastic straw rugs that drain and air dry, in sizes from 5x8 to 8x10. The differences are coverage, stakes and how much each costs for the area."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/513CmeDTTPL._SL500_.jpg";
 

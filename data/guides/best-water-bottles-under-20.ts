@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars is enough for a vacuum-insulated steel bottle, a half-gallon jug or a filtering bottle, and the choice depends on whether ice-cold water or light weight matters more on your trail. The six here run from about $10 to $20 and cover four sizes from 18 to 64 ounces.",
   "The ranking looks at insulation claims, lid design, size and cleaning, then asks what each extra few dollars adds. The top spot goes to the best all-round bottle near the cap, and the lightest and cheapest options are placed by the trip they suit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

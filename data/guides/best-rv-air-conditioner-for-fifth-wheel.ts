@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fifth wheel is tall and long, which changes what you need from a rooftop air conditioner. Profile height affects clearance and drag, ducted or non-ducted layout must match the ceiling, and the cabin often spans a front bedroom, living area and kitchen that one unit struggles to cool evenly.",
   "These six picks are 13,500 to 18,000 BTU rooftop units, sorted by profile, layout and noise. Each is compared on what the listing says about fit, heat and power, and capacity and sound ratings are treated as manufacturer claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31tmgxYWQsL._SL500_.jpg";
 

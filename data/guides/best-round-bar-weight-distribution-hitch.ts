@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Round bar hitches slide the spring bars up into the head, usually cost less than trunnion designs and sit lower to the ground. This shortlist has two complete round bar hitches, an 800 lb Camco and a 10,000 lb CURT, and three parts: a replacement CURT head and two sets of retainers.",
   "Ratings are quoted from each listing. Parts are labeled as parts, because they keep an existing hitch working but cannot level a trailer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31k-IhbqHrL._SL500_.jpg";
 

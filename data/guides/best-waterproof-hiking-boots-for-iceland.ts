@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Iceland trips tend to bring cold rain, wind, wet gravel, snow patches and stream crossings in the same week, so the boot has to stay dry, keep a little warmth in and grip loose, wet ground. Weight matters too, since long days on volcanic gravel are tiring.",
   "None of the listings mentions Iceland, so the six women's boots were ranked on stated waterproof construction, insulation, tread and fit. One is a winter snow boot rather than a hiking boot, and its entry says so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

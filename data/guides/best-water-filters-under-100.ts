@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars buys a serious under-sink filter, and the five picks here run from about $51 to $100 with rated lives of one to five years. All connect to a cold water line, so they suit a cabin, a tiny home, a van build or the kitchen you return to between trips.",
   "Moving toward the cap adds filter life and contaminant coverage, and the notes explain what a year of extra life or an extra certification is worth. None of these is a purifier for untreated water."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

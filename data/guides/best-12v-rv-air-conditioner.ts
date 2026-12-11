@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V RV air conditioner only makes sense if your battery bank can feed it, so the useful question is how many hours each unit claims per amp-hour of storage. Rooftop 12V units like the iRooVee and Outequip quote runtimes against 300Ah to 480Ah banks, while a mini split like the Josbuynls trades capacity for a tiny draw.",
   "This guide ranks six units strictly on that off-grid angle and leaves the broad 120V rooftop comparison to the parent air conditioner guide. One pick, the Tusoma, still needs 115V alongside 12V, and its entry states that plainly rather than treating it as battery-only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cwwqXI3wL._SL500_.jpg";
 

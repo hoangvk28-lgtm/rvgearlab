@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 300W car inverter sits in a useful middle: strong enough for a laptop brick and a camera charger, small enough to live in a door pocket. The real question is how much of that 300W the vehicle socket can actually deliver.",
   "Six 300W-class inverters were sorted by waveform, USB-C power, named fuses and housing material. Two BESTEK models appear because their listed ports and charging specs differ, while the listings for the other four fill out the price range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

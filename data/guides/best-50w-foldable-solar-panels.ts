@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings pair a true 50W rating with a fold-up design, so this list is short on purpose. A 50W foldable panel is a step above a phone charger and can keep a small power bank or tiny station moving in good sun.",
   "Three distinct panels qualify: a 12V kickstand panel, a lightweight fiberglass fold-up and a budget bag-style panel. A near-duplicate bag listing and a 60W FlexSolar were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

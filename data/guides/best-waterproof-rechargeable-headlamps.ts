@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof headlamp is a loose phrase on Amazon: most listings mean IPX4, which handles splashes and light rain, and only a few list IPX7 for a brief dunk. The rating, and whether the charging port is sealed, decides how a lamp holds up in a real downpour.",
   "Four rechargeable headlamps are compared. One lists IPX7 with a sealed charging port, and the other three list IPX4, so the order follows protection first and then battery, weight and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

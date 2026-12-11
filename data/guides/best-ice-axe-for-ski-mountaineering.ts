@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ski mountaineering demands a shorter, lighter axe than a glacier walk. It rides on the pack for most of the day, so weight and a clean attachment matter, but it must still arrest a fall when needed.",
   "The five axes here run from a 45 cm ski-touring model to 65 and 75 cm general axes. The list is ordered by how closely each fits the compact, lightweight ski-mountaineering brief."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

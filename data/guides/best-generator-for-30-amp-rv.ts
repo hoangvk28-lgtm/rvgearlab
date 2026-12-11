@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 amp RV pulls power through a TT-30P plug, the flat three-blade kind. Many generators advertised as RV ready instead carry an L5-30R, a round twist-lock receptacle that looks similar on the box and does not accept that plug. That mismatch is the most common surprise at the campsite, and it turns a cheap buy into an adapter purchase before you can even turn on the fridge.",
   "We compared five 30A-ready generators priced from $269.97 to $449.99 on which 30A receptacle the listing actually names, running watts, noise, weight and fuel capacity. A 30 amp circuit at 120 volts allows 3,600 watts, or about 2,880 watts if you keep a continuous load to the common 80 percent rule, and every generator here sits inside that range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ohtKVfe5L._SL500_.jpg";
 

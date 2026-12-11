@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A stove jack is a heat-rated opening for a stovepipe, and it turns a 4 season tent into a hot tent. The fabric around it, the interior height and the ventilation matter more here than headline capacity, since a wood stove changes how a tent has to be pitched and ventilated.",
   "Six tents sold as 4 season with a stove jack were compared on fabric, floor size, stove-hole details and ventilation. This is general safety guidance, not a listing claim: use only a stove and tent combination the tent maker approves, and treat carbon monoxide as a serious risk."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

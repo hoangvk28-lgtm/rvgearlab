@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Silicone roof coatings resist ponding water and sun better than many alternatives, and they usually go on without primer. The catch is that silicone is hard to coat over later, so the choice is close to permanent.",
   "This list compares pure silicone products by how plainly each states chemistry, coverage and system parts. Some listings give almost no detail, so it pays to read the label and match the pail size to your roof."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41DvNXR77oL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "External (screw-on) sensors replace the valve cap, which makes installation a few minutes of work with no tire shop. The tradeoff is that the sensor must come off to add air, adds a little weight at the valve and can be stolen without an anti-theft nut.",
   "This shortlist covers external-sensor kits from four to ten sensors. Where a listing does not state the sensor type, that is noted rather than assumed, and pressure ranges are quoted only where the listing gives one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Fmzo85qfL._SL500_.jpg";
 

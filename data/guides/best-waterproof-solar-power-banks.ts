@@ -10,7 +10,7 @@ export const introParagraphs = [
   "With only two picks, the choice comes down to a clear tradeoff: a named rating and faster charging against double the stored energy and built-in cables at a lower price. The sections below map that tradeoff onto real situations, from hiking a wet trail to keeping a family's phones alive through a long weekend at a campsite, so you can pick the pack that matches how you travel. Prices here are modest, which makes it easy to own one of each if you split time between day hikes and longer family camping weekends.",
   "One honest note before the picks: neither pack replaces a proper power station or a dedicated folding solar panel. A 10000mAh or 20000mAh pack is meant for phones, small lights, headlamps and similar low-draw devices, not for running a fridge or a laptop all day. Think of these as pocket insurance for the days when the campsite outlet is far away, and choose the one whose strengths line up with the devices you actually carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

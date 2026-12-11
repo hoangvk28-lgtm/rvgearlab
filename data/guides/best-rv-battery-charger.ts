@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery charger";
 export const introParagraphs = [
   "An RV battery charger is not one product type. A 55A converter feeds the whole RV and charges the house bank, while a 2A maintainer only keeps a battery topped up. Chemistry matters too, since many 3-stage converters assume lead-acid. Amp rating sets how long a deep discharge takes to refill. We ranked five picks by which job each does honestly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+5+ohriYL._SL500_.jpg";
 

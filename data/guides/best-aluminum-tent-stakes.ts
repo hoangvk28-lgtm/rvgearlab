@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Aluminum stakes weigh a fraction of steel and do not rust, and the six sets here range from a six-pack to a 20-stake value set. The difference lies in shape, length and alloy: Y-beam, hex rod or hollow tube, 7 inch or 9 inch, 7075 or an unnamed alloy.",
   "I compared length, cross-section, alloy, count and pull-cord design. Each pick is written for the ground and the weight budget it suits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

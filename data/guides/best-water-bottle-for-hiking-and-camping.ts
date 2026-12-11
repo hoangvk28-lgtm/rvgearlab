@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping and hiking ask different things of a bottle: a trail bottle must be light and quick to drink from, and a camp bottle must be tough, easy to fill and fine to leave out by the fire ring. A good pick handles both.",
   "These five span a filtered squeeze bottle, a classic wide-mouth, an insulated 40 oz and a collapsible spare, plus a rugged canteen. They are ordered by how many camp jobs each covers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "These mirrors are supplementary. They do not replace a towing mirror, which gives a much larger flat view past the width of a trailer, and a convex stick-on adds only a small distorted image that makes objects look farther away than they are. Treat one as a lane-change aid and keep checking the main mirrors and shoulder. Remember that convex glass distorts distance, so it supplements and never replaces a shoulder check.",
   "We compared the five on size, shape, mounting method, glass and frame claims and how many come in a pack. Size and placement are the two decisions, because a bigger mirror shows more but also blocks more of the main glass, and a badly placed one gives a view you cannot use. Where a listing gives no size in inches, we note it so you can measure the corner you plan to use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51VRIMKXSfL._SL500_.jpg";
 

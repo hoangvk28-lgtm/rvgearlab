@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A battery voltage reading is a poor fuel gauge, because voltage sags under load and bounces back at rest, and on a lithium battery it barely moves until the pack is nearly empty. A shunt-based monitor fixes that by measuring the current flowing in and out through a precision resistor on the negative cable and counting amp-hours. The result is a state-of-charge percentage that actually tracks what you used.",
   "This guide covers the classic version of that tool: a shunt wired to a dedicated display with its own screen, no phone required. We compared six units from $41.99 to $65.59 on shunt amp rating, stated accuracy, screen, cable length, alarms and standby draw. The price spread is only about $24, so the choice comes down to current headroom, readability and how much setup the listing admits to. Bluetooth and WiFi models are in our other guides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TdVPWnbyL._SL500_.jpg";
 

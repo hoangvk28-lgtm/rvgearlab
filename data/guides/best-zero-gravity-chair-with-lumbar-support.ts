@@ -6,7 +6,7 @@ export const mainKeyword = "best zero gravity chair with lumbar support";
 export const introParagraphs = [
   "Lower back relief is a common reason to buy a zero gravity chair, but the listings vary widely in how they support the lumbar area. This guide compares five chairs, from a motorized leather recliner to padded folding models. We evaluated each on lumbar adjustment, padding, frame strength, and how it would work at an RV site."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

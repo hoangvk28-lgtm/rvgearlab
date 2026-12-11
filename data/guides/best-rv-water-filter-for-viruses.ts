@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Viruses are far smaller than the pores in a typical sediment or carbon filter, so only products built for pathogens, such as charged media or ultrafiltration, are worth considering. The listings below make different claims, and the ranking reflects how directly each one is worded.",
   "Each pick was read for the word virus or pathogen, micron rating, media and build, and claims were quoted as the product states them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ZqGGIf09L._SL500_.jpg";
 

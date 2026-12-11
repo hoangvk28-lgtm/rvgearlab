@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10 gallon tank is the most common size in travel trailers and fifth wheels, so this shortlist is mainly about swap-in replacements and the ignition and fuel details that change how they behave at the campsite. One 120V point-of-use heater is included for owners who want electric-only hot water.",
   "Each heater was compared on what its own listing states: tank material, ignition type, BTU output, fuel options and the cutout or plumbing it is built to fit. Measure your existing opening before buying, because 10 gallon heaters are not all the same size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GmhRj6ZKL._SL500_.jpg";
 

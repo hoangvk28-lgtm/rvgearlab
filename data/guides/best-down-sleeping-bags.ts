@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down gives more warmth per ounce than any other fill, and the five lines here span from a 0.94 lb ultralight to a 550 fill power staple with ISO ratings. The right one depends on whether you value the lightest carry or the clearest temperature data.",
   "Variants of each line were merged, and the ranking weighs fill power, down weight, listed weight, packed size and printed ratings. Where a listing prints no rating, that is flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

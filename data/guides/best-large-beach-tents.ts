@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A large beach tent is a different animal from a pop-up for two: you are buying a footprint of 10 by 10 feet or more, enough headroom to stand or sit upright and a frame that can stand up to onshore gusts. Weight and anchoring become as important as shade.",
   "Five large shelters are compared, from steel-frame 10 by 10 canopies to a 14 by 11 foot beach tent and a deluxe pop-up family tent. They were compared on listed footprint, height, frame, UPF coverage and the sandbags and stakes that ship with them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv converter with solar input";
 export const introParagraphs = [
   "Most RV converters turn shore power into 12V and ignore your panels entirely. Charging from solar needs a DC-DC or MPPT unit, and that is a different box from a deck-mount converter. This guide covers two real picks that take solar input, explains what voltage and current to check, and tells you when a standard converter plus a separate controller is the smarter route."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51cgphc4r5L._SL500_.jpg";
 

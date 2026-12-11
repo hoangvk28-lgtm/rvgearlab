@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget changes how you read that promise. The cheapest units in this guide are small LiFePO4 batteries with a pure sine wave AC outlet, which suits a router and laptop but was not built around a published handoff figure, so you are really buying a cheap standby battery with a plug. The mid-range adds a stated switchover and a bigger inverter. The top of this shortlist adds enough capacity to keep a home office alive for hours rather than minutes, which is the point where a UPS stops being a blip protector and becomes a genuine outage plan for a household.",
   "We ranked these five by how clearly each listing backs its UPS claim, then by inverter headroom, battery chemistry and recharge speed. Where a listing gives no switchover figure we say so plainly, because a PC, a NAS or a CPAP machine deserves a real number before you trust it. The ordering below follows that logic, starting with the pick that states its handoff outright and working toward the units that simply store energy, so each step down the list shows you plainly what you are trading away at that price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41z4ek3JcNL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2.5 inch receiver is usually a Class V design for heavier loads, and the hitch has to match it in shank size as well as in ratings. This shortlist covers four hitches and two replacement shanks, and notes where a listing does not state a receiver size.",
   "Sizing still starts with loaded tongue weight, commonly 10 to 15 percent of the loaded trailer weight, then the stated gross trailer weight. A bigger receiver does not raise the tow vehicle's own tow rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31K9sm6qHSL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2400W station is built for the loads smaller units refuse: a rooftop-class air conditioner for a short time, a 1800W space heater or two appliances at once. At this output the capacity, 1843Wh to 3014Wh here, decides how long the show lasts.",
   "Five 2400W stations made the list. They were compared on capacity, surge, charge speed, port layout and the warranty or expansion each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

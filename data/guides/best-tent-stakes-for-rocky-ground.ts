@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rocky ground punishes thin stakes. A peg that slides into loam will bend over a buried stone or skid off it, so the job here is steel that survives a hammer and a length that finds a gap between rocks.",
   "These six sets are ordered by how well each handles stony or compacted soil, starting with forged and drill-in designs and ending with lighter general-purpose pegs. Steel grade, diameter and the tools in the box set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

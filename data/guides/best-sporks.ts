@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A spork is the easiest piece of camp cutlery to pack, since one tool replaces a fork and a spoon. The best spork depends on whether you want something reusable for years or a pile of disposables for a group.",
   "At RV Gear Lab, we compared six sporks by material, design and how you will use them. We looked at stainless steel, multi-tool and lightweight plastic options along with bulk packs for groups."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

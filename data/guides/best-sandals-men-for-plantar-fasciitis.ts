@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men's sandals sold for plantar fasciitis follow a pattern: contoured arch support, a deep heel cup and thick cushioning. The listings make claims about easing foot pain, and this guide reports those as listing claims rather than medical advice.",
   "Five distinct pairs were compared on arch design, heel cup, cushion, strap fit and traction. The same KuaiLu flip-flop appears under two listings, so it counts once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

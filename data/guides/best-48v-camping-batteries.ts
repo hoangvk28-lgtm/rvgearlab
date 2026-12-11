@@ -7,7 +7,7 @@ export const introParagraphs = [
   "48V is the voltage of golf carts, e-bikes and larger solar banks, so most 48V batteries on the market are built for those jobs. This guide compares six that campers actually use for off-grid power, camp carts and trolling.",
   "Each was compared on capacity, battery management limits, charger, case design and any solar or parallel claims. Only a few listings say they suit solar storage, so the guide notes where you must check."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

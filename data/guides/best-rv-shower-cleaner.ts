@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV shower is a small fiberglass or acrylic space with little ventilation, so soap scum and body oils build quickly. The right cleaner has to handle that film without scratching a gelcoat surface or leaving a sticky residue.",
   "The shortlist covers true shower cleaners, bath-and-kitchen sprays and a foam. Each is judged on the surfaces its listing names, how long it needs to sit, and how easy the rinse is in a tight stall."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41iyafkrLjL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery box for lithium batteries";
 export const introParagraphs = [
   "Lithium batteries do not gas, so the vented battery box you see on old lead-acid rigs is not strictly needed. A box still protects terminals, keeps the battery from sliding, and stops a loose wrench from shorting the posts. The key is internal size: many LiFePO4 batteries are Group 24, 27 or 31, and a box that is too tight will crush cables. These four boxes cover those sizes at different prices."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31E3wNpv+NL._SL500_.jpg";
 

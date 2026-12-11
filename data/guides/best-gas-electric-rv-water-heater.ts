@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A gas and electric RV water heater lets you heat with propane when boondocking and with shore power when plugged in, and some can use both to recover faster. The tank size, burner rating and cutout fit decide the choice.",
   "The six picks run from 6 to 12 gallons. Nothing here is claimed as gas or electric certified beyond what a listing says, and every gas appliance needs proper venting and install per the maker's manual."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GajgK4B8L._SL500_.jpg";
 

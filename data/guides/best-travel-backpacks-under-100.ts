@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 you can get a real carry-on backpack, and every pick here sits far below that ceiling. At this budget the trade-offs show up in zipper quality, strap padding and how honestly the listing states its dimensions.",
   "The six packs below share the same basic recipe: flight-friendly size, a laptop sleeve and a separate spot for shoes. They are ordered by how clearly their listed organization suits a short trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

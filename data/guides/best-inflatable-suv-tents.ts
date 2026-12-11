@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Inflatable SUV tents replace poles with air beams, so pitching is a matter of a pump and a few stakes. The details that matter are the beam material, the pressure relief valve, the waterproof rating and how the tent seals to the tailgate.",
   "Four tailgate models are compared here by dimensions, beam type, fabric coating and extras like canopies and skylights. Inflatable rooftop tents in the same search results were left out, since they mount on a rack and are a different product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -9,7 +9,7 @@ export const introParagraphs = [
   "One of the two is titled for 1997 to 2020 Wranglers and uses an arch frame with three doors and a removable rainfly. The other is a universal 8 by 8 foot SUV tent with a stated PU2000mm double layer and a skylight, priced at a fraction of the first. They sit at opposite ends of the market, so the choice is really between paying for a model-specific fit or accepting a universal sleeve and spending the difference on something else, such as stakes, a ground tarp or a camp stove.",
   "We evaluated both tents on the details a Wrangler owner cares about: whether the listing names the vehicle, how many doors and windows the tent has, what waterproof claim is stated, how the frame is built and whether the tent can stand alone when the Jeep drives off to a trailhead. Everything below rests on the specs each seller publishes and on what buyers report, and Scores here come from the spec sheet and from what owners report after a season of use. Read the model-year note in the buying criteria before you order, because a 2021 or newer Wrangler falls outside the named range of the first pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

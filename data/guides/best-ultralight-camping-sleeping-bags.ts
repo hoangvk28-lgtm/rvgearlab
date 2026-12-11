@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ultralight sleeping bags trade warmth for weight, and the three here sit at very different points on that trade. Two are summer bags near 1.5 to 1.7 lb, and the third is a 5F mummy built for cold camps with warmth first and weight second.",
   "Only the NewDoar and ECOOPRO print a weight, so the list is honest about which is truly light. The TETON Tracker is included because it is the only cold-weather bag marketed as lightweight, and its listing prints no weight at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

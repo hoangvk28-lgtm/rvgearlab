@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Alcohol stoves have almost no moving parts, run silently and burn cheap denatured alcohol, which is why backpackers and hobby cooks keep coming back to them. The trade is slower boiling and a flame that is hard to see in daylight.",
   "The five picks range from a 3.51 oz hobby burner to a 304 stainless siphon system with a 200 ml tank. Use any alcohol stove outdoors only, on a flat surface, and never refill it while it is still hot."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

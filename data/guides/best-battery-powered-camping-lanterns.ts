@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A battery-powered lantern earns its spot by working the moment you drop in fresh cells, with no cable, no wall outlet and no waiting. That suits long trips where a recharge is never guaranteed and spare D cells ride easily in the gear bin.",
   "Only three listings fit this exact need cleanly, so the shortlist is short on purpose: one 1500 lumen lantern with batteries included, one dimmable 1000 lumen model, and a budget four-pack. Each was weighed on stated lumens, cell type, light modes and water resistance."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

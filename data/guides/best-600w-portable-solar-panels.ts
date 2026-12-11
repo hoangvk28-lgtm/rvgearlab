@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True 600W portable panels are rare, and the listings split into two camps: one book-style folding panel and one set of six flexible 100W modules. A 480W bifacial panel rounds out the list for buyers who want a lighter carry at the cost of 120 watts.",
   "Three options were compared on stated wattage, voltage, weight, cable length, ingress rating and how each one gets power to a station or battery. A very low-priced 600W battery kit that lists a weight of only 15 ounces was left out as unrealistic."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

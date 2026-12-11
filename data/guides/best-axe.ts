@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An axe or hatchet turns a pile of logs into campfire wood, and the right size depends on what you chop. Long axes fell and split big rounds, while short hatchets split kindling and ride in a pack.",
   "At RV Gear Lab, we compared six axes and hatchets by handle length, head material, handle design and sheath. We sorted them from full-size splitting axes to a 10 inch mini, so you can match the tool to the wood and the weight you want to carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

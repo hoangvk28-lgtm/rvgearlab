@@ -6,7 +6,7 @@ export const mainKeyword = "best portable power station for rv";
 export const introParagraphs = [
   "An RV power station earns its place on ports and capacity, not marketing. A TT-30 outlet lets you plug the shore cord in directly, and a 30A 12V output can run a fridge or water pump. We compared five stations from 1,024Wh to 3,584Wh by capacity per dollar, RV connectors and recharge options, and we mark where the listing hides weight or packed size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415Ex6a1IZL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 6-person inflatable tent has to be larger than the usual 118 by 83 inch family model, and most 4-6 labelled tents sleep four. This list favors tents with a real six-person claim or a layout that gives six people some space.",
   "Four tents made the cut: one 6-8 person model, a two-room 4-6 layout, a budget 4-6 tent and a mid-price 4-6 tent. Each says how it reads for six."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

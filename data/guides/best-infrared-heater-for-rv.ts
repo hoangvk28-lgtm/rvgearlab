@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Infrared heaters warm people and objects directly rather than heating the air, which suits drafty spaces and open awnings. The six picks here run from a 3000 watt 240 volt outdoor heater to 1500 watt wall-mount models and a small quartz portable.",
   "Voltage is the first filter, since a standard RV outlet is 120 volts and one pick needs 240. Mounting, thermostat and indoor or outdoor rating come next."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31dkwx50MTL._SL500_.jpg";
 

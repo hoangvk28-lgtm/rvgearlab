@@ -7,7 +7,7 @@ export const introParagraphs = [
   "North American 220V usually means 240V split-phase, the circuit that powers a dryer, an electric range or a well pump. Very few portable solar generators can supply it, and the ones that do are big, heavy and expensive.",
   "Two listings state 120V and 240V output, so they lead this short list. A third, 120V-class unit with a big 2600W rating is included as the nearest fit for readers who only want a larger solar kit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for residential refrigerator";
 export const introParagraphs = [
   "Swapping the RV absorption fridge for a residential model saves money and adds space, but it changes your power plan. A residential compressor fridge has a larger startup spike than a compact RV unit, and many have electronic controls that dislike rough waveforms. So sizing here starts with surge, waveform and the voltage of your bank. The three picks below cover a standard 12V system, a 48V solar bank and a bare-minimum budget option with real caveats."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51TYodIldvL._SL500_.jpg";
 

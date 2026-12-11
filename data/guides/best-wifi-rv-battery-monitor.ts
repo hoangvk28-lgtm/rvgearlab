@@ -6,7 +6,7 @@ export const mainKeyword = "best wifi rv battery monitor";
 export const introParagraphs = [
   "A WiFi battery monitor is a shunt meter that talks to your phone over your rig's router, so it only helps when the trailer actually has a 2.4GHz network. The bigger question is the shunt: if the current rating is below your inverter draw, the meter reads wrong or fails. Five budget units are compared here by current range, voltage range, battery chemistry support, alerts, and what calibration and drift information the listing leaves out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41EaRPVKoZL._SL500_.jpg";
 

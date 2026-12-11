@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Backpacking in the cold asks a sleeping bag to be warm and packable at once, a combination the listings rarely deliver at low prices. Most affordable cold bags are car-camp bags in disguise.",
   "This list is ordered by how well each bag balances packing size against warmth. Read the stated weights and ratings closely, since the heaviest picks here are only for short carries."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

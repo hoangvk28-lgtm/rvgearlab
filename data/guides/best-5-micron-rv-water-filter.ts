@@ -7,7 +7,7 @@ export const introParagraphs = [
   "5 micron is the workhorse rating for RV sediment and carbon-block filtration, which is why so many cartridges and housings are built around it. The list below separates true 5 micron picks from hose filters that do not state a rating.",
   "Each product was compared on its own stated micron figure, media type, housing compatibility and pack size, and the ranking favors picks that make the 5 micron claim clear in their titles or first bullets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/61gK5Md7dzL._SL500_.jpg";
 

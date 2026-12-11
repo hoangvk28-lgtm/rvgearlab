@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars buys a hiking pack with padded straps, a chest strap and a rain cover, and the real differences come down to size, suspension and what comes in the box. The six here run from about $25 to $53 and span 20L to 70L.",
   "The ranking asks what the extra budget over a $30 daypack adds: a bladder, a larger frame-free volume or a rain cover. The top spot goes to the pack with the best package under the cap, and the others are placed by trip length."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

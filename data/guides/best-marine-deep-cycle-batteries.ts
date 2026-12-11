@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A marine deep cycle battery lives in a harsher spot than a car battery: it vibrates, sits near water and runs a trolling motor or electronics for hours. The labels that matter are group size, whether it also starts an engine and how many amp-hours it actually carries.",
   "Five marine-oriented batteries from 50Ah to 110Ah were compared on group size, cranking figures, capacity and chemistry. Four are sealed AGM and one is a lithium iron phosphate option the listing aims at trolling motors and RV use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

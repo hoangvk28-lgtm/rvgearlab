@@ -6,7 +6,7 @@ export const mainKeyword = "best padded camping chairs";
 export const introParagraphs = [
   "Padded camping chairs add cushioning to the seat, back and arms, so long evenings by the fire feel less like sitting on a bench. This list compares five oversized, padded chairs on fill, weight rating and frame build. Each pick is judged on how it feels when you sit for hours and how it packs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The sensor has limits that listings rarely spell out. It sits on the generator, so it responds to gas near the generator, which is not always where a sleeping person is breathing, and gas can pool in a bunk or closet before the sensor ever sees it. A shutoff is also no placement fix: a unit run beside an open window, under an awning or in a storage bay can fill a space with exhaust faster than a sensor reacts. And it is never a substitute for a battery-powered CO alarm inside the cabin.",
   "Listings and specs were the source rather than bench runs, and every pick here names a CO sensor or auto-shutoff in its own text. Beyond that, the guide looks at certification wording, companion protections such as GFCI and low-oil shutdown, and the practical details of moving a unit away from the rig, because distance is the habit that protects you most. Price appears as a band only, as a position within the shortlist, because a printed figure goes stale while the safety reasoning does not, so read the placement advice before you compare watts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51M70AWQHYL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most RVs have no room for a full crank reel, so the products sold as RV hose reels are mostly carriers, caddies, stands and bags. This guide sorts six of them by how they store a fresh water hose, how much hose each lists and how they mount or stow.",
   "Capacity claims are used exactly as listed, and no pick is treated as a powered or crank reel unless its title says so. The ranking follows storage fit: a bumper carrier, a basement caddy, a stand, a flat hose reel and a bag each solve a different space problem."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51v0qR-f1QL._SL500_.jpg";
 

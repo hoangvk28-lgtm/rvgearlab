@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-burner propane stove is the step up from a single canister burner, because you can boil pasta water on one side while a pan of vegetables cooks on the other. Danny Walker's rule of thumb is that anything beyond a couple of people needs this kind of setup.",
   "The six picks run from a compact 10,000 BTU folder to a 40,000 BTU Camp Chef, and each listing states its own output and ignition. Use a stove only outdoors in open air, never inside a tent or vehicle, because propane burning produces carbon monoxide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

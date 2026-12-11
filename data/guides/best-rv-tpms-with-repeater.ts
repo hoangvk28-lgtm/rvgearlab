@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A repeater or booster relays sensor signals to the display, which matters on long rigs where the distance or metal body weakens the signal. This shortlist has four kits that include a booster or repeater, a Tenpmas set with an external antenna and a standalone Tymate repeater accessory.",
   "Listings place repeaters differently: Tymate suggests the rear axle. Stated ranges are quoted only where the listing gives them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413sWGNdInL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Searching for an RV WiFi booster mixes four different products. A WiFi repeater extends a campground signal, a cellular signal booster strengthens a phone signal, a hotspot with a data plan creates your own network, and a home extender only helps inside a building you already have WiFi in.",
   "This hub separates those subtypes and ranks six picks across them, so you buy the right one for your problem. A cellular booster is not a WiFi booster, and any hotspot or service plan carries its own data costs, so we list those dependencies separately for each pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31cN3rreUwL._SL500_.jpg";
 

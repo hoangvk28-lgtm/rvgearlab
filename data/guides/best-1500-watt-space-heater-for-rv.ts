@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1500 watt electric heater draws about 12.5 amps at 120 volts, which is a large share of a 30 amp RV circuit. That means it competes with the air conditioner, microwave and water heater for the same capacity.",
   "The six picks are all plug-in electric heaters, and none is a combustion heater or a small plug-in heater for a 12 volt outlet. They are ranked on thermostat control, safety features and size, since a heater in a small RV needs to be compact and attended."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WVc0l-2QL._SL500_.jpg";
 

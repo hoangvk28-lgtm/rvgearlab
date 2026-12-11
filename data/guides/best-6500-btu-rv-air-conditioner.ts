@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Install method is the most overlooked part of the decision. A window or over-the-sill unit needs a suitable opening and often a sealing kit, and it leaves a visible unit in the window. A rooftop unit needs a roof opening, usually the standard 14.25 inch vent size, and wiring through the ceiling. A 12V unit needs a battery bank sized for the draw. Each path has different costs beyond the sticker price, and the sections below tie those costs to named picks. Read the install notes for each unit carefully, since a cheaper unit that needs extra parts or a professional install can end up costing as much as a pricier one.",
   "Cooling a small space well also depends on more than the BTU number. Insulation, window area, shade, humidity and how often the door opens all change how hard the unit works. A 6,500 BTU unit in a well shaded van can feel luxurious, and the same unit in a sunbaked metal trailer may struggle on a hot afternoon. Keep that in mind as you read, and treat the capacity numbers as a starting point for matching a unit to your actual conditions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wQdGVM1OL._SL500_.jpg";
 

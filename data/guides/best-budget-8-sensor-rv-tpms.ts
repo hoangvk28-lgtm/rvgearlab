@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What the display does with eight readings decides whether the kit is pleasant or irritating on a long drive. A small screen has to cycle through positions, so a slow leak on the fourth tire waits its turn. A bigger panel shows every position at once, and a unit with a four-wheel mode lets you leave the trailer out when you drive the truck alone. Alarm behavior, thresholds you can adjust and how each sensor pairs all sit behind that one screen.",
   "Budget eight-sensor kits cluster tightly, with the whole shortlist sitting in one narrow price band. Money here buys screen size, a rechargeable display and solar top-up rather than a different class of sensor. All five use external screw-on sensors, so none will read tire temperature the way an internal sensor does. We read every listing and product specs, and ranked each kit by how well it handles a rig that needs all eight positions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/516E+c6uuzL._SL500_.jpg";
 

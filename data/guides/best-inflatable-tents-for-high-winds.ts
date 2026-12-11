@@ -7,7 +7,7 @@ export const introParagraphs = [
   "None of the four listings prints a wind speed rating, so a high-wind guide has to work from what listings do say: wind-resistant structure claims, heavy fabric, sealed seams and the number of guy ropes and stakes. Four tents offer a wind claim, from a 2 to 10 person NANJEEN to a 14 ft CORANI.",
   "They were ranked on stated weight, fabric type, air-beam description and anchoring kit. Treat every wind claim as unquantified and always stake and guy out the tent fully."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

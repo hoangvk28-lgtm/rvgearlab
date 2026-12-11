@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Oil-filled radiators heat a thermal oil and radiate warmth quietly, without a fan blowing dust. They are slow to start and keep radiating after they cycle off, which suits an RV bedroom or living area.",
   "All six are 120 volt plug-in heaters with 600, 900 and 1500 watt steps or similar. At 1500 watts a heater draws about 12.5 amps, so a lower step helps on a shared 30 amp circuit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GCXgGTw3L._SL500_.jpg";
 

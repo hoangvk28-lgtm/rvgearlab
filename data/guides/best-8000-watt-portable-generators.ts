@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 8000 watt generator is the size where a camper can start a 30 amp RV air conditioner, a few tools and a kitchen circuit together. It is also big and heavy enough that outlet layout, fuel type and carbon monoxide protection matter more than the headline number.",
   "Few listings state this size clearly, so the shortlist is two generators: an electric-start Briggs and Stratton and a dual fuel WEN. They were compared on stated surge and rated watts, receptacles, tank size and safety features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

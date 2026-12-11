@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A light that dims smoothly is easier on the eyes in a tent and stretches the battery through a long trip. Many camp lights only offer two or three fixed levels, so this guide leans toward models that list stepless or infinite dimming.",
   "Five lights are compared on how the dimming works, lumens, battery capacity and how they hang or stand. A couple of picks suit a campsite, while one suits a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

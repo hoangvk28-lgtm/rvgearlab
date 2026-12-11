@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Choosing an RV battery starts with a chemistry decision, not a brand decision. A lithium iron phosphate (LiFePO4) battery and an AGM lead-acid battery can both say 12V and 100Ah on the label, yet one gives you roughly twice the usable energy, weighs a third as much and keeps its capacity through thousands of cycles, while the other costs less up front and charges happily in a freeze. This page is the starting point for that choice, and it keeps the engine-starting battery out of the picture entirely.",
   "We compared six house-bank options priced from $124.99 to $259.95: four 100Ah LiFePO4 batteries in Group 24 and Group 31 cases, one pure-lead dual-purpose AGM, and a pair of small 35Ah AGM batteries. Each is judged on nominal and usable watt-hours, price per usable kilowatt-hour, case size, low-temperature behavior, maintenance and warranty. If you already know your chemistry, the niche guides linked at the bottom go deeper on solar charging, 12V cycling and 200Ah capacity."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51z6WGt3HJL._SL500_.jpg";
 

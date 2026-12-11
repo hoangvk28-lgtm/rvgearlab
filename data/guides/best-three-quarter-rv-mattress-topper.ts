@@ -11,7 +11,7 @@ export const introParagraphs = [
   "One more point on size. Because this topper is cut to 48 by 75 inches, it also suits a handful of other short beds, but always compare the dimensions in the title against your own mattress before you order. Measure the mattress from edge to edge, not the bed frame, and allow for any tapering or rounded corners. A well fitted topper is the difference between a better night and a topper that creeps off the bed with every turn.",
   "Temperature is the other thing RV sleepers underestimate. A coach bedroom can swing from cold mornings to hot afternoons, and foam responds to both. Memory foam softens as it warms and firms as it cools, so a topper that feels perfect in a heated coach may feel stiffer on a cold morning in the mountains. Gel layers are meant to take the edge off the warm side of that swing, while firm high density foam changes less with temperature. Keep that in mind when you decide how soft you really want the bed to feel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RmGyXRxgL._SL500_.jpg";
 

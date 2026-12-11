@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fire pit anchors the evening, whether it sits in a campground or a backyard. The right size depends on how many people gather and whether you want to cook on it.",
   "At RV Gear Lab, we compared these six wood-burning fire pits by diameter, grill options, safety accessories and build. Most are home-and-campsite pits rather than ultralight gear, and campground rules on open fires still apply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

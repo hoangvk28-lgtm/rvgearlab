@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Search for a 30 amp RV converter and you will find two different products sharing one label. Some units put out 30 amps of 12V DC, which suits a small trailer with one battery. Others are power centers sold for 30 amp rigs, meaning the AC panel is sized for a 30 amp shore cord, and their built-in converter actually puts out 35 amps of DC. Buying the wrong kind means a panel that does not fit the cutout or a charger far smaller than the battery wants.",
   "We compared six listings from $95.88 to $213 and sorted them by what they really publish: the DC output, the charge voltages, whether lithium has its own mode, and what factory part they replace. Three are Progressive Dynamics 9200 and 9300 series converter sections or lookalikes, and three are WF-8735 style power centers. Each pick below says which of the two jobs it does, so you can match it to the failed part in your rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412G2-jbB1L._SL500_.jpg";
 

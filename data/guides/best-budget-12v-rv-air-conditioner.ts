@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this comparison is organized around draw and runtime, not just BTU. Every listing below states some mix of wattage, rated current, a runtime on a named battery size, or a low-voltage cutoff, and those numbers let you work out whether your system can carry the unit through a night. Where a listing leaves a number out, we say so as a buying tip rather than guessing. That approach rewards makers who publish their specs and exposes those who only publish adjectives, which is exactly what a battery-bound buyer needs to see.",
   "We evaluated six units from the cheapest split system to a gasketed rooftop unit with a long runtime claim, reading each listing for capacity, draw, noise and mounting, and we kept a running tally of which numbers each maker actually publishes. Each pick is placed against its neighbors on price, with the mechanism behind each step up spelled out, so you can see which off-grid camper should stop at the low end and which should pay for a more complete package. The cheapest option is not automatically the most economical once cable, fuse and battery costs enter the picture, and that is why we compare the whole system, not just the unit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hObg9Wm3L._SL500_.jpg";
 

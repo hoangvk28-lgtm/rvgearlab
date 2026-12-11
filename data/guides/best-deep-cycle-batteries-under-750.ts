@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seven hundred and fifty dollars is more than most deep cycle batteries cost, so this list is about what extra money does not buy. The six picks run from a $189 dual-purpose AGM to a $519 starting-and-deep-cycle battery sold by vehicle fitment.",
   "Few good options sit near this cap, so the guide reuses the best from lower tiers and adds the Group 25 AGM for completeness. The answer for most buyers is lithium, and the ranking explains why."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

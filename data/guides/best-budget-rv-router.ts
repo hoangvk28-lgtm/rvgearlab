@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Most buyers fixate on the modem category, the Cat 4 or Cat 18 label on the box. That number sets a speed ceiling, but the bands a router supports decide whether it connects at all. Low bands in the 600 and 700 MHz range travel farthest and penetrate best, which is exactly what a site on the edge of a national forest depends on. Any router that omits them can post a bigger speed claim and still sit offline where a simpler unit holds a signal.",
   "Being unlocked is a separate question from being approved. An unlocked router accepts any SIM physically, yet a carrier can still throttle or refuse a device it has never certified, so the manufacturer's certified list is the document worth reading. Power matters just as much in a coach: a unit that arrives with only a 120V brick forces the inverter to run all night. The picks below are ordered with those three facts in mind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21w3rl4nBtL._SL500_.jpg";
 

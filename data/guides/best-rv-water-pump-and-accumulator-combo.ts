@@ -10,7 +10,7 @@ export const introParagraphs = [
   "One caution applies before you shop. Many older RV plumbing systems, especially fittings and PEX or vinyl lines, were designed for roughly 40 to 55 PSI. A pump with a 70 PSI shut-off can exceed that rating and stress joints over time. Reading the PSI figure on the listing and matching it with your plumbing is the single most important step, far more than chasing the highest flow number.",
   "Think also about where the pump lives. Most coaches tuck it into a basement compartment, under a dinette seat or beside the water heater, and access is often tight. A compact set with a short plumbing path is easier to install than a bigger one that needs new hose runs. Take a photo of your current pump, measure the space and count the fittings before ordering, and keep a few spare hose clamps and thread tape on hand. A weekend swap is realistic when the new set lines up with the old connections, and it becomes a frustrating project when it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ac9zs1DdL._SL500_.jpg";
 

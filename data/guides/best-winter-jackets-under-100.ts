@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 ceiling buys a lot more winter jacket than it used to, but not every dollar buys the same thing. Some money goes to a waterproof shell, some to insulation, and some to a simple fleece layer that does its best work under something else.",
   "Every pick here costs well under the cap, so the real comparison is between three types: ski-style insulated shells, a puffer and fleeces. Each was compared on stated waterproofing, insulation, hood design and pocket layout."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

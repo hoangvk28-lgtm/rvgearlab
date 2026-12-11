@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A noisy heater turns a cozy cabin into a fan room, so decibel numbers and motor type deserve attention. The six picks here list noise levels from 30 dB to 48 dB, and some name brushless motors or sleep modes.",
   "Each is compared on its stated noise figure, wattage and size. Decibel levels are the maker's figures and depend on setting and distance, so the guide uses them to compare rather than to promise silence."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517iqynnpQL._SL500_.jpg";
 

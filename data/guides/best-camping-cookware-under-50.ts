@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys a full camp kitchen for two people, and the six picks here run from a $16 starter set to a $40 kit with a kettle and utensils. The real decisions are how many pieces you need, whether you want a stove in the box and how small the pack has to be.",
   "Moving toward the cap adds pot volume, a kettle, steamer racks or utensils. At the bottom of the range you get a pot and pan with plastic bowls and little else, so the notes below flag what each step up actually adds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At this ceiling you can buy 3840Wh of storage, a 30A outlet for an RV cord, or a sensible 1 kWh unit and a pile of panels. Only one pick here sits above $1500, so the extra $500 over the last tier buys one thing: a much bigger battery.",
   "The five picks run from about $499 to $1600. The notes below weigh capacity against portability and say who should stop well below the cap."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

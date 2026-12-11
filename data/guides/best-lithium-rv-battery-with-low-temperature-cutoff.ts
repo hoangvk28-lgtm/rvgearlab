@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lithium iron phosphate batteries can be damaged by charging when the cells are below freezing, so a good battery blocks charging in the cold. That protection is what a low temperature cutoff does, and it is a safeguard, not a way to keep charging. A self-heating battery goes one step further and warms its own cells so charging can resume, but the heater has its own conditions, and listings rarely make them obvious.",
   "We compared six 12V batteries from $250 to $600 on the exact temperatures at which charging and discharging stop, whether a heater exists and what has to be true for it to run, physical size, capacity and price. Four of the six are self-heating, two are cutoff-only, and the differences between them decide whether your battery works on a freezing January morning or sits idle until noon."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31PJObcnOkL._SL500_.jpg";
 

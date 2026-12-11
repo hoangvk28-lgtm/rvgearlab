@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10 foot hose is a close-quarters tool: it works at sites where the spigot stands near the rig, and it keeps less water sitting in the sun. This guide ranks four true 10 foot hoses and two alternates, one 25 ft and one garden-labeled hose, with the actual length noted for each.",
   "Bore, certification wording and fitting design decide the order. Short hoses have little room for kinks, so the picks differ more by drinking-water claims and fittings than by flexibility."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Jif5BhjIL._SL500_.jpg";
 

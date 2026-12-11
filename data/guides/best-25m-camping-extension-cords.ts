@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty-five meters is about 82 feet, and every listing here is 25 feet (about 7.6 meters), so these are the nearest practical lengths, not literal matches. The 25 foot size is the sweet spot for most pitches because it reaches a table or a rig a few steps from the post without much voltage loss.",
   "Each cord was compared on printed length, gauge, outlet count, amp rating, plug type and jacket. One is a 30 amp RV cord, three are multi-outlet or single 5-15 outdoor cords and one is an indoor and outdoor budget option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

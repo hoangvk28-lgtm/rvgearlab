@@ -9,7 +9,7 @@ export const introParagraphs = [
   "The two picks take different approaches. The AlpsWolf is a 4-in-1 light that works as a lantern, flashlight, spotlight and red strobe, with a 3600mAh battery, an IP65 rating and a weight of 0.8 pounds. The Coleman Classic is a traditional lantern with a 4800mAh lithium-ion battery, three brightness steps of 100, 300 and 800 lumens and an IPX4 rating. Both are rechargeable, and the main difference is whether you want a pack-friendly multitool or a classic family light.",
   "We evaluated both lanterns on stated lumens, battery capacity, charge time, water rating, weight and extra modes, using stated specs and what campers report. What follows is built on documented specifications and the owner reports behind them. Runtime numbers depend on the brightness setting, so treat any hours figure as a guide, and keep a USB power bank or a spare charge in the RV for long trips away from hookups. It also helps to top the lantern up whenever the coach has power, so the battery is full on the evenings you need it most."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

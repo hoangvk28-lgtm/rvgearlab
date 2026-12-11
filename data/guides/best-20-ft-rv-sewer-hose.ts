@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty feet is the standard length for larger rigs and sites where the sewer riser sits well back from the pad. The six picks mix one-piece hoses, two-section 10 foot kits and a basic single hose, so the first choice is how the 20 feet is built.",
   "Every pick is judged on stated wall thickness, whether the hose is one piece or two, and what ships in the box. A one-piece hose has fewer joints, and a two-section kit stores in smaller carriers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51oxxXzHvsL._SL500_.jpg";
 

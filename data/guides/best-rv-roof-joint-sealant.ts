@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A roof joint sealant has to match the joint's orientation: a flat lap joint accepts a self-leveling sealant, while a sidewall, end rail or roof edge needs a non-sag formula that stays put. Putting the wrong type on the wrong joint is the most common failure.",
   "This guide ranks six joint sealants on that orientation question, covering vents, screw heads, edges and trim, and leaves whole-roof coatings to other guides. Only some listings name roof membranes, so verify compatibility, and note that no self-leveling product here is meant for a vertical joint."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ahatSjeML._SL500_.jpg";
 

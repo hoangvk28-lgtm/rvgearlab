@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $300 inflatable tents add heavy 420D fabric, stove jacks and large skylights. The decision becomes less about whether you can afford an air tent and more about which premium feature you will actually use.",
   "Six tents are ranked from the best overall value down to the specialist options. Each is judged on stated floor, fabric weight, beam material, stove jack and setup time."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

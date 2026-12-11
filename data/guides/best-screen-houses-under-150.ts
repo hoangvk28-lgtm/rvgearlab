@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $150 you reach 10 by 10 foot pop-ups with steel frames and 13 by 9 foot rooms with projection screens. The right pick depends on whether you want quick setup, tall headroom or movie nights.",
   "Four screen houses are ranked by size, structure and extras. Few options sit near the cap, and the winners add features rather than only size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

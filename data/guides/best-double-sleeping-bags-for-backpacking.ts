@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Double sleeping bags and backpacking pull in opposite directions, because a bag for two is heavy. Only one listing here prints a carry weight, so this guide frames the four picks as couples' bags you can shoulder on short walk-ins, not ultralight gear.",
   "One mummy bag that surfaced in the raw search results was dropped because it is a single. Check the weight and packed size before you load your pack, and consider whether two single bags might serve you better on a long trek."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

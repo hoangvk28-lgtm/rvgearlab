@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Propane holds its pressure in cold air better than butane, which makes it the safer fuel for shoulder-season camping. Four stoves in this guide burn propane or a propane blend: a bottletop cooker, two dual fuel cookers and a foldable mixed-canister burner.",
   "Standalone fuel canisters and butane-only stoves are left out. The four picks are ranked by heat output, how the propane connects and what protects the flame, with outdoor-only use and a flat, stable base assumed for all of them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

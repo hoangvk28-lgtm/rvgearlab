@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hydration pack for women is mostly about fit: shoulder straps that sit comfortably on a narrower frame, a chest strap that lands in the right spot and a pack small enough not to bounce. None of the listings here describes a women-specific torso range, so treat these as unisex packs and check the strap adjustment ranges.",
   "All five come with a 2L or 3L bladder and run from 15L to 25L. They are ordered by how clearly each describes comfort, fit and storage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

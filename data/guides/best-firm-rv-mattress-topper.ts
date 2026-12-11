@@ -6,7 +6,7 @@ export const mainKeyword = "best firm rv mattress topper";
 export const introParagraphs = [
   "A firm topper can rescue a worn or overly soft RV mattress, but most firm toppers are sold in regular queen, not the 60 by 75 inch short queen common in RVs. This guide compares five firm memory foam picks by size, layer design and cooling so you can see which fit and which need trimming or a different bed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RHR-qbsCL._SL500_.jpg";
 

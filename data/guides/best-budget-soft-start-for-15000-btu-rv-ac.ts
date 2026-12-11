@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks below are close cousins. Most are generic modules from the same family of designs, quoting a 65 to 70 percent reduction in startup current, which is the makers' own figure. They differ in the details that decide daily ownership: whether the capacitor and contactor are already inside the box, how much tonnage the listing rates the module for, whether there are indicator lights, and how weatherproof the housing is. That short list of differences is where a sensible buyer should spend their attention. Matching these details to your own roof is the real work of choosing.",
   "Because a 15,000 BTU unit is a heavier job than a 13,500 BTU one, a module rated for a published tonnage range deserves extra credit over one that merely says it fits all air conditioners. The entry end of this shortlist is genuinely inexpensive, and the top end is not much dearer, which means the choice rests on features rather than on stretching a tight budget. Any of them can do the job; the question is which details you will notice after a summer of use. Weigh the practical differences, not the product names on the boxes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4191hBD33QL._SL500_.jpg";
 

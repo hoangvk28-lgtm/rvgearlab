@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent storage bag has one job that a stuff sack cannot do: carry rigid, long poles and a bulky tent without ripping a seam. The key numbers are interior length, volume and how the zipper opens, because a pole that is an inch too long will not fit.",
   "Five bags are compared here. Three are 83-inch long duffles for party tents and canopy poles, one is a shorter 30-gallon duffle and one is a heavy-duty moving bag included as a flexible alternative. They were compared on listed dimensions, fabric, handles and closure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

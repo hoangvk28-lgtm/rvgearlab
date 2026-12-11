@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For a rubber roof owner the first problem is quantity. At about 50 square feet per gallon, a full travel trailer roof needs several gallons, and a one-gallon can only handle a patch, so the real comparison is kit size, coverage claims and cost per roof.",
   "This guide ranks six liquid-rubber coatings on that planning angle and leaves membrane-specific EPDM chemistry to its own guide. A coating will not repair saturated decking or failed seams, so inspect the roof before you spend several hundred dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/5150+ft6MQL._SL500_.jpg";
 

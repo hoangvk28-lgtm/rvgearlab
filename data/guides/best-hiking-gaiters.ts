@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The details that make a gaiter work are rarely the headline ones. How it stays down matters more than how waterproof the fabric is, because a strap that rides up or slips off defeats the whole design. Closure type, fabric denier and the material of the instep strap decide whether a gaiter lasts a season or a decade.",
   "This guide covers six gaiters across both styles, from one trail-running gaiter to a tall snow-ready design. We compared them on height, fabric, closure and strap construction, and tied each to the conditions it handles best."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oWNu-WPeL._SL500_.jpg";
 

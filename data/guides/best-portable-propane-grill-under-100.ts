@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Propane grills for under $100 mean smaller grates and simpler burners, but the range is wide. One pick here is a three-burner with a stated 38,000 BTUs, and another folds into a briefcase size with 6,000.",
   "We compared BTUs, cooking area and how each connects to fuel. The cheapest ones accept both small and large cylinders, while the larger ones need a bigger tank and regulator."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

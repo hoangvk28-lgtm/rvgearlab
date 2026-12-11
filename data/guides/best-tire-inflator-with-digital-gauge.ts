@@ -8,7 +8,7 @@ export const introParagraphs = [
   "For RV owners the key spec is range. Load range sets pressure, with LR C at 50 psi, LR D at 65 psi and LR E at 80 psi cold, and motorhome tires often run 80 to 110 psi or more. An inflator rated to 150 or 250 psi has headroom for all of them, while a gauge that stops at 60 psi cannot read them at all.",
   "The six picks here are ordered by how precisely their listings state accuracy and what is in the box. Check the stated accuracy, the hose length for reaching the far axle and whether the unit runs on batteries you must supply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Snh4VsC7L._SL500_.jpg";
 

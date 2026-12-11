@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Flow is the quiet trade-off hiding behind that jump, and it matters most to anyone who runs a shower off the same line. On the VEVOR, 2.9 GPM is plenty for a shower, while the RVGUARD hose-end filter lists a service flow of just 0.5 gpm. Filters that can look alike on a shelf behave very differently on the hose, and the listings are the place a buyer can see that difference before spending. Test labs show up as well, with IAPMO R&T marks named on the RVGUARD and the Waterdrop, which gives a careful buyer a lab to look up.",
   "Stopping at $50 is a sound answer, in short, for owners who have outgrown a $20 filter yet do not want a $150 system. Weekend travelers can stay at the bottom of the range and still get decent media, while seasonal campers get a lasting two-cartridge kit. Water-quality sensitive buyers get a lab-marked option as well. Full-timers who need a stated microbial rating or a built-in housing with a certified standard behind it will outgrow this range, and the $100 guide linked below is the next step for them, since it moves into finer micron stages and mounted housings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410j8qTKJpL._SL500_.jpg";
 

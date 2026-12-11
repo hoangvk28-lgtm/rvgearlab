@@ -7,7 +7,7 @@ export const introParagraphs = [
   "USB-C is the cable most campers already carry, and string lights that fill from it are easier to keep topped up. Only some listings name the port plainly, so this list is limited to strings that do.",
   "Three strings made the cut: a premium 44 ft solar BioLite, a 100 ft Sikitul and a pair of 32.8 ft Zocelight reels. Each was read for USB-C charging, battery size, runtime and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

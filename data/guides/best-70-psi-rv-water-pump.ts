@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy PSI is a high-pressure rating that suits tankless heaters and long hose runs, and it needs plumbing built for it. Every pump here lists 70 PSI, with flows from 3.0 to 7.0 GPM.",
   "The list is ordered by how clearly each listing documents flow, chambers, protection and kit contents. Pressure and flow are separate figures, so higher numbers are not rewarded on their own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OOl2cdKeL._SL500_.jpg";
 

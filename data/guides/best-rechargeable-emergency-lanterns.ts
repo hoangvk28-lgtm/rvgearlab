@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An emergency lantern has to work when the grid is down, so what matters is how many ways it can charge. Two listings fit this brief, one with a big power bank battery and one with three power sources.",
   "They were compared on power sources, stated lumens, battery size, water protection and packing. A missing spec appears as a buyer tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

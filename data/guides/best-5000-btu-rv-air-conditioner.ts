@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared six products from $139.99 to $550.95. The RecPro CL 5 is the RV-focused window unit with a stated CEER of 11.0 and a fit for 23 to 36 inch windows. The two portables share a 6-in-1 mode design and a low 490 watt draw. The GE units are the budget home-style window options, one with digital controls and one with mechanical dials. The COSTWAY is included even though it is 6,500 BTU, because it is sold as an RV window air conditioner with WiFi control. The ratings come from published specifications and owner reports, and we flag each spot where a listing leaves a key figure unstated.",
   "Power is the other half of this decision. Even a small air conditioner needs a generator, shore power or a large inverter setup, and a 5,000 BTU unit can still trip a 15 amp circuit when it starts. The sections below tie each pick to the kind of space and power source you actually have, which is more useful than comparing BTU numbers alone. A shaded parking spot, reflective window covers and a few minutes of pre-cooling before the afternoon heat arrives will often do as much for comfort as another thousand BTU, so treat the unit as one part of a cooling plan rather than the whole plan."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413Pvcb-fsL._SL500_.jpg";
 

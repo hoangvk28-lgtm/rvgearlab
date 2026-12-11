@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inverter air conditioner here means the air conditioner itself has a variable-speed compressor, which ramps its output up and down instead of cycling on and off. That is a different thing from a power inverter that turns battery power into household voltage, a topic covered on a separate page.",
   "The six picks use variable-frequency or inverter compressors in 12V DC, 115V rooftop and split designs. They are compared on what the mechanism actually changes: the startup surge, the steady power draw, and the noise, with all efficiency and runtime numbers taken as seller claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/3126D4fMa-L._SL500_.jpg";
 

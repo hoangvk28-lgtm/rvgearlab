@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three truck tents here name the Ram 3500 or list it as compatible. The OPL5 is sized for a 6.4 to 6.7 foot bed, and two others are titled for the Ram 3500.",
   "Measure your bed and check the cab and bed configuration, because a heavy-duty truck can come with a longer box than a half-ton. Picks were compared on stated fit, sizes, coatings and detail."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

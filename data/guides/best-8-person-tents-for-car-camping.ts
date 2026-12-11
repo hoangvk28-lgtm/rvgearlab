@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car camping removes the weight limit, so an 8-person tent can be judged on livability instead of pack size. Floor area, center height and how the tent splits into rooms matter more than the number on the label.",
   "Five tents are compared, from an instant cabin to a screen-porch cabin, a three-room dome and a tailgate SUV tent. Each was judged on the footprint, height, weather rating and setup method its listing names, with the 8-person claim read as sleeping-bag capacity."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

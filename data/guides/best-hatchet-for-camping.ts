@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five hatchets here run from the 12 in Mossy Oak multitool hatchet to the 19 in Estwing camper's axe, and they split into two families by construction. Estwing builds its axes forged in one piece from a single bar of steel, so the head can never come loose, while the WICING and Edward Tools pair a steel head with a hickory handle and the Mossy Oak uses a rubber wrapped handle with a screwed in head. Each approach gives a different feel and a different maintenance story.",
   "We compared each on handle length, head weight, edge protection and how it packs into a vehicle or bin. Because a sheath is part of the safe carry setup, the picks that ship with one are noted, and a loose edge in a gear box is a hazard no matter how good the steel is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31MEp0zYjYL._SL500_.jpg";
 

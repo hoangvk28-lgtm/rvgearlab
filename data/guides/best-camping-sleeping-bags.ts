@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car campers can choose by room and comfort instead of ounces, and prices are low enough to fit most budgets. Five bags are compared here, from a 17.99 dollar mild-weather single to two double bags for couples.",
   "The ranking weighs printed temperature figures, size and extras like pillows and fleece. Listings that print no rating are flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars buys a full 20 foot string of globe lights for a tent or awning, and the choice is mostly about how it is powered. The six picks here include two solar strings, two battery strings, a rechargeable reel and an indoor remote string.",
   "I ranked them by how long they run, how well they handle rain and how easy they are to hang. The notes explain where the cheapest strings cut corners and which ones suit a camper without an outlet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

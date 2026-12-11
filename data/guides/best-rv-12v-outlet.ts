@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit comes first, because the cutout in your cabinet or wall panel decides which outlet can go in without carpentry. Some of these outlets cover a 1 1/8 inch hole and spread out to hide older holes up to 2 inches, others sit in a 22 millimeter hole and others mount on a surface panel. Beyond fit, the useful features are a fuse, a wiring harness in the box and USB ports built into the same unit. A faceplate that spans a range of sizes can save a repair, and an outlet with a fuse in the box saves a trip to the store.",
   "We evaluated each listing by cutout and mounting style, wiring supplied, USB capability, input range and housing material. Hot wiring a DC outlet with the wrong wire gauge or no fuse is a fire risk, so the extras that protect the circuit count for a lot."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31j1GJMJq3L._SL500_.jpg";
 

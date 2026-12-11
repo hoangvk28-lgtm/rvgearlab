@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach day asks more of a cooler than a picnic does. You carry it over sand, set it in the sun and open it every few minutes, so weight, carry style and a lid that closes fast count as much as the ice.",
   "These five bags run from a 15L tote to a 75-can flip-top. They are compared on capacity, how they carry across a long walk from the parking lot and how they handle splashes and wet towels."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

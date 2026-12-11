@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six racks here run from a 24 inch arched design up to an 8 foot stacker with 14 legs, so the first decision is how much wood you actually burn between refills. A weekend camper needs a different footprint than someone staying a month at a seasonal site. Height, leg count and the load a frame is built for all change how stable a full stack feels.",
   "We evaluated each rack for frame material, footprint, leg design and included extras such as hooks and carrier bags. Many states restrict moving firewood long distances because of invasive pests, so buy or cut wood near where you camp, and check local fire bans before you light anything."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Mh3wvwajL._SL500_.jpg";
 

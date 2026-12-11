@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A panel that arrives with its own charge controller can feed a battery straight away, which is why this kit style suits trailers, vans and boats. The controller decides how safely and how efficiently the panel charges, so its type and amp rating are the numbers to read.",
   "Five kits made the list, from a 20W trickle charger to a 200W unit with a 20A controller. They were separated by controller type (PWM or the MPPT claimed on some listings), system voltage, panel build and the accessories in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

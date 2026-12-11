@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium rv battery for boondocking";
 export const introParagraphs = [
   "Boondocking is an energy budget problem, and the budget is measured in kilowatt hours, not amp hours alone. A fridge, fans and a laptop can use around 1 kWh a day, so a 4 kWh battery buys four days before recharge. We compared five lithium picks on stated capacity, BMS limits, expansion options and price, then ranked them by how many dry camping days each can realistically deliver per dollar."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41tHhe5UyzL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An SUV tent wraps around the open rear hatch so the cargo area becomes part of the sleeping space, which keeps gear dry and gives easy access to the car. The things that decide a good one are the size of the tent, how the sleeve seals to the vehicle and whether it can stand alone when you drive off.",
   "Six tents are ranked here by listed dimensions, sleeve and strap design, fabric rating and extras such as awnings, porches and instant poles. Capacity claims were checked against the floor size, since a person count alone says little."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

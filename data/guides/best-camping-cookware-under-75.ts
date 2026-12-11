@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars gets you into family-size camp cookware, and the six picks here range from a $22 titanium pot to a $64 multi-pot set. The extra money mostly buys larger pots, more of them and sturdier handles rather than new features.",
   "A few picks overlap with cheaper guides on this site, and that is deliberate: above $50 you pay for volume and a second pot rather than a different kind of product. The notes show where the extra budget pays off and where it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 35 foot heated hose is an unusual size: only a few makers sell it, and several listings in search results are really 30 footers. The shortlist leads with the true 35 ft hoses and adds two 30 ft models so the reach and the trade-offs are clear.",
   "The picks differ mostly in cold rating, cable certification and price, from a -20°F UL Listed RVMATE up to a -45°F RVSNAIL. Each pick notes its true length so nobody pays for the wrong size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51CKS0z54DL._SL500_.jpg";
 

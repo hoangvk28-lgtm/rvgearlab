@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screen room turns the front of a cabin tent into a bug-free sitting area, which matters on a buggy evening more than another sleeping inch. The three tents here each add a screened space, so the differences lie in size and what the screen area looks like.",
   "We compared floor dimensions, center height and what each listing says about the screen space, rainfly and storage. Capacity claims are weighed against the stated floor."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

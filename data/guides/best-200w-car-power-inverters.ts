@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 200W plug-in inverter sits just above the limit of many vehicle sockets, so the rating on the box and the power you can safely pull are not always the same number. These units are best treated as laptop, camera and charger adapters, with the USB ports doing most of the work.",
   "Six 200W models are compared on listed output, outlet and port mix, fan design and protections. Each one plugs into a standard 12V accessory socket, and the choice comes down to how many devices you charge and how much output the socket can really supply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2000 watt inverter sounds like it can run a microwave and a coffee maker together, but the number on the box needs a second look. Continuous watts are what it can sustain, and surge watts are a short burst for starting motors, and all six units here list 4000W surge alongside 2000W continuous. The price of that power is on the battery side: at 12 volts, 2000 watts pulls roughly 167 amps, and with conversion losses closer to 200 amps from the bank, which sets the cable, fuse and battery requirements.",
   "We compared six 12V pure sine wave units from $169.99 to $329.90 on the figures each listing publishes: continuous and surge output, efficiency, included battery cables and remote, outlets, protections and extras such as a built-in transfer switch or battery charger. Two units step beyond a plain inverter, one with an automatic transfer switch and one with a charger, so the picks note when you are paying for a second function."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41efhN+Z8-L._SL500_.jpg";
 

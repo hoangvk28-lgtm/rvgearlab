@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A light with a fan saves a hook and a charger, and in a hot tent that is a real gain. Two listings fit this brief well, a pedestal-style unit and an 18-inch ceiling fan with a built-in light.",
   "They were compared on battery capacity, stated runtime, light modes, airflow design and mounting. A listing silent on weather rating gets that noted as a buyer tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

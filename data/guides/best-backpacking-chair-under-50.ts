@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backpacking chair under $50 needs to win on weight first. Every pick here is an ultralight folding chair with an aluminum or steel frame, and the question is how much comfort and stability each adds per ounce.",
   "These six chairs weigh between about 2 and 3.5 pounds, and all pack down to a bottle-sized bundle. They are ordered by comfort, stability and how clearly each listing states its specs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

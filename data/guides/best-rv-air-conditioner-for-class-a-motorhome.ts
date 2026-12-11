@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Class A motorhomes usually carry more than one rooftop air conditioner, so the question is less about a single unit's maximum BTU and more about how each replacement fits the coach's openings, its control system and its power. A quiet unit matters more here because the cabin is large and the fan runs for hours.",
   "The six picks are 15,000 to 18,000 BTU rooftop units. Each is compared on noise, heat, replacement compatibility and the RV length the listing states, with capacity and sound figures taken as manufacturer claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31mlcXmPEnL._SL500_.jpg";
 

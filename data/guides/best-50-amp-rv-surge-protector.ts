@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At 50 amps the plug-in surge protector market splits into a price ladder, and the rungs are easy to climb without knowing what you are paying for. The cheapest units are a wiring analyzer with a surge component, the middle units add a relay that disconnects the coach at bad voltage, and the top rungs add displays, wattage readouts or brand name. Joule numbers jump around in all three tiers and do not follow price.",
   "We compared six plug-in 50 amp units from $44.99 to $109.99 as a value ladder: what does each rung add, what does the listing actually state, and where does paying more stop buying anything. Smart and app-driven EMS-style models and the classic hardwired motorhome picks are covered in sibling guides, so this one stays with straightforward plug-in protectors a first-time 50 amp owner can compare quickly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51D-tGqN9LL._SL500_.jpg";
 

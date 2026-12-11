@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Real use for 100 amps is a large array feeding a 24V or 48V bank, where watts divided by battery volts quickly lands in triple digits. On a 12V battery a controller at this size would need well over a kilowatt of panels to ever approach its limit, which most van and trailer roofs cannot hold. Knowing that keeps the purchase honest and keeps the wiring gauge sensible.",
   "The six units below share a family look, a backlit LCD, dual USB and automatic voltage detection, so the useful differences are tracking method, input voltage ceiling and which battery chemistries the firmware actually supports. The cheapest pick here is a PWM design, and the rest are MPPT, which changes how each one earns its place."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41E15aZ5-SL._SL500_.jpg";
 

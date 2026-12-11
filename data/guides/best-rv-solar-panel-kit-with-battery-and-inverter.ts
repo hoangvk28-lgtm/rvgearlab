@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar kit that includes the battery and the inverter changes the buying question. You are no longer matching panels to a controller, you are buying a small power plant, and the three parts have to agree with each other. A 1000 watt inverter on a 100Ah battery behaves very differently from a 3000 watt inverter on a 12 volt bank, even though both boxes say \"complete system\" on the front.",
   "We compared six kits from $799 to $2,699.99 using only what each listing states: panel count and wattage, battery chemistry and capacity, inverter rating, charge controller size and the cables or brackets in the box. The kits split into two tiers. Three are 12 volt systems under $1,100 that suit weekend and light-use rigs, and three are larger systems between $2,200 and $2,700 built for air conditioning-class loads. The sections below show what each tier gives up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51CvKwIq+uL._SL500_.jpg";
 

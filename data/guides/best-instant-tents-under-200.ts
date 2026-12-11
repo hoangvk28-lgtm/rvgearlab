@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars buys brand-name instant tents and larger shells. The competition is now about who delivers genuinely fast pitching without cutting corners on seams, poles and fabric thickness.",
   "Five tents are ranked from the best overall balance to the more specialized options. Each is judged on stated floor, pitch time, rain details and what the extra money delivers over a $150 tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

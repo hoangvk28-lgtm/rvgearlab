@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A UPS-capable power station sits between the wall and a router, PC or medical-adjacent device and takes over in milliseconds when the grid drops. The same unit then goes camping, which is why switch time, watt-hours and output all deserve a look.",
   "Three of the four listings name a switchover time, from 10 to 20 milliseconds. The Anker SOLIX S2000 is included as the nearest fit because its listing centers on fridge backup and 1500W output but does not name a switch time."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

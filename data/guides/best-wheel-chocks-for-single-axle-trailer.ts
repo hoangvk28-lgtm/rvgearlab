@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Single-axle chocking comes in two families. A locking chock, like the BAL, sits against the tire and pins it against a fixed point so the wheel cannot rotate in either direction. A wedge chock, like the rubber pairs and four-packs here, simply sits against one side of the tire and relies on its weight, its grip and the shape of the tire to hold. Both work, but they suit different habits and different campsites.",
   "This shortlist is organized by how you will actually use the chocks. We compared the one locking design, the one coated metal design, and three rubber sets, looking at tire fit, whether a rope lets you pull them out without crawling under the trailer, how many chocks you get, and how easy they are to store. Prices run from about $16 to about $73, so the right pick depends on whether you value a locked tire or spare chocks more."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31p1yoUb1vL._SL500_.jpg";
 

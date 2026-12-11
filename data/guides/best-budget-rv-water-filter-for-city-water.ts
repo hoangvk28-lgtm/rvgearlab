@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That makes city hookups the friendliest place to run a budget filter. A simple KDF and carbon unit threaded onto the hose does most of the job, and the stage to spend on is whichever one keeps flow high. Heavy systems pay off only if you want a finer element than carbon.",
   "The six picks run from a three-stage system with a 0.2 micron element down to a two-pack of basic hose filters. We read them for the claims that matter on treated water: chlorine reduction, flow at the spigot and hose-end strain, and we left bacteria claims for guides that deal with untreated sources."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/511GHC0rlmL._SL500_.jpg";
 

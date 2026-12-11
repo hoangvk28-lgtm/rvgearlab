@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Size and weave decide most of the choice. A mat that is wider than the awning shade wastes space, while one that is too narrow leaves the chair legs in the dirt. Weave also matters because a tight surface collects sand, while an open mesh lets grit fall through to the ground.",
   "The five mats here run from a compact 8 by 10 foot rug to a larger 11 by 8 foot sand-free design. They are ordered by how well the weave handles dirt and how sturdy the edges and stakes are, since a mat that lifts in a breeze quickly becomes a hazard."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/518Ix3-rXVL._SL500_.jpg";
 

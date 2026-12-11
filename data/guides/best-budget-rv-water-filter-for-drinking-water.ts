@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three standards come up on RV filter listings. NSF/ANSI 42 covers aesthetic effects such as chlorine taste and odour, NSF/ANSI 53 covers health-related claims, and NSF/ANSI 372 covers lead-free materials in the parts that touch the water. A filter can hold one, two or all three, and the combination tells you far more than the word safe on a package. Knowing which standard applies keeps you from paying for a promise that was never made.",
   "Our shortlist weighs five inline filters by what their own listings can back, from fully certified to plain unlabelled. The goal is not to find the filter with the boldest copy, it is to find the one whose claims you could defend at the campground tap. Our review of the listings looked, named standards and stated materials, and left out anything that relied on vague marketing alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Gkmtp4oaL._SL500_.jpg";
 

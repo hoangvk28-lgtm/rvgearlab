@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only two listings pair a mummy shape with a 30F-class rating at a budget price: the Retrospec Dream 30 and the TETON LEEF, sold in 0, 20 and 30 degree options. Both are tapered, hooded mummies that pack down for hiking and car camping alike.",
   "That makes this a short, honest comparison. We looked at printed weight, hood and draft features, and how each listing describes fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

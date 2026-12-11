@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A portable stove earns the word when you can pick it up with one hand, close it into a case and slide it into the car without bending a grate. Handles, latches and carry cases matter as much as BTU.",
   "The five picks span a two-burner with a latch, a griddle-equipped Cascade, two single-burner stoves and a backpacking-size canister stove. Use all of them outdoors, on a stable surface."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

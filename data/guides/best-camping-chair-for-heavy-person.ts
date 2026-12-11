@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This list leans on those structural details. Every pick below states a rating of 400 lb or more, and most claim 500 lb, so there is real headroom for a person plus the jacket, tablet and drink they carry to the chair. Seat width runs from roughly 23 to nearly 25 inches across the group, which matters more for comfort than the capacity number alone.",
   "We evaluated the listings the way a buyer who needs extra capacity would. Frame material and tube gauge came first, then seat dimensions, then the small things that decide whether the chair stays in use, like padded arms, a cup holder that does not sag, and a carry bag you can actually lift. Weight and folded size were weighed against strength rather than treated as separate goals."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QYC9UGABL._SL500_.jpg";
 

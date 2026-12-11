@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 a multi-tool has to prove itself on three things: whether the tools lock, whether the pliers are strong, and whether the sheath gets used. The tool count on the box matters least.",
   "These five span the budget from about $10 to the high $20s. They are ordered by how convincingly each one handles real camp tasks for the price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

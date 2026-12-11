@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No single bottle cleans an entire RV, so a cleaning kit is really a short list of the right product for each surface: sidewalls, streaks, awning, rubber roof and interior. This guide arranges six picks around that idea instead of ranking brands against each other.",
   "Each pick covers a different job and none replaces the others, so the choice comes down to which surfaces your rig has and which tools you already own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41iQQgCMCzL._SL500_.jpg";
 

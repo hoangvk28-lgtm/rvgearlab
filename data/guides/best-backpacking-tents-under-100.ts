@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, a backpacking tent is a three-season shelter that makes small compromises on weight and fabric. The goal is a dry night in rain and a pack you can still carry, not a tent that handles a storm above treeline.",
   "These five run from a seam-taped two-person with aluminum poles to a classic scout A-frame. Each one is placed by what the listing proves, from stated waterproof numbers to packed weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

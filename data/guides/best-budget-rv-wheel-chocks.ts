@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget chocks look nearly identical in photos, so the useful differences are small and physical. The face that touches the tire decides how well the wedge bites, and the surface underneath decides whether the wedge stays put at all. A ribbed rubber base grips asphalt well, and a wedge that holds firm on pavement can still slide on wet grass or loose gravel. Material, rubber or hard plastic, matters less than those two contact points.",
   "Everything here sits in a narrow price band, and the step up mostly buys pack size and rubber over plastic. We read every listing and product specs, looking at wedge dimensions, base design, handles and how many chocks arrive in the box. Rankings favor chocks that grip the ground and the tire, then rope or handle convenience, then storage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51USS8zg2rS._SL500_.jpg";
 

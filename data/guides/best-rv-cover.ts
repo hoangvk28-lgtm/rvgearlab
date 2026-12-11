@@ -6,7 +6,7 @@ export const mainKeyword = "best rv cover";
 export const introParagraphs = [
   "RV covers come in separate cuts for Class A motorhomes, Class C motorhomes and travel trailers, so the first decision is body type. This roundup covers all three in five picks, from a 7-layer Class A cover to 9-layer trailer covers. Each is matched to a length range and the storage conditions it handles."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-3c3+bxkL._SL500_.jpg";
 

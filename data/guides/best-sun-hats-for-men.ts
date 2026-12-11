@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men's sun hats are mostly boonie, bucket and fishing styles, and the differences come down to a few details: whether there is a neck flap, how much air the crown gets and how well the hat sits on a big or small head. Those details decide if you wear it all day or pull it off after an hour.",
   "Six hats are compared on brim size, UPF claims, ventilation, fit range and how they handle wind. Pack sizes and flap designs are called out since men who fish, hike or work outside need different coverage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

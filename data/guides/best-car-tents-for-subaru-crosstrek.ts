@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three listings name the Subaru Crosstrek in the title, and all of them are rear-hatch or awning shelters rather than full sleeping tents. That narrows the question to how each one attaches and how much cover it gives.",
   "The picks were compared on the model years named, how they connect to the car and what the fabric and setup kit include. One of them also lists a separate Hybrid version, covered in the FAQ."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

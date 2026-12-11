@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars is the first budget where a canvas tent can come with a stove jack and a fire mat in the box. The trade-off is small bell tents of 10 feet or less.",
   "Three canvas picks are here, and each fills a different job: a stove-ready bell tent, a family-size cotton bell and a solo bushcraft shelter. Few good options sit under this price, but all are real poly-cotton builds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

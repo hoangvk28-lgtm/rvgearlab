@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A remote turns a lantern into something you can dim from your sleeping bag instead of reaching up in the dark. Few camping lanterns include one, so this list covers the four distinct models that do, from a single big-battery light to a five-bulb pack.",
   "Each was compared on how far the remote reaches, what it controls, battery size, water rating and how the light hangs. Where a listing leaves out a spec, the guide says to check it rather than assuming."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

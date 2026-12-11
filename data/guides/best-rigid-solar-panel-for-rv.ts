@@ -6,7 +6,7 @@ export const mainKeyword = "best rigid solar panel for rv";
 export const introParagraphs = [
   "Nameplate watts are a lab number, not what lands in your battery. A 200W panel on a decent day typically delivers closer to 600 to 800Wh once sun hours, heat and wiring losses are counted. Voltage matters just as much, because one panel here runs at 24V while another is 12V, and your charge controller has to accept it. We ranked four rigid 200W panels on fit, shade handling and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/310PuU3YOmL._SL500_.jpg";
 

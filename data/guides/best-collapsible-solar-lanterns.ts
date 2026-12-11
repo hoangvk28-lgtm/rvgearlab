@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A collapsible solar lantern solves the two biggest packing problems at once: it folds small and it never needs a fuel canister. The trade is brightness, since a flat or pull-up lantern holds a smaller battery than a rigid camp lantern.",
   "Five lanterns that collapse or inflate flat made the list, from a pull-up hybrid to a 1 inch folding light. They were ranked by packed size, charging routes, stated brightness and what each listing says about weather resistance."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

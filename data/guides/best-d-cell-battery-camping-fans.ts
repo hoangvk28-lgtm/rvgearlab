@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A D-cell fan has one big advantage over a rechargeable: you can buy fresh batteries almost anywhere and it runs when the power bank is dead. The trade-offs are cell count, how long the listing says a set lasts, and noise on low speed.",
   "Five fans were compared on how many D cells they take, the runtime or current figures on the listing, noise, size, lantern or timer features and USB backup power. A rechargeable fan with a built-in pack was left out because it is not a D-cell design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

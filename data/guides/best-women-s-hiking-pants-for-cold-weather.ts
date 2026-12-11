@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold-weather hiking pants for women sit between thin trail pants and bulky snow bibs. The useful ones pair a fleece lining with a wind- and water-resistant softshell, and let you cinch the ankle against drafts.",
   "Six fleece-lined pairs were compared on the listed shell, lining, pocket count and ankle or waist adjustment. Most are sold as hiking and ski pants, so each entry flags what its listing says about waterproofing and fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

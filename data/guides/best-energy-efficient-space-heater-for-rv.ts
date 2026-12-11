@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV heater is only efficient if it holds a set temperature without running flat out, so thermostat and eco-mode behavior matter more than the peak wattage on the box. The six picks span 1500 watt oscillating towers and 450 to 900 watt plug-in and desk heaters, so the choice follows your power budget.",
   "Each pick is judged on its stated wattage and amperage, thermostat range and any eco mode. Many RV pedestals share a limited amp supply, so lower-watt heaters leave room for other appliances."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Z4LdvtMwL._SL500_.jpg";
 

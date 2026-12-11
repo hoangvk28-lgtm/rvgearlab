@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Eight people in a dome means a very wide floor, and the middle height drops quickly toward the edges. The honest question is how many sleep comfortably with gear, so this list reads capacity claims closely.",
   "Five domes made the list. One lists an 8-person rating, one a size family that includes an 8-person option, and three are Coleman Skydomes sold as families that reach 8 people."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

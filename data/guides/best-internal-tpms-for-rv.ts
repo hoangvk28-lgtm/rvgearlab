@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Internal TPMS sensors live inside the wheel, which keeps them hidden but makes installation a shop job. This guide is for owners deciding whether that trade is worth it.",
   "Three of the five kits here name internal sensors in their titles. The other two are included as honest comparison points, and we say plainly where the product page leaves the sensor style unstated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51f+ueTmKlL._SL500_.jpg";
 

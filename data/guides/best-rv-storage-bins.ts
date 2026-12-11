@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The choice that matters most is rigid versus soft. Hard polypropylene bins hold their shape, stack under load and survive a wet bay, while fabric bins weigh almost nothing and fold flat once the trip is over. Collapsible bins with lids sit between the two and can double as a stool or a camp table.",
   "The five picks cover both ends. We compared listings on stated material, stack design, dimensions, handles and how each bin folds, with road vibration in mind. Each sibling choice below is tied to a real spot in the rig, from the pantry shelf to the pass-through bay."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41T9Dy38lWL._SL500_.jpg";
 

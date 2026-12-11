@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Every system in this guide comes with a repeater or booster in the box, so you are not paying twice. We compared them by how the repeater is designed, how many sensors sit behind it and what else the bundle adds, such as flow-through valves or a large screen.",
   "Placement matters as much as the hardware. A repeater needs a clear path to the rear sensors and power from the trailer, and a weak reading may mean moving it or adding a second. The best picks here give you room to experiment with positioning."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/511L6gmczTL._SL500_.jpg";
 

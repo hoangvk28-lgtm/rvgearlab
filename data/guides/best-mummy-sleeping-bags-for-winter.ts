@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A winter mummy earns its keep by holding heat in tight, with a hood, a draft tube and an insulated footbox, not by a big number on the box. The four bags here cover temperatures from near zero to the low 20s and mix synthetic, cotton-blend and down fill.",
   "Ratings on budget bags are labels, so each pick comes with a note on what the printed figure probably means for a real night. Pair every one of these with an insulated pad, since ground cold cancels more warmth than any bag can add."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

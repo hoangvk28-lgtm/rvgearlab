@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An electric RV water heater saves propane at a campground and recovers slowly, since most RV outlets have limited amps. The best fit depends on whether you want electric only or a gas and electric hybrid.",
   "The six picks include two Suburban 6 gallon heaters, three propane and electric hybrids and a plug-in electric tank. Gas and electric certifications are not claimed unless a listing names them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510B6zj1X0L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down in a rectangular cut is rare, because most down bags are mummies built to save weight. Two listings here call their cut rectangular outright, one is semi-rectangular, and two more are the nearest fits that do not name a shape.",
   "The ranking weighs how clearly each listing states its shape, down amount, temperature range and size. Variants and duplicates were merged into single picks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

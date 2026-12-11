@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A waterless wash is a spray you wipe off with towels, which suits water-restricted campgrounds, quick touch-ups and spot cleaning more than a full road-grime wash. The key questions are whether it also waxes, how much a bottle covers and whether the listing mentions RVs.",
   "Only Liquishine and the Aero Cosmetics sprays name RVs, while the three Meguiar's and Chemical Guys bottles are car products in 16 to 24 oz sizes, so each entry reflects how far a bottle goes on a tall rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21I7b88fu5L._SL500_.jpg";
 

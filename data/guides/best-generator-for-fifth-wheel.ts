@@ -6,7 +6,7 @@ export const mainKeyword = "best generator for fifth wheel";
 export const introParagraphs = [
   "A fifth wheel usually has a 50 amp panel and one or two rooftop air conditioners, so the generator question is really about startup surge and which outlet you can plug into. Every unit here is a portable gas model with a 30 amp RV outlet, which means one air conditioner at a time unless you add a soft starter. We ranked them on rated watts, outlet layout, remote start and how easily one person can move the thing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51huGWzmZEL._SL500_.jpg";
 

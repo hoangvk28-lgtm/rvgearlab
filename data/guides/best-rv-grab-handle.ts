@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Replacement grab handles differ in material, length and how they hide their mounting screws. Molded plastic and nylon are the common low-cost options, aluminum offers a solid round bar, and a soft-touch coated bar adds grip. The mounting footprint matters too, since a new handle that does not line up with your old holes means new drilling.",
   "This list ranks five replacement handles by how clearly each states its construction and load rating, with attention to grip comfort and weather resistance. They are assist handles for the entry, and none is rated or intended as a substitute for a proper step or rail. Where a listing gives no rating or dimensions, the write-up says so plainly so you can plan a measurement before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31dh+6ByhrL._SL500_.jpg";
 

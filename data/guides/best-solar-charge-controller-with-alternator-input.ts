@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A plain solar charge controller cannot charge from your tow vehicle's alternator, so owners who want both sources need a DC-DC charger with an MPPT solar input. This guide compares six of those, from a 20A silent unit to a 60A model, and states clearly that they are DC-DC chargers rather than simple solar controllers.",
   "This guide looks at charge current, smart alternator compatibility, wiring options and chemistry support. Where a listing does not state a detail such as input voltage range, this guide tells you to confirm it with your vehicle's manual."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ssARTHuWL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred dollars is the 300W tier. For the money you can buy a foldable kit with a controller, two flexible panels that stick to a curved roof, or a portable panel for a power station.",
   "The five picks run from about $128 to $190. The notes below sort them by how they mount, what they connect to and what the cheapest ones leave out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

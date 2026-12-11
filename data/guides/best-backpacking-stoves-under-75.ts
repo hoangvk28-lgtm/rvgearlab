@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Above $50 backpacking stoves are a short list of established designs. Four stoves clear the bar, and they come from a mix of weight-first and feature-first designs.",
   "Few good options sit between $50 and $75 because the budget titanium stoves already cover most needs. The two stoves that justify the premium are the Optimus Crux Lite and the GSI Pinnacle, with two cheaper titanium stoves included for comparison."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

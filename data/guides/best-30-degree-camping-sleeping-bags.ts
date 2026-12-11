@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At 30F, car camping is about room, washability and honest ratings more than gram counting. This list holds three bags whose listings print a 30F figure or a range that starts at 30F: a Coleman, a VENTURE 4TH and a HiZYNICE.",
   "We left out bags that print 30F on a bundle pack or in a title only. The three below share low prices and simple construction."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

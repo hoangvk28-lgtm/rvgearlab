@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing names the Wrangler, but two titles mention Jeep among compatible vehicles. Every pick here mounts to crossbars, so a Wrangler owner's key number is the dynamic load rating of the roof rack.",
   "Check your rack manual before ordering, since a Wrangler roof can be strict about weight. Four hard shells were compared on size, shell material, setup speed and sleeping space."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

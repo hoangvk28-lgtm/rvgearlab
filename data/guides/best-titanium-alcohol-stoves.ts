@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Titanium is the metal ultralight hikers reach for because it is strong, rust-proof and light. A titanium alcohol stove can weigh barely more than a few coins, which is the whole point.",
   "Four distinct stoves have titanium listings here, and the Boundless Voyage line includes a near-twin that is counted once. Use alcohol stoves outdoors only, and carry fuel in a sealed bottle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A running bladder has to do something a hiking reservoir can skip: sit flat against your chest or back without sloshing. That makes low-profile shape, a quick-release hose and a bite valve you can use on the move more important than raw capacity.",
   "The six reservoirs here run from 1.5L to 3L, with a 2L size the sweet spot for most vests. They are ranked by how well each listing supports running use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

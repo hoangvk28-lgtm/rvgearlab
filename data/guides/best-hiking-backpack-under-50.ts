@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars gets you a big-volume pack, but not a frame or a premium harness. Everything here is a frameless 40L to 50L bag, so the buying question is what each adds: a rain cover, a shoe pocket, a sleeping bag compartment or an expansion zip.",
   "All five sit under the ceiling, and the ranking favors bags that state what they include. Plan on light loads and short trips, since cheap packs sag under heavy weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

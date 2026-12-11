@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping water filters split into two different jobs that people often mix up. Straw and gravity filters treat stream or lake water for bacteria and parasites, while inline hose filters improve the taste of campground tap water by cutting chlorine and sediment.",
   "This list covers both, with a clear label for which job each pick does. The hose filters are not microbial treatment, and none of the listings here claims virus removal."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

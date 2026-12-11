@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 40W foldable panel can feed phones, tablets and a power bank quickly, and some models also reach small power stations through a DC port. The picks differ most in efficiency claims, port wattage and how rugged the shell is.",
   "Five panels were compared on stated efficiency, USB wattage, DC output, weight, folded size and waterproof rating. The FlexSolar 60W listing was left out because it is not a 40W panel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

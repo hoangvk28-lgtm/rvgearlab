@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At 500 watts a portable power station stops being a phone charger and starts running real RV loads: a 12V-class compressor fridge through an AC adapter, a laptop and router, a TV, a CPAP with its humidifier, and a small fan or blender. The catch is that 500W is a line, not a target. Crossing it for even a moment, with a coffee maker or a space heater, trips the inverter, and the listings that pad the figure with a 1,000W surge number are describing a half-second, not a load you can run.",
   "We compared six stations priced from $169 to $359, each with a rated AC output of 500W and roughly 500Wh of storage, on weight, whether the inverter is pure or modified sine wave, number of AC outlets, rated cycle life, recharge time from a wall outlet and cost per watt-hour. The spread in price per watt-hour is more than double, from about $0.33 to $0.70, and that gap, not the wattage, is where most of the buying decision sits. If you need a bigger inverter for a microwave or kettle, jump to the 1000 watt guide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OvVec7JvL._SL500_.jpg";
 

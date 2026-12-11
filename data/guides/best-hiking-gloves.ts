@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The most useful hiking glove is often a thin one. A stretchy fleece or merino glove handles most cool-weather days on its own, and it layers under a waterproof shell when the weather turns. Windproof inner layers, silicone grip patterns and touchscreen fingertips are the features that actually change how a glove behaves on the trail.",
   "The five picks here lean toward liner-weight and lightweight designs, from stretch fleece to merino knit. We compared fabrics, touchscreen tips, grip surfaces and cuffs against the descriptions on each listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31yp3BU133L._SL500_.jpg";
 

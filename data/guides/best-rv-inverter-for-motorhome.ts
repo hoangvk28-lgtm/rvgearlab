@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for motorhome";
 export const introParagraphs = [
   "A motorhome has different inverter needs than a towable. The batteries often sit in a compartment beside the electrical bay, the engine alternator can feed the bank, and a Class A may have a 50 amp panel with two air conditioners. Fit, ventilation and whether the inverter doubles as a charger and transfer switch decide more than the headline wattage. These five picks run from a basic 1500W transfer-switch unit up to a 10000W industrial inverter, so check service type before you shop."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41AkLmi7tcL._SL500_.jpg";
 

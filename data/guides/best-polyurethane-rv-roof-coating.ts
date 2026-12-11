@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Polyurethane roof coatings are known for toughness but are rarely labeled as such in RV listings. The shortlist here is honest about that, and it offers silicone and water-based alternatives that state their chemistry.",
   "Each listing is ranked by how clearly it names its chemistry, primer needs and coverage. If you specifically want polyurethane, check the label before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41n+5NlNnEL._SL500_.jpg";
 

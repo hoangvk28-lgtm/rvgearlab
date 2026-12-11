@@ -7,7 +7,7 @@ export const introParagraphs = [
   "With a $300 ceiling you can buy real down, but most of the best-fit bags here cost far less. The ceiling is not a target, so the useful question is where extra money improves warmth, weight or versatility.",
   "These four bags cover the full spread, from a recycled 650-fill down bag to a 0F synthetic mummy, a 20F mummy and a roomy cotton flannel bag. Ranking follows packability and temperature value."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

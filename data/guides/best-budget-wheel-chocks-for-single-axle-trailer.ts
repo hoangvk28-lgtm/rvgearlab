@@ -8,7 +8,7 @@ export const introParagraphs = [
   "With only one axle, the wedge's own geometry carries the whole job. The wedge height has to suit the tire's diameter, because a short chock on a large tire can ride up and over, while one that is too tall will not seat. Weight ratings matter too, since light utility, boat and cargo trailers vary a lot. Chock both sides of one tire, front and back, rather than one side of each.",
   "Everything here sits in a narrow price band, so the steps buy pack size, rubber and a stated weight rating. We assessed the listings and product specs for dimensions, grip surface and handling, and ranked them for owners with one axle. One entry is a jack wheel cradle rather than an axle chock, and it is written up as a companion."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410z3+ITI8L._SL500_.jpg";
 

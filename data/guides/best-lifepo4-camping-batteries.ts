@@ -7,7 +7,7 @@ export const introParagraphs = [
   "LiFePO4 (lithium iron phosphate) batteries weigh a third of lead-acid for the same capacity and hold their voltage steadily, which makes them the standard for off-grid camp power. What separates one from another is capacity, the protection built into the BMS and what the battery does in the cold.",
   "Six LiFePO4 batteries made the list, from a 10Ah light-duty pack to a 300Ah bank. They were sorted by stated capacity, BMS rating, cold-weather behavior, app monitoring and the jobs each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

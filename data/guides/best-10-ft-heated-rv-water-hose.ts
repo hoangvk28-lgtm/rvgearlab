@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10 foot hose is a narrow size: it only works when the spigot sits within a short reach of the inlet, and very few heated models are actually sold at that length. Most listings jump from 15 feet up, so a true 10 ft hose is a decision about site layout as much as about heat.",
   "The shortlist starts with the one hose titled 10FT, then steps up to 15 foot models and one 30 foot option for campsites where the reach turns out longer than expected. Each pick is compared on freeze rating, thermostat type, fitting design and bore size, with the true length noted so nobody buys a longer hose by mistake."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51DxdgoqKcL._SL500_.jpg";
 

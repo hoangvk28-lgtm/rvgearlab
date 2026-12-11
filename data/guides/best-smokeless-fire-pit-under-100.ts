@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Smoke is the main complaint about campfires, and a double-wall smokeless pit tackles it with airflow. Under $100 you can get stainless or heavy steel pits that burn wood or pellets with far less smoke in your face than an open ring.",
   "These five are portable pits, so we compared size, weight, fuel flexibility and what ships in the box. They run from a full 19.5 inch stainless unit to a small tabletop pit for s'mores."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

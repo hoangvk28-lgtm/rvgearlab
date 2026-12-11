@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100W power bank can keep a laptop alive at a campsite, which a 20W phone bank never will. The key details are whether the 100W comes from a port or a built-in cable, how many devices share that power, and the real capacity.",
   "Five 100W banks made the shortlist, from a 25000mAh Anker with three 100W ports to a 20000mAh bank with a retractable cable. They were compared on stated wattage, capacity, cables, display and certifications."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

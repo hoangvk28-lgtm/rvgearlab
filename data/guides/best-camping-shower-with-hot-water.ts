@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot water at a campsite takes two things: a way to heat a bucket, and a pump that moves it without a fight. The best kits make both steps quick enough that the water is still warm when you get in.",
   "These six pair a 1500W or 2000W immersion heater with a rechargeable pump. We compared how fast each claims to heat, what safety cut-offs they list and how much they weigh, because a hot shower that takes an hour to set up gets skipped."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

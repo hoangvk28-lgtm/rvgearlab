@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Well water is a different problem from city water. It can carry sand, silt, iron staining and a rotten-egg smell, and it often has no chlorine at all, so a chlorine-focused hose filter does not tackle the main issues.",
   "None of the listings below claims to fix iron or sulfur, so this list is about the next best thing: how well each handles sediment first, how fine its last stage is, and how long it lasts before a loaded filter strangles your flow. Where a listing is silent on a well-water issue, we say so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Vh-EmxwCL._SL500_.jpg";
 

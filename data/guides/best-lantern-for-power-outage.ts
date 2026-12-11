@@ -7,7 +7,7 @@ export const introParagraphs = [
   "In a blackout a lantern does what a flashlight cannot: it lights a whole room so you can cook, read and move around safely. The useful specs are lumens, hours of runtime and which batteries it uses.",
   "These six are battery LED lanterns from compact 2-packs to a 1,000 lumen room filler. They are ordered by how well they light a room, how long they run and how easy they are to stock."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

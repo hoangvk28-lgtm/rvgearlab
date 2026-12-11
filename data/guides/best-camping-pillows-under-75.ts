@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is more than most camping pillows cost, and the extra money goes into thickness, weight savings and a better valve. The five here run from about $16 to $50, and they split between inflatables that pack to the size of a fist and foam or stuffed pillows that feel like home.",
   "The ranking asks what each price jump buys in sleep quality and pack space. The top spot goes to the best all-round pillow near the cap, the foam pillows are placed by thickness and washability, and the cheapest is the plain stuffed pillow for car camping."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

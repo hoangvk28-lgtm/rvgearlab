@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A soft start does one narrow job: it eases the compressor's startup surge so a smaller generator or inverter can start the air conditioner. It does not cut the running watts once the compressor is up, and one unit normally serves one compressor, so the first question is how many ACs you have and how large they are.",
   "This hub explains the real split between a Bluetooth-monitored kit, a mid-priced kit with generator-protection logic, and budget units that simply cut inrush. All six picks are ranked on stated BTU range, how startup reduction is described, and how much install help the listing gives."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41L6j3lVH1L._SL500_.jpg";
 

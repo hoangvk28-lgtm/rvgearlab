@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 220V car inverter is for one job, running imported or international equipment rated for 220 to 240 volts from a 12V vehicle supply. Most US devices run on 110 to 120 volts, so feeding them 220V can destroy them, and the voltage check comes before any watt number.",
   "Only three listings in the search clearly state 220V output from a 12V input, so three picks are ranked. A 110V unit and a power-tool-battery inverter that appeared in the same results were left out as the wrong type."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

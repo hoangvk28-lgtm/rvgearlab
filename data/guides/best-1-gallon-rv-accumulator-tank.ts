@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true 1 gallon accumulator is bigger than most RV pump setups need, and the popular compact tanks run from 0.75 L to 1.0 L, so this shortlist sticks to those small pre-pressurized models. A larger tank smooths flow more, while a smaller one fits tight pump bays.",
   "Each tank was compared on stated volume, maximum pressure, port size and dimensions. Nominal volume is not usable water volume, and the air precharge has to be set against your pump's cut-in pressure, so check the pump before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BVK8lHbaL._SL500_.jpg";
 

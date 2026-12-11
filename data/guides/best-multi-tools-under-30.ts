@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ten more dollars over the $20 tier buys two things: a named steel with a decent hardness, and pliers that feel like pliers. Five tools here run from about $10 to $27, and three of the five name their steel or lock design in plain terms.",
   "Each tool was compared on steel, lock design, weight, pliers quality and extras. Because the bargain tier is covered in the $20 guide, this one asks what $24 or $27 genuinely adds, and the answer is mostly better steel and a lock on every accessory."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

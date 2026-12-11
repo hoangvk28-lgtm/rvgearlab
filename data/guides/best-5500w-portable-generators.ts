@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5500 watt label is a peak number, and the real question is running watts and which outlets you get. Four 5500W generators are compared here, from a budget dual-fuel unit to a hybrid with a detachable battery.",
   "Each was judged on rated watts, outlet layout, fuel and runtime, weight handling and safety. Gas generators make carbon monoxide, so all of them belong outdoors, far from tents and vents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

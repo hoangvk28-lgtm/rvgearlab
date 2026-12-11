@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable here means a stove you can forget about in the pack until dinner. These five cover the spread: an 85 gram folding burner, a classic ultralight canister stove, a pocket budget stove, a wood-burning flat-pack and a full cook set with pots included.",
   "The list is ordered by how much each one makes a trip easier to carry and cook for. Weight and folded size come from the listings, and every stove is for outdoor use only, never inside a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

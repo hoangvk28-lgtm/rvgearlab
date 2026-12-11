@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mummy cut keeps heat close, and at a low price the question is which cheap bag prints numbers you can trust. Five mummy bags sit under about $75 here, with stated ratings from 20 degrees F to comfort ranges near 50 degrees F.",
   "They are ranked on printed temperature figures, weight and pack size, fill and fit. Where a rating is missing or contradictory, that is noted as a buyer tip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

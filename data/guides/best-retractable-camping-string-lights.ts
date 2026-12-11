@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A retractable reel turns string lights from a tangle into a twist of the handle. The decision then moves to battery size, charging port and how many of the advertised modes you will ever use.",
   "Five reels made the list, from 32.8 ft strings with 2200mAh batteries to a 33 ft solar roll-up and a 10 meter 3000mAh model. They were compared on length, stated runtime, charging and winding speed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

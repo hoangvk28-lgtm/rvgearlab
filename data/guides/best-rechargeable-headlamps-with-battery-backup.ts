@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one listing here prints a true backup, a rechargeable cell that falls back to a three-AAA tray. The other three are nearest fits, chosen for large stated batteries, long runtimes or a power bank function that adds a second use for the stored charge.",
   "Each lamp was compared on how it recovers from a flat battery, stated capacity or runtime, modes, water rating and charging port. Where a listing says nothing about a fallback, the guide says so plainly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

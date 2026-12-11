@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 300W solar generator is a small battery box with an AC outlet and a folding panel, enough for phones, tablets, laptops and a few lights. It is not a fridge or heater machine, and the included panel is usually only 40W to 60W.",
   "Three kits made the list, all with a 300W AC rating and a bundled panel. They differ in battery size from 220Wh to 296Wh, panel wattage and how much each weighs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

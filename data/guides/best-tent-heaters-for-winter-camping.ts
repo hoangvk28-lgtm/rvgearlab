@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter camping heat comes in two very different forms: a wood stove that vents through a chimney, and small gas heaters that burn inside the shelter's air. The right choice depends on the tent you own, and on how much care you can bring to ventilation.",
   "We narrowed the field to heaters built for camping and compared them on fuel, heat output where stated, ignition and what the listing says about ventilation. Grow-tent and greenhouse electric heaters were left out because they are made for plants, not for people sleeping in a shelter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Glamping canvas tents are about living space: a tall center pole, a sewn-in groundsheet and room for a real bed. All three picks here are bell or yurt-style tents with a stove jack, sold for glamping stays rather than quick overnights.",
   "They were ranked on stated diameter and height, groundsheet design, ventilation and the finish named on the listing. Prices run from about 300 to 650 dollars, which is the real range for a cotton bell tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

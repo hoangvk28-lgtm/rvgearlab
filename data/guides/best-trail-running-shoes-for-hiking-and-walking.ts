@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Trail running shoes have quietly become the default footwear for many day hikers and long-distance walkers. They are lighter than boots, break in faster and dry quicker, which is why a good trail runner doubles as a walking shoe.",
   "This list leans toward cushion, outsole grip and all-day comfort rather than race-day speed. Picks are compared on midsole feel, lug depth, toe protection and how easily they work as an everyday walking shoe."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

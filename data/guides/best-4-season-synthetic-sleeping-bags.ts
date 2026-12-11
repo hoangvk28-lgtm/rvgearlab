@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true four-season synthetic bag has to hold up to winter nights and shrug off damp, which is exactly where synthetic fill earns its place. Few listings on Amazon back the label with a cold rating, so this guide separates the bags that state a real cold figure from those that only say 4 season in the title.",
   "Five bags are compared, from a 0F mummy to a warm-weather bag that mislabels itself. Check the comfort figure on each page, because a number marked limit or extreme describes survival, not a good night's sleep."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

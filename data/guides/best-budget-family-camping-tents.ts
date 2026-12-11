@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A budget family tent has to do three things: hold everyone, stay dry in a shower and go up without a fight. What you give up at this price is usually brand support, tougher poles and a high waterproof number.",
   "Four tents made the cut, all under $150. They are ranked by how much room and how many weather details each listing documents, and the notes say where corners are cut."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

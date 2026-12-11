@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-room inflatable tent gives a family a divider between sleeping areas, with the setup ease of air beams. Danny Walker compared these four on how each one makes its second room, because a removable curtain behaves very differently from a separate floor plan.",
   "Three large 8 to 12 person air tents and one 4 to 6 person tent make the list. Each was judged on what its listing says about room divisions, vents, heating options and awning space, with prices left out of the prose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

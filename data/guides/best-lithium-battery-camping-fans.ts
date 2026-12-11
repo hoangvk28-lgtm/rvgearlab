@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most rechargeable camping fans use lithium-based packs, yet few listings name the chemistry outright. This guide leads with the one fan that says lithium-ion and adds two rechargeable fans for comparison, and it says plainly where the chemistry goes unstated.",
   "The picks were compared on named battery type, capacity, runtime, build and weather rating. Few listings spell out the cell chemistry, so a buyer should confirm it with the maker."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

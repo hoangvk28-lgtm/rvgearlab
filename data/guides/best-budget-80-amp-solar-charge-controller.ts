@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That framing explains where the money goes in this price range. The units here share a common job, pushing up to 80 amps into the bank, and differ in how they handle high panel voltage, how they talk to a lithium battery, and whether a second unit can be added later. A budget 80 amp controller is a heavy piece of hardware at a light price, so the real cost often sits in the cabling, the fusing and the mounting rather than in the box itself, and that cost deserves a line in the plan.",
   "We ranked five listings that each state an 80 amp rating, including one honest PWM unit alongside the MPPT models so the technology choice stays visible. The ordering favors published input limits and expansion options over screen size or accessory ports. Pick by your bank voltage first and your array wattage second, and only then by the finish of the enclosure or the number of extras that come in the box. A listing that leaves a spec out is flagged in the cons so you know what to ask before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31CjB8kwRbL._SL500_.jpg";
 

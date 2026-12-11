@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings target a 4 person truck tent, and a standard bed tent will not sleep four. Only one stand-alone truck tent here carries a 4 person title, and its own bullets describe two adults.",
   "Two Napier link tents add room for up to four more sleepers on the ground when paired with a Napier truck tent, sold separately. Measure your bed and check your cab and bed configuration, and read each listing for what it really attaches to."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

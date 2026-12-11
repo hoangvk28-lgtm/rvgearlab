@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10-person cabin tent is rarely a ten-sleeper in practice. The label counts bodies packed shoulder to shoulder, so the useful numbers are the floor in feet, the queen air mattresses it fits and how many rooms you can carve out.",
   "Four tents were kept because each one states a 10-person rating on its own listing and backs it with a footprint and center height. Everything here is a straight-wall or near-straight-wall cabin, the shape that makes the most of vertical space."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

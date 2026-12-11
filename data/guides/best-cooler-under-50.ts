@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50 is enough for a good everyday cooler as long as you pick the right size. Big chests cost more, so the picks here cover small hard coolers, one soft bag and one 48 quart bargain.",
   "We compared stated ice life, capacity and construction. The Coleman Chiller 30 quart gives the clearest claim, and the others are best for shorter trips or specific jobs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

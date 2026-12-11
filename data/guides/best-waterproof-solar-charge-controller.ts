@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most controllers want a dry, ventilated spot, but a waterproof unit lets you mount it on a panel frame, a bumper box or an exposed bay where spray reaches it. This guide covers six IP-rated controllers from 8A to 20A, with notes on which ones give an actual IP number and which only say waterproof.",
   "This guide ranks on rated protection, capacity, battery coverage and mounting details such as cable length and holes. The units are small, so this guide also says clearly which array sizes they suit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qtEoFMKVL._SL500_.jpg";
 

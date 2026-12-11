@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good camping tent starts with the trip, not the brand. A solo hiker, a couple at a festival and a family at a lake each need a different size, weight and setup, so this list covers a range.",
   "Five tents are included, from a one-person backpacking tent to a four-person pop-up. They are ranked by how well each listing backs its size, rain rating and setup claims with real numbers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

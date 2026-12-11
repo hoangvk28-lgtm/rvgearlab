@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A kit is only as good as what is actually in the box, and trailer brake controller kits vary wildly. One entry here bundles a controller, harness and switch insert, while the rest are harness-only parts that complete an install you started elsewhere.",
   "The ordering below puts the one complete controller kit first, then the safety kit that does a different job, then harnesses grouped by vehicle brand. Each description says plainly what the box does and does not contain, so you can avoid ordering a harness expecting a controller."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413YmM+QvmL._SL500_.jpg";
 

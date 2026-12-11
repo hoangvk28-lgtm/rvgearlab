@@ -7,7 +7,7 @@ export const introParagraphs = [
   "AA battery fans keep camping simple: drop in fresh cells and the fan runs, with no charging cycle to plan. They suit campers who carry spare AAs for headlamps and lanterns and want a small clip-on fan for the tent or the picnic table.",
   "Five fans made the list, from 3-AA to 4-AA designs, several with USB as a backup. They were sorted by battery count, whether batteries are included, listed runtime, clamp size and extra features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

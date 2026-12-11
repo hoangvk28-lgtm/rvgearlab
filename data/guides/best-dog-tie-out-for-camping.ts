@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The two styles solve different problems. A stake-and-cable tie-out fixes one point and works anywhere the ground is firm, while a trolley system strings a line between two anchors, usually trees, and lets a ring slide along it. The tangle risk, the anchor you have available and the dog's weight decide which style is right.",
   "Cable length and rating are the numbers to read. Steel-core cable resists chewing, but it can kink, while rope and polyester lines are lighter and kinder to trees. None of these is meant to hold a dog without supervision, and the Amazon Basics listing says plainly not to leave a pet unattended when connected."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51zbUBx4ldL._SL500_.jpg";
 

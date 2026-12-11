@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The 12 volt units deserve a careful read of the amp figures. The AClengda lists 850 watts and a 60 to 70 amp current requirement, and the Sokaiso and the unbranded 12000 BTU unit list 800 watts, which at 12 volts works out to roughly 65 to 70 amps while the compressor runs. That is a heavy load on a single lead-acid battery and a real test even for a good lithium bank, so the practical question is how much battery capacity and what cable gauge you have. Answer that first and the shortlist narrows quickly.",
   "Truck campers vary widely, from a pop-up shell with a vent hole to a hard-sided cabover with a flat roof. Budget here means the least expensive route to cool air, which is why four of the six picks are split units that cost noticeably less than the rooftop alternatives. Each one is placed against a named neighbor so you can see exactly what the step up buys, whether that is a quieter evaporator, a variable-speed compressor or a heat pump. Read the power figures twice before ordering, since that is where most buyers go wrong."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41gceiM2LeL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fiberglass RV roof is a hard, glossy shell that coatings stick to only when it is cleaned, scuffed or primed as the maker directs. The practical splits are products built specifically for fiberglass, multi-surface liquid rubbers that list it among several roofs, and a silicone that skips primer.",
   "This guide ranks six on those points and says plainly where a listing gives little information. A coating will not repair cracked gelcoat or a delaminating roof, and it should not be applied over a wet or soft surface."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41kv1OF8lyL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 7-pin connector is the round-ish socket on the back of your tow vehicle that carries lights, ground, 12V power and the brake signal to the trailer. Three picks here use it as their install point, and three are cords or harness sets that live around it.",
   "The key question for every controller on this list is whether your vehicle's 7-pin socket supplies live 12V power, since a dead pin means a dead controller. Order follows how clearly each listing handles that, then how well the supporting parts are described, with 51180-style copies labeled as third-party."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/319qOS0RLDL._SL500_.jpg";
 

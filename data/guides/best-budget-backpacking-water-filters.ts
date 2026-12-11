@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Budget is relative with water filters, because a cheap filter that clogs after a season costs more than a good one. The three picks here run from a squeeze bottle near the bottom of the market to a hand pump that serves a group, and a premium pump that the maker backs for life.",
   "Each one filters bacteria and protozoa, according to its listing, and none claims virus removal. The comparison focuses on cost per liter, ease of use and what each listing actually documents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

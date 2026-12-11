@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A truck camper is a small box on a pickup bed with a small battery, little roof area and tight weight limits. That favors compact 12V air conditioners, but the category is full of listings that mix voltage wording, so the first job is confirming exactly what power each unit needs.",
   "The six picks include a rooftop heat pump with confusing voltage text, a rooftop 12V unit and four 12V split systems. Each is compared on stated BTU, current and power figures, mounting style and what the listing says about running with the engine off, treating all numbers as manufacturer claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hObg9Wm3L._SL500_.jpg";
 

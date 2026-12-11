@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is where a camp stove becomes a camp kitchen: two burners, 15,000 BTU single burners and full carry cases. Only five stoves clear the bar, and they differ on burner count, fuel and portability.",
   "The list runs from a $36 collapsible butane stove to a $73 two-burner. Moving up the price ladder adds output and a second burner, and the lower picks save space and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

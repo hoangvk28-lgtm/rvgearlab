@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 110W foldable panel is the sweet spot for a weekend: light enough to carry, big enough to top up a small power station in a long sunny day. The real differences are weight, folded size, and whether the cable set actually fits your station.",
   "Five panels were chosen after collapsing near-identical listings from the same brand. Each was compared on stated efficiency, weight and folded size, kickstand design, connectors and USB output, plus the waterproof rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

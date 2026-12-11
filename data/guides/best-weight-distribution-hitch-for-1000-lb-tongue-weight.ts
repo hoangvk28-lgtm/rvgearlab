@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1,000 lb tongue weight typically belongs to a loaded trailer of roughly 6,700 to 10,000 lb (10 to 15 percent). VEVOR and YATON both state 1,000 lb tongue weight and 10,000 lb GTW, RVGUARD and WFLNHB are 1,000 lb class, and Camco's Elite-S lists 1,200 lb in its text.",
   "One entry is a tongue weight scale, a measuring tool rather than a hitch, which helps confirm that the trailer actually loads near 1,000 lb."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uKUTDbFFL._SL500_.jpg";
 

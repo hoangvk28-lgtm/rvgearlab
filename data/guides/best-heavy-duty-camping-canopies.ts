@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy-duty is the label most pop-up canopies wear, so the useful question is what backs it up. Wind claims, fabric weight, frame coating and anchor gear are the specifics that separate a hardy canopy from a decorated one.",
   "Four canopies made this list, ordered by how much named evidence each listing gives for strength. Folding camp chairs that carry a small sunshade appear in search results for this term, and they were left out because they are seating, not shelter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

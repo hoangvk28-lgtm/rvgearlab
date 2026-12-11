@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Progressive Dynamics makes more RV converters than any other brand, and the part number tells you almost everything about lithium readiness. The newer 9300 series has a selectable charge mode for lithium, AGM and flooded batteries, while the older 4000 and 4600 series were designed around lead-acid charging and their listings never mention lithium at all. Picking the wrong series means a lithium battery that charges slowly, or stops short of full.",
   "We compared six converters sold under the Progressive Dynamics or Inteli-Power name, from the 30A PD9330V at $213 to the 80A PD9380V at $295, and we left out the many look-alike replacements that only mention the brand in their titles. The comparison focuses on what the listings actually state: the lithium charge voltage, whether the charger idles at a lower float, input watts and cost per amp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412G2-jbB1L._SL500_.jpg";
 

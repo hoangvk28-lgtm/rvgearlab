@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 600 lb tongue weight typically belongs to a loaded trailer of roughly 4,000 to 6,000 lb (10 to 15 percent). Blue Ox's BXW0650 and Eaz-Lift's Elite 600 are the closest stated matches, and the remaining four are rated 800 to 1,400 lb.",
   "Bars rated moderately above the load flex well, while bars far above it ride stiffly. Two listings give titles that differ from their text and are flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31eKyYW21GL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv surge protector with voltage monitor";
 export const introParagraphs = [
   "A voltage readout turns a surge protector from a black box into something you can read before the AC starts. The better screens also show current and kWh, so you see when a pedestal sags under load. We compared five models that put live numbers on an LED, covering both 30A and 50A rigs, and matched each to a specific kind of camper."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41gSH48ujYL._SL500_.jpg";
 

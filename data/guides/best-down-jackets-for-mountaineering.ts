@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mountaineering down jacket has to stay warm at altitude, shrug off wind and spindrift, and fit over layers and a helmet. Fill power, shell fabric and hood design matter more than a brand name.",
   "Three picks here are genuine alpine down jackets: the Rab Electron Pro, Pioneer Camp 800 Fill and Rab Microlight Alpine. The Eddie Bauer and fit space pair are lighter, general-use options and are flagged as partial fits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 budget reaches the heaters that matter most near a tent: propane units with an oxygen depletion sensor, a tilt switch and a tripod base. The money does not make a flame heater safe to sleep beside, though it does buy better shutoffs and more heat than the $50 tier.",
   "Five picks are worth buying. They are ordered by how much protection and usable warmth each adds, with the best-protected propane heater first and an electric option for powered sites last."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

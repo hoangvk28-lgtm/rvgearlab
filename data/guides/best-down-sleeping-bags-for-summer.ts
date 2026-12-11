@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Summer down means weight and packed size first and warmth second. The goal is a bag that handles cool dawns and alpine nights without the bulk of a winter bag, and down is the lightest way to do that.",
   "Only a handful of down listings suit warm-season use, so this guide covers four. Three are light, mild-weather bags, and the fourth, a 20F Kelty, is the nearest fit for hikers who camp high where summer nights still drop low."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

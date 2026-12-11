@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Backpackers need a panel that weighs a pound or two, not the 10 pound suitcase kits that fit car camping. Only two listings here fit the pack-sized USB class, so this guide compares a 28W panel with a stated weight against a 40W panel with a higher water rating.",
   "Both were compared on stated wattage, ports and per-port output, weight and folded size, water rating and the carry features each listing names. Panels this small charge phones, headlamps and power banks, not power stations."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Liquid rubber on an RV roof is usually a system, not a single can. The better listings pair a cleaner, a primer and the coating, and they say which roof types the system was built for.",
   "This list covers kits sized for 35 and 40 foot rigs, a quart for patch work and gallon-sized liquid rubber and silicone options. A coating only works on a sound roof, so soft decking and failed seams come first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41LQXB9MwVL._SL500_.jpg";
 

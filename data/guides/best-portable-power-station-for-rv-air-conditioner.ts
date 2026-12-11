@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Running a rooftop air conditioner from a portable power station is possible, but it is a limited-hours job, and the honest answer is not the one most listings imply. The method is simple: runtime in hours is roughly battery watt-hours divided by the air conditioner's running watts, then reduced for inverter losses. As an illustration only, a 2,048Wh station feeding a 1,000 watt running load lasts about 2 hours before losses. Your own number comes from the unit's nameplate, which you should read before buying anything.",
   "We compared six stations from $899.99 to $1,349 and sorted them by what matters for an air conditioner: usable capacity, AC output, whether there is a TT-30 outlet that takes an RV cord, surge handling, weight, and how quickly each recharges. Only one listing, Anker's, says its station runs most window and RV air conditioners. The others publish AC output and capacity, and you do the arithmetic against your own unit's start-up and running load."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415Ex6a1IZL._SL500_.jpg";
 

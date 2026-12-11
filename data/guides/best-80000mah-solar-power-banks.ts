@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Very few listings combine an 80000mAh capacity with a solar panel, so this is a three-product guide. Two Feidyns banks carry a small emergency panel, and the Volessence adds a 130W AC outlet and takes outside charging instead.",
   "Each bank was compared on stated capacity, output wattage, port count, built-in solar claims, water rating and carry rules. At about 296 watt-hours these units sit above common airline limits, so the guide flags that too."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

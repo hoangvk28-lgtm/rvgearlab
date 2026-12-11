@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Silicone is prized on RV roofs because it resists sun and ponding water, but it comes with a catch. Once silicone cures, most sealants and coatings will not stick to it, so the choice is nearly permanent.",
   "The picks here include 100 percent silicone products and non-silicone alternatives that appear in the same search. Each is judged by what the listing actually states, and the guide flags which products do not name silicone at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Z4YeJU0BL._SL500_.jpg";
 

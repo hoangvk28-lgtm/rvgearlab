@@ -7,7 +7,7 @@ export const introParagraphs = [
   "There is no single best RV cleaner, because an RV has at least three different dirt problems. Black streaks on the siding need a streak remover, vinyl awnings need a fabric-safe cleaner, and routine road film needs a pH-balanced wash that leaves wax alone.",
   "This hub explains those three subtypes, ranks six products across them, and points out what each is not for. Pick by the surface and stain first, then by dilution, residue and how much scrubbing the listing says to expect."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31TVEhrRJCL._SL500_.jpg";
 

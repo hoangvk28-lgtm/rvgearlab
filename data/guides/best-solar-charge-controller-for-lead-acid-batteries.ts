@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Flooded, AGM and gel batteries each want slightly different absorption and float voltages, and flooded banks may also need an equalization stage. This guide looks at six controllers that suit lead-acid use, from a Bluetooth-equipped 30A unit to compact 8A and 10A models for small panels.",
   "This guide favors listings that describe multi-stage charging and name lead-acid types, and this guide flags units that are lead-acid only so lithium owners know to look elsewhere. Where a listing does not mention temperature compensation, this guide recommends checking the battery maker's guidance."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415I8KTKnXL._SL500_.jpg";
 

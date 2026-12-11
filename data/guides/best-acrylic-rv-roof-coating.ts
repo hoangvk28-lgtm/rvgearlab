@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Acrylic roof coatings are water-based, easy to clean up and widely used on RV roofs, yet the label rarely tells you how thick to apply or what the roof must be primed with. A coating that suits EPDM may be wrong for fiberglass, so the substrate on the listing matters more than the brand.",
   "This list sorts acrylic and acrylic-adjacent coatings by how clearly each listing names its roof type, coverage rate and system parts. A coating only maintains a sound roof, so soft decking or failed seams need repair first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QM7OV4XXL._SL500_.jpg";
 

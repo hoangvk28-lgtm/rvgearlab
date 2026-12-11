@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few Amazon listings name iodine as the active ingredient, so this guide is honest about what is actually on offer. Potable Aqua is the long-running tablet people associate with iodine, and two chlorine-based tablets cover buyers who want to avoid the iodine taste.",
   "Only three products qualify, so each is explained by dose, wait time and what the listing says it targets. Tablets are a backup treatment for clear water, and they need full contact time before you drink."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

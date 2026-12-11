@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Zero-G is a brand, and the name has become shorthand for a lightweight, kink-free hose that does not fight you at the inlet. This page covers the original zero-G alongside RV-labeled hoses that chase the same goal.",
   "The ranking turns on weight, flexibility and storage, then on drinking water wording. Only one product here carries the zero-G name, and the others are comparable alternatives with their own specs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41w98igSnWL._SL500_.jpg";
 

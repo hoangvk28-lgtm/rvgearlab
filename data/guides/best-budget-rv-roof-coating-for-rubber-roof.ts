@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why the picks here include kits and companion products alongside plain coatings. A kit that bundles the roof coating, an EPDM primer, a cleaner and lap sealant costs more up front and removes every compatibility guess from the job.",
   "Each pick was judged on whether it names EPDM, what primer or activator it expects and how the size fits a roof. The Liquid Rubber 30 foot kit is the most expensive pick, the BEEST kit sits just below it, and the Liquid Rubber quart is the cheapest way in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ipdKAjnrL._SL500_.jpg";
 

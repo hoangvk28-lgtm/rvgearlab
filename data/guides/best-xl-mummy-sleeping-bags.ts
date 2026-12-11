@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Extra-long mummy bags are rare, because the taper that makes a mummy warm also makes it hard to scale up. Two product lines on Amazon do it clearly: the ALPS Mountaineering Blaze in 86 x 36 inches and the TETON Celsius in XL and XXL cuts.",
   "Both are 0F-class synthetic bags aimed at cold-weather camping. The TETON line comes in several sizes and ratings, so this guide treats it as one pick and points to the variants in the FAQ."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

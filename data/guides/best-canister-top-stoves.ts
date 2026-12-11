@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A canister top stove screws straight onto the fuel canister, so the burner sits on top and the whole setup is as small as a soda can. It is the classic backpacking design, and most listings use the term loosely.",
   "Only two listings genuinely describe a stove that mounts on a threaded canister, so this is a short comparison. Use both outdoors only and keep the canister out of the tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Electric tankless water heaters need serious power, often 3,000 watts or more, and that changes whether they fit an RV. A 4.5 kilowatt unit can need a 40 amp breaker and 10 gauge wire, so many cannot run from a standard RV outlet.",
   "The five picks include three propane tankless units from the same search and two electric point-of-use heaters. Flow rates are only meaningful with the inlet and outlet temperatures, so read the stated temperature rise before you trust a GPM figure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21FF6-gTMcL._SL500_.jpg";
 

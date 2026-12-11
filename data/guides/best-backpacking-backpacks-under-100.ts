@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, a backpacking pack means big volume and basic padding, not the suspension of a premium frame pack. Every pick here sits well below the ceiling, so the choice is about capacity, fabric and how much stuff you plan to carry.",
   "Four of the five are expandable MOLLE-style rucksacks and one is a conventional 50L trekking pack. They are ordered by how clearly each listing describes sleeping-bag space, straps and fabric."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

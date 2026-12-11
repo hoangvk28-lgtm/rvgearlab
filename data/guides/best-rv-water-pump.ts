@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV fresh water pump is a flow, pressure and fit decision, and the numbers are not additive. A higher GPM does not mean better pressure, and a 55 PSI pump can overstress older fixtures that were built for lower pressure.",
   "This hub explains the real spec choices and ranks six pumps, from direct replacements for popular models to higher-flow options. Confirm your plumbing's pressure tolerance first, then match port size, amp draw and any named replacement model."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RexXi4k5L._SL500_.jpg";
 

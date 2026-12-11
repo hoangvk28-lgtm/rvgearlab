@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cheap RV TPMS is only a bargain if it reads high enough and reaches far enough. This guide looks at what a low price actually buys on a travel trailer, and where the corners get cut.",
   "We compared kits on cost per tire, stated PSI ceiling, power source and quoted signal range, then ordered them from best value to the one step-up pick that costs several times more."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vg7yqG05L._SL500_.jpg";
 

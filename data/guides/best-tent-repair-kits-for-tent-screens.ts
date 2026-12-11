@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tent screen is fine mesh, so the repair has to be mesh too, and the patch must not block air or let insects through. A nylon fabric tape would plug the hole but would also close off the vent.",
   "Three mesh patch kits qualify: two 20-piece round sets and one small four-patch pack. They differ in count, diameter and whether the listing names no-see-um mesh."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

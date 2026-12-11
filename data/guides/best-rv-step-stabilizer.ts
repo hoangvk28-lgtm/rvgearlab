@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Stabilizers fall into two families. Bracket kits with adjustable dual legs attach to the step assembly and fold under it, while screw-type braces sit directly beneath the step and spin up until they touch. The two groups suit different campsites, and the height ranges on each listing decide whether the unit will actually reach your ground.",
   "The six picks below were ranked by adjustability and how securely each ties into common step assemblies. Everything here is a steadying device for the entry step and not a lifting jack, so none of these should be used to raise or level the RV itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31xiEnF4uwL._SL500_.jpg";
 

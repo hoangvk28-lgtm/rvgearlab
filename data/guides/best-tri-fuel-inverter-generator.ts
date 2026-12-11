@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tri-fuel inverter generator is really one engine with three different power ratings. The big number in the title belongs to gasoline, and the same machine gives up roughly 8 to 10 percent on propane and roughly 19 to 20 percent on natural gas, according to the rating lines on the listings below. That means a \"9000 watt\" tri-fuel unit is closer to 6,500 running watts on a home gas line, and that gap decides whether a central air conditioner starts or trips the breaker.",
   "We compared six tri-fuel inverter models from $1,399 to $2,099.00 on what their listings publish: running watts for each of the three fuels, the outlets that matter for a transfer switch, hose kits, remote and automatic start, and the tank and runtime claims. The goal is to show who actually benefits from a natural gas connection, and who is paying a premium for a fuel they will never plug in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51k+u1pCt9L._SL500_.jpg";
 

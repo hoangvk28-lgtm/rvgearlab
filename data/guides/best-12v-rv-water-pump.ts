@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12 volt water pump is the standard way an RV gets pressure from its fresh tank. The label lists flow in gallons per minute and a shut-off pressure, and the right pump matches both your fixtures and your plumbing's rating.",
   "The six picks run from 3 to 7.5 GPM and 45 to 70 PSI. Never choose by PSI alone, check what your RV maker allows, and measure pressure with a gauge when water is flowing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41PHHA9AoRL._SL500_.jpg";
 

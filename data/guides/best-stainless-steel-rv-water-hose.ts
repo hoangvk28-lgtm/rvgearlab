@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Stainless steel shows up on RV water hoses in three places: strain relief ends, braided metal outer layers and fittings. It does not make a hose potable, and it changes how a hose behaves at the inlet.",
   "This list ranks picks by where the steel sits, how long the hose is, and what the listing says about drinking water. Short connectors and full fill hoses are separate jobs, so the guide treats them that way."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41mpqP2KpjL._SL500_.jpg";
 

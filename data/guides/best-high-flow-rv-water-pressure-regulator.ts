@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pressure protection is easy; keeping the shower strong while you do it is the hard part. A regulator with a narrow passage can drop pressure to a safe number and still leave you with a trickle, which is why high-flow designs exist.",
   "These six are sorted by how they handle flow rather than by gauge or looks. Some publish a real flow figure, others only say Hi-Flow, and the difference is spelled out for each so you can weigh the claim."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TuXFs4PRL._SL500_.jpg";
 

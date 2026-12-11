@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars buys a soft cooler, not an ice chest, and the five picks here run from about $15 to $20 in capacities of 30 to 45 cans. The real choices are backpack or shoulder bag, one compartment or two, and how many cans you need to carry.",
   "None of these is a multi-day cooler, so think of them as day-trip and car-camp helpers for drinks, lunch and a night of food. The notes explain what you gain moving toward the cap and which corners get cut at the bottom."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

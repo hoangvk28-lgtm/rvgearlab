@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Glamping dome tents care more about the view and the feel of the space than the weight on your back. Danny Walker ranked these by how much headroom, daylight and weather protection the listing describes, since a campsite you stay at for days lets you trade portability for comfort.",
   "Three clear bubble domes and one family dome carry the list. The bubbles are mostly for stargazing, patios and lounging, so each pick notes where its design is strongest and where a standard tent still does the job better."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

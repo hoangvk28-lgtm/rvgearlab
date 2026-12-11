@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The first decision is whether you want a shelter alone or a complete kit. A tent-only pod suits campers who already own a bucket toilet or use a campground facility at night, while a kit adds a folding toilet, waste bags and gel packs so the shelter is ready to use as a bathroom on arrival. Interior size, fabric opacity and how well the pod anchors in wind decide how well either option works. Pick the shelter that matches your packing space, since pods and kits fold quite differently.",
   "We compared the five on what is in the box, interior size, fabric, ventilation, anchoring and the load rating where one is stated. The list opens with the most complete kits and ends with the tent-only pods."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/416vzsURVAL._SL500_.jpg";
 

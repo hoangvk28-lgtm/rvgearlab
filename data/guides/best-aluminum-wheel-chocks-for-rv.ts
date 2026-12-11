@@ -10,7 +10,7 @@ export const introParagraphs = [
   "A detail that trips up many shoppers is how the listings are sold. The Outus comes as a pair, while the Buyers chocks and the Speedway stop are listed individually, so a single order may not give you two. That changes the real cost of the cheaper options, and it is why the table of picks below calls out quantity along with price.",
   "Aluminum is not perfect for every setting. On wet, smooth concrete a metal chock can slide more easily than a rubber one, which grips by flexing against the surface, so the tooth pattern on the base matters. For mixed conditions many owners carry an aluminum pair for everyday use and keep a pair of rubber chocks as backup. Weight also matters for how you use them: a chock you can grab with one hand is a chock you actually set every time, which is the real safety benefit of a lighter material. The sections that follow explain when aluminum is the right call and which of these five is the best match for your trailer, your tire size and your usual parking surfaces."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ct+7WHM3L._SL500_.jpg";
 

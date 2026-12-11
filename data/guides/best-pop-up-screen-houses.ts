@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A pop-up screen house trades the stake-and-pole assembly of a classic screen room for a frame that opens in seconds. The compromise is usually wind handling, so setup speed has to be weighed against guy lines, stakes and frame materials.",
   "Six pop-ups are compared here on stated footprint, packed size, mesh type and the anchoring kit in the box. Most are 10 by 10 ft, with a larger rectangle and a small 6 by 6 ft model rounding out the field."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

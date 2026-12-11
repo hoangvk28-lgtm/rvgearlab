@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing here is sold as a 1 person truck tent. The smallest truck bed tents are sold for 2 people, and a solo camper simply gets more room for gear.",
   "So this guide is built on fit and footprint. Measure your bed and check your cab and bed configuration, then choose from the smaller-bed tents and one long-bed option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

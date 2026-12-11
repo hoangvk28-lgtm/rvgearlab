@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six boards here fall into three types. Bamboo boards are knife friendly and look good enough to serve cheese on, plastic polypropylene boards are dishwasher safe and light, and two folding designs save space or add a colander. Sizes range from about 11 by 8 inches to a 14 inch plastic board, so counter space will decide as much as taste.",
   "We evaluated each listing for material, dimensions, folding features, grip and cleaning notes. We then matched the boards to campers who prep in an RV, at a campsite or in a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31mNc6x+aRL._SL500_.jpg";
 

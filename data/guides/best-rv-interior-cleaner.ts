@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV interior cleaning means fabric cushions, vinyl dinette seats, laminate counters, plastic trim and a tight bathroom, often in a closed space. The deciding factors are the surface list on the label, whether the product leaves residue, and whether it adds a UV protectant.",
   "Only the Prosol Works product is labeled for RV interiors. The Chemical Guys, Griot's and Rain-X picks are car-interior products that work on similar materials, and the Camco pick is an exterior awning cleaner that is a poor fit, which its entry says directly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41P9tjektaL._SL500_.jpg";
 

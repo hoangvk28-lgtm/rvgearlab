@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Spray-on wash and wax products trade a bucket and mitt for a spray bottle or foam cannon, which suits a big RV and a short stop. The six picks include foam-cannon ceramic wax, waterless wash sprays and a marine and RV spray wax.",
   "Each is compared on how it is applied, what it names for surfaces and whether it needs water. A spray product speeds the job, but it protects less than a full wash and wax."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41sYQ39X8mL._SL500_.jpg";
 

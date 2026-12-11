@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot-weather trail shirts live or die on airflow. The best ones shade your arms, move sweat off skin and still give you a place for sunglasses and a phone.",
   "These picks run from vented fishing-style button-ups to rash guard hoodies and a bargain athletic shirt. Each was compared on sun rating, ventilation, pocket setup and how well it handles long hot climbs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

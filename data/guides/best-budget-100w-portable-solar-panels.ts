@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Knowing that changes how to shop. At 100W, the ports on the panel and the weight you carry matter at least as much as the headline number, because the realistic jobs are charging a laptop through USB-C, topping up a small power station and keeping gadgets alive on the trail. A panel with a 60W USB-C port and a four-pound body does those jobs better than a bulkier panel with a bare DC lead. That is also why a lighter panel with better ports often beats a bulkier panel with the same label.",
   "This guide ranks six budget 100W panels by those practical jobs: USB-C power delivery, folded size and weight, the adapter set in the box and the electrical specs you need to match a station. One rigid panel is included for owners who will bolt the panel down instead of carrying it, and each entry names its sweet spot plainly. Everything is judged from the stated specs in each listing, and we do not print prices because they change daily. The aim is a guide you can read in one sitting and shop from."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510QacHWs4L._SL500_.jpg";
 

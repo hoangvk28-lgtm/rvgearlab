@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2500 watt generator is really a 1900 to 2000 watt generator for anything that runs longer than a few seconds. The 2500 is the starting or surge figure, and every unit here lists 1900W or 2000W rated output. That difference decides whether it handles a small rooftop air conditioner, because the number that matters is the air conditioner's startup draw, printed on its nameplate, compared against the generator's surge and rated watts.",
   "We compared six inverter generators priced from $300 to $371 on rated versus surge watts, outlets and whether an RV-style receptacle is listed, noise at the stated load and distance, runtime at the stated load, carbon monoxide shutoff, weight and warranty. The listings do not use the same noise or runtime test conditions, and we flag where that makes a direct comparison unfair."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410jTuyTbvL._SL500_.jpg";
 

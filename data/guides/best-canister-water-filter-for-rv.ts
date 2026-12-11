@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A canister filter is a plastic housing that holds a standard cartridge, so the real long-term cost is cartridges and how easy they are to swap. The housing you buy matters less than the cartridge size it accepts.",
   "This list mixes complete housings with the cartridges and tool you will need later, because that is how a canister setup actually gets built. Most use the common 10 inch cartridge format."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411bAfXiPrL._SL500_.jpg";
 

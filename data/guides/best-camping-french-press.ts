@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover a lot of ground. There is a stovetop-safe stainless press, an insulated single-serve travel press, an AeroPress that presses with air instead of a plunger, a lightweight aluminum pot with a press, a silicone press sized for Jetboil cups and a glass carafe. The right one depends mostly on whether you brew on a fire, a stove or a pot of hot water poured from a kettle.",
   "We evaluated each listing for body material, volume, how the filter works, what heat source the listing names and how the pieces pack. We then grouped the picks by the type of camper they suit, from solo backpackers to groups sharing a morning pot."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/419QW9SMx4L._SL500_.jpg";
 

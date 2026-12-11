@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A truck bed tent that sleeps three is a squeeze, since the bed itself sets the floor width. These five are sold for 2 to 3 people, and the listing text decides how honest that claim is.",
   "Measure your bed and check your cab and bed configuration before picking a range. The five cover short, standard and long beds, with pole, pop-out and inflatable frames, so setup style matters as much as size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

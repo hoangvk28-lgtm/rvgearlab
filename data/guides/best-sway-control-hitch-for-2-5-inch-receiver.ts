@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most sway control hitches are made for 2 inch receivers, so owners of a 2-1/2 inch receiver have fewer choices. This guide gathers six that state a 2-1/2 inch or 2.5 inch shank.",
   "They are ranked by stated capacity, drop clarity, and how easily they hook up. Where a listing leaves a rating out, we say so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+4rScA1wL._SL500_.jpg";
 

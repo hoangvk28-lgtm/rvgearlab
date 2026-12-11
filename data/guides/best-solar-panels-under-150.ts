@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 budget finally buys a full 200W panel, with a few flexible, foldable and portable alternatives for situations where a rigid panel does not work. The five picks cost from about $88 to $150.",
   "Which one is right depends on where it goes: a curved roof, a flat roof, a campsite or a specific power station. The notes below match each pick to the job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

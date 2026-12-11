@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No space heater is safe to leave unattended in an RV, so the useful question is which listings name the most protections: tip-over shutoff, overheat shutoff, a certification mark, a safety plug and flame-retardant housing. Fuel matters too, because an electric heater adds no combustion gases to a small cabin, which is why every pick here is electric.",
   "This guide ranks four heaters on those named protections and on fit for an RV, and every pick is an electric 120V unit. None of these listings claims a heater is safe while you sleep."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517iqynnpQL._SL500_.jpg";
 

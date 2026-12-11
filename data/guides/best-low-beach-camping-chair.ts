@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this guide treats seat height as the main spec. The picks range from a chair only 5 inches off the ground to a chair with a more generous seat, and we compared capacity, frame feet and weight alongside. Mesh backs, wide feet and a light carry matter more at the beach than a stack of extras.",
   "We evaluated each listing for how it behaves on soft ground and how easy it is to carry across a parking lot. Capacity runs from 200 to 300 lb where stated, so we noted which suit larger adults and which suit lighter users."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hilZzFa-L._SL500_.jpg";
 

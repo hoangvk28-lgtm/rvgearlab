@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Holders come in four shapes: bolt-on wall cups, drop-in inserts that sit in a drilled hole, fold-away arms that stow flat, and foam trays for the moving coach. Which style fits depends mostly on how big your cups are and whether you are willing to drill, so the list is organised around those two decisions.",
   "Each holder was evaluated by comparing its stated opening diameter and adjustment range with the bottles and tumblers common in RVs, then by how it mounts, how it handles drainage and whether it works while the rig is moving."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31t+vPKDTlL._SL500_.jpg";
 

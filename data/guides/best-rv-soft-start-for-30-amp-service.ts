@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On 30-amp service the limit is the breaker, and an air conditioner's startup surge is what trips it. This guide ranks soft starts by what they let a 30-amp RV do: start one or two air conditioners, share a circuit with a microwave, or run from a small generator.",
   "The picks split into plug-and-play boxes and cheaper kits, so the comparison covers install effort, BTU limits and how each listing describes inrush reduction. None of the claims here replace the data plate on your air conditioner, which tells you the real starting current."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41tpKjscFUL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few foldable panels are sold at exactly 160W, and most of them come from station makers, so this list is short and honest about it. A 160W panel suits mid-size stations that accept 150W or more of solar input, where a 100W panel would take two full days to refill them.",
   "Five listings fit: two EcoFlow panels, a ZOUPW two-panel set sold as 2 x 160W, an ALLPOWERS panel and a 150W DOKIO kit as the nearest budget fit. They were compared on weight, folded size, waterproofing and which stations they connect to."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

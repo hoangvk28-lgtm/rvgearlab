@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A swim sun shirt has a different job from a hiking layer. It sits wet against your skin, gets pulled on and off over a damp torso, and has to dry fast once you climb out of the water.",
   "This list starts from that wet-use point of view. Each of the six men's UPF 50+ shirts was compared on seams, stretch, hood or crew neck, and how clearly the listing names swimming, surfing or other water use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

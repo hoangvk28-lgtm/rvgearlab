@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings target exactly 80W in a foldable format, and the two that do split cleanly by what they charge. One is a multi-port panel with a real folded size and warranty, and the other is a low-cost dual USB panel with a built-in regulator.",
   "They were compared on stated wattage, output types, weight and folded size, weather rating, and the accessories in the box. A short list is the honest result, so each pick is described in detail."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

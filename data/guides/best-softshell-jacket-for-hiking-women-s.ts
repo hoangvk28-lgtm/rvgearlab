@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hiking in a softshell is about balance: enough wind and water protection to handle a ridge, enough stretch to climb, and low enough weight to forget you are wearing it. A women's cut adds another question, which is whether the jacket moves without riding up.",
   "Six women's softshells are ranked here by hiking use, including weight where the listing gives it, hood design, pocket placement and weather claims. Most are fleece lined, so the lighter hybrid and unlined options are noted."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

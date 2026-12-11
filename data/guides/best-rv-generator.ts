@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most trailers are wired for 30 amp service, and 30 amps at 120 volts is 3,600 watts, so a generator bigger than about 4,000 watts cannot push more than 3,600 of it through a single TT-30 plug. That fact reshapes the shopping question: the useful number is not the biggest watt label but how many rated watts you get on the fuel you will actually burn, whether the output is clean enough for electronics, and whether the plug on the panel is the one your trailer cord expects. Starting watts, quoted in large type on most listings, only last a few seconds.",
   "We compared six RV-ready generators from $369.99 to $798, all of which list a 30A outlet, with attention to rated watts per fuel, runtime figures, noise and weight where the listing states them. This is the hub page, so each pick below says who should buy it and who should skip it, and the narrower guides on this site cover specific wattage classes in more depth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Ja7YiNicL._SL500_.jpg";
 

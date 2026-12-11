@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Chopping firewood is about repetition. You will swing hundreds of times a day, so handle length, shock absorption and balance matter as much as the steel.",
   "The six axes below cover tall-user splitters, forged hickory axes, an all-steel Estwing and a light 15 inch hatchet. They are ordered by how well each one handles a pile of firewood."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

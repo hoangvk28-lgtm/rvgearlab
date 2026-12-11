@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleeping in a hammock works by lying on a diagonal, which flattens the bed and gets your spine out of a banana curve. Wide fabric and a long length matter more than any other feature.",
   "These five are ordered by how well the listing supports flat, wide sleeping. Weight and packed size come after, since a side sleeper's priority is comfort."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

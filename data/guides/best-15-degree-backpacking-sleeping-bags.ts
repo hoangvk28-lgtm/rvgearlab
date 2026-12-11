@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 15 degree bag is the all-rounder for three-season trips that sometimes drop below freezing. Few listings state 15 degrees F exactly, so this list includes the closest ratings from 5 to 20 degrees and says which is which.",
   "The comparison weighs stated temperature ratings, fill power and weight, packed size and shape. Two NEMO listings that differ only by width are treated as one product."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

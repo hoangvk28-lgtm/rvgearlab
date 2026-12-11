@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12-person tent is almost never twelve people in comfort. The label usually counts sleeping bags laid shoulder to shoulder, so air mattresses and floor feet tell you far more about how many people actually fit.",
   "Four tents stay here, each listed for 12 people or 10 to 12 on its own page. The CAMPROS tent appears under three listings and counts once, and each pick is sorted by floor area, headroom and how it handles weather."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

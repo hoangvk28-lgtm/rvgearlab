@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most RV water filters do not deal with bacteria at all. Carbon and sediment filters improve taste and catch grit, but making water microbiologically safe takes a UV step, a 0.2 micron or finer absolute membrane, or a product sold with a purifier claim.",
   "So this list is ranked by how openly each listing addresses bacteria. The top picks name a bacteria or pathogen claim, the lower ones are included as honest taste and sediment filters you can pair with a UV or boil step."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hrQxoprdL._SL500_.jpg";
 

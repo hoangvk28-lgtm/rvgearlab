@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Chloramine is harder for ordinary carbon to handle than chlorine, so the useful RV filters for it use catalytic carbon or a dedicated media. This list favors products that name chloramine in their own text.",
   "Picks were ranked on how directly the listing names chloramine, the media used, the stated capacity and flow, and whether the unit is a hose filter or a cartridge system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41DamPh01VL._SL500_.jpg";
 

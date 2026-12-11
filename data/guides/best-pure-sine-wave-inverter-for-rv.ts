@@ -6,7 +6,7 @@ export const mainKeyword = "best pure sine wave inverter for rv";
 export const introParagraphs = [
   "Pure sine wave output is what keeps microwaves, CPAP machines and laptop bricks happy, but it costs more than modified sine, and the real tradeoffs sit in the wiring. A 3000W unit at 12V can pull roughly 270A at full load, which means cable gauge and battery bank size decide whether the nameplate means anything. We ranked six pure sine units by who should buy each and who should skip it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31BlRic066L._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best compact rv inverter";
 export const introParagraphs = [
   "Compact in an RV inverter means small enough to mount in a tight bay and sized for what you really run. The three picks here range from 300W to 1000W, and all are pure sine wave, which matters for laptop chargers and CPAP machines. The tradeoff is simple: more watts and a transfer switch cost money and space, while a 300W plug-in unit is cheap but limited."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316nnunNO9L._SL500_.jpg";
 

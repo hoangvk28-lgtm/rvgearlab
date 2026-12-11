@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Dry-run protection matters when the fresh tank empties mid-shower or while winterizing, because a pump spinning without water overheats. Four pumps here state some form of it, and the mechanism differs from electronic shut-off to thermal cut-out.",
   "The order follows how specifically each listing describes the protection, then flow, voltage and fit. Protection claims are only counted when the listing names them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41SpjQURZJL._SL500_.jpg";
 

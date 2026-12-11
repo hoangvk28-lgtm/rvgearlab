@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True liquid-fuel multi-fuel stoves are not on this list. The dual fuel stoves here run on butane canisters or on 1 lb propane with an adapter, which makes them flexible for road-trip hikes and short backpacking trips more than for long carries.",
   "Four stoves are compared by power, adapter setup and wind control. Because every one is bulkier than a pure ultralight burner, the question is whether the fuel flexibility earns its extra bulk on your route."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

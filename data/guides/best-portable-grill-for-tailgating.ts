@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tailgating is about speed. You pull into a lot, unload, light up and want food on the grate before the game, so setup time and a lid that locks for the drive home matter more than anything fancy.",
   "These four split into gas and charcoal. We compared stated BTUs, grate area, weight and how each one carries, and picked a spread from a wheeled three-burner to a 4 lb charcoal grill you can hold in one hand."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -6,7 +6,7 @@ export const mainKeyword = "best wfco converter replacement for lithium batterie
 export const introParagraphs = [
   "Swapping an old WFCO converter for a lithium friendly one is not just a plug in job. The old unit was tuned for lead acid, and a lithium bank needs the right absorption voltage, a clean float stage and a charger that does not choke on a low campground voltage. Four options are compared here, two genuine WFCO Auto-Detect decks and two WF-8955 style replacements with a lead acid and lithium switch, with notes on amps, fit and what the listings leave unstated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41nGDrUMDZL._SL500_.jpg";
 

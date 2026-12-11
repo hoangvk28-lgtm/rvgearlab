@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars brings in name-brand propane heaters, a butane model with a warming shelf and a battery-powered heater. These options trade raw output for safety features and runtime, and only one is aimed at tent use at all.",
   "Five picks make the cut. They are ordered by overall usefulness for cold-weather camping, and each entry says plainly where flame and ventilation rules apply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

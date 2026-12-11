@@ -7,7 +7,7 @@ export const introParagraphs = [
   "PVC roof membranes are welded and slick, and a sealant that is not meant for them may bond poorly. The label should name PVC, and the sealant type should match the joint.",
   "The five picks are compared on whether the listing names PVC, whether the sealant levels or holds its shape, and the pack count. Self-leveling products suit horizontal joints only, and silicone-based sealants should not be assumed to accept coatings later."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KPb724qVL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Wired systems send video over a cable, so there is no lag and no interference, but the cable has to be routed the full length of the rig. Wireless systems are far easier to install and work well on short or medium trailers, while long rigs and metal bodies can weaken the signal. Each side of that choice has picks below, along with the monitor size, night vision and recording features that make a daily difference.",
   "This guide covers six complete camera and monitor kits, ordered by how well they handle the wired versus wireless tradeoff for general RV use. Check the stated range against your truck plus trailer length before you buy, and confirm whether the link is digital, since digital links hold up better than analog."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51hFvxogJTL._SL500_.jpg";
 

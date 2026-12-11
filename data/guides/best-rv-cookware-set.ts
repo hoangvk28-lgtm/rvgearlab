@@ -8,7 +8,7 @@ export const introParagraphs = [
   "All six sets here use removable handles and non stick surfaces, and they range from a full 21 piece kitchen in a box to a lean 10 or 12 piece set aimed at two people. The differences that decide a purchase are how small the stack gets, how many pieces you actually need, whether the base is induction ready for an induction cooktop or inverter powered hot plate, and how secure the handle feels when it locks on a pan full of food.",
   "The picks were compared on exactly those points, with nesting footprint and cabinet height at the top of the list. A set that nests to a size you can store is worth more than extra lids and spatulas that will not fit anywhere."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TKFYXm3KL._SL500_.jpg";
 

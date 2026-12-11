@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This list sticks to steps that serve as the primary way in and out of a trailer or fifth wheel, whether that means a fixed assembly mounted at the threshold or a portable folding stair that sets up at the door. Picks are ordered by how complete a solution they are, from the legged four-tread unit that replaces a whole factory entry down to the single step that simply adds a tread where one is missing.",
   "Rise, tread width, weight rating and how the unit stows are the four specs that separate these picks. Measuring from the door threshold to the ground and then to the nearest storage space inside the doorway answers most of the buying question before you ever compare brands."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414tZR+OIoL._SL500_.jpg";
 

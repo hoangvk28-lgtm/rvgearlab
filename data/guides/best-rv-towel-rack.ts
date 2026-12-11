@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for mount method, stated capacity, material and whether tools are needed. In an RV the mounting surface matters most, since thin walls, cabinet doors and fiberglass each accept different hardware.",
   "It is worth deciding where wet towels will dry, because a rack that keeps them bunched together never dries them. Spread-out hooks and open tiers let air reach each towel, which cuts down on the musty smell that builds up in a closed camper."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Cw2SbXAkL._SL500_.jpg";
 

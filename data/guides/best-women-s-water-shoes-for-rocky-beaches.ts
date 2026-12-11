@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rocky beaches punish thin water socks. Slick wet stone, barnacles, shell edges and gravel call for a grippy rubber sole and enough toe room that your forefoot is not pushed into every ridge.",
   "Five water shoes made the list because their listings speak to rock, gravel or sharp-object protection. They range from a drainage-hole shoe with arch support to simple slip-on aqua socks, and each is compared on sole, grip and fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

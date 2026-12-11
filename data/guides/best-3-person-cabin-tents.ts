@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3-person cabin tent trades a dome's sloping walls for a box shape, which gives standing room along the edges. Listings rarely call a tent '3 person' outright, so the picks here are rated 3 to 4 or 4 and are judged on how three sleepers actually fit.",
   "We compared floor size, center height, fabric rating and ventilation on three straight-wall tents. All three are partial fits, since the closest matches on the market are sold as 4-person tents, and their listings say how many fit with gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

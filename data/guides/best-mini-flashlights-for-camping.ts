@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mini flashlight earns its place by being in your pocket when the tent zipper fails or a kid needs to find the bathroom. Five distinct options are compared here, split between AAA multi-packs and zoomable pocket lights.",
   "They were judged on power source, beam control, listed size or weight, and what comes in the box. Mini lights suit camp tasks and short walks, not long trail scans."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

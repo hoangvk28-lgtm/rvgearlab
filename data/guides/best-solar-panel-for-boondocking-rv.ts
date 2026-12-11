@@ -6,7 +6,7 @@ export const mainKeyword = "best solar panel for boondocking rv";
 export const introParagraphs = [
   "Boondocking changes the math: you cannot plug in when the battery runs low, so solar has to cover a full 24-hour load. A 60Ah daily draw at 12V is about 720Wh, and a single 200W panel yields roughly 600 to 1,400Wh depending on sun hours. We compared four setups from a $94.77 foldable panel to a $2,199.99 kit with a 3840Wh battery."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411MiO-ID8L._SL500_.jpg";
 

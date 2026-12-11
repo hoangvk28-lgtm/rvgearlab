@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A marathon asks a bottle to do three things: hold enough, refill fast at aid stations and carry without cramping a hand. The right answer depends on whether you carry in hand, on the waist or in a vest.",
   "The five picks here mix handheld bottles, a soft-flask handheld and a hydration vest with a bottle. They are ordered by how well each handles a race-day carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100W portable panel is the easiest first step into solar camping, with enough output to keep a small station or a 12V battery from sagging. This list leans toward kits with controllers and expandable designs rather than just the lightest folder.",
   "Six panels were compared on included controllers, connectors, weatherproofing, expandability and USB ports. Two are kits for 12V batteries, and the rest are built for power stations."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

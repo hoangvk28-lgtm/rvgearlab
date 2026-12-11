@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sewer hose support has one job, which is to keep a continuous downhill slope so waste does not pool in low spots. The real differences are whether the support is rigid or a collapsible organ-style, how long a run it covers, and whether you can adjust the slope or anchor it in wind.",
   "This hub explains those subtypes and ranks six picks from 10 to 20 feet. Nominal length is not the same as usable length once you add bends and connectors, so compare the stated length against your actual dump setup before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41XucbDIOvL._SL500_.jpg";
 

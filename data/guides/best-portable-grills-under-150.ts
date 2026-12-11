@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 cap opens the door to two-burner gas grills and large charcoal cookers, and the five picks here run from about $54 to $135. Cooking area grows from 190 to 369 square inches, and burner output reaches 16,000 BTU.",
   "The extra money over the $75 tier buys a second burner, a larger surface and a stainless body. The notes explain what that does for real camp cooking and where the mid-priced picks make more sense."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

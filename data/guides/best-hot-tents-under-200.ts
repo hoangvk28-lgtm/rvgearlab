@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars buys the first hot tents with real structure: steel poles, ripstop shells, vestibules and rain curtains. The trade-off is that chalets and cabins stay small, while the cheap tipis stay roomy but thinner.",
   "Five tents are ranked by how well they balance weather protection, floor space and stove readiness for the money. The best picks sit near the top of the budget."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

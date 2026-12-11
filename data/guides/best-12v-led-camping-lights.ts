@@ -7,7 +7,7 @@ export const introParagraphs = [
   "12V LED camping lights run straight from a car socket, an RV battery or a power station, so they suit campers with a battery already on hand. The numbers that matter are watts drawn, lumens and the connectors in the box.",
   "Five picks made the list, from a 4-bar light kit to a COB panel and a clamp-on bulb. They were sorted by listed lumens, wattage, connector set, weather rating and mounting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

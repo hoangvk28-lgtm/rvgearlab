@@ -6,7 +6,7 @@ export const mainKeyword = "best rv mattress topper";
 export const introParagraphs = [
   "RV mattresses are often thin and use odd sizes like short queen, so a topper has to match both the dimensions and the depth. This roundup covers four picks across memory foam and fibre fill, with deep-pocket and fitted-sheet designs. Each is described by the size and fill it actually lists."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/514nxUkvpLL._SL500_.jpg";
 

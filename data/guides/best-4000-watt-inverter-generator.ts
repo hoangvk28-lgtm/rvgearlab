@@ -6,7 +6,7 @@ export const mainKeyword = "best 4000 watt inverter generator";
 export const introParagraphs = [
   "Every generator here says 4000 watts, but four of the five rate 3200 running and one claims 3400, so the label tells you almost nothing. What separates them is outlet type, noise at a stated distance and fuel flexibility. We read each listing for those details and ranked the five, with prices from $255.99 to $499, so you can see which extra dollars buy something real."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QOKH0ETDL._SL500_.jpg";
 

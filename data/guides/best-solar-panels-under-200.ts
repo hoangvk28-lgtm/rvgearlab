@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars is the 200W tier, and every pick here makes 200W. They cost from about $130 to $185 and split into rigid roof panels and portable panels for power stations.",
   "At this price the details matter: voltage, bifacial design, weight and ports. The notes below help you pick on the details, not on the wattage that everyone shares."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

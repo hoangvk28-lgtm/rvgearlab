@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Compact on a brake controller is about how much dash it takes and whether it sits clear of your knees. This list ranks six controllers by footprint and dash clearance first, then checks what each one can actually brake.",
   "Slim bodies, remote dials and clip-on brackets all count here, but only when the listing says so. Where a listing gives no dimensions, the entry says plainly that you should measure your dash gap before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fhKtKYusL._SL500_.jpg";
 

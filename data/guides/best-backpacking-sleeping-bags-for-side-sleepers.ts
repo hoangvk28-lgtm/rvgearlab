@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleepers curl up, bend a knee and rotate through the night, so a tight mummy bag fights them from the first hour. The right backpacking bag leaves space at the elbows and knees while still holding warmth.",
   "Three spoon-shaped synthetic bags from NEMO lead, then a hooded mummy and a very wide rectangle. Ordering follows how freely a side sleeper can bend legs and arms without pulling the whole bag around."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

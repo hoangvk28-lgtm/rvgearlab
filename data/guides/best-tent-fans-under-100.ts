@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 ceiling buys real differences in a tent fan: more blade span, a bigger battery or a mount that skips the tent loft entirely. Only six fans here clear the bar, and three of them cost well under the cap, so the spread shows what each step up in price actually delivers.",
   "The list runs from a $40 clip fan to two fans near the cap. Moving up gains blade size or a special feature such as misting, while the cheaper picks give up coverage area rather than airflow in a small tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

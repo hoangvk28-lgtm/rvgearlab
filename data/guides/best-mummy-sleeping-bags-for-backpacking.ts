@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mummy cut tapers toward the feet to save weight and trap heat, which is why backpackers favor it over a rectangle. This guide covers four synthetic mummies with different temperature bands, from a mild 46 to 59F bag to a 0F cold-weather option.",
   "None of the four prints a weight, so judge them by packed shape, fill and fit instead. Ratings come from the makers and are limits more than comfort figures, so read the warm end for planning."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

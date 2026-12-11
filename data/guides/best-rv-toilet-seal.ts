@@ -8,7 +8,7 @@ export const introParagraphs = [
   "RV toilets seal with a rubber flange gasket, not a wax ring, because wax cracks with road vibration. That is why replacement kits are rubber parts that press or sit into place, and why overtightening flange bolts on a plastic base is the classic way to ruin a good repair. Part numbers matter too, because a seal made for one Dometic family may not fit another. Keeping a spare seal in the toilet kit often turns a failed seal into a ten-minute fix.",
   "The five kits here are ordered by how much of the seal set each one gives you. Check the Dometic model on your toilet, confirm the part number you are replacing and decide whether you need only the small flush ball seal or the flange and base seal as well. Part numbers are given exactly as the listings state them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IqRCq0xTL._SL500_.jpg";
 

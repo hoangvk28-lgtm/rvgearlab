@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred dollars opens the doors to tents that pitch themselves, inflate with a pump or block out the sun. That changes what to look for: setup time, shell design and ventilation start to matter more than raw floor size.",
   "Five tents are ranked here, from a 99.99 class blackout pop-up to a 129 sq ft inflatable near the cap. Each is judged on stated specs, intended use and how well the extra money buys real convenience."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

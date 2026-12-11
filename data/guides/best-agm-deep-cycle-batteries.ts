@@ -7,7 +7,7 @@ export const introParagraphs = [
   "AGM deep cycle batteries sit between flooded lead-acid and lithium: sealed, spill-proof, no watering and happy on their side or in a vibrating vehicle. They still weigh a lot and should not be run flat, so the question is how much usable capacity each size actually gives a camper.",
   "Six AGM batteries from 35Ah to 200Ah were compared on stated capacity, group size, cycle claims, self-discharge and charging notes. Dual-purpose starting batteries are included only where the listing says they also deep cycle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

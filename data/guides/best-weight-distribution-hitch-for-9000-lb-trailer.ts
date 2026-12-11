@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A loaded 9,000 lb trailer typically puts 900 to 1,350 lb on the ball. Every complete kit here is rated 10,000 lb or more, so the question is how much tongue weight each stated rating covers and how much margin is wasted.",
   "Blue Ox's BXW1000 states 1,000 lb tongue weight, Andersen's 10K states 1,400 lb, and the heavier options sit well above the load. One entry is a Husky and Reese Center Line TS lift tool, an accessory rather than a hitch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+4rScA1wL._SL500_.jpg";
 

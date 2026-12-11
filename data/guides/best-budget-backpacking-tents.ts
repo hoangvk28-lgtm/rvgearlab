@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A budget backpacking tent trades fabric weight, pole quality and seam finish for a low price, so the useful question is which trade-offs hurt least on a trail. Weight, floor size and pole material show up on every listing and sort these tents faster than adjectives do.",
   "Five budget tents are ranked here, running from an entry-level two-person with fiberglass poles to a freestanding four-person with aluminum poles and a one-person pop-up with taped seams. The ranking weights stated weight and waterproof rating first, then included stakes and ease of pitching."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

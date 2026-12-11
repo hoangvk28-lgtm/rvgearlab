@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent fan with a built-in LED light saves a lantern, a hook and a charging cable, but the light and the fan share one battery. That makes the light's brightness and modes the key points to compare.",
   "We narrowed five fans to those that name an LED light on the listing, then compared battery capacity, light modes, hanging method and what else the unit does. Each pick below is written around how that light behaves in a tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

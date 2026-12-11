@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Bluetooth TPMS replaces the dash display with your phone, which saves space but ties monitoring to a connected phone with a working app. This shortlist covers three B-Qtech kits, an Easesuper set, a Schrader internal sensor and an AKTV8 range extender kit.",
   "Bluetooth range is short compared with other TPMS radios, so a long rig may need an extender. Stated pressure ranges are low on several kits, so check them against your tires."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41F+mI2MZIL._SL500_.jpg";
 

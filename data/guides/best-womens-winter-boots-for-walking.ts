@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A winter boot for walking is judged on how it feels at mile two, not how it looks in a snowdrift. Weight, a cushioned footbed, an easy-flexing sole and a grip that holds on salted sidewalks matter more than a polar temperature rating.",
   "Five women's boots made the list, from a waterproof seam-sealed mid-calf boot to cheap fur-lined ankle booties. Each is compared on cushioning, traction, how easily it goes on and what the listing says about water protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium rv battery conversion kit";
 export const introParagraphs = [
   "Converting an RV to lithium takes two things, a battery and a converter charger that holds about 14.6V. Most listings cover only one, so this guide compares an all-in-one kit, a 100Ah battery and three lithium-ready converters. Golf cart kits at 36V, 48V and 60V turned up in the search and were left out, because they are not 12V RV systems. Every row names what the listing proves and what it leaves out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31HI1F3yhmL._SL500_.jpg";
 

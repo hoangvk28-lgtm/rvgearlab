@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars gets a sturdy folding chair for the campsite, but nothing here is built for a long hike in. All five picks use steel frames and 600D-style fabric, so the real differences are weight, seat width, back height and the small comforts like cup holders and arm height.",
   "Each chair was compared on stated weight capacity, carried weight, seat size and storage details, then ranked by how much comfort the money buys. The notes also mark where the lowest prices cut corners."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

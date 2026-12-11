@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We used that lens on the five gallons below. We read each listing for an explicit mention of EPDM, for any primer instruction, and for the prep steps it expects, because those three details decide whether a coat lasts or lifts. Membrane-specific primers are the usual fix for delamination, and a separate EPDM and TPO primer exists for exactly that reason. Read as a set, those details separate a roller-ready kit from a coating that leaves you hunting for the missing primer after the first coat is already on the roof. Plan for a clean dry weekend and a forecast with no rain.",
   "The shortlist runs from a low-cost gallon with a tool kit at the entry end to a dedicated rubber-roof product at the top, and the ladder is explained by mechanism rather than hype. Each rung tells you what the extra money buys, such as a rubber-roof-specific formula or a kit of application tools, so a budget buyer can stop at the right step. Nothing here replaces a good scrub, but every pick comes with a reason to buy it and a limit worth knowing, spelled out in the cons and the criteria below so you can match the gallon to the roof you actually own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41LSjRazYCL._SL500_.jpg";
 

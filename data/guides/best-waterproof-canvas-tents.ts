@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Canvas tents shed water well when pitched right, though few are waterproof in the way a nylon fly is. The listings differ on coatings, floors and how clearly they warn about long rain, so the fine print matters more than the headline.",
   "Five tents are included. Three call themselves waterproof or water-repellent with a finish, and two carry honest warnings about heavy rain."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

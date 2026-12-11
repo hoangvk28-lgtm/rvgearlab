@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Caravan owners usually ask for one of two things from a foldable panel: charge the leisure battery on a site with no mains, or feed a portable power station. Only two listings fit cleanly, one for each job, so this guide is a short, honest pairing.",
   "The pair was compared on stated wattage, how each connects, weight, folded size, warranty and cable length. Neither is a roof-mounted panel, so both suit owners who prefer to park the caravan in shade and set the panel in the sun."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

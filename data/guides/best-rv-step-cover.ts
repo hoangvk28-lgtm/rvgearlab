@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit decides everything. A cover that is too short leaves bare metal at the ends, and one that is too long folds over and trips you. Listings quote lengths from about 18 inches up to 24, and step depth commonly falls between about 7.5 and 11 inches, so measuring before buying avoids a return.",
   "The covers below were evaluated by their stated size and fit range, how they fasten, what gives the traction and how they handle sun, water and low light. Two use hooks, one uses snaps, two use hook and loop, and one is a self-adhesive foam tread, so fastening style became a key way to tell them apart."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51MAwi2IsYL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two thousand lumens lights a big tent or a whole camp table, and it drains a battery fast at full output. Only three listings state a 2000 lumen rating, so this guide adds one 2500 lumen lantern as the nearest step.",
   "Each was compared on how the brightness is set, battery and runtime, charging, and weather rating. The nearest-fit pick is labelled so you know it is above 2000 lumens."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

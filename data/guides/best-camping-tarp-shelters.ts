@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tarp shelter is the lightest roof you can hang over a camp kitchen or a hammock. What separates the options is how big they are, how well the seams are sealed and how many tie-out points you get to play with.",
   "Five shelters made the list after the listings were checked for dimensions, fabric rating and the kit of guylines and stakes. They range from a 28 dollar 10x10 to a 19x14 ft group shelter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

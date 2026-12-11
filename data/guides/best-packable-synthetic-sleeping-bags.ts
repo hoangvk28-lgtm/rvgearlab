@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Packable is a volume question before it is a weight question, and synthetic bags are bulkier than down by nature. The three bags here are the ones whose listings give a real stuffed size or a compression system, so you can check them against your pack.",
   "All three are three-season bags with ratings from 40F up, and none is meant for winter. Few synthetic listings print a stuffed dimension, which is why the list is short."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

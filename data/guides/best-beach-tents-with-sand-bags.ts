@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On open sand, a shade shelter lives or dies by how it is held down. Sandbags turn the beach itself into the anchor, so the count, the size of the bags and the backup stakes decide how the tent behaves when a gust rolls in.",
   "Six shelters were compared on listed sandbag count, pole material, stake extras and shaded footprint. Three 10 by 10 foot canopies with eight bags each form the core, and a smaller VEVOR, a pocket-style AMMSUN and a SUN NINJA fill the other roles."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

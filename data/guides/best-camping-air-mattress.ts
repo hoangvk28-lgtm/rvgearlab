@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That catch shapes this whole guide. Three of the four picks have a built-in electric pump that runs on 110 to 120 volt AC, which is perfect in an RV with shore power or a powered site, and useless in a back-country tent site unless you bring an inverter or a power station. The fourth has no pump at all and relies on a valve that works with any pump, including a rechargeable one.",
   "Sizes run from twin to queen, and the construction is either a plain chamber or internal beams that keep the surface flat. Picks are ordered by how complete the package is, with a plan for power called out for each one so nobody ends up blowing air into a queen by mouth at midnight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/216+ZRcKIYL._SL500_.jpg";
 

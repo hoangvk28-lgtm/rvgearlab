@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Reaching the inner dual is the practical problem. An external sensor screws onto the valve stem, and the inner wheel's stem sits behind the outer tire, often needing a valve extension to bring it within reach. A kit that treats dual rear wheels as a normal use case, with six sensors and six positions on the display, saves a lot of improvisation. Anything sold as a four-wheel car kit will leave a gap.",
   "Every pick here sits in a low price band, so the tradeoff is about coverage and display type rather than cost. Money buys a Bluetooth phone display, a bigger screen or a second set of sensors for the toad. Our review of the listings looked and product specs for sensor count, wheel-mode flexibility and signal reach down a coach, and ranked them for owners who drive a Class A or Class C with a car in tow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414idAYUFBL._SL500_.jpg";
 

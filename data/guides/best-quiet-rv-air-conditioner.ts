@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rooftop air conditioner noise is mostly compressor and fan sound carried through the ceiling, and published decibel ratings range from 43 dB to 55 dB on these listings. That gap is the difference between a faint hum and a noticeable drone at night.",
   "The picks are ordered by stated noise, then by heat options and weight. Prices run from about 773 to 1,255 dollars, and two Arsenda listings are near-identical siblings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ciNH8rGbL._SL500_.jpg";
 

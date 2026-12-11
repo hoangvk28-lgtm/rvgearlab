@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Group 31 is a larger BCI case than Group 24 or 27, commonly around 13 inches long and 6.8 inches wide, and it fits many boat, truck and camper battery trays. Because the format is shared by starting, dual-purpose and true deep cycle batteries, the label on the case matters as much as the size.",
   "Five Group 31 batteries are compared here: three dual-purpose AGM units, one pair of flooded deep cycle batteries and one lithium drop-in. They were judged on listed capacity, cranking claims, terminals, chemistry and how each is meant to be used."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

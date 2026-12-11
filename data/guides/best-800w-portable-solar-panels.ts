@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No portable panel is a single 800W unit, so every 800W setup is a pair or a four-panel set. This guide covers three real 800W combinations and two 400W portable panels that buyers double up to reach the same total.",
   "The five were compared on stated total wattage, panel count, voltage, weight, folded size, ingress rating and warranty. The 800W combinations differ most in how portable they really are."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

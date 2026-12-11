@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping ceiling fan hangs from the center pole of a tent or the roof of a gazebo and pushes air down over everyone beneath it. The useful numbers are blade span, how it is powered and whether it is rated for rain.",
   "Six fans made the list, from a solar-charged 20-inch unit to a plug-in 28-inch gazebo fan and a small USB fan. They were sorted by listed battery size, blade diameter, power source, remote control and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

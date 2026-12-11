@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two 6-volt golf-cart batteries wired in series make one 12V battery, and that pairing is the classic choice for RV and camper house banks. The GC2 size is common, so the question is which brand and capacity fit your bank and how many batteries each listing actually ships.",
   "Four 6V flooded lead-acid batteries were compared on stated capacity, size and weight, listed uses and the set size each Amazon listing sells. Flooded batteries need watering and ventilation, so the care notes matter as much as the specs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

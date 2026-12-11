@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Leggings have taken over the trail for good reasons: no flapping fabric, easy stretch over big steps and room for a phone pocket. The catch is that not every legging is built for hiking, and fleece lining, water repellency and pocket design vary a lot.",
   "This list covers the range from a lightweight Carhartt knit to several fleece-lined pairs, sorted by what each does best. Fabric weight, pocket layout, waistband hold and weather resistance were compared across the listings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

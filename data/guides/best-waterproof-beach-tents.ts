@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach shelter earns the word waterproof when the listing gives a number, such as a 3000mm or PU2000 rating, instead of just a word. Rain at the shore usually arrives with wind, so the frame and anchors matter alongside the coating.",
   "Five shelters were compared on listed waterproof wording, fabric, floor material, frame thickness and anchors. One, the easierhike canopy, is only described as water resistant and is labelled that way."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

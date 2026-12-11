@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is the point where a dome stops feeling like a throwaway. You can expect a rainfly that actually reaches down the walls, a floor that fits real sleeping pads and a setup that takes under five minutes.",
   "These five domes are ranked from the best all-round buy down to the most basic. All stay under the cap, and each is judged on stated specs, how it pitches and where it saves money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

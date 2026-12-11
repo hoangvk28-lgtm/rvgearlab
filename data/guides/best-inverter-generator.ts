@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most people who search for an inverter generator want the same machine: about 2,000 watts, quiet enough for a campsite, light enough to carry, and with a plug for a camper. The generic answer is a list of whatever sells, but the real choice is among six machines that differ on three points the listings make easy to check: whether there is a 30A outlet, whether a noise figure is published at a stated distance, and whether you are paying for the nameplate or for the output. The price spread here is large, $329 to $1,322.18, and it is not explained by watts.",
   "We compared six units with running watts between 1,800 and 2,200, from $329 to $1,322.18, using only what each listing states. Each pick below ends with a buy-or-skip verdict, and the sections after the picks work as a decision tree. Larger dual and tri-fuel machines, and the lightest carry-handle units, are covered in the sibling guides linked at the end."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RzJ9E7DqL._SL500_.jpg";
 

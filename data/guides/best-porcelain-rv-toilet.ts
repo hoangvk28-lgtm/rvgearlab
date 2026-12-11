@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here all have a porcelain or enamel interior and a foot-pedal gravity flush. They are ordered by how well they drop into an existing cutout and how convincingly they feel like a household toilet. Two are Dometic units with a universal 2-bolt mount, and the others add elongated bowls, taller seats or a bidet sprayer.",
   "Because porcelain adds weight, check that your floor and mount are in good shape before the swap. Measure the rough-in from the wall to the flange center so the new toilet clears the wall. Seat height is the other early decision, since chair height feels best but needs clearance above the bowl."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31-wnI1XNZL._SL500_.jpg";
 

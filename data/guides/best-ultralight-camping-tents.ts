@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ultralight is a label every tent seller uses, so the number that counts is the stated weight. Two listings in this group give a tent weight under three pounds or a trail weight near four, and the rest sit at the light end of ordinary backpacking tents.",
   "Five tents are listed from lightest to heaviest by stated weight where a listing gives one. The two colour listings of one single-person camppal tent count once, and the weights are shown so you can judge the label yourself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

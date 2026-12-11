@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12 volt battery system is the default in most RVs, and it sets a hard ceiling on how big an inverter makes sense. Power is volts times amps, so every watt you pull at 120V AC has to be fed by roughly ten times as many amps at 12V DC, plus the energy lost in conversion. A 3000W inverter at full load asks a 12V battery bank for around 250 amps before losses, which is more than most single batteries, cables and fuses are built to carry.",
   "We compared five 12V input inverters from 600W to 3000W, priced from $70 to $655, on the DC current each would draw at its rated load, what the listing says about cables, charging and transfer switching, and how well the rating fits a 12V bank. The point of this guide is the 12V boundary: which sizes are comfortable, which are stretching it, and what extra hardware the bigger ones quietly require."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41iv-ro4N0L._SL500_.jpg";
 

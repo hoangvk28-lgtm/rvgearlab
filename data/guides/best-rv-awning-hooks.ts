@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The detail that decides fit is the rail size. Awning channels come in different piping diameters, and the common ones are 5 to 6 mm and 7 to 8 mm, so a hook that only fits one size will not seat on the other. Most hooks in this guide are made for both sizes, and one is a simple plastic S-clip.",
   "Picks are ordered by flexibility across rail sizes, how well the materials hold a load, and how many pieces come in the pack. None of these replaces a proper bracket for heavy items, so keep loads light and take them down before the awning is retracted. Replace any clip that has cracked or rusted rather than trusting it with a lantern."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41F6vbBO9CL._SL500_.jpg";
 

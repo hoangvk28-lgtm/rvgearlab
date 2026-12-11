@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Here the six picks run from a 200V, app-monitored MPPT unit at the top of the price range to a plain 12V/24V board at the bottom. In between sits a 60A PWM model with a 100V input, and three MPPT units that trade extras for outlay.",
   "A 60A controller suits large RV arrays, 24V conversions and off-grid builds. On 12V it supports about 780 watts, so confirm your roof really carries that much before paying for capacity you cannot use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41AjfoMdZ4L._SL500_.jpg";
 

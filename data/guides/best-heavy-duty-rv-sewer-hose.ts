@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy duty is a marketing phrase until a listing backs it with a wall thickness, a material and a crush claim. This guide ranks five options by those stated numbers, from a 25 mil Lippert extension to a 5 foot Camco RhinoFLEX section.",
   "Wall figures in mils are the main sorting tool, since a thicker wall resists pinholes and abrasion on gravel pads and curbs. Fittings, gaskets and length then decide which pick suits which job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51tNnFZ5YxL._SL500_.jpg";
 

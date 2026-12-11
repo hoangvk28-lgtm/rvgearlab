@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That changes the shopping math. These units combine an MPPT solar charger, an AC battery charger and a pure sine inverter, so they replace three separate components. They are expensive next to a 30A controller, yet cheap compared with buying a charger, an inverter and a controller individually.",
   "One pick, the Beachtiful, is a different animal: a wind and solar hybrid controller with a dump load for wind turbine generators. Whether you want AC generator backup or a turbine input decides which half of this list applies to you."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Txb4wGhaL._SL500_.jpg";
 

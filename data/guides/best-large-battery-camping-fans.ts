@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A large battery camping fan is for the trip where the power stays off for a day or more, so the pack size and the runtime claims carry the decision. Anything from 20,000mAh up is large for a camping fan, and the extras on top shape the price.",
   "Four fans made the list, from a 24,000mAh fan to 20,000mAh models with a lantern, a radio or a hand crank. They were sorted by listed capacity, runtime on low and high, noise and extra functions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

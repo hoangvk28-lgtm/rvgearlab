@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV router either brings its own cellular connection or reroutes someone else's, and the two jobs need different hardware. This list has two cellular RV hotspots and three TP-Link travel routers that join campground Wi-Fi or Ethernet.",
   "Picks were ordered by how clearly each listing states WAN modes, bands and power source. Data plans and SIM costs are separate from the hardware."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21M6L3qSD6L._SL500_.jpg";
 

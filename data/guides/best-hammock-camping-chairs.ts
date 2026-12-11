@@ -6,7 +6,7 @@ export const mainKeyword = "best hammock camping chairs";
 export const introParagraphs = [
   "A hammock camping chair swings from a steel frame, so you get the sway of a hammock without needing two trees. This list compares five models on rated capacity, seat width, footrest design and carry weight, which are the details that decide whether the chair stays comfortable or just wobbles. Each pick is judged on what a camper actually does with it: set it up on uneven ground, lean back for an hour, then pack it away."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

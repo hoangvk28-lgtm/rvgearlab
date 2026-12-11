@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Keeping drinks cold is easy. Keeping chicken, eggs and cheese at a safe temperature for a weekend is harder, and a cooler that works for cans may not work for food.",
   "These four lean toward food safety: a thick-walled hard cooler, a backpack with two compartments, a dry-and-wet soft cooler and slim ice packs. We compared insulation, compartment layout and liner design, because separating raw meat from produce matters as much as ice."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

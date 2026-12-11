@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The group leads with a CURT proportional unit with an OEM-style rotary knob, then moves to two genuine factory modules, and ends with two Reese harnesses that join aftermarket controllers to factory plugs. The CURT Spectrum is the most expensive pick here by a wide margin, the two factory modules sit in the middle, and the harnesses are the cheapest way into the category.",
   "None of these choices is plug-and-play for every truck, so the real job is matching the part to the vehicle. The sections below explain which pick belongs on which driveway."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fNQM9mrZL._SL500_.jpg";
 

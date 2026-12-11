@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The two approaches behave very differently on the road. A replacement mirror bolts to the door and plugs into the existing harness, so it stays steady at highway speed, but it only works in trucks of the right year and trim. A clip-on is cheap and moves between vehicles, and it can vibrate if its strap or clamp is loose.",
   "The six picks span both families, ordered by how complete a fix each provides. Match the exact model-year range and the features your truck already has before ordering a replacement, and check the width of your trailer against the reach of any mirror. Every model-year range quoted below is taken from the listing for that pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KhHkBWoHL._SL500_.jpg";
 

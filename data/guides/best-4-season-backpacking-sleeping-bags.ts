@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Real four-season warmth costs more than these bags do. Every bag here is sold as 3-4 season or 4 season, but the printed comfort figures sit between 40 and 50 degrees F, so the label stretches the truth.",
   "The picks are ranked on what each listing actually prints: comfort and limit figures, weight, size and extras. Duplicate listings of two models were collapsed, leaving five bags."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

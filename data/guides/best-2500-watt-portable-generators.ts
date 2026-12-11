@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2500 watt inverter generator is the camper's size: light enough to lift into a truck, quiet enough for a campground and strong enough for a fridge, lights and chargers. The headline 2500 is the starting figure, and the running watts are what you can actually draw.",
   "Five 2500 watt inverter generators made the list. They were sorted by running watts, stated noise level, weight, outlet layout and the safety features each listing names, with the running figure treated as the real limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

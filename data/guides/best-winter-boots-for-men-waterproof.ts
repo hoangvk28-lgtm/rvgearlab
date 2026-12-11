@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For men the waterproof question in winter is simple: will the boot stay dry through slush, meltwater and wet snow, and will it stay warm while it does? A named membrane, a molded shell and sealed seams answer that better than a general waterproof label.",
   "Six boots were compared on stated waterproof construction, insulation, closure and traction. One is a water-repellent leather boot rather than a sealed one, and its entry says so, since repellent leather is not the same as waterproof."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

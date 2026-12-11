@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV roof cleaner has to lift chalky residue and grime without a petroleum solvent or an abrasive, so the label matters more than the brand. The big splits are rubber-roof cleaners, cleaner and conditioner combinations, and a prep product meant to be coated over.",
   "This guide ranks six on those mechanics and on how much water and scrubbing each wants. Check the roof material before buying, since no listing here promises safety on every membrane, and the Dicor pick is a coating-system activator rather than a plain wash."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41sWiYRXbzL._SL500_.jpg";
 

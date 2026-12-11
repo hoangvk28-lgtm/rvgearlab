@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pop-up campers are among the lighter campers, so the first question is whether a weight distribution hitch is needed at all, which depends on loaded tongue weight and the tow vehicle's manual. Every kit here is rated 10,000 lb or more, far above a typical pop-up, so oversized stiff bars are the main risk.",
   "The list has four kits and two parts (a bracket and a lift handle). Ratings are quoted from each listing, and several give no tongue weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41pMOVrDcnL._SL500_.jpg";
 

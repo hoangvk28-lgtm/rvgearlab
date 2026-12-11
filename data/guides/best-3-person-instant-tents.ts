@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3 person tent is the first size where a family of three or a couple with a dog can really share, and instant frames make that pitch painless. The label can mislead, so floor area, weight and waterproof details tell more than the box.",
   "Five tents are compared here from 2 to 4 person listings, picked for stated floor size, headroom and weather protection. Where a listing is slightly smaller or larger than three people, the gap is explained."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

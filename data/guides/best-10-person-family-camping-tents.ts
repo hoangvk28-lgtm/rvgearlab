@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ten-person tents are really six-person comfort at best, so the useful comparison is how much floor and headroom each listing gives and how it splits the space. A screen porch or divider matters as much as the capacity claim.",
   "Five picks made the list, ordered by how well they suit a large family: porch or divider layout first, then headroom and weather build. Each listing was read for the numbers it states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

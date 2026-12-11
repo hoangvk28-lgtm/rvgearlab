@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV front cap, windshield and mirrors collect baked-on bugs, and the wrong remover can dull a decal or gel coat. This guide ranks six bug and crud removers by the surfaces each lists and how they are applied.",
   "Some picks are bug-only sprays, some double as black streak or roof cleaners, and one is a pre-soak for foam cannons or buckets. Each is compared on what it names, so you can choose by your surface and your washing routine."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31dzFR83SkL._SL500_.jpg";
 

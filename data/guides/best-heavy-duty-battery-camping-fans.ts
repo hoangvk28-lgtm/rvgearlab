@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy duty here means more than a big battery: it means stronger airflow, tougher bodies and the ability to cool a large tent or a work area. The six picks range from a metal floor fan and a tool-battery fan to compact large-battery models.",
   "They were compared on listed airflow or fan size, battery capacity and runtime, build materials, weather rating, noise and the extras that matter on a campsite or job site."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4 gallon electric mini tank is a point-of-use heater, not a replacement for a gas RV heater. It suits small rigs, tiny homes and conversions where a short hot water run to one sink is enough.",
   "Each heater was compared on what its listing states: wattage, tank material, thermostat range, relief valve, thread size and any UL or CE claims, with the 120V requirement flagged for every pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31xUREHEfqL._SL500_.jpg";
 

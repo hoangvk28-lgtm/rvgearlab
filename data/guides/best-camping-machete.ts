@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six tools here cover several styles. Two are full-tang machetes with long blades, one is a lighter 19 inch machete with a saw back, one is a short 17 inch yard-and-camp blade, one is a billhook sickle for heavy brush and one is a three-piece set with a hatchet, a machete and a knife. The right pick depends on whether you cut vegetation, process kindling or both.",
   "We evaluated each listing for blade length and steel, tang style, handle material and the sheath. Blades are dangerous when carried loose, so keep a sheath on when the blade is not in use, and check local rules about blade length and carry before you take one into a park or campground."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414fYJUzjSL._SL500_.jpg";
 

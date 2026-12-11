@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At under $300, you can move past the cheapest four season tents and get stated waterproof numbers, better fabrics and in one case a stove-ready shelter. The tradeoff is that none of these competes with premium alpine tents.",
   "The picks split into light two-person backpacking tents and a few roomier options. Each is ordered by how well its listing backs up cold-weather claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

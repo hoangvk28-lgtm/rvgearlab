@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 15 foot support covers the typical mid-length sewer run from a travel trailer. The six picks include Kohree in two colors, RVSNAIL, WELLUCK, PAULINN and BEBOBLY, so the choice comes down to cradle shape, height settings and accessories.",
   "Every listing is compared on its stated height range, stability features and storage. Nominal length is a ceiling, since bends and end fittings reduce the usable run."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cM+Q9ufuL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 15 amp rating means the cord can carry 1875 watts at 125 volts, which covers a camp fridge, a space heater on low or a pop-up kitchen. The catch is that length and gauge decide whether that rating holds, so the list spans 10 to 50 feet and 12 to 14 gauge.",
   "Each cord was compared on printed amp rating, gauge, length, jacket code, safety mark and plug features. Five are built for outdoor use and one is a household cord that suits indoor hookups only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

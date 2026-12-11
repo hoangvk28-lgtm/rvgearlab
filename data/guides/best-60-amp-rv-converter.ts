@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 60 amp rating on an RV converter is a ceiling for the whole 12V system, not a promise of 60 amps going into the battery. Your lights, water pump, furnace blower and fridge control board draw first, and whatever is left over is what actually charges the bank. With 25 amps of house loads running, a 60 amp unit leaves about 35 amps for the battery, which is the number that decides how long a depleted bank takes to recover.",
   "We compared five 60 amp converters priced from $125.99 to $179.99 on what their listings publish: whether a lithium mode exists, the voltages used at each charge stage, AC input rating, fan behavior, and which factory series each one is built to replace. The two cheapest are lead-acid only, so the main question in this size is not speed but chemistry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hh+7qhSPL._SL500_.jpg";
 

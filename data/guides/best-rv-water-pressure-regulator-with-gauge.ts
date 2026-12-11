@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A gauge turns a regulator from a blind guess into something you can verify, but only if you read it correctly. Static and flowing readings differ, and a needle that slowly climbs can signal a worn seat.",
   "Here we ranked six gauge-equipped regulators by gauge range, fill type, scale readability and how clearly each listing describes its build. We evaluated what the listings state and flagged where detail is thin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51eBgOIoiSL._SL500_.jpg";
 

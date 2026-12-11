@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Many propane tankless heaters need 12 volt DC power to run their fan and controls, so a battery or converter is required even though propane makes the heat. That matters at dry camps, where the heater draws from your battery bank.",
   "The six picks include a 12 gallon tank with a 12 volt relay, a dual 12 and 120 volt portable tank and four propane tankless heaters. Never read a headline flow rate without the stated temperature rise, and check each listing for the voltage it names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31RLwreMwJL._SL500_.jpg";
 

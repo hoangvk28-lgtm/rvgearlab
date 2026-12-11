@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camper van gives an air conditioner very little to work with: a small roof opening, a weight limit, a modest battery bank and no shore-power circuit to lean on. The best van unit is the one that fits the roof, runs from 12V and does not drain the bank before midnight.",
   "Five of the six picks are 12V rooftop units and one is a portable plug-in alternative. They are compared on weight, profile height, stated power draw and noise, and wattage and runtime figures are treated as manufacturer claims."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31VGALxXF0L._SL500_.jpg";
 

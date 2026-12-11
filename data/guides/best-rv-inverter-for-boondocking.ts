@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for boondocking";
 export const introParagraphs = [
   "Boondocking changes how you size an inverter. On shore power a few spare watts cost nothing, but off grid every idle watt is paid for in battery amp-hours and every starting surge pulls hundreds of amps from your cables. Start by writing down a 24-hour load profile: what runs, for how long, and what it draws. Only then pick wattage. The four inverters below cover small laptop-and-lights setups up to a heavy 4000W bank, and each section says what your battery has to deliver."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41scJnc8OTL._SL500_.jpg";
 

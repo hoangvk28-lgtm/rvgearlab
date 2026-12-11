@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rolling storage bag turns a bulky canopy or shelter bundle into something one person can pull across a parking lot. What matters is the folded size it takes, how the wheels are mounted and how the fabric handles dragging.",
   "Three wheeled bags made the cut, each sold for pop-up canopies. They differ in size range, fabric and wheel count, so the sections below show which one fits which frame."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Every car inverter works from 12 volts, so the useful math is amps: divide the wattage by 12 and you see why a 3000W model cannot live on a cigarette socket. That single calculation separates the plug-in units from the cable-connected ones.",
   "Three inverters represent the range, from a 300W plug-in to a 3000W unit that connects to the battery. They were compared on listed continuous and peak watts, outlets and ports, sine wave type and the cautions each listing prints."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

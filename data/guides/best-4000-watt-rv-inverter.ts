@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4000W inverter on a 12V battery is at the edge of what that voltage can sensibly do. Full load pulls about 333A before losses, and roughly 360A to 370A after them, which is welding-cable territory and well past what most lithium batteries will deliver from a single unit. The AC side is 33A at 120V, so no ordinary household outlet can carry the full output.",
   "We compared six 4000W pure sine models from $174.99 to $419.95. All claim 8000W peak except one with a 7000W figure, so the real differences are how long the surge lasts, whether the low-voltage cutoff can be tuned to your battery, what is in the box, and how much documentation the seller gives. For most RVs the honest alternative is a lower wattage, and we point out when a smaller guide fits better."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51FaYrrIxgL._SL500_.jpg";
 

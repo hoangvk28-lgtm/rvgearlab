@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars gets you bulk storage, and only five good water containers sit between $10 and $30. They range from a 2 gallon spare to a pair of 5.3 gallon jugs and a rigid 2.6 gallon container with an extended hose.",
   "Compared with the $20 tier, the extra money buys thicker material, a sturdier spigot and a rigid option. The notes explain which upgrade is worth it and where the cheaper picks hold their own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

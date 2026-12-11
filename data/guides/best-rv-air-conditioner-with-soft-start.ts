@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No RV rooftop air conditioner in this guide ships with a soft start built in, so the practical route to an air conditioner with soft start is to pair your existing unit with a kit. A soft start cuts the compressor's startup surge so a small generator or limited shore power can start the AC.",
   "The six picks include a plug-and-play unit, a hardwired Micro-Air and four budget kits. Prices run from about 60 to 595 dollars."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41MgTam6EWL._SL500_.jpg";
 

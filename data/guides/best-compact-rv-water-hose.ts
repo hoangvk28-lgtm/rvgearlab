@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A compact hose is one that gets out of the way: it coils small, weighs little and ideally comes with a bag. This guide ranks six picks by how they stow, and flags a gray water drain hose that is a different job from a fresh water hookup.",
   "The fresh water picks range from a 50 ft fabric hose to a 4 ft jumper, so the real decision is length you need against the space you have. Each pick is described by its listed storage features and drinking-water wording."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51hQkgwKClL._SL500_.jpg";
 

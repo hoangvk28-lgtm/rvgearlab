@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy-duty on an inflatable tent comes down to three things: the fabric weight, whether the seams are sealed or taped and how much the air beams are asked to carry. Three tents here make an explicit heavy-duty case, from a 10 by 10 ft KNUO in 1680D Oxford to two large 600D or tech cotton models.",
   "They were ranked by the fabric figures and construction notes each listing prints, then by size and price. Weights and deniers are the clearest signal, so listings with real numbers lead and a few contradictions in the numbers are flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

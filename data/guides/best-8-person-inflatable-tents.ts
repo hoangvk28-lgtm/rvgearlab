@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 8-person inflatable is rated by sleeping bags, so the comfortable count is usually six. The useful measures are the floor in square feet and the peak height, since a tall frame is the point of an air tent.",
   "Five tents made the list. One is listed for 8 to 10 people and four for 6 to 8, so eight sits inside each range, and the notes say where the floor runs tight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

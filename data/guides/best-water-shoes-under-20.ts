@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Water shoes under $20 range from structured mesh shoes with drainage holes to thin aqua socks, and the price gap inside that range says a lot about protection. Five pairs here run from under $6 to about $14, and sole thickness and toe protection decide which suits a rocky riverbed.",
   "Each pair was compared on drainage, sole thickness, toe protection, fit system and packability. The ranking leans toward the pair that protects feet best for the money, and the thin socks are placed for sand, pool decks and travel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium rv battery monitor";
 export const introParagraphs = [
   "A lithium battery hides its state of charge. Voltage barely moves between 90 percent and 30 percent on LiFePO4, so a plain voltmeter tells you almost nothing until the pack is nearly empty. That is why the measurement method matters more than the display on a lithium RV monitor. We compared four options by how they measure, how much current they handle, and what they cost, and we flag where a listing stays silent on lithium behavior."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412ncsbx7oL._SL500_.jpg";
 

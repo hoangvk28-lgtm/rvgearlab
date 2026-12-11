@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A filter bottle trades a pump and a separate bottle for a single squeeze or sip. That makes it a good fit for day hikes and light trips, if the filter actually removes the things that make people sick.",
   "Four picks here use hollow fiber or ultrafiltration membranes and the last two use carbon only, which improves taste but does not treat water. They are ordered by the strength of the filtration claim."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

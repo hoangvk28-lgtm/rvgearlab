@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hardwired soft start connects into the AC's own wiring rather than plugging in, which is how most kits are installed. It is the more permanent route and the one that suits owners who are comfortable with roof-top wiring.",
   "The six picks are all wired kits. They range from 75 to 400 dollars, and the list shows which come with color-coded harnesses and install guides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41MgTam6EWL._SL500_.jpg";
 

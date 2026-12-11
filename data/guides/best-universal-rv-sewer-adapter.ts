@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A universal sewer adapter is only useful if the listing names the exact sizes it fits. This list checks each product's stated sizes, thread types and fitting names so you can match them to your hose, valve and dump inlet.",
   "Six adapters are compared. They are not interchangeable: one is a gate valve, one converts valve brands and one reduces a gray water tank outlet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31qqGTxO4DL._SL500_.jpg";
 

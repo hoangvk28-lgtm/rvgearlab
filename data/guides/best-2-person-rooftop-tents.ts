@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2 person rooftop tent should sleep two adults with room to roll over, and the five here run from an inflatable at a low price to insulated hard shells. Three of them are sold as 2 to 3 person.",
   "The deciding numbers are your rack's dynamic load rating and the tent's closed size, which the listings only partly state. Picks were compared on shell type, opening time, interior space and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

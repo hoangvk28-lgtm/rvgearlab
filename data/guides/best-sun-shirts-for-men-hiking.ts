@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hiking asks more of a sun shirt than a beach day does. Pack straps rub the shoulders, you sweat for hours, and a shirt with no pocket or vent can feel like a sauna on a climb.",
   "The six men's shirts here were compared on the trail details that matter: vents, pockets, sleeve options, seams under a pack and how clearly the listing names hiking. They range from a low-cost basic to a button-front trail shirt."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

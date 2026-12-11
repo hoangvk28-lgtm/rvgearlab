@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A knob changes how you live with a brake controller day to day: you can nudge gain by feel with your hand on the dash instead of squinting at a small button. The picks here either use a rotary knob or a dash dial as the main control, and one is only a replacement knob.",
   "The list is ordered by how complete and OEM-like the knob experience is, with full controllers first and the spare part last. Each description says what the knob actually controls and whether the main module hides under the dash or sits in view."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fNQM9mrZL._SL500_.jpg";
 

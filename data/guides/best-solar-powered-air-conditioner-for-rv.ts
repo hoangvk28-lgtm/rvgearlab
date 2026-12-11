@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No air conditioner on this list is a solar air conditioner. They are 12V DC units that run from a battery bank, which is the practical way to cool an RV from solar panels. The decision is about stated draw, battery runtime and how large your panel and battery system are.",
   "The six picks run from about 700 to 1,200 dollars and are compared on stated kWh, amp draw and battery runtime."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Npb2z32JL._SL500_.jpg";
 

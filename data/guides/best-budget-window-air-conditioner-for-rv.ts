@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That makes this guide a fit-first comparison rather than a BTU race. Every listing here states a minimum window height, a width range or a square footage coverage, and those numbers are the checkable facts that decide whether the unit works in your trailer, toy hauler or conversion. We treat the household window as the mounting point and compare each unit on how forgiving it is, how much power it draws and how quiet it runs. A forgiving mount and a modest wattage count for more than a long feature list on a unit that will live in a camper window for a whole season, so those two traits carry the most weight in the ranking here.",
   "We evaluated five window units from the lowest cost to the most capable, reading each listing for opening size, room coverage, noise and controls. The five sit at clear steps on price, so you can see what the next rung up buys, and which buyer is right to stop at the simplest unit. That framing keeps the cheap end honest about what it can and cannot do in a metal box on wheels. Window units are not designed for roads, so plan on stationary use at a campsite or seasonal pad, and remove the unit before you roll. Nothing here is a rooftop replacement."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31dnQhl+AoL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Two figures decide whether a hose will hold at that temperature: the freeze rating and the temperature at which the cable switches on. Both are listed claims that differ between products, and the activation point is often missing from a listing altogether. A hose rated well below minus 20F gives margin, and a hose with a low activation point protects the water sooner.",
   "Heat costs power. On a 30 amp pedestal that is already feeding a space heater, the wattage per foot of cable is a real constraint, and the hose ends are where a cold-weather setup tends to fail. Five picks, all rated for minus 20F or colder, are ordered here by what each step up buys, judged on listings and product specs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51uNe0xhyyL._SL500_.jpg";
 

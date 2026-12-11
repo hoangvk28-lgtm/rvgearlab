@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars covers the filters that screw onto a hose, and only four genuinely good options sit under this price. They run from about $15 to $26, and the real choice is taste-and-chlorine carbon, plain sediment or scale control for hard water.",
   "None of these is a purifier, so they improve water that is already safe to drink and do not make questionable water safe. The notes show what each one actually removes and where the cheap ones stop."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

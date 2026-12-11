@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Not every trail asks for the same hat. A desert hike calls for a wide brim with a neck cover, a forest walk can get away with a cap, and a hike through open meadow might want a detachable face flap. The five picks here span those jobs, so the right one for you depends on the sun you actually hike in.",
   "We compared UPF ratings, brim widths, vents, sweatbands and fit adjustments, and we kept the claims tied to what each listing says. Where a listing claims third-party testing or a specific UV percentage, we note it as the maker's figure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lSrvH7ysL._SL500_.jpg";
 

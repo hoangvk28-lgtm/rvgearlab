@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why this shortlist leans on inline hose filters rather than whole-rig canister systems. They weigh almost nothing, stow in a drawer, and come in multi-packs, which matters when the nearest replacement is two hours of dirt road away. At this budget you get carbon and KDF media, a plastic housing and a standard hose-thread connection, and the real differences are pack count, stated life, how the housing handles repeated hookups and how much the listing actually commits to on paper, whether in microns, gallons or named standards in the listing.",
   "What the money does not buy is a pathogen barrier. Every pick below improves taste, chlorine and sediment, and none of these listings claims to remove bacteria or viruses, so unknown water still needs a separate purification step before anyone drinks it. Think of these as protection for your tank, pump and taste buds, and keep a proper purifier or a boil in the plan for anything from a creek, pond or untested well. That division of labor keeps expectations realistic and keeps the spend small, which is the whole point of shopping on a budget."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51127i5vSnL._SL500_.jpg";
 

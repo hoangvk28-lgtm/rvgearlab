@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A resort day has two gear problems: getting boots, helmet and layers to the lodge, and carrying a few essentials on the hill. No single bag does both well, so this list splits between big boot packs and slim ski daypacks.",
   "Six packs are ranked by how well their listed features suit a lift-served day. Four are boot-first packs rather than on-hill daypacks, and the entries say which job each does."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

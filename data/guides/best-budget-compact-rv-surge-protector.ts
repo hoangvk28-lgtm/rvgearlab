@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Instead of chasing exact dimensions, which most listings leave out, this guide compares the features that make a protector easy to live with: right-angle plugs that hug the pedestal, grip handles for gloved hands, plug-and-play setup and housings that keep the cord short. We then added joule claims, shutoff behavior and relative price position to separate the picks.",
   "The group spans a made-in-USA classic with a conservative joule rating, several new-generation 30 amp units with large claims, and one 50 amp unit for coaches that need to keep the bay tidy. Use it if you tow a small trailer, camp from a van conversion, or simply refuse to dedicate a whole storage bin to power gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41T7u17wX+L._SL500_.jpg";
 

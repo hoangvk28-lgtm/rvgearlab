@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 budget buys either a laptop-class USB-C bank or a bank with a real AC outlet. The five picks run from about $52 to $90 and cover 20,000 to 27,000mAh banks and small power-station-style banks with 88 to 146Wh.",
   "This is the tier where a power bank can replace a laptop charger and run small plug-in gear. The notes explain which parts of the extra money you need."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inline RV water filter lives on the end of the hose, so the details that matter are pack size, working pressure and how it handles a kinked connection. Cheap inline filters look nearly identical on a shelf, which makes the small differences easy to miss.",
   "These six were sorted by what each listing gives you to plan around: stated pressure and temperature limits, micron ratings, capacity per cartridge, and how many units are in the box. Certifications only count where the listing names a standard."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51UHT56HLAL._SL500_.jpg";
 

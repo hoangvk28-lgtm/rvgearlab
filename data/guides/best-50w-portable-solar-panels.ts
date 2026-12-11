@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few 50W panels are true folders, so this list covers carry-and-mount panels: flexible sheets that bend onto a curved roof, rigid glass panels and one kit with its own controller. They suit small 12V batteries, trickle charging and tiny off-grid loads more than phone charging.",
   "Six panels were compared on build type, weight and size, controllers and listed weather protection. They run from about $47 to $115."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

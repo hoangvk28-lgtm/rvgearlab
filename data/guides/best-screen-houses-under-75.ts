@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screen house is a mesh-walled room that keeps mosquitoes off your picnic table, and under $75 the choices are simple pole-and-mesh designs. Few good options sit under this price, so the question is how much floor you need and how much setup work you will tolerate.",
   "Four screen houses made the list, from a 71 inch cube to a nearly 10 foot square. They are ranked by usable floor space, packed weight and how well each handles light rain and sun."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

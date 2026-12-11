@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium rv battery with built in bms";
 export const introParagraphs = [
   "Every LiFePO4 battery now advertises a built-in BMS, so the badge tells you nothing by itself. What separates them is what the BMS does at 20 degrees, how many amps it passes, and whether the case fits your battery tray. We compared five batteries on those points and on price, and we note where a listing skips a spec an RV owner needs before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410B4ygtH9L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping generator has to be light enough to lift into a car and quiet enough for a campground. Five options are compared here, from a 6.5 lb battery box to four gas inverter and open-frame models between 34 and 42 pounds.",
   "They were compared on stated weight, running watts, noise, runtime and safety features. Gas generators produce carbon monoxide, so keep every one far from tents, doors and vents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

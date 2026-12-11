@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On the trail, every ounce of a footprint counts, so the best backpacking sheet is the one that protects the floor at the lowest listed weight. The weights here run from about 7 ounces up to 0.85 lb.",
   "We chose five footprints that state weight, pack size or Tyvek construction, and sorted them by what they ask you to carry. Group-size sheets and heavy tarps were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

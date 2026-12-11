@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An awning is the part of a truck tent that earns its keep at the campsite, giving you a dry spot for boots and a shaded place to sit. The listings differ a lot on how much they say about the awning and on which bed lengths they cover.",
   "Four options are compared, three bed tents with awnings and one tailgate canopy. They were weighed on the awning size the listing gives, the bed lengths named, the fabric rating and whether the design is a sleeping tent or a shade shelter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

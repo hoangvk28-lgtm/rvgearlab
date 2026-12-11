@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The decisions are the number of bikes, the spare tire size and how the rack fits around it, and where the weight goes. A rack that loads a heavy bike onto a spare carrier built for one tire can bend the mount, so bike weight and bracket strength deserve as much attention as the number of cradles. Many RV rear bumpers are thin square tubing that was not designed to carry bikes, and the RV maker's guidance applies. Take a tape measure to the spare and the bumper before you shop.",
   "We compared the four on bike capacity, how the rack attaches to the tire, stated size and weight limits and the way each folds or stows. The order runs from the three-bike rack with the widest base to a two-bike bumper and spare carrier for RVs. Where a listing does not state a weight limit, we say so and suggest you check with the maker."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oVJxXKvuL._SL500_.jpg";
 

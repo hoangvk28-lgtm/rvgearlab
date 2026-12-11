@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $750 you reach the large canvas tents, from a 14 foot cabin with a big awning to 16 foot bells and a steel-framed wall tent. These tents trade the lowest price for headroom, frame strength and extras like power ports and organizers.",
   "Five tents made the list, ranked by size per dollar, frame quality and how well each handles cold weather. The five cover three different shapes, so the right choice depends on how you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

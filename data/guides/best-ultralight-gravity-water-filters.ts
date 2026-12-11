@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ultralight gravity filters are really small hollow-fiber filters paired with a thin bag or a bottle you already carry. The hard questions are flow rate, what the filter claims to remove and how much the whole kit weighs.",
   "The four here cover a protocol-tested squeeze-and-gravity kit, a multi-use LifeStraw, a straw-and-bag set and a 0.8 lb inline filter. Only some list weights, so each entry says what is and is not printed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six kettles here run from a 1 liter stainless pot to a 2.5 liter aluminum kettle that comes with two cups. Material is the biggest split, because stainless steel tolerates open flame and abuse while anodized aluminum is lighter and heats quickly. Handle design matters as much, since a kettle that needs a glove to pour is a hazard at a dark campsite.",
   "We evaluated each listing for volume, weight, material, handle construction and whether a cup set or carry bag is included. We then matched the picks to solo trips, couples and small groups, so the right capacity is easy to find."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ny4r71xfL._SL500_.jpg";
 

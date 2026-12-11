@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What these picks can do is smaller and still genuinely useful. They keep a 12V or small AC fan running through a hot night, power a low-wattage cooling appliance whose nameplate fits inside the inverter rating, hold a CPAP and a phone alongside a fan, and bridge a short outage. The two strongest, the PurMars 1075Wh and the DaranEner 1000W, are the only ones with enough inverter headroom to even enter the conversation about a compact cooler, and even they drain in about an hour or two at a few hundred watts.",
   "So the buying question changes from which unit runs my air conditioner to what does my cooling plan actually need. Read the cooler's nameplate for running and startup watts, divide the pack's watt-hours by the running figure for hours, and then choose. A twenty-second read of a label saves a return, and it usually points to a smaller, cheaper unit than the one a headline would suggest. We ranked the six by how much usable cooling-adjacent power each can deliver for the money, and we say clearly where each one stops, because an honest ceiling is worth more to a camper than an optimistic runtime. Each product section also names the real ports and the real chemistry the listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41XgIa59CaL._SL500_.jpg";
 

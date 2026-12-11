@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 50 amp in this category describes the transfer switch, not the inverter. An RV with 50-amp service brings in two 120V legs of up to 50 amps each, and the inverter charger has to pass both through to the coach without melting a relay, then swap to battery power when shore power drops. A 3000 watt inverter on its own supplies only about 25 amps at 120V, so the pass-through rating and the charger size matter as much as the headline watts.",
   "We compared four 3000W inverter chargers priced from $1,499.98 to $2,020.88 that advertise a 50A transfer relay or dual 50A legs. We read each listing for charger amps, surge capacity, pass-through legs, remote or app control and warranty, and we flag where a listing is silent on idle draw, efficiency or neutral-to-ground behavior, which are the numbers competitors rarely show."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21gGGs-OLHL._SL500_.jpg";
 

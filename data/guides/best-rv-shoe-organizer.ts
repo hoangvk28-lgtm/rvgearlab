@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The right design depends on where the shoes live. Some organizers hang on a door, some stick to a wall and some hang from the side of the bed. Door and wall racks suit the entry, while bedside pockets keep slippers within reach for midnight trips to the bathroom. ",
   "The six picks cover each of those spots. We compared listings on stated pocket count, dimensions, mounting style and material, and we looked at how each one fits a narrow RV door or a thin wall. The sections below match each organizer to a place in the rig. A small habit helps as much as the hardware: give every person one slot and the entry stays tidy without nagging."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51TeSkvhcxL._SL500_.jpg";
 

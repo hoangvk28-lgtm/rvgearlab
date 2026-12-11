@@ -9,7 +9,7 @@ export const introParagraphs = [
   "The five picks are the TCEK with a 180 degree auto-return swivel, the Feelnais at 3.5 lbs with a 360 degree umbrella design, the Raynesys with an 8 second setup, the Goplus with an iron frame and cup holder and the Wanderroot with a high back and detachable pillow. For an RV owner, the question is usually where the chair will live: in a basement bay next to the leveling blocks, on the back of a bike carrier or hanging inside a closet. A chair that fits that spot without a fight is one you will actually bring along, which is why folded size gets as much attention here as comfort.",
   "We evaluated each chair on rotation range, weight, folded size, frame material, setup and extras, using what the makers publish and what campers say afterward. Each score is drawn from the spec sheet and the weight of owner feedback. Several listings do not state a weight capacity, so check that number against your own weight before buying, and set any swivel chair on firm, level ground since soft sand and slopes make a rotating seat less steady."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

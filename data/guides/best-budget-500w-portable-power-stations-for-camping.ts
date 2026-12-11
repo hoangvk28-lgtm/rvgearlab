@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Camping adds a second constraint that home backup does not have: you carry everything. The units here weigh between 5 and 9.3 lbs, small enough for a tent bag or a cooler lid, and every one of them has a pure sine wave outlet for laptops and camera chargers. Capacity runs from about 230Wh to 288Wh, which is a night of phones, lights and a laptop, not a weekend of cooking. Heavier loads such as a kettle or a heater need a bigger unit and belong in a different guide.",
   "We compared the five by true continuous watts, watt-hours, weight, recharge paths and ports, then positioned each by price band. The ordering moves from the strongest all-rounder to the lightest pack, so you can see exactly what you give up as the weight and cost drop. All five sit in the budget end of the portable power station market. That makes weight, true output and recharge options the three things worth weighing before the price. Each step down the list shows what a lighter or cheaper unit gives up, from continuous watts to certification, so you can stop at the point that matches your trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OdG2DoohL._SL500_.jpg";
 

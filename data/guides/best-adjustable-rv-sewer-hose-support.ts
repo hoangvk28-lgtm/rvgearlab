@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sewer hose that sags holds liquid and leaves solids behind, so the point of an adjustable support is to set a continuous downhill slope from your outlet to the dump port. What matters is how much height range it offers, how long a hose it can carry and how well it stays put in wind.",
   "This list orders six accordion-style supports by how many adjustment details their listings document, from the OULEME with a stated 4 to 8 inch height range and the WELLUCK with nine height settings to three plain 15 and 20 foot models."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/518aJnHZzJL._SL500_.jpg";
 

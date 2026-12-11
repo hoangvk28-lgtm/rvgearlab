@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The right camping cooler depends on how many people you feed and how many nights you are out. A big cooler keeps a week of food, while a small one is easier to carry and refill.",
   "At RV Gear Lab, we sorted these four hard coolers by capacity and use. We compared listed quart size, ice-hold claims, build details and how each handles the work of a campsite."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

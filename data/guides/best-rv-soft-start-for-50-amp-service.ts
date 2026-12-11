@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50-amp RV usually has two or three roof air conditioners, and the question is no longer whether one unit starts but whether several can share a generator. This guide ranks four soft starts by how many units each listing says it can run and how it connects.",
   "Two of the four are ActiveStart 50-amp units, one is a wired unit with terminal blocks and one is a plug-and-play box, so install style matters as much as capacity. A fourth listing covers both 30 and 50-amp sources and is the budget entry. All claims come from the product pages."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oZcWsZMwL._SL500_.jpg";
 

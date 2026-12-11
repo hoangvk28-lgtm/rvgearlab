@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bowl in a crate gets knocked over and soaks the bedding. A bottle or hanging dispenser keeps water on tap without spills, which matters in a camper, a tent vestibule or the back of a vehicle.",
   "The five picks vary in size, from a 10 oz nozzle bottle to a 34 oz top-fill model. They are ordered by how securely they mount and how little they leak."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

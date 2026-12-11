@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars is the sweet spot for a water bottle. It buys real vacuum insulation, a leak-proof lid and a size big enough for a hike, with nothing wasted on a logo.",
   "The six below span the range from about $10 to the low $20s. They are ordered by how complete each package is for the price, with lid design and insulation as tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

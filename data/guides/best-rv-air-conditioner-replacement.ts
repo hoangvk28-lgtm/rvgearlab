@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Replacing an RV air conditioner is rarely just about buying a new unit. Often a cracked shroud, a broken fan blade or a worn grille is the real problem, and the right fix depends on matching the part to your exact model number.",
   "This guide mixes two Dometic FreshJet units with four replacement parts. Each pick is compared on what it fits, what the listing says about compatibility and what extra pieces you still need to buy, so you can choose between repair and full replacement."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31YdfpQ0DHL._SL500_.jpg";
 

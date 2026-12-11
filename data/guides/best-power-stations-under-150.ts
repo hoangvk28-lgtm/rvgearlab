@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 budget buys a small power station, and the six picks here run from about $59 to $139 in capacities from 89.6 to 192 watt-hours. They run phones, laptops, lights and fans, and some will handle a small fan or a mini fridge for a night.",
   "Moving toward the cap adds capacity, higher AC output and sturdier chemistry, and the notes explain what each step buys. None of these runs a space heater, a kettle or a hair dryer, so match the watts to your gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

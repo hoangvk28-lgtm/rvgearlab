@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three of the picks here are complete proportional controllers that sense deceleration with an internal sensor and scale trailer braking to match. The other three are harnesses, the adapters that connect a controller to a truck's under-dash plug. The controllers sit in a narrow price band with the briidea and Lrichy at the top and the Bydorunce noticeably cheaper, and each harness costs roughly a third of the cheapest controller.",
   "What does a lean budget buy? It buys a working proportional controller with a digital display and a boost control. What it leaves behind is brand support depth and, in some cases, a vehicle-specific connector, which is why the harness picks matter as much as the controller picks when you shop aftermarket."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41un0z5zUYL._SL500_.jpg";
 

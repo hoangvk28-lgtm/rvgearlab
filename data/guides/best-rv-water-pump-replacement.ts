@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Replacing a dead RV water pump is mostly a fit question. A pump that names your old model number drops into the same mounts and ports, while a different one can need new fittings or a bracket, and its flow and pressure change how the plumbing behaves.",
   "This guide ranks six picks by replacement fit first and performance second, and keeps upgrades to the sibling guide. The Kitvance strainer is a service part rather than a pump, so it is ranked last, and you should read your old pump's label before ordering any of these."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41tm1v88bhL._SL500_.jpg";
 

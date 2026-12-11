@@ -6,7 +6,7 @@ export const mainKeyword = "best dual fuel generator for rv";
 export const introParagraphs = [
   "Dual fuel sounds like a free upgrade, but the propane side gives up power, and the size of that loss is the real buying question. In this roundup the propane rating drops by about 9% on the BILT HARD and 10% on the Westinghouse 4650, so a 30A RV load that fits on gasoline may not fit on propane. Check the rated watts for each fuel separately before trusting a single headline number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41G43h8vW5L._SL500_.jpg";
 

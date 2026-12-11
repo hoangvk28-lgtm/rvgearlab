@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold-weather hiking pants live or die on three things: how much insulation sits against your skin, how well the outer face blocks wind and wet snow, and whether the cut still lets you step over logs. The six picks here are all fleece-lined, but they spread across softshell trousers, joggers and a legging hybrid.",
   "Almost all are women's cuts, with one men's snow pant included for balance. The comparison relies on listing language about lining, coating and pockets, and notes plainly where a listing says little."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

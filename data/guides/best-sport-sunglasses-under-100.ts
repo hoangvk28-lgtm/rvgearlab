@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sport sunglasses sit in a sweet spot between fashion frames and full performance eyewear. Look for a wraparound shape, polarized lenses and a frame light enough to forget.",
   "These six cover running, fishing, cycling and everyday use. They were compared on frame material and weight, nose and temple grip, lens claims and what comes in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

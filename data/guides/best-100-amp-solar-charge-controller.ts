@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100A controller passes about 1200W on 12V, 2400W on 24V and 4800W on 48V, so most owners reach this size on a 24V or 48V bank rather than 12V. At this size MPPT is the default and one listing here mixes PWM and tracking terms, so this guide separates what each listing actually states.",
   "This guide quotes PV caps and efficiency figures only where listed and flags the budget units that leave them out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41363XtW6dL._SL500_.jpg";
 

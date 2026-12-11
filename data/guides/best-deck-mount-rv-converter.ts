@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Deck mount means the converter sits on a shelf beside the fuse panel, usually replacing a WFCO WF-9800 series unit, so the footprint and wiring have to match before the amp rating even matters. All six picks here are written as 9800 series replacements, from a 45A unit at $99 up to a 100A unit at $175.",
   "The gap most buyers miss is what the converter leaves for the battery. A 55A converter feeds lights, fans and the water pump first, so charge current is the rating minus your house loads. Only one listing here names lithium and none gives a full charge voltage chart, so treat lithium claims as unverified until the manual says otherwise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41m6xnGvGoL._SL500_.jpg";
 

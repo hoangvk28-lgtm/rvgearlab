@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifteen feet is the sweet spot for vans, pop-up campers and small trailers: long enough for most pedestal setups and short enough to coil in a bin. All six picks here are true 15 foot, 5/8 inch hoses, so the ranking turns on fittings, handling and what comes in the box.",
   "Rather than repeating the same drinking-water wording, this guide separates the picks by grip design, wall build and storage extras, since those are the details that change daily use on a short hose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41G3IadPwwL._SL500_.jpg";
 

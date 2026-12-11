@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is more than enough for good sunglasses, and every pair here costs well under it. At this price the useful questions are whether the lens is UV400, whether it is polarized, and whether the frame size will actually fit you.",
   "Six women's pairs were compared on lens claims, listed measurements, frame material and how clearly each listing describes its fit. Shapes range from small 90s ovals to oversized squares, so there is a pick for most faces and tastes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

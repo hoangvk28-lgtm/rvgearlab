@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two adults in a truck bed need width more than fancy features, since the box is narrow and wheel wells eat floor space. All six tents here are listed for two people, and each spells out a bed range so you can match it to your pickup.",
   "They are compared on listed bed range, interior dimensions, PU waterproof rating, setup style and extras such as spare poles, a tunnel or a pop-up frame. The set spans short-bed, standard-bed and six-and-a-half-foot options, so couples with different trucks can find a match."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

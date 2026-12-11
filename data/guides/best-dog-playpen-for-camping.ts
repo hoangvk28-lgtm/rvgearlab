@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The two main styles are rigid panel fences and fabric pop-up pens. Panel fences use steel panels with ground stakes and give a taller, sturdier wall that you can shape as you like, while pop-up pens fold flat in seconds and carry in a bag. Heat is the other factor, since a fabric pen with a roof can trap warmth, and a pen needs shade and water.",
   "These six pens range from a 24 inch panel set to a 55 inch pop-up. Size and height should match the dog, because a pen that a dog can jump or push over is only a suggestion. Picks are ordered by sturdiness and setup, with the dog size and jump height noted where the listing gives them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wX3CHc8GL._SL500_.jpg";
 

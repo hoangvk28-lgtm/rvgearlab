@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-person camping tent fits two sleepers and not much else, so what matters is the real floor size, the weather rating and whether two adults can pitch it without arguing.",
   "These five are ordered by how well the listing backs up its claims. Most are three-season domes meant for car camping and short walks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

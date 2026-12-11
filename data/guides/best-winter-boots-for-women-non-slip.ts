@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On icy sidewalks and wet steps, grip is a feature of the sole, not the boot: material, tread pattern and how deep the pattern cuts. A soft, hard-wearing rubber with a deliberate texture holds better than a flat polyurethane or foam base.",
   "Six boots were compared on how each listing describes its outsole, plus the shell, lining and closure that decide whether the traction is usable. No listing gives a friction rating, so wording and materials are the evidence."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

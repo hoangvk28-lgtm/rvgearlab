@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A porch turns a tent into a small camp: a covered spot for muddy boots, a bike, a cooler or a morning coffee that stays out of the sleeping area. Porches vary a lot, from a screened room you can sit in to a low vestibule for storage.",
   "Five tents are compared here by the size and type of porch the listing states, how many people sleep in the main room and how the tent handles rain. Tents that only call a small door awning a porch were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

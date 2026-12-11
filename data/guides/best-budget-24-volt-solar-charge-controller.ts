@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Every pick auto-detects 24V, and two reach up to 48V. The shortlist splits cleanly: two high-current MPPT units for large arrays, one sealed PWM unit for rough outdoor mounting, one PWM unit that speaks lithium, and a compact 30A MPPT board for a modest 24V setup.",
   "Match amps to array wattage at 24V, where a 30A controller can pass roughly 720 watts. That is far more than a 12V system of the same amps, and it is the arithmetic that makes a small controller go a long way here."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41em3lXjUsL._SL500_.jpg";
 

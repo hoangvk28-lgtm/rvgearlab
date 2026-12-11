@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3-person camping tent works best for two adults with gear, or a couple and a child, and the floor figure tells you more than the label does. The list covers everything from backpacking tents to a roomy car-camping dome.",
   "Six tents made the cut, each stating a 3-person capacity or a 2/3 size family. They are ordered by how much weather and space detail the listings document, with weights and floor sizes noted where given."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

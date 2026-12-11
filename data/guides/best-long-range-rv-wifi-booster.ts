@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Wi-Fi booster repeats an existing Wi-Fi network from farther away, so it only helps where a campground or neighbor signal already exists. This list covers one parabolic long-range receiver, four outdoor extenders and one indoor extender.",
   "Picks were ordered by how plainly each listing states distance, band and power method. These products depend on a source network, and none of them creates internet on its own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zcucIG8VL._SL500_.jpg";
 

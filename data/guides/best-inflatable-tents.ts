@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Inflatable tents come in two very different families. Camping models use a hand pump once and then hold their air in sealed beams, while party and event shelters need a blower running the whole time. This list covers both so you can see which kind matches the trip.",
   "Six models are ranked here by how the frame is kept up, how much usable floor the listing states, and what extras ship in the box. Heating and cooling ports, awnings and blower power decide the order more than the label size does."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

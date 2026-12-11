@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 35 foot hose gives real margin at most campgrounds, but the category mixes labels: some listings are drinking-water hoses, one is a sanitation hose and one is a garden hose. This guide keeps those jobs separate so fresh water never touches the wrong hose.",
   "Five of the six picks are 35 ft, with a 50 ft Camco as the longer alternate. Each is compared on its stated use, fittings, temperature range and drinking-water wording, since the label on the listing decides where a hose belongs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jgXTPUr8L._SL500_.jpg";
 

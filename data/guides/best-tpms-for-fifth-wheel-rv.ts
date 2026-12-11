@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fifth wheel pushes its tires far behind the truck's dash, so signal reach and sensor count matter more here than on a short bumper-pull trailer. This guide ranks kits on that tradeoff.",
   "We compared each kit's sensor count, stated booster or repeater, and pressure range against the way fifth wheels are built, then ordered them from the one with the most headroom to a simple add-on pair."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413sWGNdInL._SL500_.jpg";
 

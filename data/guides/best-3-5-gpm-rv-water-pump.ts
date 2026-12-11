@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3.5 GPM, 45 PSI pump is the standard rating for the 2088-554-144 series that many travel trailers shipped with. Only one listing here is a true 3.5 GPM unit, and the rest step up to 4 and 5 GPM.",
   "Picks were ordered by how well each listing documents pressure, switch behavior, priming and noise, with the closest flow match given first place. Flow and PSI are read as separate ratings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411Cnb-1wGL._SL500_.jpg";
 

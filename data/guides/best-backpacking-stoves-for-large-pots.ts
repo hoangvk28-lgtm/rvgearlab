@@ -9,7 +9,7 @@ export const introParagraphs = [
   "Three picks do that. The AOTU is a very small, very cheap stove whose listing says the fire board suits a 20 cm diameter basin and 1 to 3 people. The Odoland 1.2 L set includes a stove with a tank bracket plus a 1.2 L and a 0.6 L pot, so it brings its own large cookware. The Odoland heat exchanger kit is a 9-piece set with a 1300 W stove, 0.6 L and 0.8 L pots and a canister stabilizer that widens the base under the fuel.",
   "We evaluated each option on stated pot support size, pot volume, stove output, stabilizing accessories, packed size and price, from listed specs and cooks' feedback. The ranking follows what the specifications document and what owners consistently report. Always cook outdoors on level ground, keep the canister away from the flame and never leave a heavy pot unattended on a small stove, since a spill of boiling water is a real injury risk. If you are cooking for a group, it is safer to boil water in two smaller batches than to push one large pot to the limit of what the stove can hold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3 inch receiver is a commercial-grade size, and weight distribution hardware for it is a short list. Three Andersen hitches share a 3 inch shank and a 16,000 lb GTWR and differ only in drop, which makes the choice a measuring exercise rather than a rating comparison.",
   "The list also includes a Fastway chain hitch whose listing does not state a receiver size and a Bulletproof 3 inch shank that is a part, not a hitch. Sizing still starts with loaded tongue weight, commonly 10 to 15 percent of loaded trailer weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312-7Lp7wZL._SL500_.jpg";
 

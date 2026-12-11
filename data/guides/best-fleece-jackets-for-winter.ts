@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter fleece is not one product. A cotton-shell sherpa coat, a classic polyester full-zip and a hooded sherpa hoodie behave very differently in cold, wind and snow, and picking by color or price alone is how people end up with a jacket that is cozy indoors and thin on the trail.",
   "Six jackets are compared here by what blocks wind, what traps heat and how they fit. Men's, women's and plus-size options appear, each labeled in the pick name, and weaker specs on the cheapest picks are flagged openly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

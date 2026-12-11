@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Swimming in water shoes needs a lighter touch than beach walking. The best pairs drain fast, sit low on the foot and stay put when you kick or climb out onto a dock.",
   "This list focuses on pool, lake and open-water use. Each unisex listing was compared on drainage, profile, weight, closure and sole grip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

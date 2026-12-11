@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True four-stage filters are rarer for RVs than two- or three-stage kits, and the options split into two very different jobs. One filters the whole hookup at the spigot, the other cleans only the drinking tap under the galley sink.",
   "That split drives this list. Only three four-stage options had a strong enough case, so you get a shorter shortlist: one hookup filter and two iSpring under-sink ultrafiltration kits, ranked by fit for an RV rather than a house."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hMDYL8eIL._SL500_.jpg";
 

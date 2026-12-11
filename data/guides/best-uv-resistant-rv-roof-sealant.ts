@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A roof sealant sits in direct sun for years, so UV stability decides whether it chalks and cracks or stays supple. The other big choice is leveling type, because a self-leveling sealant flows flat while a non-leveling one stays put on slopes.",
   "Six sealants are compared, most of them self-leveling lap sealants for flat roof details. Use them on clean, dry surfaces and treat any sealant as detail work around vents and seams, not a cure for failed roofing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KuM52fCCL._SL500_.jpg";
 

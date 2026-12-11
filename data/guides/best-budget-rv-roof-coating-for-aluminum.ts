@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That changes the shopping list. A metal-friendly acrylic or a classic aluminum coating can be rolled straight onto a clean, dry panel, whereas the rubber-roof bestsellers with matching primers add cost that an aluminum roof never uses. Cleaning off chalky oxidation is the preparation that counts.",
   "We evaluated five coatings on whether they name metal roofs, what sealing job they take on, and how the container size maps to a roof. Gardner's 5 gallon pail is the most expensive pick here, and the silver aluminum quart-to-gallon coat is the cheapest way in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HDLaVYP6L._SL500_.jpg";
 

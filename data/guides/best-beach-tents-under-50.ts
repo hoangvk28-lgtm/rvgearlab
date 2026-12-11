@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars gets you a family-size beach tent with sandbags, 8mm fiberglass poles and a stated UV block, plus the occasional umbrella-style canopy. The choice comes down to how many people, how windy the beach is and how much you want to carry.",
   "Six shelters are ranked from the best overall value to the more specialized. Each is judged on stated floor and height, pole thickness, anchoring and airflow, with the extra budget compared with a basic $30 shelter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

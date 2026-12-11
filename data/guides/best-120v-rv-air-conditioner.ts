@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Almost every RV rooftop air conditioner runs on household-style 120 volt AC, so the voltage itself is not the buying decision. What changes the choice is what sits next to it: capacity in BTU, a heat pump, a separate 12 volt connection, the roof opening it needs and what your generator or 30-amp pedestal can start.",
   "The six picks below are rooftop units whose listings give 110-120V or 115V, with one Dometic included for its replacement path. They are compared on BTU, heating, stated noise and fit, and capacity numbers are taken as each seller's claim, not a measured result."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NUyHPn7HL._SL500_.jpg";
 

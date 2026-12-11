@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof and lightweight is the hardest pairing to buy cheaply, since the cheapest shells either wet out or weigh more than they should. The useful details are sealed zippers, vented backs and a pocket the jacket stuffs into.",
   "Six men's and women's shells are compared, all under $100. They are ordered by how thoroughly the listing documents waterproofing and packing, and the men's and women's cuts are labeled so you can shop by fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

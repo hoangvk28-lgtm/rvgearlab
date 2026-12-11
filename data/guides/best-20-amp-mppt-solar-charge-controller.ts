@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20A MPPT controller suits a small roof of roughly 240W to 260W on 12V, and what separates these units is the PV voltage window rather than the amp number. One listing here allows only 50V of PV input and another allows 100V Voc, which changes how many panels you can wire in series.",
   "This guide compares stated PV limits, tracking figures, Bluetooth hardware and mounting style, and this guide flags listings that leave the limits out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31jAWiM6l2L._SL500_.jpg";
 

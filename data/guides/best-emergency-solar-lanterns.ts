@@ -7,7 +7,7 @@ export const introParagraphs = [
   "In an outage the best lantern is the one you can still power after the wall outlet and the AA stash are gone. This guide compares five solar lanterns on the backup routes they offer, from a hand crank to AA batteries.",
   "They were judged on charging routes, stated light output, runtime, size and water rating. Solar charging is slow on every model, so USB or crank top-ups matter too."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That means most owners use a hitch rack on a tow vehicle that is unhitched at the campsite, or on a motorhome that tows nothing. Platform racks carry heavy e-bikes best, while hang-style racks hold more bikes for the money but give them more room to swing. Stated weight limits run from 132 lb to 160 lb here, and a few listings are firm about not being used on a trailer.",
   "The five picks are ordered by how well each handles the weight of modern bikes. Check the per-bike limit, the wheelbase range and the tilt or fold features before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RMQIujiML._SL500_.jpg";
 

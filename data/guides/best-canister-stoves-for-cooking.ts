@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most canister stoves are built to boil water as fast as possible, which is a different job from cooking. A cooking stove needs a flame you can turn down, supports that hold a pan steady and some protection from wind.",
   "Four stoves here lean toward cooking: two butane burners with regulators or shut-offs, a kit with a heat exchanger pot and a very light piezo burner. Fuel canisters showed up in the results too, but they are fuel, so they are not ranked."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for stated size, waterproof layer, noise and fit. A protector that crinkles every time you roll over or runs hot in summer gets abandoned, so comfort details matter as much as the waterproofing.",
   "Because bunk and short queen mattresses are often foam, a single soaked spot can take days to dry in a closed camper. A waterproof layer is the cheap insurance that keeps a minor accident from becoming a mattress replacement."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414DK6QS2oL._SL500_.jpg";
 

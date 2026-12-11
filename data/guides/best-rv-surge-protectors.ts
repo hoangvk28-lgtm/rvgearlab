@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most campgrounds hand out unpredictable power, and a plug-in surge protector is the cheapest insurance between the pedestal and your coach's wiring. This list focuses on the entry tier, mostly under $60, where the choice comes down to amp class and diagnostic lights.",
   "Four of the six are 50 amp units and two are 30 amp, so check your RV's plug before anything else. The picks were ranked by stated joules, built-in circuit analyzer, waterproof rating and how each describes its housing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

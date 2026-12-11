@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A filter bottle lets you fill from a stream and drink without any other gear, which is why squeeze bottles took over from pumps for many solo hikers. The trade is volume: most hold a liter or less and you refill often.",
   "Few listings target filter bottles for backpacking in this exact form, so this guide covers three collapsible squeeze bottles from a name brand, a 1 liter budget bottle with a lab-condition claim, and a Swiss-made two-stage option. None of them describes virus removal."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

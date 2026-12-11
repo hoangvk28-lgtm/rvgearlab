@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings target this exact size. Two genuine gravity systems sit in the 5 to 6 gallon range: the OutbackWater bucket system and the Crown Berkey. Garden-hose filters that fill jugs and stands that hold a dispenser are a different product and are left out.",
   "These are stationary systems for a camp kitchen, RV or cabin, not pack gear. Each is judged on reservoir size, filter life, how many stages the water passes through and what the listing says it removes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV air conditioner and heater combo only earns its place if the heating side is real: a stated heating BTU figure, an outdoor temperature range, and a power input that matches what your coach can supply. This guide treats the heat function as the deciding feature and sorts picks by how clearly each listing documents it.",
   "The six picks split into two camps. Three Arsenda units and a Treeligo are 115V non-ducted heat pumps around 18,000 BTU cooling, while the Xenjum and Bailigo run from 12V DC with much smaller heating output, so the first job is choosing your power source."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41PWldxS99L._SL500_.jpg";
 

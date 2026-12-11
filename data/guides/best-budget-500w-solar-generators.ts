@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Output tells you which appliances can run, while capacity tells you for how long. A 500 watt inverter will happily start a coffee maker, a small fan or a CPAP, yet drain a small battery in under an hour when stressed. The picks below span a tiny 88 watt-hour kit up to a 3840 watt-hour unit, so reading the capacity line matters more than the headline.",
   "Our evaluation weighed battery chemistry, the stated cycle life, ports, recharge routes and whether panels come in the box. Prices are described by position instead of numbers. The cheapest choice is a trickle-sized starter, the mid-pack choices are true 500 watt stations, and the top of the list is a different class of machine altogether."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ddK5GwsUL._SL500_.jpg";
 

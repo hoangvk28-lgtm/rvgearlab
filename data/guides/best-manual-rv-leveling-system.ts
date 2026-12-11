@@ -11,7 +11,7 @@ export const introParagraphs = [
   "A quick word on safety before you buy anything. Leveling blocks and ramps hold a heavy vehicle on a small contact patch, so a flat, firm approach matters, and wheel chocks are not optional once the rig is level. A kit that includes chocks and mats solves two of those problems in one purchase, which is one reason the premium kits cost more. Whatever you choose, practice at home on level ground before your first campsite.",
   "Think, too, about how you tow. A weekend owner who rolls into a state park pad once a month has different needs from a full-timer who moves every few days. Frequent movers value handles, a bag and a system that goes on and off the tire in under a minute. Occasional campers can happily use the cheapest block set and spend the savings on a good pair of chocks, a bubble level and a tongue jack pad. The next sections turn those habits into concrete picks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41pp9VRR6XL._SL500_.jpg";
 

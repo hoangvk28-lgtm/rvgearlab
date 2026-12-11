@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent footprint is the cheapest insurance you can buy for a tent floor, and under $20 it is easy to find a sheet that works. The real decision is size: a footprint that sticks out past the tent edge collects rain and funnels it under the floor.",
   "Five sheets fit the cap, from a 33 by 80 inch solo size to a 118 by 118 inch family sheet. They are ordered by how well each protects a tent near the cap, and sizing notes in each entry help you match the sheet to your tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

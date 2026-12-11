@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5000W solar generator can mean 5,000W of continuous output, a 5,000W peak or a 5,000Wh battery. Only careful reading of each listing tells you which, and the answer changes what the unit can run.",
   "Three models stand in for the 5000W search. Only one lists more than 5,000W continuous output, and the others use 5,000 as a capacity or surge figure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

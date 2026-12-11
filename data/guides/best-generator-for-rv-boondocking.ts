@@ -6,7 +6,7 @@ export const mainKeyword = "best generator for rv boondocking";
 export const introParagraphs = [
   "Boondocking changes the buying math: you are not sizing for a peak load, you are sizing for a 24-hour energy budget and the fewest hours of engine noise. A fridge, lights, a laptop and a battery charger might total 1,500 to 3,000 watt-hours a day, which a small inverter can deliver in two or three hours of runtime. The four picks here span 1,600 to 3,200 rated watts. Runtime per tank, stated noise and whether the unit can run an AC decide the winner."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RzJ9E7DqL._SL500_.jpg";
 

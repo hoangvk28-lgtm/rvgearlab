@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lantern speaker puts light and music on one hook, which saves packing two devices for the evening. The trade-offs are sound quality, battery sharing and how much of the light is for reading and how much for atmosphere.",
   "Four picks made the list, from a 10,000mAh folding lantern to a flame-effect speaker. They were sorted by Bluetooth version, driver power, light modes, battery size and water rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

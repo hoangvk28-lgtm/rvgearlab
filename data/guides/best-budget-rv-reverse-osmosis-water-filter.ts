@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Six formats appear here. Two countertop units plug into a wall socket and need no plumbing. Two under-sink iSpring systems tie into the galley line and ship with their own faucet. One portable electric RO unit runs off a battery, and a hand-pump RO bottle suits emergencies. Budget decides how many of those conveniences you get.",
   "Before buying, understand that RO is a drinking-water stage, not a whole-rig filter. Pair it with a sediment and carbon stage at the hookup and let RO polish the glass you drink from. That split protects the membrane and keeps waste water manageable."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41FVllkDK5L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, winter boots split into two groups: genuinely insulated, waterproof boots rated for deep cold, and lightweight lined boots meant for short walks. Knowing which group a pair belongs to saves you from buying the wrong tool.",
   "Every pick here sits well under the ceiling. They were compared on stated insulation, waterproof construction, outsole grip and entry style, with the lighter-duty options labelled as such."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

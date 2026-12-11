@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Gas two-burner stoves split into two families: low-pressure campsite stoves that run off a small canister, and high-pressure cookers fed by a hose and regulator. The six here cover both, from an 8,000 BTU compact to a pair of 150,000 BTU outdoor cookers.",
   "We ordered them by how well each listing documents burner output, regulator and stability. Use any gas stove outdoors only, never in a tent, vehicle or enclosed space, because of carbon monoxide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

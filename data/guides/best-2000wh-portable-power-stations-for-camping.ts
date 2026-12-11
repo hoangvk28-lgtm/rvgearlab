@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2000Wh class power station is a van and cabin battery: it can run a 12V fridge for days or a 1000W appliance for close to two hours. At this size weight, RV ports and expansion matter as much as the capacity number.",
   "Three stations at about 2kWh made the list, from a 39.5 pound unit to an expandable 2304Wh RV model. They were compared on capacity, AC output, weight, charge time and the ports and expansion each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

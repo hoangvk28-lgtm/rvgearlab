@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Butane 2 burner stoves are a narrow category: most two-burner camp stoves run on propane. Only three listings here are butane-fed, and they run on the small 8 oz canisters rather than a big propane tank.",
   "That makes the choice simple on paper and tricky in practice. These picks are ordered by listed power, safety features and how well each handles real cooking. Butane loses pressure in the cold, so none of them is a winter stove, and all are for outdoor use only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

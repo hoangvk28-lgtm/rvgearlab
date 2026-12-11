@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tent stakes under $20 are mostly a decision between steel pegs, screw-in anchors and plastic spirals, and each wins on a different ground type. The right choice depends on whether your campsite is soft sand, packed dirt or a gravel pad.",
   "Five packs cover those cases. They are ordered by how many pitches they hold up under, with the all-round steel packs first and the plastic and bargain packs after them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An inlet strainer is the cheap part that protects a pump from grit and scale. Six strainers are compared here, most in the 50 to 80 mesh range with a 1/2 inch NPSM thread.",
   "The order follows how clearly each listing states mesh count, thread size, compatible pump brands and whether the bowl is clear. These are accessories, so fit matters more than price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qO8TRPt3L._SL500_.jpg";
 

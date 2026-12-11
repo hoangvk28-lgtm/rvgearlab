@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hand crank on a solar bank is a last-resort feature for the day the sun, the wall outlet and the car all fail. The crank puts out a small trickle of power per minute, so the choice should rest on the cell size, the cables and the survival extras around it.",
   "Six cranked solar banks were compared on stated capacity, wireless charging, built-in cables, flashlights and the tools bundled with each. The banks run from 20000mAh to 66800mAh, so weight and port layout matter as much as the crank."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

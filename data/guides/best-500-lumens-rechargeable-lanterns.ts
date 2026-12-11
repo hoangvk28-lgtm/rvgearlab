@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five hundred lumens is a comfortable all-purpose lantern brightness: enough to light a picnic table or tent without the glare of a 2000 lumen unit. Few listings state that exact number, so this guide is short and says so plainly.",
   "Two lanterns made the list, one that states 500 lumens exactly and one that states 1000 lumens as the nearest brighter fit. They were compared on stated output, dimming range, power options and the weather rating each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

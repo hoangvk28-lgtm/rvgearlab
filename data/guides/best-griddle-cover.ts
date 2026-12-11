@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit is the whole game. A cover cut for a 36 inch griddle will drape and flap on a 22 inch tabletop, and a tight 22 inch cover will not close over a griddle with a stand and a hood. This guide sorts the six picks by the exact size and style of griddle each one is cut for.",
   "Most covers here are polyester Oxford fabric with waterproof backing and tie-downs. One is a silicone full-wrap cover that sits on the cooking surface, which suits a different job. Read the fitment line before you buy, since a wrong size is the most common return."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31pG4CHFu6L._SL500_.jpg";
 

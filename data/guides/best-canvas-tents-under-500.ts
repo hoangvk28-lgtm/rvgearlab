@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $500 you stop shopping for small bells and start choosing between roomy 13 to 16 foot bells and boxy cabins that suit cots. The fabric spec matters more here, since a lightweight Oxford shell is a very different tent than a 200 gsm poly-cotton one.",
   "Four tents are here, ranked by fabric quality, stove readiness and usable space. Few good options sit near the top of the range, so this guide covers the strongest values in the middle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

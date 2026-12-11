@@ -10,7 +10,7 @@ export const introParagraphs = [
   "A note on expectations helps here. A router can only improve what arrives at the campground, so it will not turn a weak shared signal into a fast one. What it can do is keep your devices on a stable private network, protect traffic with a VPN, switch between sources and make roaming from site to site painless. The sections below show which of these four fits the way you travel and work.",
   "One more practical point is power. A coach runs on batteries, a generator or shore power, and a router that sips a few watts is easy to leave running around the clock. Most travel routers take 5V USB power, which means a power bank or the coach's USB outlet can keep them alive during a brief outage. Before buying, think about where the router will sit, how it will be powered and whether an external antenna or a window mount could help it reach the campground signal. A cabinet lined with metal can shield a router almost completely, and moving it a few feet often matters more than choosing the faster model."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21PMphkIQTL._SL500_.jpg";
 

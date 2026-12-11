@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An electric fireplace heater adds a flame effect to a standard 120 volt heater, which suits the look of an RV living area. The six picks include recessed inserts, freestanding stoves and a small portable model, and none is sold as RV-specific, so size and power draw guide the choice.",
   "Each is compared by stated wattage or BTU, dimensions and weight, and how it mounts. A 1500 watt heater uses most of a 15 amp circuit, so check your RV's supply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41gsqWK1cQL._SL500_.jpg";
 

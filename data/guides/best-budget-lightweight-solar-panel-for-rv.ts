@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This list covers the middle ground: rigid, glass-fronted modules chosen for a compact footprint and high cell efficiency. A panel that makes more watts per square foot lets you carry fewer panels for the same output, which is the other way of saving weight. Only one listing states a per-panel weight, so we lean on size and efficiency claims, and we say where a figure is missing.",
   "We evaluated six picks by footprint, cell technology and whether a controller is bundled. Price is described by position: the entry pick is a 20 watt maintainer, the mid-pack options are 100 watt kits, and the top slot is a pair of 200 watt bifacial panels. Every step up is tied to a mechanism."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/518fVWZ4rWL._SL500_.jpg";
 

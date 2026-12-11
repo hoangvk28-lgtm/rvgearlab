@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Past the size, the choices are build type and thickness. A hybrid adds pocket springs for edge support and bounce, while all-foam beds are quieter, cheaper and cooler with gel or honeycomb layers. Thickness runs from 4 inches to 14 inches, and in an RV that matters as much as comfort, because a thick mattress can block a slide-out, lift a sleeper into a cabinet or make a platform bed hard to climb onto.",
   "The five picks here span that range: a 14 inch hybrid, a 12 inch memory foam, an 8 inch American-made foam, an 8 inch gel-infused option and a 4 inch budget foam. They are organized by who sleeps there and how much height you can spare, with tables that tie each case to a named mattress."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OvU3Ch-ML._SL500_.jpg";
 

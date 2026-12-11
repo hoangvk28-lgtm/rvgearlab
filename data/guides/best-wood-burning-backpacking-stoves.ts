@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wood-burning backpacking stoves trade a gas canister for whatever dry twigs the trail offers. Five genuine foldable stoves fit this guide, and one heavy hot-tent stove was left out because it is built to heat a tent, not to ride in a pack.",
   "Weights and folded sizes come from the listings, and some listings print none, so each verdict says what is missing. Check local fire rules before you plan on a wood stove, since many areas ban open flames in dry seasons."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Nitrates are dissolved, so sediment and carbon filters do not remove them, and none of the products below claim to. This guide ranks the best RV filters to place ahead of a nitrate-specific treatment, such as an ion-exchange or reverse-osmosis unit, and explains how to tell the difference.",
   "Each product was read for the media it names, flow and capacity, and build quality, because a good pre-filter protects whatever nitrate treatment you add and keeps your tank and plumbing clean."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51l3LtshqzL._SL500_.jpg";
 

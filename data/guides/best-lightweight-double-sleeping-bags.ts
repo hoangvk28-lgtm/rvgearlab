@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Almost no double sleeping bag listing prints a weight, so this guide leans on what listings do say about compressing, packing and splitting. Three queen-size bags are the closest fits, and a 12 ounce double liner is added for hot nights when a full bag is overkill.",
   "Any double is heavier than a single, so decide whether you will carry it or load it in a car. Check each bag's temperature range, because the lighter options here are warm-weather designs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

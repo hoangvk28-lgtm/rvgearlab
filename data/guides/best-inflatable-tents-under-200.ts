@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Inflatable tents swap poles for air beams, which makes pitching a matter of attaching a pump and waiting a few minutes. Under $200 the main differences are the pump, the fabric weight and how much floor you actually get.",
   "Six air tents are ranked from the best all-round value to the more specialized. Each is judged on stated floor, pump method, fabric rating and extras such as a skylight or a stove jack, with value near the cap weighed against basic models."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

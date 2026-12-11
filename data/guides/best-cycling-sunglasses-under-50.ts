@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $50, cycling sunglasses are mostly light wraparound frames with UV400 lenses. What separates them is polarization, venting, fit adjustments and how clearly the listing states its measurements.",
   "These five picks all cost well under the cap, with the cheapest under $8. They were compared on lens type, stated weight, anti-fog design and how securely each frame is described to fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three people and a cooler is a tight fit in most beach shelters, so interior length and height matter more than the headline capacity. Anchoring matters just as much, because a light pop-up shade acts like a sail in sea breeze.",
   "Six beach tents sold for three people were compared on listed interior size, UV rating, weight, sand anchors and ventilation. All of them are shade shelters rather than rain tents, so none is a substitute for a camping tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

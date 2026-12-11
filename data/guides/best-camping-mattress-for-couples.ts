@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two people need width, an even surface and no roll-together dip, which most single pads cannot offer. The choices are a raised queen bed, a wide double pad or two singles.",
   "These five span an 18 inch queen, a tall Intex and three double pads. Width, weight and how quickly each sets up decided the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

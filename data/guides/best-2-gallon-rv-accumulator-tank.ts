@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only two products here are true 2 gallon tanks, and both are expansion tanks aimed at water heater systems, while the rest are compact 0.5 to 0.75 L pump accumulators. This guide explains the difference so you buy the right type for your RV.",
   "Each tank was compared on stated volume, precharge, maximum pressure, port size and application. The air precharge must be set against the system pressure, so match it to your pump or heater."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/313bUzekIqL._SL500_.jpg";
 

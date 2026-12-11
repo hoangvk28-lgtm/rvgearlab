@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30000mAh power bank is the week-long option for hikers and van campers: it carries enough energy for a phone for several days or a tablet for most of a weekend. The catch is size, weight and how many ports share the output.",
   "Only a few listings state exactly 30000mAh, so the shortlist is two true 30000mAh banks plus the nearest larger sizes from 38800 to 50000mAh. They were compared on stated capacity, ports, weight and display."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

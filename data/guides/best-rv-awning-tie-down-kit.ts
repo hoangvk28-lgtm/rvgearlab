@@ -8,7 +8,7 @@ export const introParagraphs = [
   "One caution comes before any purchase. Several power-awning manuals warn against tie-downs, because a rigid strap can fight the arm mechanism or load the motor when the wind shifts. Read your awning manual, and if it forbids ground anchoring, retract the awning in wind instead of strapping it down.",
   "The kits here come in two styles. Most are ratchet-strap systems with shock-absorbing springs and spiral stakes, and one is a simpler rope-and-stake pair. Picks are ranked by how complete the hardware is, how well the spring takes up gust shock, and how well the stake holds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wV3xgHGWL._SL500_.jpg";
 

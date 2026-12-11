@@ -7,7 +7,7 @@ export const introParagraphs = [
   "LiFePO4 (lithium iron phosphate) cells are the chemistry most buyers want in a portable station because they tolerate thousands of charge cycles. Not every listing names its chemistry, though, so that has to be checked before paying.",
   "Only two stations qualify here. One names automotive-grade LiFePO4 outright, while the other is a faster and stronger unit whose listing text does not name the cell type, so it is labeled as the nearest fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

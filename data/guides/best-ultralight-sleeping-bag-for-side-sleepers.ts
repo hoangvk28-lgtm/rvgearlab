@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleepers want room at the knees and elbows, and most ultralight bags are cut tight to save weight. The good ones either add a spoon shape or loosen the lower half.",
   "The list runs from a premium spoon-shaped down bag to a cheap envelope. Each pick is ordered by how easily it lets a side sleeper bend and roll."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

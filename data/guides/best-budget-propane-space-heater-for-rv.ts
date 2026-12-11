@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is why two features are non-negotiable on any propane heater used where people sleep: an oxygen depletion sensor, usually written ODS, and a tip-over shutoff. Both are checkable on a listing, and a carbon monoxide alarm does not replace either. Several heaters in the budget bracket are sold mainly as patio or ice-house heaters, so the label on the box matters.",
   "These six picks run from a one-pound-cylinder radiant unit to cabinet and ice-house heaters fed from a 20 pound tank. We sorted them by what each listing actually states about shutoffs and indoor use, and we flag where a listing is silent. Fuel type, runtime and moisture management decide which one belongs in your rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Gh+vXlMIL._SL500_.jpg";
 

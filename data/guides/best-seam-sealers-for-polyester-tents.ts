@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Polyester tents leak first at the stitched seams, where needle holes let water wick through the fabric. A good seam sealer closes those holes without stiffening the fabric, and the three below each name polyester on the listing.",
   "The comparison looks at coverage, applicator design, cure behavior and what else each product repairs. All three are small-bottle options meant for touch-ups and yearly maintenance rather than rebuilding a worn-out coating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That makes adjustability worth real attention here. A regulator you can turn lets you find the pressure that protects a large rig's lines without starving its fixtures, and a gauge tells you whether the number on the dial is the number at the spigot. Fixed presets are cheaper but give you one answer for every campground.",
   "Because the part sits upstream of every drinking tap, the metal matters as much as the pressure. This shortlist compares adjustable and fixed picks on brass construction, gauge style and inlet screens. We worked from listings and product specs, and every pick here sits in the budget band of the category."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51gCMfvyXuL._SL500_.jpg";
 

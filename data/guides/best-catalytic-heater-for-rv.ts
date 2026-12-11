@@ -6,7 +6,7 @@ export const mainKeyword = "best catalytic heater for rv";
 export const introParagraphs = [
   "Catalytic heaters are popular in RVs because they burn propane flamelessly and need no shore power. The real differences are how they ignite, how they are built and how much heat they give per dollar. These two portable catalytic burners cover a budget option and a higher-output option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Hz8Z6FmML._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars buys suede and leather uppers, cushioned EVA midsoles and real toe protection, a clear step up from the entry-level boots near $40. The five picks cost about $32 to $60 and include two men's NORTIV 8 boots, an Amazon Essentials boot, a women's mesh boot and a leather combat-style boot.",
   "They were compared on upper material, waterproofing, midsole cushioning, outsole traction and weight. The ranking favors the boot that gives the most protection for the money, and the notes explain what the extra $25 over the under-$50 tier adds in practice."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

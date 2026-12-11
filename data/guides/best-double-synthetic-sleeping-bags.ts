@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill keeps working when it gets damp and washes without fuss, which makes it the sensible default for a shared bag. Only three of the listings here name their insulation outright, and this guide says which ones, so you know what you are buying.",
   "NEMO Jazz, Kelty Doublewide and the MHTD canvas bag name synthetic fill. AGEMORE and BORULL sit closer to the nearest-fit end, since their listings stress polyester shells and comfort ranges without naming the fill, so read their entries with that in mind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

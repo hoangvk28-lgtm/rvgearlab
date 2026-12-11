@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solo beach tent is a small shade shelter, not a bedroom, so weight and wind behavior matter more than space. Sizes listed as 1 to 2 person are usually sized for one adult sitting or lying down with a bag.",
   "Four pop-up tents listed for one or two people were compared on listed size, weight, UV claims and anchors. Two NARMAY colors with identical details were counted as one pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

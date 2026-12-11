@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Bluetooth surge protector is only as useful as the protection it gives when your phone is not connected. All six picks here are 30A units with a phone app, and the app shows voltage, current and fault codes, but what matters at 2 AM is that the cutoff relay trips on its own when the voltage leaves the safe window.",
   "Joule ratings are also easy to inflate. The PohuStues, KIRFEIHT and Edovaf each list 18,000J while Festicreamy lists 10,000J, yet only PohuStues spells out the cutoff window, 104V low and 132V high. We ranked on written cutoff thresholds, replaceable surge module, weather rating and price gap, and penalized listings that rely on joule numbers alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31n9qtD9vVL._SL500_.jpg";
 

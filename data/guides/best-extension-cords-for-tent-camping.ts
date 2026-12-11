@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent camper's extension cord usually feeds a lantern, a phone charger and a small fan, not a stove. That favors a cord with a visible end, a few outlets and a length that gets from the pedestal to the tent without crossing a path.",
   "Six cords and strips made the shortlist, from a 25 ft pair to a surge-protected outdoor strip. They were compared on gauge, length, outlets, visibility and the weather ratings each listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

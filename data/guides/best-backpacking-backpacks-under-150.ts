@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $150 is where real internal-frame backpacks start to appear, and every pick here comes in below the ceiling. At this price the question is whether you need an adjustable frame and torso fit or just a roomy sack.",
   "The five packs split into two TETON internal-frame models, a Naturehike with a high-strength fabric, and two lighter, simpler packs for weekend trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

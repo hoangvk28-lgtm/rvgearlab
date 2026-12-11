@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Butane camping stoves are single-burner cookers fed by an 8 oz cartridge, and they are popular because the fuel is cheap and the stove is light. Their weak point is cold weather, since butane struggles to vaporize when it chills.",
   "Four stoves here run on butane only and one also runs on propane. Cook outdoors only, keep the cartridge cool in summer, and never leave a stove running unattended."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

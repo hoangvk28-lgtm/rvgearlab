@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one truck tent here names the Honda Ridgeline, so this guide is built around fit. Measure your bed, check the cab and bed configuration and use the listed bed ranges to narrow the options.",
   "The Ridgeline-named tent leads, and three tents sized for 5 to 5.2 foot beds follow. None of the listings gives a Ridgeline bed length, so treat the range as a starting point and confirm with a tape measure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -10,7 +10,7 @@ export const introParagraphs = [
   "One more point before the details: tape is a repair and seam sealer, and it is not a coating. It works best on clean, dry surfaces, on seams, vent edges and small tears, and it needs firm pressure to bond. Used that way, a good roll can outlast the roof's own seams. Used over dirt, moisture or loose old sealant, even the best tape fails, which is the most common cause of disappointing results. A clean rag, the cleaner the maker recommends and a hand roller cost very little and change the outcome more than the tape brand does.",
   "Width is the other deciding factor. A 3 inch roll gives a thin overlap and suits narrow seams, a 4 inch roll is the common compromise and a 6 inch roll gives a wide margin for error on tears, vent flanges and edge repairs. The sections below tie each width and price to a specific job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Ca3xGGI3L._SL500_.jpg";
 

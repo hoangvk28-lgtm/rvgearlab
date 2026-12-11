@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The extra 10 amps over a 35 amp unit is more useful than it sounds. With the same 8 amps of loads running, a 45 amp converter leaves about 37 amps for the battery against 27, which cuts the recharge window by roughly a quarter. For a trailer with two group 27 batteries or a modest lithium bank, that margin is where the evening charge actually finishes.",
   "Budget 45 amp options split into three families: lead-acid replacement converters for 7345 sections, a full power center, and newer adjustable units that add a lithium mode. We compared the listings on fit language, charging voltages and cooling, then ranked them for a mid-size rig that wants to keep its wiring and its warranty claim simple."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411FolUPzNL._SL500_.jpg";
 

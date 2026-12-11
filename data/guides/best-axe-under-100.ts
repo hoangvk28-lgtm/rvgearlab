@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A budget under $100 is enough for a good axe, but the axe that is best for you depends on whether you fell small trees at a cabin or only split kindling at camp. Handle length and head weight decide the job.",
   "These four cover a 28 inch chopping axe, a forged 14 inch camp axe, a folding multi-tool axe and a light throwing-style hatchet. They are ordered by how well each one handles real wood work for the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

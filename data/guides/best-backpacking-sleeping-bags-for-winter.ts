@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True winter backpacking bags run into the hundreds of dollars, and the budget listings on Amazon are cold-rated but heavy. This guide covers three that carry 0F or 20F figures: the Coleman North Rim 0F mummy, the TETON Trailhead 20F mummy and the Londtren Large flannel bag.",
   "None of them is an ultralight winter bag, so the guide is honest about weight and about the gap between a temperature label and a comfort number. Use them for car-access winter camping and short, cold trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

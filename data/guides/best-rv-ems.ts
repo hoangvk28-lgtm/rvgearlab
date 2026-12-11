@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV EMS is more than a surge protector: it watches the pedestal and cuts power when voltage runs too low or too high, or when wiring faults such as an open neutral or reversed polarity appear. This guide sorts six picks by how clearly each listing describes that behavior.",
   "Several of these are surge or monitoring units rather than full EMS products, and the entries say so plainly. Where a listing is thin, you will see a reminder to confirm the protections with the seller before you rely on it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31WQpYZg24L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A dual fuel inverter generator runs on gasoline or propane, and the real question is what you give up when you switch. Propane stores for years without going stale and burns cleaner, but every model here puts out less on propane than on gas, and the gap ranges from roughly 10 percent on most units to nearly zero on one. That derating decides whether your rooftop air conditioner still starts when you are on the cheaper, more convenient fuel.",
   "We compared six dual fuel units from $460 to $749 on the rated watts each listing publishes for each fuel, runtime on both, how loud they run and at what distance, the RV outlet they include, and the warranty behind them. One of the six has a 30 amp twist-lock outlet instead of the RV-style TT-30 receptacle, which matters at the campsite and is spelled out in the picks below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zlMnJ0QvL._SL500_.jpg";
 

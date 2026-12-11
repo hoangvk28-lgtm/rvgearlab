@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars is a generous ceiling for outdoor sunglasses, and this list shows it. Every pair here sits far below it, so the real question is which cheap pair or multi-pack gives you polarization, UV400 lenses and a frame that will not fall apart in a pack.",
   "Six polarized options were compared on lens claims, frame style, hinge details, what ships in the box and how clearly each listing names outdoor use. Several come as 3-packs and 4-packs, which matters for a hiker who loses sunglasses on trails."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

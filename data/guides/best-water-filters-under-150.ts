@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 cap gets you a dedicated-faucet filter system with two or three stages, and the five picks here run from about $92 to $150. Rated lives reach 5 years, and several add a separate drinking faucet.",
   "Compared with the $100 tier, the extra money buys a dedicated faucet, more contaminant claims and longer filter lives. The notes explain which of those matters for a cabin, a van or a home base."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

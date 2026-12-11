@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 120 volt water heater runs from a shore power outlet or a generator, so it only makes hot water when you are plugged in. The size of the tank, the wattage and whether it plugs in or needs wiring decide how it fits an RV.",
   "The six picks run from a 2.5 gallon under-sink unit to a 12 gallon tank, plus a kit that adds electric heating to a propane tank. A heater drawing 1,400 to 1,600 watts uses 12 to 13 amps, so check what else shares the circuit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21fkOTUPZdL._SL500_.jpg";
 

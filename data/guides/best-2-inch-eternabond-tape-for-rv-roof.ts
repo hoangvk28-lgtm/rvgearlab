@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2 inch tape is the narrow end of RV roof repair. It suits straight seams, trim edges and small cracks, and it covers little margin on either side, so surface prep and pressure matter more than with wider rolls.",
   "This list compares butyl and EternaBond style tapes in 2 inch width, plus one seam roller and one wider EternaBond roll for context. Always apply to a clean, dry surface, and do not use tape over soft or damaged roof structure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41l+ZDeFYeL._SL500_.jpg";
 

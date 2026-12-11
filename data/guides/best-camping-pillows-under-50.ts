@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars gets you a foam pillow with an adjustable cinch cord, a two-pack for couples or a plush memory foam pillow, and the choice is about loft and sharing. The five here run from about $11 to $40 and are all foam or fiber, with no inflatables.",
   "The ranking asks what the extra money over a $30 pillow buys: loft adjustment, a pair or cooling covers. The top spot goes to the pillow with the best real-world features, and the cheapest pillows are placed for budget."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That makes stage order and micron rating more important than the brand on the box. A sediment cartridge that is too fine will clog in weeks, one that is too coarse lets grit foul the carbon, and a tight third stage can choke pressure on a small RV pump. Budget kits make different choices here: some finish with a 0.2 micron cartridge, some with a 0.01 micron ultrafiltration membrane, some with extra granular carbon. Hardware differs too in practice, from brass hose fittings and steel brackets to light polycarbonate frames.",
   "Read the stage lists in the picks below as a recipe. Compare what each stage is made of, then match the recipe to your water source and your pump. A kit that fits a chlorinated city hookup is not always the right one for a dusty well, and a fine finishing stage is a bad match for a weak pump. None of these listings promises protection from pathogens, so they are taste and particulate filters for the most part, and that is how they are judged here, in plain terms."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41sDcp6RhHL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleepers load one hip and one shoulder, so a thin mattress bottoms out and aches by morning. The target is a mattress at least 3 inches thick that does not sag under a hip.",
   "Four foam or hybrid mattresses and one full-air pad make up the list. Thickness, firmness control and cover design decided the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

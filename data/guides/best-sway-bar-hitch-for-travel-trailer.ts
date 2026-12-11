@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For a travel trailer, a sway bar hitch usually means a weight distribution hitch whose spring bars and a sway lever or kit resist sideways motion. This guide compares five such kits on the numbers that decide fit: gross rating, tongue weight limit and how adjustment works.",
   "Three of the five come from the same maker with different ratings, so the entries separate them by what each listing actually states. Where a limit is missing, you will see a note to confirm it before the hitch goes on a trailer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41MjOXXzYwL._SL500_.jpg";
 

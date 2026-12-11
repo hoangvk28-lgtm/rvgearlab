@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget 100 amp units have become surprisingly capable. The cheapest picks here still bring reverse polarity, overload and thermal protection, and several add a dedicated lithium mode or an adjustable voltage window. What the lower price tends to drop is the brand name on the warranty claim and the paperwork around certifications, so each pick below is described by what its listing actually spells out.",
   "Because a converter this size can pull a serious amount of AC current when it runs flat out, the electrical side of the install matters as much as the unit. A 100 amp output at 12 volts is on the order of 1,200 watts of DC power, which means a dedicated, correctly sized AC circuit. We weighed these listings on staging, voltage range, fan behavior and fit, and ranked them for owners who really need this much output."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51sRLacF5tL._SL500_.jpg";
 

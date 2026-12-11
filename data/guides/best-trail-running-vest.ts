@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A common rule of thumb in trail running is that a one to two hour run needs about 2 liters of carrying capacity, while a six hour effort wants 6 liters or more. Soft flasks of 150 to 500 millilitres ride in chest pockets, and a bladder in the back adds volume for hot, dry routes.",
   "The vests below were compared by stated capacity, included flasks or bladder, pocket layout, size range and weight, then grouped by the run length each suits. Where a listing does not state a capacity or a feature, that gap is noted in the pros and cons rather than guessed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zWZhwBn6L._SL500_.jpg";
 

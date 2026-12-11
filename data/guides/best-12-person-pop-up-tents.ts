@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twelve-person instant cabins are a small field, and only three listings state the capacity outright. All three share an 18 by 10 foot footprint, so the choice comes down to price, dividers and the weather numbers.",
   "The three picks are ordered by value first and features second. Each was read for setup time, fabric rating and how the interior is divided."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

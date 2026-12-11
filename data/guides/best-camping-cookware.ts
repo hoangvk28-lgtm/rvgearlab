@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good camp cookware set means you can cook a real dinner without hauling your kitchen. The difference between sets comes down to pot volume, how many pieces you actually use, and how well it all nests in a bag.",
   "At RV Gear Lab, we ranked these six sets by what each includes, how it packs and who it fits. We compared listed pot sizes, materials, coatings and carry options rather than piece counts alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

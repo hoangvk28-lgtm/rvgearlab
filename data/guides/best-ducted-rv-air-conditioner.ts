@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A ducted RV air conditioner sends cold air through ceiling ducts to several vents, so the buying questions are different from a simple center-vent swap: duct compatibility, whether an air distribution box is included, and the power inputs the unit expects. This page treats those as the deciding details.",
   "Four rooftop units are listed as ducted or ducted-compatible, from a 13.5K RecPro to the 18K Furrion Chill Cube. The last two entries are different in kind, a 12V unit and a replacement grille, so each is flagged for what it really is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31wLozU45ZL._SL500_.jpg";
 

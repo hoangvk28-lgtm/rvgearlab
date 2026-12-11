@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Lightweight is the claim most solar listings make and the spec fewest of them prove. Of the six picks here only the Callsun lists a panel weight, 23.8 lbs each at 51.3 by 30.3 by 1.4 inches, while Renogy says its 200W N-Type panel is 11.7% lighter than the model it replaces without giving a figure.",
   "Nameplate watts also overstate what lands in the battery. As a rule of thumb, multiply watts by sun hours and by about 0.75 for wiring and heat losses: a 200W panel gives roughly 750Wh on a 5 sun hour day, and a 20W maintainer gives about 75Wh. We ranked on that arithmetic, the listed weights and what each kit includes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414ARZAI9kL._SL500_.jpg";
 

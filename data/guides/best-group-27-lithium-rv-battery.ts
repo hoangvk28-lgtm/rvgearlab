@@ -6,7 +6,7 @@ export const mainKeyword = "best group 27 lithium rv battery";
 export const introParagraphs = [
   "Swapping a Group 27 lead acid battery for lithium is the most common RV upgrade, but the label lithium ready hides real differences. What matters is watt hours, the temperature at which the BMS stops charging, and whether your converter outputs a lithium friendly voltage. These four batteries were compared on those points rather than on a bare amp hour number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Oi4nZc5hL._SL500_.jpg";
 

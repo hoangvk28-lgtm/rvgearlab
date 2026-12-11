@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ankle support and light weight pull in opposite directions. A taller cuff and a firm heel counter steady the ankle, and every extra ounce of leather and padding shows up at the end of the day.",
   "Six women's boots are compared here, ordered by how clearly the listing describes ankle support and by how light the build reads. Two sit closer to hiking sneakers with a high collar, and the guide flags where a pick offers less structure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Very few double sleeping bags on Amazon are genuinely rated for four seasons, so this guide is short and says so. Four listings come closest, and each prints a different kind of warmth claim, from a stated 5 to 10F rating to a three-mode design that adds layers.",
   "Treat every cold figure here as a brand claim rather than an independent test. A shared bag also leaves one large air space to heat, so a draft tube and hood matter more than the headline number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

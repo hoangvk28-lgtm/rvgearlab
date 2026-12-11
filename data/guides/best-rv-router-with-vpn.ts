@@ -6,7 +6,7 @@ export const mainKeyword = "best rv router with vpn";
 export const introParagraphs = [
   "Campground Wi-Fi is shared and often unencrypted, so a router that runs a VPN for every device is a real privacy upgrade. The four picks here have VPN client support, from pocket travel routers to a business-class cellular router. They differ in protocol support, speed and whether they carry their own SIM."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41nEHfIDjsL._SL500_.jpg";
 

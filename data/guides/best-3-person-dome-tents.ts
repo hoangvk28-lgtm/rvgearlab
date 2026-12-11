@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A three-person dome is the awkward middle size: two adults fit with gear and a small child makes three. The difference between models shows up in floor length, queen-bed fit and how much headroom the curved roof leaves.",
   "Four tents made the list. Two state a 3-person capacity outright, one is a 4-person dome that stays within one person of the target, and the fourth is a popular size-family model with a 3-person version."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv converter with smart charging";
 export const introParagraphs = [
   "Your RV converter does two jobs at once: it powers 12V lights and pumps from shore power, and it charges the house battery. A cheap fixed-voltage box does the first job but slowly cooks a flooded battery or underfills lithium. Smart charging means staged voltage, a lithium mode and temperature-aware cooling. These five run from 15 to 100 amps. Size the amps to your battery bank, then confirm the charge profile matches your chemistry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ouwA+5sBL._SL500_.jpg";
 

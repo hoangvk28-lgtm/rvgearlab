@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most sun hats are cut for a medium head and then adjusted tighter, which leaves a smaller head with a hat that sits low, tips forward or blows off. The fix is a hat sized for a smaller crown, or one with a real size option and an inner adjuster.",
   "Six hats are compared here on stated circumference, size options and how much adjustment the listing describes. Two are sold as petite, two have a smaller size, and two rely on drawstrings or hook-and-loop adjusters for a closer fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 500Ah bank at 12.8 volts is 6,400 watt-hours, which is enough for a few days of fridge, lights and electronics, or about three hours at 2,000 watts through an inverter. It is an awkward size to buy, though. Among current listings, no maker sells a single 12V 500Ah battery that can be priced and verified. The sizes on the market are 460Ah, 560Ah and 660Ah singles, and kits such as two 280Ah batteries, so we say plainly what each pick is and how far it sits from 500Ah.",
   "Exactly 500Ah comes only from a kit of five 100Ah batteries, and the one such listing here is aimed at golf carts and carries a caveat we explain below. The other five are neighbors: 460Ah is 8 percent under, 560Ah is 12 percent over and 660Ah is 32 percent over. Prices run from $899.99 to $1,496, and cost per nominal kilowatt-hour from about $117 to $234, so the right pick depends on whether you want one battery, a kit, or a self-heating case."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41sXWrk-5GL._SL500_.jpg";
 

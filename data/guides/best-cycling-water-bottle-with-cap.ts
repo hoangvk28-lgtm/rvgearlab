@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The cap is the part of a bike bottle that actually touches your mouth and the road. A good one opens with a bite or squeeze, seals without leaking and keeps spray off the spout.",
   "This list is ordered by cap design: self-sealing valves first, then bottles with dust covers or simpler nozzles. Capacity, price and cage fit settle the ties."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

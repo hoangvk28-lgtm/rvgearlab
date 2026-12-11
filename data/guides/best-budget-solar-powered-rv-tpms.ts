@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The mistake that matters most on this shortlist is the pressure ceiling. Several models stop near 87 or 99 PSI, and a few go to 144 PSI for dually trucks and heavy trailers. A monitor that tops out below your tire's maximum cold pressure cannot display or alarm properly, so check the sidewall before you look at price.",
   "We weighed six monitors by sensor count, range, alarm modes and charging. Here, the entry pick comes in as a pair of near-identical four-sensor sets, the mid-pack adds customizable thresholds and a wider range, and the most expensive pick supports six sensors and 144 PSI. Prices appear only as positions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Y02ox2ZEL._SL500_.jpg";
 

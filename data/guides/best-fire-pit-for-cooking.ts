@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A fire pit that cooks is a different tool from one that only warms. The grate size, height adjustment and how the coals sit under the food decide whether dinner is evenly browned or burnt on one side.",
   "All six pits here have cooking grates, mostly two per pit. They are compared on grate diameter, adjustability, wood capacity and what is in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

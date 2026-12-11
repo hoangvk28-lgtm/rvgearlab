@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery for motorhome";
 export const introParagraphs = [
   "A motorhome house battery has to survive vibration, dry camping and long stretches between charges. Chemistry matters more than brand: AGM is cheap and proven, LiFePO4 gives far more usable energy per pound. These two 12V 100Ah options show that trade clearly. Keep your chassis starting battery separate, since neither is a starter battery."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IQJe4qFqL._SL500_.jpg";
 

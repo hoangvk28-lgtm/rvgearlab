@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Emergency bivy sacks are bought to sit in a go-bag, a car trunk or a classroom cabinet until the day they are needed. That makes pack count, packed size and stated warmth more important than comfort, and it makes bulk packs a real option.",
   "This shortlist compares four emergency options, from a single-person bag to a bulk case of 50. Each listing was read for size, material, claimed heat reflection and the extras that matter in a crisis."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

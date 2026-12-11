@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof is the most overused word on a lantern listing, and the only number that tells you what it means is the IP rating. A splash-resistant IP44 is a different tool from an IP68 lantern that can go under water.",
   "Four rechargeable lanterns with a named IP rating made the list. They were ranked by the rating each one states, then by output, battery and how the lantern is meant to be used in the wet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

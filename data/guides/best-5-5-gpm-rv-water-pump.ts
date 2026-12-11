@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5.5 GPM pump is the larger cousin of the 3 GPM standard, meant for rigs with several fixtures or a tankless heater. One 12V SEAFLO is rated exactly 5.5 GPM, and three others sit at 5.0 GPM.",
   "Picks were ordered by what each listing documents on warranty, standards, bypass and power. Flow and PSI are separate ratings, so the ranking does not chase the largest number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/417IMo0PkgL._SL500_.jpg";
 

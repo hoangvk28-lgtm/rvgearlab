@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A slow RV drain can come from a clogged trap, greasy gray water or a fouled tank, and the right product differs for each. A hair-and-soap clog in a shower needs a dissolver, while a smelly gray tank needs a biological treatment that eats grease and film.",
   "This guide sorts six products by where the problem sits. Several are septic or tank products rather than classic drain openers, so each entry says what it actually does, and none of these claims to disinfect or remove mold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51WFs3ii2gL._SL500_.jpg";
 

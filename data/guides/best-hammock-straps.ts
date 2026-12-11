@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four sets here are all polyester webbing with carabiners, but they differ in length, loop count and stated strength. Two give you 10 feet of strap with 38 or 16 loops per strap, one adds a stated 1 inch width, and one is a short 2 meter pair for fixed anchors. Loop count sets how finely you can adjust the hang angle without any knots. Two of the sets state a loop count of 38, and that detail matters more for a trip with many different campsites than the strength number does.",
   "We evaluated each listing for webbing material, stated width, length, loop count, carabiners and stated strength. Because the stated capacities are manufacturer figures, we favored strap sets that name a stitching method and a material that does not stretch. That kept the comparison practical and tied to what you can check in the listing itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Yr1-9wC3L._SL500_.jpg";
 

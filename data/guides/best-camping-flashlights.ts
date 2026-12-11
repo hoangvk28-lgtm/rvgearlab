@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good camping flashlight is the light you can find in a dark tent, so pack count, battery type and ease of use matter as much as lumens. Five distinct options are compared here, from rechargeable zoom lights to pocket-sized AAA sets.",
   "They were compared on power source, beam control, modes, size and what comes in the box. Several listings give no lumen figure, so judge brightness from beam distance and read what the box includes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

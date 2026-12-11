@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The pads here range from a slim 2 inch memory foam pad to a 6 inch two-person pad with a built-in foot pump. Several lean on a small pump built into the pad, either a foot pump or a rechargeable electric one, to finish the job in under a minute. That shifts the pad toward comfort camping rather than ultralight carrying.",
   "Warmth is rated by R-value, a measure of insulation. ASTM F3340 is the shared test the outdoor industry adopted around 2020, so brands that cite it are comparable, while unrated claims of warmth are not. This guide quotes an R-value only where that listing states one, and notes when it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21FpKRO5YLL._SL500_.jpg";
 

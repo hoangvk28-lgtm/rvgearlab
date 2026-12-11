@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screen room gives an SUV tent a bug-proof place to sit, eat and change clothes without zipping into the sleeping area. The real questions are whether the screen is a separate room or a mesh section of the tent, and how well it keeps rain out when the weather turns.",
   "Four screen-room SUV tents made the list: three JOYTUTUS two-room layouts and one Alvantor pop-up screen house. I compared them on listed room layout, mesh coverage, awnings and the vehicle fit each seller describes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

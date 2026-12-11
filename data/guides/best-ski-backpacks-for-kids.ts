@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A kid's ski pack has a short list of jobs: keep wet boots away from dry clothes, hold a helmet and goggles, and sit on small shoulders without hauling. Weight and strap fit matter more here than any feature list.",
   "Three bags are made for kids and one is an adult-size 50L boot pack that works if you size up. Ski harness trainers also appeared in the search, but they are teaching tools, not packs, so they are left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

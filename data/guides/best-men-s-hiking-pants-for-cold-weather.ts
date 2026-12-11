@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold-weather hiking pants have one job that summer pants never face: holding body heat while you keep moving. The right pair pairs a fleece lining with a wind-resistant outer shell and enough stretch for steep steps.",
   "This list is built around winter trail use. Each pick was compared on lining and warmth claims, how the outer fabric handles wind and light moisture, freedom of movement, and how the cuffs and waist adjust over boots and layers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

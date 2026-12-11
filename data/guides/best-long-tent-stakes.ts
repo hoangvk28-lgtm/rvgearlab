@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A longer stake is the cheapest upgrade for a tent that lifts or shifts, because more of the stake sits below the surface. The catch is that stake length alone tells you little, so thickness, steel and head shape matter as well.",
   "Five long stake sets are compared here, running from 12 inches to 16 inches and from forged steel to heavy plastic. Short garden pegs and anything listed under 12 inches were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

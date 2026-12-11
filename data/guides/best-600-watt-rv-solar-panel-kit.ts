@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six hundred watts is where a kit stops being a plug-and-play starter and the controller starts to matter. On a 12 volt battery, 600W of panels can push more than 43 amps into the controller on a sunny cold morning, which is more than a 40A unit can pass and far more than a 30A one. A kit can say 600W on the box and still throw part of it away because the controller is undersized for the battery voltage it was sold with.",
   "We compared six kits from $379.99 to $799.99 that include enough panels to reach 600W, either six 100W, four 150W, three 200W or two 300W panels. We looked at the controller amps against the current a 600W array makes at 12V, the cable and brackets in the box, and the panel layout. The listings differ most in the controller: the cheapest kit pairs a 30A controller with 600W, while the two ExpertPower kits are priced $170 apart almost entirely by controller size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vNHtedOnL._SL500_.jpg";
 

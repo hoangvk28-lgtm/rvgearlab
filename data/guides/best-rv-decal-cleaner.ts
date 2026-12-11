@@ -7,7 +7,7 @@ export const introParagraphs = [
   "RV decals and vinyl graphics are the part of the exterior that fails first when the wrong cleaner is used. Solvents can lift edges, abrasives can scuff the print and some waxes build up in the edge channels, so the cleaner you pick should say what it does around vinyl.",
   "Only some of the five picks name decals or vinyl at all, so this guide compares what each listing states and flags the gaps. One pick is a bathroom cleaner that appears in results and is not for graphics."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21Lqewm4RzL._SL500_.jpg";
 

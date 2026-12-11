@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down is the lightest insulation per ounce, and the two listings that fit this need both lean on it. They are different kinds of product: a bag that unfolds into a blanket, and a top quilt that straps to your pad.",
   "Neither is a cold-weather answer by itself, and we say so where the listing gives no rating. Read this as a short list for summer and shoulder-season trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

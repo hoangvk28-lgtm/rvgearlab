@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Peugeot 5008 owner is shopping on model year more than on features. Listings name the generation they cover, and a tent cut for the wrong rear hatch will gap at the edges and let in rain and insects.",
   "Five rear-hatch tents that name the 5008 are compared here. They were separated by the year range printed in the title, the fabric and waterproof rating the listing gives, and whether the design offers an awning, screen room or removable rainfly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wide feet are well suited to sandals, since straps can open up where a shoe cannot. The catch is that many sandals use a narrow footbed or toe bumper that squeezes the sides of the forefoot, so a roomy last or wide toe box still matters.",
   "Three of the five picks state forefoot room outright, and two are included as partial fits that rely on adjustable straps or a standard last. Men's and women's picks are both represented and labeled."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

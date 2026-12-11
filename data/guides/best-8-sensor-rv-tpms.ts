@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Eight sensors is the size that covers a pickup plus a tandem trailer, or a motorhome with single rear wheels plus a four-tire toad. The six kits here all ship eight sensors, so the choice is about range, display and how the kit handles switching between a solo vehicle and a combination.",
   "Some listings offer a 4-wheel mode for solo driving and an 8-wheel mode for towing, which cuts false alerts. Each entry states what the listing says about range, modes and signal, and where it is silent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51x81VNIKNL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10-person inflatable is a big shelter, and the useful numbers are the floor in square feet and whether the tent offers two rooms or one open space. The label tells you little about comfort.",
   "Six tents made the list. Each is listed for 8 to 10 or 8 to 12 people, so ten sits inside the stated range, and the entries note where the real comfort limit sits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

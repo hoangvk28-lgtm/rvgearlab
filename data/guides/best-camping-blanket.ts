@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This list is honest about the split. One pick is a down-alternative packable blanket with snaps and corner loops, and four are fleece or flannel throws in sizes from 40 by 50 inches up to 60 by 90 inches. The throws are the better match for an RV couch and a bed, and the packable blanket is the better match for a chair at the fire or a night in a cold campground. The honest answer is that most buyers want a throw for the couch, and a smaller group wants a true outdoor blanket.",
   "We evaluated each listing for the stated material, size, whether it packs and the care instructions. We also noted features that fit an outdoor or RV life, such as snaps, corner loops, machine-washability and size options, and we avoided treating a soft throw as if it were an insulated outdoor blanket."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41twpixv2EL._SL500_.jpg";
 

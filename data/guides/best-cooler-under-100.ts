@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars buys a lot of cooler if you stay out of the premium tier. The picks here are big, plain, insulated chests and one very large soft bag, all well under the ceiling.",
   "We compared stated ice life, capacity and handling. The Coleman models list up to 5 days of ice at 90F, which makes them the value anchors, and the Maelstrom is the portable alternative for day use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

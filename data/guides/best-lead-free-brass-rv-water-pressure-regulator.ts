@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Anything that touches your drinking water deserves a closer look than a price tag. Lead-free brass is the right starting point, but the word brass on a listing proves nothing by itself.",
   "We went through six regulators looking for named standards, lead content figures and build details such as the alloy and threads. The ranking rewards listings that state their claims clearly, and we note where a claim is vague."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hOYf87xmL._SL500_.jpg";
 

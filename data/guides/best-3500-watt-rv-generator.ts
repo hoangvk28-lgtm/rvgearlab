@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Search for a 3500 watt RV generator and most results are rated 3,000 or 3,200 running watts, with 3,500 appearing only as the short-lived peak. The difference matters because the 3,500 figure is where a trailer's 30 amp service lives: 3,500 watts divided by 120 volts is about 29.2 amps, just under the 30A limit of a TT-30 plug. A generator that sustains it can power a rooftop air conditioner and other loads together, while one that peaks at it for a few seconds cannot.",
   "We kept only generators whose listing gives 3,500 as a running or rated watt figure, on gasoline or on propane, and left out models that reach it through a boost mode. That leaves five picks from $259.99 to $1,069, two of which are the same engine with different tank sizes. Two of the five are dual-fuel, and one reaches 3,500 only on propane, which the entries below spell out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RI7MrNxhL._SL500_.jpg";
 

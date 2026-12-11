@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget changes what you get in a hardwired kit. The cheapest modules supply labeled wires and a short instruction sheet, the middle of the range adds a sealed enclosure and a warranty you can use, and the top of this shortlist carries a residential-style protection set. A pre-wired option from Dometic removes most of the splicing altogether. Each rung up in this shortlist buys something specific, such as a sealed RV-rated case, a clearer warranty or a longer protection list, and we say which one so you can decide whether the step is worth taking for your roof unit.",
   "One trap deserves attention before any purchase. Two of these kits are rated by compressor running amps for 1.75 to 3.5 ton systems, a different yardstick from the Locked Rotor Amperage used for RV roof units. We evaluated each listing's specs and wiring package, and we explain which rating applies to which buyer. Matching the right yardstick to the right air conditioner is the difference between a kit that protects the compressor and one that sits in the control box doing nothing useful. Read your data plate before you read any listing, and keep the rest of this guide open beside it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/5151PEOaB+L._SL500_.jpg";
 

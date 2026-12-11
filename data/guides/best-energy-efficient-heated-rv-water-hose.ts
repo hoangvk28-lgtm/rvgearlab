@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An energy-efficient heated hose is one that heats only when it has to, so the thermostat design matters more than the headline freeze rating. The picks here share that goal but differ in length, from 25 to 50 feet, so total power use depends on the size you choose as much as the brand.",
   "Rather than promise savings no listing can prove, the guide compares how each hose switches on and off, what cable output it states and which lengths it comes in. Where a listing gives watts per metre or per foot, that figure is used to compare the load."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lrd8Zjy5L._SL500_.jpg";
 

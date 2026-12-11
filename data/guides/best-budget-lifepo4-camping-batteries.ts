@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Two numbers decide most of the buying. The first is capacity, which sets how long loads run: amp-hours multiplied by about 12.8 volts gives the watt-hours, so a 100Ah battery holds roughly 1,280Wh and a 12Ah battery holds about a tenth of that. The second is the BMS continuous amp rating, which sets what the battery can actually run, since a pack with a 10A BMS will trip long before a 100A one. Neither number appears on the front of the box, so look in the listing. These are the figures to find first.",
   "Cycle counts need the same care. Listings quote anything from 3,000 to 15,000 cycles, and the figures are only comparable at the same depth of discharge. This guide ranks six budget batteries by capacity, BMS rating, cold-weather behavior, weight and size, and each entry says which kind of camper it fits and which jobs it will not manage. The goal is to match the right battery to the right camp. We rank each pick from its stated specs, and we do not print prices because they change daily. A short comparison of weight and cold limits follows for each battery, so you can pair the pack with your trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41LrX9sBSgL._SL500_.jpg";
 

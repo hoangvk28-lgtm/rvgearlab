@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The regulator valve is a small brass part that does one job, and it is also one of the cheapest things in your kit to carry a spare of. Some are preset and some adjust, but they all wear out eventually.",
   "We compared six valves by how they regulate, what filtering they include and how easy they are to swap or keep as a backup. Preset units sit next to adjustable ones so you can see where the extra money goes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/515XuiRZohL._SL500_.jpg";
 

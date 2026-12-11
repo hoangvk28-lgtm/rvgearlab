@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tents built for exactly two people and an SUV are rare, so most listings here are rated for 2 to 3 sleepers and sit on the tailgate or the roof rack. Which style you want decides almost everything else.",
   "Four picks made the list, covering a tailgate shelter, a roomier tailgate tent, an inflatable roof tent and a hardshell roof tent. Each was compared on the capacity wording, mounting method, fabric numbers and how fast it goes up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

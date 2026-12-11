@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Food-grade on a listing means the maker says the plastic is meant for contact with food or drink, and it matters more than most buyers think. Water that sits for days in a container picks up taste and smell from the plastic, so a clear materials statement is worth paying attention to.",
   "All six picks here make a food-grade claim, and most add BPA, PVC and DEHP statements. They range from big multi-packs for base camps to small bags for backpackers, and each entry says what its listing states and what it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

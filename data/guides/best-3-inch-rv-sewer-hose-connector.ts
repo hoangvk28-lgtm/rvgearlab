@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3 inch RV sewer connection is the standard size, but the parts that join it differ: bayonet to PVC adapters, straight couplers, wye fittings and the tools that help you tighten them. The right one depends on which two ends you are joining.",
   "Six products are compared by what each connects and what it includes. Match the listed thread or slip type to your hose and the dump inlet before buying, since sizes and fitting styles are not interchangeable."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31rMi3SZdOL._SL500_.jpg";
 

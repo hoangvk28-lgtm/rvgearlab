@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rectangular bag is roomy by design, so compact here means a bag that compresses into a small sack. This guide covers five that do: the Coleman Kompact with a printed 9.8 x 9.8 x 15.7 inch pack, and four warm-weather envelope bags from Sportneer, ASHOMELI, TANSTRIDER and ECOOPRO.",
   "Ranges start between 20F and 55F, so the list spans from a cool-weather pick to hot-night bags. The guide shows where each one fits and what its listing actually prints."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

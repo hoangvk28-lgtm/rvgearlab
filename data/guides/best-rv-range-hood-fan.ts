@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Be careful with search results for this topic. Many listings that appear for range hood fan are actually replacement motors, roof vent fans or bathroom exhaust fans, which do not sit above a cooktop and do not have a light, a filter or a hood shape. A genuine RV range hood is a slim housing with a fan, a lamp and usually a filter, built to fit a standard cabinet opening and run from the coach's 12 volt system.",
   "This guide covers one genuine 12V RV range hood, the Greystone 22 inch slim model, and weighs it against the two things owners usually use instead: a roof vent fan over the stove, or a recirculating clip-on unit. We looked at width, airflow, speed settings, lighting and filter type. The decision is whether a dedicated hood is worth installing over a simple vent, and whether 22 inches fits your cabinet opening."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31hidBkF7ZL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars is enough for a 10 by 10 foot dome, a 4 to 6 person waterproof model and an attachment tent. The differences come down to ceiling height, sleeve fit and how much floor you need for sleepers and gear.",
   "Four tents made the list, from a basic $88 attachment to a $150 PU3000 model. Few options sit near the cap, and the ranking favors space and rain protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

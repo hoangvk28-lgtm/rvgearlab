@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A roll-on roof coating is applied with a roller like paint, so what separates the picks is chemistry, coverage rate and the steps before and after the roll: cleaning, primer and recoat windows. This guide lists them with that system in mind instead of treating a coating as a one-bucket fix.",
   "Six picks span 100 percent silicone, liquid rubber, acrylic and elastomeric coatings from 1 to 5 gallons. A coating does not replace structural repair, so each entry notes what the listing says about preparation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41n+5NlNnEL._SL500_.jpg";
 

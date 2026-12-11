@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Diesel brings real advantages for a certain kind of RV owner. A diesel engine is built for long hours, diesel fuel keeps better in storage than gasoline, and a 12 gallon tank gives runtimes that gas portables cannot match without refueling. The tradeoffs are cost, weight, noise and power quality. Many diesel generators have higher harmonic distortion than inverter models, which matters for sensitive electronics, and they usually lack the quiet, compact packaging RV parks prefer.",
   "This guide covers one genuine diesel pick, so most of the work here is weighing it against the gas inverter and dual-fuel portables an RV owner would shop in the same breath. We looked at the published engine, tank size, runtime, output and distortion figures, and we call out the practical questions to ask before ordering. The decision comes down to whether long unattended runtime and diesel fuel are worth the premium over a gas inverter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TnmP5lzlL._SL500_.jpg";
 

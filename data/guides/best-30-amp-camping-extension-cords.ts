@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 amp camp cord has to match your rig's plug as much as your wattage. Four options are covered, three with the common TT-30 RV plug and one generator-style twist-lock cord.",
   "The cords were compared on plug type, gauge, rated wattage, length options and what the listing says about weather and certification. Voltage drop on long runs and keeping connections dry were weighed as practical concerns."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10000mAh power bank is the sweet spot for a day hike or a weekend trip: it refills a modern phone about twice and still slips into a shirt pocket. At this size, thickness, weight and cable design matter as much as the capacity number.",
   "Five 10000mAh models made the shortlist, from a carbon fiber ultralight to a two-pack. They were compared on stated wattage, dimensions, cable type, weather resistance and travel approvals."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleepers press all their weight onto a hip and a shoulder, so a thin pad bottoms out in minutes. The target is a pad at least 3 inches thick that stays firm all night.",
   "The five picks here run from a 17.5 oz ergonomic pad to a self-inflating hybrid. Thickness, firmness and weight set the order, since all five are sold with side sleeping in mind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

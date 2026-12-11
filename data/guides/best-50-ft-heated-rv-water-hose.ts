@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 foot heated hose reaches campsites where the water source is across a driveway or past a neighbouring pitch. All six picks are titled 50FT, so the choice comes down to rating, bore size and how much you are willing to spend.",
   "Prices run from about 60 dollars up to 130, which is a wide spread for the same length. The guide shows what the extra money buys and where the cheapest hose is enough."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41EST4uPZeL._SL500_.jpg";
 

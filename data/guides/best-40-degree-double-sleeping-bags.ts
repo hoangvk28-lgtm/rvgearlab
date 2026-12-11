@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one double bag on Amazon prints a plain 40F rating, so this guide builds a short list around it and the three doubles that sit closest. Each one zips into a queen-size bed for two and is aimed at spring and fall car camping, not winter.",
   "Rating labels on budget doubles are lower limits, so the list leans on pairs of numbers that tell you something: a stated rating, a stated size and a stated fill. Lined or not, none of these replaces a warm pad under a couple on a cold night."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

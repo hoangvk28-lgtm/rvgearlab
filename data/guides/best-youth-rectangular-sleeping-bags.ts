@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular youth bags let kids sprawl and unzip into a blanket for movie nights, but few listings say the shape outright. This guide covers the three that fit youth and describe a roomy, open cut, and it says plainly how thin the field is.",
   "They span 20F to 50F comfort labels and ages 6 and up. The right choice depends on whether your child camps in cool weather or mostly on warm nights and sleepovers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

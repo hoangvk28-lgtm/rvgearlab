@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good camp lantern lights a whole picnic table or tent without glare. The choice comes down to power source, because battery lanterns are simple while rechargeable and solar models save money over a season.",
   "At RV Gear Lab, we compared these six lanterns by listed brightness, power type, modes and storage design. Lumen numbers on lantern listings are optimistic, so we paid more attention to modes, runtime and how each folds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

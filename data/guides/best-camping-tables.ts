@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A good camp table keeps your stove, food and gear off the dirt and saves your back. The tricky part is matching the tabletop size and weight to how you camp.",
   "At RV Gear Lab, we grouped these tables by use: a roomy family table, a camp kitchen station, and light packable tables. We compared listed dimensions, height settings, materials and packed size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

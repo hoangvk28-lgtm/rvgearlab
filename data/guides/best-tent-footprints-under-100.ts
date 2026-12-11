@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A footprint under $100 can be a $20 universal sheet or a $95 factory-cut floor for a family tent, and the difference is fit more than fabric. The six here run from about $23 to just under $95 and split between ultralight universal sheets and footprints built for one specific tent.",
   "The ranking weighs how many tents each footprint truly protects, how much floor it covers without sticking out, and what the extra money adds. The top spot goes to the best value across the range, and the pricey model-specific pieces are placed by who should buy them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

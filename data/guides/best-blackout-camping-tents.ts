@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A blackout tent uses a dark, coated fabric to keep the interior dim and cooler after sunrise, which matters to anyone who sleeps late, naps in the afternoon or has children who wake with the sun. The coating changes how a tent breathes, so airflow is the other half of the story.",
   "Five blackout tents are compared here, from a 2-person 4-season shelter to a 10-person two-room cabin. Each one states a blackout feature on its own listing, and tents that only mention shade or sun protection were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

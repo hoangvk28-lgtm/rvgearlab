@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few camping lanterns state a real water rating, so this guide covers the three that do. None is rated for submersion, so they suit rain and splashes at a campsite rather than a dunk in a lake.",
   "The ratings here are IPX4 and IPX5, which describe splash and water-jet resistance. Each pick was compared on that rating, light output, power source and how it hangs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

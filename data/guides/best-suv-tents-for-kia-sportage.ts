@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sportage tent listings are sorted almost entirely by model year, and the spread is wide. One covers a range starting in 1995, while the others begin at 2022 or 2023, so the first filter is your own build year.",
   "Three tailgate tents that name the Sportage are compared. Each was read for its stated year range, door layout, rain layer and setup mode, with the prices lined up from lowest to highest."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

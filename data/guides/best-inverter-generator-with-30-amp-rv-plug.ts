@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 amp RV plug is not a promise of 30 amps. The label on a generator's outlet describes the receptacle, while the number that decides whether your trailer runs is the continuous wattage behind it. A true 30 amp, 120V service is 3600 watts, and every generator here is rated below that, so the practical question is which one can carry your air conditioner and a few other loads without tripping.",
   "This roundup covers gasoline-only inverter models from $289 to $849 that include a 30 amp outlet. We looked at rated watts rather than peak, whether the outlet is a TT-30R that takes an RV cord directly or an L5-30R twist-lock that needs an adapter, weight, tank size and runtime, and the warranty. Dual fuel units are covered separately in our dual fuel guide, so every pick below is gasoline-only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41i49zsHhPL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 6 month old is right at the edge of frame carrier territory. Most hiking backpack carriers are built for babies who can sit upright on their own, so the first question is what each listing says about age, seat height and harness, not how roomy the pockets are.",
   "This list leans on adjustable seats, five-point harnesses and sun canopies, and it ranks carriers by how well they accommodate a small, still-growing rider. Two of the five are marketed as toddler carriers, which is flagged in each entry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

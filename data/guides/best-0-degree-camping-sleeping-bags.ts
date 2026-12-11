@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Car campers can carry a big, heavy bag, which makes a 0 degree class bag a realistic buy for winter site nights. Even so, the figure on the label is often a limit rating, and the comfortable range sits higher.",
   "Four of these bags are sold as 0 degree or close to it, and two more are included as the nearest cold-weather fits with printed ratings of 10 degrees F and 30 degrees F comfort. Each pick is judged on the numbers its own listing prints."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

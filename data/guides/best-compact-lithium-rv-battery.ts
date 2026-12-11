@@ -6,7 +6,7 @@ export const mainKeyword = "best compact lithium rv battery";
 export const introParagraphs = [
   "Compact lithium means a battery one person can lift and fit under a seat, and it also means smaller current limits. The three 12V LiFePO4 batteries here weigh about 5 pounds, hold roughly 256 to 282 watt-hours and carry a 20A to 30A BMS. That is plenty for lights, a fan and a phone, but not for an inverter. Check the BMS rating against your loads before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vdbl4u9CL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars covers the whole range of dome styles, from a stargazing backpacking dome to a ten-person family tent. The difference between picks is less about price and more about whether you hike in or drive to camp.",
   "Five domes are ranked here from best overall to cheapest baseline. Each is judged on stated floor size, fabric and seam details, pitching effort and the trip it fits best."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

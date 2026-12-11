@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A compact two-burner stove is for campers whose trunk is already full. The question is how much cooking power you give up to get a stove that folds to the size of a small book.",
   "Five listings state real folded dimensions or weights, from 3.98 lb up to a 15 inch wide grill-style stove. Like all propane stoves, they are for open-air use only, never inside a tent or vehicle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

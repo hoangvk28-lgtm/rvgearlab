@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Auto ignition means no lighter or matches, which is the feature most people notice on a cold, windy morning. Every stove below names a built-in igniter, so the real differences are output, tabletop size and how easy each is to carry.",
   "These are propane stoves for outdoor use only, never inside a tent or vehicle. Two of the six listings are the same XtremepowerUS stove in two finishes, so they are counted once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

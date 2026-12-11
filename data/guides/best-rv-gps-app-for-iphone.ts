@@ -7,7 +7,7 @@ export const introParagraphs = [
   "iPhone owners can run many navigation apps, but an RV adds vehicle height, weight and campground needs that a general map app may not model. The picks here are dedicated navigators that sit beside a phone and keep working when a signal drops.",
   "Two Garmin units lead on RV profile routing and a campground directory, while three lower-cost navigators list offline maps and free lifetime updates. App features are described only in general terms, so check each app's own store page."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Dvanec4+L._SL500_.jpg";
 

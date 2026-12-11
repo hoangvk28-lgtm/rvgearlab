@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hammock under $100 can be a $25 parachute-nylon sling or a full hammock tent with a mosquito net and rain fly, and the gap is shelter, not comfort. The five here run from about $25 to $90 and weigh from 16 oz to 2.5 pounds.",
   "The ranking asks what the extra money over a $30 hammock buys: a bug net, a rain fly, tree straps and a spreader bar. The top spot goes to the best complete hammock system near the cap, and the lighter plain hammocks are placed by weight and price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

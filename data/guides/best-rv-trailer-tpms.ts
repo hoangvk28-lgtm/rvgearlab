@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A trailer-only TPMS has a simple job: watch two, four or six tires that sit 25 to 40 feet behind the cab. This guide ranks six kits by how well they cover a tandem or triple-axle trailer, and how well their signal reaches the display.",
   "Axle count sets the sensor count, so each entry states how many sensors ship. Pressure range and booster support come next, because a trailer's tires usually run higher pressure than a car's."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413sWGNdInL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids camp best when the bag fits. A bag built for a 5 foot child keeps body heat where it belongs, while an adult bag leaves a cold pocket at the feet.",
   "These five lean on listed height ranges and temperature ratings, then on small-hand details like hoods, zippers and roll-up design. Fit and stated warmth set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

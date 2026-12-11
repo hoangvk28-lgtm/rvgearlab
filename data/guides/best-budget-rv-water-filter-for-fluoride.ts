@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This shortlist takes that gap seriously. Four of the six are KDF and carbon hose filters from the same broad family, and several of those carry fluoride in their listing text without a certification that names it. One is a replacement cartridge set for a three-canister system, and one is a certified hose filter chosen for its lead-free materials.",
   "The practical budget approach is to treat these as chlorine, taste and sediment filters first, and to read the fluoride claim as a bonus you cannot assume. Where a real fluoride result matters, an RO stage is the path, and the comparison below shows which picks give the strongest evidence for each job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31sVBNm4i+L._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What separates a good RV booster from a bad one is easy to name. Gain, measured in dB, tells you how strongly it amplifies. Carrier and band support decides whether your own phone gets any help. The outside antenna type, whip or directional, determines whether you can park and forget it or must aim it at every stop. FCC approval and a clean install also matter, because a poorly isolated booster can interfere with the network.",
   "This shortlist covers four boosters across a wide price range, from the purpose-built weBoost Drive X RV to rugged off-road and budget options. They are organized by how you travel: full-time RV use, rough roads, tight budgets and the lowest possible cost. The tables below map those situations to a named pick so you can choose without guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412X7BbRSbL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks cover three designs. Four-leg fabric stools fold flat and are the most stable, tripod stools fold longer and thinner, and collapsible telescoping stools pack into a disc only a few inches thick. Each trades a little comfort or stability for packability, and weights run from 1.3 to about 2.5 lbs. None of them replaces a full chair for an evening by the fire, which is the point of choosing a stool.",
   "We evaluated each listing on weight, folded size, stated capacity and how the stool locks when open. We also noted extras like adjustable height, carry straps and a pocket, since a stool that is easy to open and carry gets used far more often."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ckYqIrFeL._SL500_.jpg";
 

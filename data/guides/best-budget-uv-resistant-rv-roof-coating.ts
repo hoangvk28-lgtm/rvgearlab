@@ -8,7 +8,7 @@ export const introParagraphs = [
   "UV resistance on a listing is easy to claim and hard to compare, which is why a stated reflectivity figure or a defined film life is worth more than the word durable. Some of these listings give numbers, and some only describe benefits in general terms.",
   "Coatings were scored on stated reflectivity, UV and chalking language, flexibility claims and pack size. On price, RV Roof Magic is the most expensive pick here, the Gardner pail sits above mid-pack, and the E-SDS gallon is the cheapest way in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ndaIxfcuL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's waterproof hiking shoes mostly compete on weight and fit, since most use a similar membrane approach. The real differences are how much cushion, how light and how adjustable each pair is.",
   "Four of these shoes name a waterproof build outright, and one lightweight quick-lace pair is included as a dry-weather alternative. They are ranked by cushioning, weight and how secure the fit feels on varied ground."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

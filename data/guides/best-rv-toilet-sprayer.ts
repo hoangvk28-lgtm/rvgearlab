@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The part that decides success is fit. A sprayer must tap into the toilet's water line, and RV toilets use a few different supply connections, so a kit built for one brand may not suit another. Backflow protection matters too, because a sprayer connected to the fresh water line can in principle pull toilet water back toward the supply if pressure drops. Read the listing for the connection type before comparing price.",
   "We compared the six on how they connect, what valve or backflow protection each includes, the hose and nozzle materials and how the sprayer is controlled. The list moves from the most RV-specific kit to simple trigger sprayers that need extra care at installation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Gtz6crzIL._SL500_.jpg";
 

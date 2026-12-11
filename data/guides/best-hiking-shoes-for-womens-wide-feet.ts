@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hiking shoes sit lower than boots, so a wide foot has fewer places to hide: a tight upper or a narrow toe box shows up in the first mile. The first three shoes below come from listings that show a Wide or W size, and the other three are known models that need a try-on before you commit.",
   "Width claims stay literal. A pick earns its slot for a Wide size in its title or a roomy-fit description, and the cons flag every shoe where the width is the standard medium."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

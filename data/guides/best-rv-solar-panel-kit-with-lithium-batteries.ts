@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar kit that already includes a lithium battery saves you the guesswork of matching a charge controller to LiFePO4 chemistry, but the kits are not interchangeable. The battery in these six ranges from 20Ah (about 256 watt-hours) to 314Ah (about 4,019 watt-hours), a 15 to 1 spread, while the panels range from 100W to 780W. A kit with a big battery and a small array will take several sunny days to refill, and a big array feeding a tiny battery will hit its charge limit by mid-morning.",
   "We compared six kits priced from $165.99 to $1,799.99 on battery capacity in watt-hours, array size, controller type (PWM or MPPT), inverter size where one is included, and cost per solar watt. The picks below explain which mismatch each kit solves and which it creates."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51PCXbm0LUL._SL500_.jpg";
 

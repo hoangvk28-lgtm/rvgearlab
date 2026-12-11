@@ -6,7 +6,7 @@ export const mainKeyword = "best portable rv solar panel kit";
 export const introParagraphs = [
   "A portable solar kit lives or dies on two numbers most listings bury: how much it weighs when you carry it and how many watts your battery or power station will actually accept. A 300W panel plugged into a station capped at 200W input is still a 200W setup. These five kits range from an 8.5 lb 100W panel to a 28.46 lb 200W suitcase, and every one ships with a controller or is built for a power station. Match panel size to the input limit first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jCIaGfFsL._SL500_.jpg";
 

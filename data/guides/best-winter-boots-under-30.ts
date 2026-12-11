@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter boots under $30 are mostly fur-lined fashion snow boots, and that shapes what they can do. They keep feet warm on a cold walk to the bathhouse or a snowy campground, and they are not built for hours of wading in deep snow. Five women's pairs here run from about $21 to $30.",
   "Each pair was compared on lining, upper material, sole traction, height and closure. Mid-calf coverage and a cushioned insole sit at the top, while the ankle booties are placed for short trips and dry cold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

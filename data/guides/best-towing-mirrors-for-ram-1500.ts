@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The listings here state their own year ranges, and several repeat the same 2009 to 2018 Ram 1500 and 2010 to 2018 Ram 2500 and 3500 span that extends into the 2019 to 2024 Ram 1500 Classic. A new-body 2019 or later Ram 1500 is a different truck, and only one pick here is aimed at it. A 1994 to 2002 Ram is covered by another.",
   "After the year, look at the finish and the function list. Chrome, black and smoked housings all appear, and the heated, power, turn signal and puddle light functions only work if the truck has the matching wiring. Each range quoted below is taken from the listing for that pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-SmG5LHmL._SL500_.jpg";
 

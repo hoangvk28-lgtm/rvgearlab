@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The three failures a stand prevents are easy to picture. Hose strain happens when a heavy wet filter hangs on a rigid fitting and levers the threads sideways. Tipping happens when a tall dual canister sits free on soft ground and falls over the first time somebody trips on the hose. Contamination happens when a housing rests in dirt and the inlet threads pick up grit. A solid footing or a mounting bracket fixes all three.",
   "The category splits three ways: complete systems with the stand built in, a dual canister with a mounting bracket, and a stand sold alone for an inline filter you already own. We assessed the listings on how each one holds the filter, what hardware ships, and what it costs relative to the rest, and kept five picks that cover each route."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IPKIwkJdL._SL500_.jpg";
 

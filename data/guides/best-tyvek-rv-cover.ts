@@ -6,7 +6,7 @@ export const mainKeyword = "best tyvek rv cover";
 export const introParagraphs = [
   "Tyvek is a DuPont nonwoven material known for shedding water while letting vapor escape, and it is used on the top panel of several RV covers. This guide keeps to covers that name Tyvek on the listing and sorts them by the RV type and length they actually fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/317clKtS72L._SL500_.jpg";
 

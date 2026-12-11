@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V 400Ah lithium bank holds about 5,120 watt-hours, enough to run a compressor fridge, lights, a water pump and a laptop for several days or to power a 2,000-watt inverter for roughly two and a half hours. Very few makers sell a single 400Ah battery, so this size is usually reached by wiring batteries in parallel. We therefore state clearly what you get in each pick: one of the six here is a single 400Ah battery, three are two-battery 200Ah kits, and two are four-battery 100Ah kits.",
   "We compared them on cost per nominal kilowatt-hour, the BMS current that each battery can pass, weight per battery, mounting shape and how the listing handles cold weather. They range from $539.99 to $1,559.96, and the price per kilowatt-hour runs from about $105 to $305. A bank of several batteries adds wiring, fuses and balancing considerations that a single battery does not, and each pick below spells those out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418moCD8lvL._SL500_.jpg";
 

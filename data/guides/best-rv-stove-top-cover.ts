@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here split into three families. Rigid boards (the Safoner aluminum plate and the RVGUARD, Maxdot and Sintuff wood boards) behave like extra countertop, while the Dionikos and Anevna silicone mats are flexible covers that fold or roll away when you want the burners back. Which family suits you depends mostly on whether you cook on gas or on a glass electric top, and on how much cabinet space you can give to storing the cover on travel days.",
   "Every cover below was compared on footprint, how it holds position on the range, how it handles cleaning, and what it does when you are not cooking. Remember the one rule that applies to all of them: a cover only goes on a fully cooled range with the pilot or igniter off, and it comes off before you light a burner."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51-0amcqtuL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 amp RV connects through a TT-30 inlet, so a solar generator with a TT-30 outlet or cable can power the rig without adapters. The big question then becomes how much battery you need and how you plan to recharge it.",
   "Three BLUETTI systems fit this need, from a 2304Wh unit with a panel to a 3014Wh and a 2764Wh expandable system. Each was compared on the TT-30 or 30A connection, capacity, output and charging methods the listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV tire is only at its correct pressure when you read it cold, before the rig rolls, and the gauge you use has to cover the whole range. A 60 psi gauge is no help on an 80 psi tire, and a stubby chuck cannot reach the inner valve of a dually motorhome. Cold pressure is the number printed on the sidewall, and the only way to read it is with a gauge you trust. Checking before every trip catches the slow leak that would otherwise show up as a blowout at highway speed.",
   "These six gauges are ranked on range above typical RV pressures, reach to inner dual valves, readability and build. Dual-head pencil styles and a dial-and-bleeder model each get a place, because they suit different habits in a pre-trip routine. A gauge also has to physically reach the valve, which is a real issue on dual-wheel motorhomes. Range, reach and readability are the three things separating a keeper from a drawer gauge."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HeYag09+L._SL500_.jpg";
 

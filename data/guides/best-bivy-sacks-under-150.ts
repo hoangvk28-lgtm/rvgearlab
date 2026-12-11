@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Raising the budget to $150 brings in brand-name bivys with documented waterproof ratings and thoughtful entry designs. The five here run from about $50 to $120 and cover a rated nylon shell, a mountaineering-style bivy, a military-style shell and two simpler covers.",
   "The ranking focuses on what the top of the budget buys beyond a basic cover: a stated rating, lower weight and a better entry. The top spot goes to the best-documented shell, and the lighter, cheaper covers are placed by who needs them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hanging fan works from the highest point of the tent, so the air falls over everyone and the floor stays clear for sleeping pads and bags. What separates the three here is size, since a 31.5-inch ceiling fan and a hook-on lantern fan are very different loads for a tent frame.",
   "I sorted the three by how they hang, how much of the shelter they cool and how long the battery can carry the fan. Each pick is written for one tent type, from a pop-up canopy down to a two-person dome."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Throwaway filters do a narrow job. KDF and activated carbon media reduce chlorine, taste and odor, and a sediment layer catches rust flakes and grit, with figures like 20 micron printed on the Kohree. They do not announce a microbial rating, and none of these listings claims one. What a sub-$30 filter promises is better-tasting water and a barrier for particles, and that is a legitimate job for a campground fill. The sections that follow show which listings back those promises with a printed number and which ones lean on adjectives.",
   "Stopping here suits travelers on municipal supply who want better taste and a cheap guard against sediment, and owners who prefer replacing a whole filter each season to servicing a canister. Anyone who fills from wells, who needs lead or fluoride performance backed by a percentage or who wants a microbial claim will find that these listings stop short of those promises. The $50 and $100 guides linked at the bottom are the next step, and they bring canisters and finer media into the picture for buyers who want more than a hose-end filter provides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41AQvt7Lr8L._SL500_.jpg";
 

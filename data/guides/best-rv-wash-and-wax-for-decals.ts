@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Vinyl decals and graphics can lift or fade if a cleaner is too harsh or if you scrub the edges. The label should name decals or vinyl, and the method should be gentle.",
   "The five picks include a waterless spray, a wash and wax that names decals, a carnauba wash, a wet or waterless cleaner and a concentrated UV wash. Decal safety is only as good as the listing's wording, so test a hidden spot first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41irzFKUhoL._SL500_.jpg";
 

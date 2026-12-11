@@ -6,7 +6,7 @@ export const mainKeyword = "best 10000 watt inverter generator";
 export const introParagraphs = [
   "A 10000 watt label on an inverter generator can mean very different things, so this guide starts with the number that matters, which is running watts. Westinghouse lists 7600 running and 10000 peak, and GENMAX lists 7800 running and 10500 peak, while the Champion and Pulsar listings give a headline figure without a running figure. For an RV owner that gap decides whether a 50A rig with two air conditioners stays online. These are the 10000 class models the listing data supports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51UF30Ej3NL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30 amp RV surge protector sits between the pedestal and your cord and soaks up spikes before they reach the rig. The joule number grabs the eye on the listing, yet auto shutoff, wiring diagnostics and a cover that fits your plug matter just as much.",
   "Six models made the shortlist, from a USA-made Progressive unit and a Bluetooth Power Watchdog to four lower-cost designs with big joule ratings. They were compared on stated joules, fault detection, display, weather rating and warranty."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

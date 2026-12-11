@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At home, a solar power bank is a blackout tool. It needs to keep phones, a router and a few lights alive for a day or two, and it should be charged and ready in a drawer.",
   "These four cover that job at different scales, from a small phone charger to a 146Wh AC station. The notes below say which blackout needs each can actually meet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

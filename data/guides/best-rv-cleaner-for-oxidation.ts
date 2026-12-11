@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Oxidation is the chalky, faded layer that forms when UV breaks down RV gelcoat or paint, and it needs abrasion or a chemical remover, not just soap. The right product depends on how far it has gone: light haze, moderate chalking or heavy oxidation.",
   "The six picks range from a heavy-duty remover to cleaner waxes and a dedicated oxidation cleaner, plus a streak remover and a general cleaner that mention oxidation in passing. Each is compared on what its listing says it removes, and none replaces a proper compound and polish for severe damage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31bf52irCbL._SL500_.jpg";
 

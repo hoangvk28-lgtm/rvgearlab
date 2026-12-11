@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Not every beach day needs a cabana for ten. A compact tent sized for one to four people packs into a tote, pitches in minutes and still gives real shade, provided the weight, fold size and anchors are right.",
   "The five tents here are the compact end of the range, from an ultra-light NORKIRK to the 3-person Wolfwise. They were compared on listed weight, folded dimensions, interior length and the stakes or sandbags in the box."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

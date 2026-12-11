@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A truck bed tent turns the box of your pickup into a raised, dry sleeping platform, which keeps you off wet ground and away from critters. The first filter is always bed length, because these tents are cut to fit a specific range and a loose fit lets rain and wind in.",
   "Five pole tents made the list after I set aside the Napier Sportz Link, a ground-tent add-on that needs a Napier truck tent to work. The five were compared on listed bed range, interior size, fabric ratings and extras like cable tunnels."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

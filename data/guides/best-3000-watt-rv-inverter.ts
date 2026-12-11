@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3000W inverter on a 12V system is a heavy-duty machine: at full load it draws about 250A, roughly 280A after conversion losses. That much current needs welding-grade cable, a large DC fuse, and a battery bank whose management system can deliver it, which rules out most single batteries. The AC side is also demanding, since 3000W at 120V is 25A, more than a standard 15A or 20A household circuit.",
   "We compared six 3000W pure sine units priced from $179.99 to $798. Four are plain inverters and two add a charger and transfer switch. The decision is less about the wattage, which is the same in all six, and more about certification, what the listing says about surge, whether you need a charger, and whether your 12V battery system can support this size at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rrhdI6ExL._SL500_.jpg";
 

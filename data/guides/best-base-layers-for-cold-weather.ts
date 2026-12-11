@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A base layer is the quiet workhorse of cold-weather dressing. It sits against the skin, moves sweat outward and holds a thin pocket of warm air, so your jacket does the rest.",
   "This list mixes men's and women's thermal sets and tops, all fleece-lined polyester blends in the budget range. They were compared on fabric blend, neckline, stretch and how clearly each listing describes its moisture handling."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

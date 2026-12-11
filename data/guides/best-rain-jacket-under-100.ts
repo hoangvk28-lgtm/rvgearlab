@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100, a rain jacket can be a real shell or a basic water-resistant layer, and the listing wording usually tells you which. Sealed seams, a packable build and a hood that adjusts are the markers of a jacket worth carrying.",
   "These six cover both men's and women's styles. They were compared on stated waterproofing, seam construction, packability, hood adjustment and weight cues."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

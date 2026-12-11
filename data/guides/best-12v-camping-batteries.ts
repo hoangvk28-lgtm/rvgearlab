@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V camping battery is only as useful as its amp-hours, its chemistry and the protection built in. Multiply volts by amp-hours and you get watt-hours, which is the number that tells you how long a light or a fridge will run.",
   "Five 12V batteries made the list, from a 100Ah LiFePO4 with a 100A BMS to a 7Ah sealed lead-acid. They were compared on stated capacity, cycle life, protection circuits, series or parallel limits and the devices each listing names."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

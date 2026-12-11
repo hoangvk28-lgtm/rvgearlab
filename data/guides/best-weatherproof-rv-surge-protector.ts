@@ -6,7 +6,7 @@ export const mainKeyword = "best weatherproof rv surge protector";
 export const introParagraphs = [
   "A surge protector lives outdoors at the pedestal, so rain, sprinklers and puddles matter as much as joules. Weatherproof claims range from an IP67 sealed cover to a plain all weather shield with no rating at all. This guide compares five units, three 50A and two 30A, by listed ingress rating, the faults each one detects, whether it cuts power and resets itself, and how its joule number should be read against a very different 825J rated rival."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hMI-M1k6L._SL500_.jpg";
 

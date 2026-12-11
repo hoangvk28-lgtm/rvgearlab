@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 120W portable panel lands in the zone where a mid-size power station can recharge in a long day, and the differences between models show up in cell design, weight and ports. This list leans toward premium and rugged builds rather than the lightest option.",
   "Six panels were compared on weight, folded size, special features such as bifacial or shade-tolerant cells, waterproof ratings and USB output. Prices run from about $95 to $275."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

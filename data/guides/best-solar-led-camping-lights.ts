@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Solar LED camping lights fill in the sun and light the tent after dark, and the ones that also accept a USB cable are far more dependable. The format matters too: tent bulbs, an inflatable lantern or a long string.",
   "Five lights made the list, covering two multi-pack tent bulbs, an inflatable pair, a 52 ft string and a 39 ft rope light. Each was read for charging, modes, weather rating and how it hangs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

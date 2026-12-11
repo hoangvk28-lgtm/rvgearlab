@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Beach camping means heat, little shade and nowhere to plug in, so the fan has to carry its own battery and move air on an open shoreline. Sand and spray are the unlisted hazard, since none of the five lists a sand or splash rating.",
   "I compared battery size, airflow claims, how each one hangs or stands, and the extras that suit a beach day. The picks are written for a beach tent, a pop-up shelter or a sun canopy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

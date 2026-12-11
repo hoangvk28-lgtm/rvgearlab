@@ -12,7 +12,7 @@ export const introParagraphs = [
   "Think about care as well. Cotton flannel bags take a long time to dry, so a tent or camper that gets damp overnight means a slow morning of airing the bag out. Polyester shells shed moisture and dry faster, which makes them handy for kids and for trips with surprise rain. Pick the shell that suits your weather habits, and keep a clothesline or a bag stand handy at camp.",
   "Finally, consider how often the bag will really be used. A bag that sees two trips a year can be simple and cheap, while one that sleeps a family every weekend deserves a sturdier zipper and a washable build."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

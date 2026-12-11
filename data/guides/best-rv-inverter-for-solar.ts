@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for solar";
 export const introParagraphs = [
   "An RV solar system lives or dies on voltage and current compatibility, not on the panel wattage printed on the box. A hybrid inverter with a built-in solar charge controller can save you a separate component, but only if its PV input voltage and charge current match your array and your battery bank. These four picks include two 24V hybrids, a 12V inverter charger and a plain 12V inverter. Each section says what daily energy to expect so the sizing is grounded in reality."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WZr+MgBUL._SL500_.jpg";
 

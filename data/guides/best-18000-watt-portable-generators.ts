@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Generators in the 18000 watt class are home-backup machines. They are far bigger than camping generators, with 10 gallon tanks, V-twin engines and 50 amp outlets, so they suit large rigs that need two air conditioners, work trailers and fixed campsites more than a weekend tent.",
   "The list covers three Westinghouse WGen14500 versions, which differ in fuel flexibility, and a GENMAX 15000W that is the nearest fit from another maker. Each was compared on stated peak and running watts, fuels, outlets, CO protection, tank size and noise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only two down bags on Amazon sit squarely at 15F, and both come from outdoor brands that print real specifications. The NEMO Disco carries a 15F label in its title, and the Sierra Designs Cloud 20 lists an ISO limit rating of 15F.",
   "Because the shortlist is small, this guide is less a ranking than a decision between two very different designs: a roomy spoon-shaped bag with vents, and a zipperless ultralight quilt-style mummy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

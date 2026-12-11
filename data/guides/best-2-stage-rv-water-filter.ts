@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two stages is the sweet spot for most RV hookups: a sediment cartridge in front to take the grit, and a carbon cartridge behind it for taste. What separates the six kits below is what each stage is actually rated to do, and what the box includes.",
   "Rather than just ranking by price, this list sorts each two-stage kit by its stage pairing, stated capacity and fittings. Anything the listing names, such as NSF/ANSI 42 or a 0.2 micron filter, is used. Where it is silent, we say so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IIax7ZYAL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tailgating wants a grill that lights fast and cooks for a crowd, while camping wants one that packs small. A good dual-purpose grill splits the difference, and propane is the easiest fuel to do it with.",
   "These four run from a compact 6,000 BTU folding grill up to a 20,000 BTU three-burner Coleman. We compared total BTUs, burner count and cooking area, and noted which ones are tabletop and which are stand-up."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

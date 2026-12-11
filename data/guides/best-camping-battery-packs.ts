@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping battery packs split into two jobs: a big reserve that keeps phones and lights alive for days, and a small pack tuned to one purpose. Only two listings fit this exact brief cleanly, so the guide covers one of each.",
   "Both were compared on stated capacity, port layout, output, size and what the listing says about protection. Where the listing is silent on a weather rating or a cable, that goes in the cons."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

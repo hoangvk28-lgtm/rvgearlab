@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Wide feet make everyday walking shoes hurt long before the miles add up. The fix is toe room, a soft upper and the right amount of cushion, not simply a size up.",
   "Three of these shoes state a wide width or wide toe box outright, one has a roomier toe by design, and one is a supportive Brooks in medium width included for walkers who need structure. Each is placed by how directly the listing addresses width."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

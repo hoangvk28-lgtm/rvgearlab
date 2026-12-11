@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The right foldable panel for a power station comes down to three matches: connector, voltage window and wattage against the station's solar input limit. This list keeps to panels whose listings are written around power station charging and spells out the connector sets.",
   "Three panels fit, a 200W panel for mid-size stations and two 110W panels for small ones. A power station bundle that includes a small panel was left out because it is a station, not a panel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -6,7 +6,7 @@ export const mainKeyword = "best camping chairs with lumbar support";
 export const introParagraphs = [
   "Lumbar support in a camp chair comes from a high, shaped or reclining back rather than a cushion, and the quality of that shape decides comfort after an hour. This guide compares five chairs by back design, recline, padding and capacity. They run from a flexible reclining chair to a quilted budget pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

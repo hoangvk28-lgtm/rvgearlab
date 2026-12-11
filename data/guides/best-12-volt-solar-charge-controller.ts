@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most RV house banks run at 12V, which makes sizing simple: divide your panel watts by 12 to get the minimum controller amps. This guide covers five controllers that work on a 12V battery, from a 20A MPPT with an app to 30A PWM units and a 100A multi-voltage MPPT.",
   "This guide looks at which units are 12V only versus auto-detecting, which name lithium and which are lead-acid only, and what array size each can realistically take. Specs quoted are the ones each listing states."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vdeeUbUwL._SL500_.jpg";
 

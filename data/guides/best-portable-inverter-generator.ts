@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable is a tradeoff, and the listings rarely say what you give up. The six units here weigh from 25.3 to 41.8 pounds and have tanks of 0.66 to about 1.1 gallons, so they are easy to lift but need a refill every 6 to 12 hours, and none lists wheels in its feature text. The lightest unit is not the lightest per watt: dividing listed weight by rated watts gives about 17.8 pounds per 1,000 watts for the heaviest unit and 25.3 for the lightest, which is our arithmetic rather than a claim from the sellers.",
   "We compared six units from $279.29 to $349 on weight, packed dimensions where given, rated and peak watts, tank size, stated runtime, noise and the outlets on the panel. The decision comes down to one question: how heavy a unit can you carry up steps or into a trunk, and how many watts will you give up for it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IyhOGva1L._SL500_.jpg";
 

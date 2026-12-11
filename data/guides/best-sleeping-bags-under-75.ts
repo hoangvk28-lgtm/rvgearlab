@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is where sleeping bags start to carry real cold-weather ratings, but only a few bags in this price range are worth the money. Two of them have genuine warmth upgrades, and three are cheaper picks that stay on the list so you can see what the extra $20 to $30 buys.",
   "The list runs from a mummy rated down to 15F to a basic summer bag under $20. Moving up the list adds insulation and a mummy cut, and moving down saves weight and money while narrowing the temperature range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

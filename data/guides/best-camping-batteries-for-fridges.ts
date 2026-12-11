@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12V camping fridge draws steady current, and a battery that cannot supply it cleanly will cut out mid-night. The right pack matches your fridge's connector and voltage, and holds enough watt-hours for a cool night.",
   "Three batteries made the list: two fridge-specific lithium packs and a 250Wh power station. They were compared on capacity, named fridge models, outputs and charging methods."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

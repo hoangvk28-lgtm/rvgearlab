@@ -7,7 +7,7 @@ export const introParagraphs = [
   "One thousand dollars lets a buyer skip the budget brands and choose a station for speed, noise or ecosystem. The five here hold 1,024Wh to 2,010Wh and sit between about $400 and $650, and the real question is which premium feature the extra money should buy.",
   "The ranking asks whether the premium over a $320 1,000Wh unit buys a faster recharge, more AC output, quieter fans or a bigger battery. The top spot goes to the best all-round balance, and the others are placed by their strongest feature."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

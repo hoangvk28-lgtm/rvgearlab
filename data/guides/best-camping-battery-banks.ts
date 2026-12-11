@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camping battery bank is the quiet workhorse of a campsite: it keeps the phone, headlamp and tablet alive when there is no outlet for days. Capacity in milliamp hours gets the headlines, but output wattage, port mix and how rough a pack can be treated decide how useful it is in a tent.",
   "Six banks are lined up here, from a rugged 15,000mAh IP67 pack to 80,000mAh bricks and a 5V pack built for heated camping gear. Each was compared on the capacity, output ports and protections its own listing names, so you can match a bank to the length of your trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 300W portable panel is the usual choice for large stations and RV batteries, and the picks here range from a blanket kit with an MPPT controller to a suitcase panel that outputs 40V. Many stations cap solar input, so the real win is matching voltage and connectors.",
   "Five panels were compared on controller, weight, voltage, cable length and warranty. A station bundle and a duplicate listing were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Raising the cap to $150 does not buy a better universal footprint so much as it opens the door to sheets cut for large and specific tents. The five here run from about $30 to just under $95, and they split between a compact 2-person footprint and big-tent floor guards.",
   "The ranking asks what the extra budget over a $75 universal sheet actually buys. The top spot goes to the footprint with the best fit-for-money across tent sizes, and the larger sheets are placed by which tent they suit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

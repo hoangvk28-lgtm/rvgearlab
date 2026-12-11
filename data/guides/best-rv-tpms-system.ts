@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A full-rig tire monitor is sized to every tire you want on one screen: a pickup and a tandem trailer is eight tires, and a motorhome plus a toad is often six to eight. This guide ranks six kits by how much of that rig each one can actually cover.",
   "Sensor count in the box is the first filter, since a four-sensor set leaves most of a truck and trailer combination unmonitored. Each entry says how many sensors ship, how many tires the display handles, and what you would still need to add."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41R0u12Mf0L._SL500_.jpg";
 

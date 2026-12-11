@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy duty is a marketing phrase unless the listing backs it with something checkable: a thicker wall, machined fittings, strain relief or a stated pressure and temperature limit. This guide ranks six picks by those concrete signals and notes where the heavy-duty label ends.",
   "Four picks are drinking-water hoses with listed construction details, one is a Kohree 25 ft with NSF 372 wording, and one is a brass winterizing adapter that sits at the end of the hookup. Each is judged on documented build, not on the adjective."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/518RwzPj8bL._SL500_.jpg";
 

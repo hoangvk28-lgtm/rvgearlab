@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hiking headlamp lives on your head for hours, so weight, balance and a wide, even beam matter more than raw lumens. The other big decision is power: AAA batteries that you can swap on a long hike, or a USB battery that you top up each night.",
   "Six headlamps are compared, from a Black Diamond Cosmo 350 to budget two-packs and an Energizer that ships with batteries. The write-up leans on weight, battery type and weather rating from each listing, since the lumen figures in some titles are not realistic."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

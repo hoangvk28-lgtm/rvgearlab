@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Between $1,000 and $1,500 rooftop tents gain winter liners, stronger aluminum shells, solar panels and fuller accessory kits. The extras add up fast, so the useful question is which of them you will actually use.",
   "Five aluminum hard shells made the list, ranked by what each adds over the cheaper ones. Prices run from about $1,090 to nearly $1,500."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twist-lock sewer fittings promise a hose connection you can make with a quarter turn instead of wrestling a bayonet into place. The six picks here include a push-and-clamp connector, two twist connect kits, a rotating pipe adapter, a rinse cap and a wrench for stubborn caps.",
   "Listings are compared on lock mechanism, the hose diameter they name, and what the box includes. Where a listing names only 3 inch sewer hoses, this guide says so rather than calling the fitting universal."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414-bPO1aML._SL500_.jpg";
 

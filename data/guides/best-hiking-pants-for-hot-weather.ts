@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot-weather hiking pants have one job, which is to cover your legs without cooking them. The answer is a short list of features: thin quick-dry fabric, a way to dump heat through vents or roll-up legs, and sun protection that lets you skip the sunscreen on your thighs.",
   "The six pairs below split between convertible designs, a vented trouser and plain lightweight cuts. Men's and women's models are mixed, and each is labeled, with comparisons built on the airflow and sun features the listings describe."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

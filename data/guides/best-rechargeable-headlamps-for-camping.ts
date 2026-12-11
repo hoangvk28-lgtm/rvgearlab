@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camp tasks ask different things of a headlamp: a wide flood for cooking and tent set-up, a narrow spot for a trail marker and a low mode so you do not blind your tent mates. A rechargeable model also saves you a pocket of spare batteries.",
   "Four lamps are compared, sold as two packs and two single lamps. They were ordered by how well each listing covers weather protection, modes, battery runtime and fit during a long evening at camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

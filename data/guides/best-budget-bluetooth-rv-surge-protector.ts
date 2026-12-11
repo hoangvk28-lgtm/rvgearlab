@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Wireless monitoring used to be a premium feature, and the Power Watchdog line still sets the benchmark for app polish. Recently, lower-cost brands have crowded in with similar claims. We compared six listings on what the app reports, whether it can disconnect power, the joule claim, listing marks such as UL, and the weather rating of the housing.",
   "Bluetooth range is short, so the app is a campsite tool rather than a remote dashboard from another state. Treat it as a convenience layered on top of protection, and judge each unit first as a surge protector, second as a gadget. The picks below run from a feature-rich 50 amp model to a lean 30 amp unit with a free app."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41e38s0etUL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Small can mean a tiny packed burner, a flat-folding steel frame or a single-burner butane stove with a case. The five here cover all three.",
   "We ordered them by how well each page documents size, fuel and safety. All gas stoves are for outdoor use only, never in a tent or vehicle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

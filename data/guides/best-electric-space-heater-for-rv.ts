@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An electric space heater turns shore-power watts into heat one-for-one, so the number that matters is how many watts each setting draws and how many steps you get below the maximum. A heater with 700, 1000 and 1500W settings is easier to live with on a 30-amp supply than one with a single high setting.",
   "This guide ranks six plug-in electric heaters on those steps, the thermostat range and the stated protections. It does not cover propane or 12V heaters, and it cannot promise any heater is safe to leave on while you sleep."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51xr+Ln-YiL._SL500_.jpg";
 

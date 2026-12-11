@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screw-in stake threads into the ground instead of being hammered, so it resists pulling out in wind and loose soil far better than a plain nail. Most pair with a cordless drill and a hex adapter, which turns staking a big tent into a ten-second job.",
   "Five picks are compared here by length, material, pack count and the driver or accessories in the box, from a 15 inch spiral anchor to 8 inch threaded pegs. Two listings of the same Keovoker stake in different pack sizes are covered by one entry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

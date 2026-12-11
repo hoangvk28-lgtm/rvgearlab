@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Raising the budget to $75 does not buy long-range radios, since FRS power limits cap every license-free set. It does buy larger packs, sturdier shells and weather features, and the spread here runs from about $22 to $75 across five sets.",
   "Each set was compared on license rules, pack size, battery, build and extras like weather alerts. The ranking rewards license-free sets that cover a whole group, and it explains plainly where the pricier UHF and GMRS models add legal work."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

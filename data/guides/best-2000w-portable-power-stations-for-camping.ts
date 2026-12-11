@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2000W power station is where a camp kitchen becomes realistic: a microwave, a coffee maker or a small induction burner can run off a battery. What separates the options is how much energy sits behind the 2000W, how quickly the pack refills and whether it can grow with an add-on battery.",
   "Four stations make the cut, three rated 2000W or more and one 1800W nearest fit. The two OUPES Mega 1 listings are one product line, so they appear as a single pick with the Lite variant noted."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

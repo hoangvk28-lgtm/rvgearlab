@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backpacking sleeping bag is a weight-versus-warmth decision, and the first thing to settle is the lowest temperature you plan to sleep in. Amazon listings in this price range lean either cold-weather mummy or warm-weather envelope, and the labels do not always agree with the numbers.",
   "Four bags are compared across that range, from a 0F mummy to a 1.7 lb summer envelope. Two near-identical TETON Trailhead listings count as one pick, and few listings here state a weight, so we point out which ones do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

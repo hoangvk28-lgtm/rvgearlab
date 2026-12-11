@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Every pick in this Gladiator guide is a wiring harness, which is how most brake controllers connect to a Jeep. None of them brakes a trailer on its own, so each pairs with a controller you buy separately.",
   "The harnesses are ordered by how clearly their listings state Gladiator years and compatible controller families. Start by checking whether your Gladiator has a harness port under the dash at all, and match the connector, not just the model name."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xcbScsYQL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The compromises are real, and they shape this list. A cap sensor adds weight at the end of the stem, it is exposed to theft in a campground, and it has to be removed whenever you add air unless it is a flow-through design. Every pick below is an external kit with solar or USB display charging.",
   "Price steps follow range and accessories. The entry kit gives four sensors and the basics, a few mid picks add adjustable alerts and anti-theft hardware, and the top picks reach 188 PSI for heavy-duty tires. Check your valve stems first, since they decide whether any of these will sit comfortably."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/514l+blEJ3L._SL500_.jpg";
 

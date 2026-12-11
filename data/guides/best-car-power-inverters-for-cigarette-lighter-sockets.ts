@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cigarette lighter socket is typically fused around 10A to 15A, which means roughly 150W of real draw no matter what the inverter label says. That makes plug-in models fine for phones, laptops and cameras and a poor fit for kettles or hair dryers.",
   "Five plug-in inverters are compared, from a 150W adapter to 600W models that also offer battery clamps. Each was judged on what the listing says about the socket limit, the ports it offers, its fuse and the cord or plug design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

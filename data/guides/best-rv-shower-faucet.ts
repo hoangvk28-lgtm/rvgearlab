@@ -8,7 +8,7 @@ export const introParagraphs = [
   "RV shower valves follow a common pattern: a two-handle valve on 4 inch centers with a diverter that sends water to either a tub spout or a handheld hose. Some of the six picks below are valve-only replacements, while others bundle a handheld head and a 60 inch hose so you can refresh the whole shower in one go. One pick is all metal, and the rest use ABS, acrylic or other plastic bodies.",
   "We evaluated each listing on the hole spacing it states, what is included, how the diverter and outlet connect and which water-saving features it offers. Where a valve could also serve an outdoor shower, that is noted because it widens its use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31jprJDjDcL._SL500_.jpg";
 

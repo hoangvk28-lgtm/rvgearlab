@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is the capacity tier. It buys 20,000mAh with 45W output, or 50,000mAh banks that recharge a phone ten times, at the price of weight and a flight restriction.",
   "The five picks here run from about $10 to $33. The notes explain the tradeoff between mAh on the label, the weight you carry and what you can bring on a plane."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

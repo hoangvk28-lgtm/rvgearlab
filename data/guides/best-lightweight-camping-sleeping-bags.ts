@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few camping sleeping bags print an honest weight, and only two listings here do it alongside a temperature range. Both are warm-season synthetic bags, so this guide is short and written for car campers who want an easy carry rather than trekkers chasing ounces.",
   "Each bag sits in the same weather band, roughly 43 to 60F, and both skip down. Read the verdicts for how they differ in width, packed size and how each can be opened flat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

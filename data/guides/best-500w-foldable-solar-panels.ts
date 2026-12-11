@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 500W foldable is a big panel, and what separates the few listings is voltage and size rather than raw watts. Two true 500W foldables are here, plus a 400W panel for buyers who want a lower price and a lighter load.",
   "They were compared on stated wattage, operating and open-circuit voltage, weight, folded size, weather rating and connectors. Listings at exactly 500W are scarce, so the short list is deliberate."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

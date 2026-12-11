@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20 degree down bag is the three-season workhorse, but the 20 on the label is usually a limit rating, not a comfort rating. The honest comparison is the ISO comfort and limit figures a listing prints, because those tell you what the number really means.",
   "Only two listings here are true 20 degree down bags, so a third nearest-fit bag with a different headline is included and flagged. All three print enough detail to compare warmth, weight and cut."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

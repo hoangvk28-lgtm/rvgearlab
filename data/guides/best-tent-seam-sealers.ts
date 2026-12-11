@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most tent leaks start at the stitched seams, where thousands of needle holes sit behind a strip of factory tape. A good seam sealer fills those holes and flexes with the fabric, but the right one depends on whether the fabric has a polyurethane coat or a silicone one.",
   "Five seam sealers were compared on formula type, stated coverage, cure time and applicator design. Duplicate size listings of the same product were collapsed into one, and generic repair glues are included only where the listing names tent seams."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

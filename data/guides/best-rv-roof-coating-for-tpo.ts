@@ -7,7 +7,7 @@ export const introParagraphs = [
   "TPO is a slick, heat-welded membrane, and coatings grip it only with the right cleaner and, usually, a primer made for it. That makes the first check simple: does the listing name TPO, and does it include or point to a primer?",
   "This guide ranks six coatings and kits on that test. Only three listings here name TPO, and the other three do not, which their entries state plainly. No coating repairs a failed seam or a saturated roof, so inspect before you coat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vL8HVZcIL._SL500_.jpg";
 

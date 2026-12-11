@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The most important choice is the power source. Some pads run on 120 volt shore power, which suits a rig that stays plugged in at a campsite or storage lot, while others run on 12 volt battery power, which works off-grid but draws from your batteries. Pad size is the second choice, and every pick here is 12 by 18 inches, listed for tanks up to 50 gallons. Thermostat settings, wattage and pack count make up the rest.",
   "We evaluated each listing by voltage, thermostat range, stated wattage, insulation and how many pads come in a pack. Where a listing leaves out a figure, we say so rather than guess, since heater safety depends on the details."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ECV6fZQ1L._SL500_.jpg";
 

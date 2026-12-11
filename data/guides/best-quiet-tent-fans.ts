@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tent fan has two jobs at night: move air and not keep you awake. Noise is the whole angle here, and the three picks differ in how they claim it, from a stated decibel number to a motor and grille description.",
   "I kept only fans whose listings say something concrete about noise, then compared the numbers, the motor types and the speed settings. Fans that never mention noise did not make this list."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

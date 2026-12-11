@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide ranks six options through that safety lens. One unit adds a 200 degree thermal cutoff and ground fault auto-off, one is a classic USA-built protector with thermal protection, and the rest are cords and protectors where the safety story rests on conductor, breaker and listing. We read each listing for those details and set joule claims aside as secondary.",
   "A note on scope: not every unit here is a plain 30 amp pass-through. One is a 50 amp protector included for owners who may upgrade rigs, and two are adapters. We flag each clearly so you do not buy the wrong plug. Treat the ordering as a safety ladder, then pick the rung that matches your plug and your tolerance for risk."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ye-lXezKL._SL500_.jpg";
 

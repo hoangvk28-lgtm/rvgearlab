@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot trails punish heavy shorts. The pair you want dries fast after sweat or a creek splash, stays light and has pockets that do not bounce against your legs.",
   "These six were compared on fabric blend, drying claims, sun protection ratings, inseam length and pocket layout. Each listing's own wording on breathability and UV protection drove the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

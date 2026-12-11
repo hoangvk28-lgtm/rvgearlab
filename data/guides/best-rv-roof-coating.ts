@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A roof coating is a system choice before it is a brand choice. Acrylic, silicone and MS polymer coatings behave differently on EPDM, TPO and metal roofs, and a gallon that covers 50 square feet at one coat does not mean a full roof.",
   "This hub ranks six coatings and explains what each is made for, but a coating never repairs soaked decking or a failed seam. Check your roof membrane, coverage and recoat rules before buying, and avoid mixing brands casually."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/516UqJJn48L._SL500_.jpg";
 

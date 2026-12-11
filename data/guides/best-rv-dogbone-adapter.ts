@@ -8,7 +8,7 @@ export const introParagraphs = [
   "It is also worth understanding what an adapter does not do. A 50 amp to 30 amp dogbone feeds one 30 amp, 120 volt leg into the RV, so it adds no power and the rig is still limited to 30 amps. The pedestal's 50 amp breaker does not protect the thinner 30 amp cord, so the rig's own 30 amp main breaker is what protects the wiring. That makes a 10 gauge conductor a sensible minimum.",
   "The six picks include four 50 amp male to 30 amp female adapters and two that plug a 30 amp RV into a standard 15 amp household outlet. We evaluated them by plug configuration, conductor gauge, safety listing, jacket and handle design."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41VEaN35fnL._SL500_.jpg";
 

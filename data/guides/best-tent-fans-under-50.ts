@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys the big tent fans: 17 to 18 inch ceiling fans, oscillating battery fans with huge cells and a clip-on fan. The gain over the $30 tier is airflow, battery life and light quality, not new gadgets.",
   "Five picks make the list. They are ordered by how much cooling and runtime each gives per dollar, with the oscillating OGERY first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

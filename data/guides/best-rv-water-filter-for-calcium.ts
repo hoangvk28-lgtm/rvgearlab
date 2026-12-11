@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Calcium is what leaves white scale on faucets, in the water heater and on shower doors, and a plain carbon filter does not remove it. Of the four picks here, only one, the H&G calcium inhibitor, is listed as reducing calcium and magnesium. The other three are carbon and KDF filters that improve taste and sediment and are included as companions for a hard-water setup.",
   "To keep this honest, the list leads with the one product whose own listing mentions calcium, then ranks the carbon filters by how clearly they describe what they do. Treat them as the second stage after a softening step, not as replacements for it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41u4sfSB-nL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars buys a warm-weather bag, not a winter one. Every pick here is a rectangular or semi-rectangular synthetic bag rated for roughly 40 to 77F, and the real differences are in size, shell fabric and whether the rating is believable.",
   "Five bags clear the cap. They run from under $20 to just under $30, and the notes show what the extra money buys: a longer cut, a draft collar or a lighter packed weight, while the cheapest bags save by using plain polyester and thin insulation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

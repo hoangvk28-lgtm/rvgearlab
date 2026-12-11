@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Walking ten or fifteen thousand steps in sandals exposes every weakness: loose heels, thin midsoles and straps that rub. Long-distance sandals need a real heel hold, a footbed that keeps its cushion and edges that do not chafe.",
   "This list ranks six women's pairs by how well their listings answer those problems, starting with the sturdiest strap systems and ending with a plain cushioned slide. Midsole feel, strap count, heel padding and outsole grip were the deciding factors."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

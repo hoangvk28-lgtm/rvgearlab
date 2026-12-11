@@ -9,7 +9,7 @@ export const introParagraphs = [
   "This RV Gear Lab comparison covers CHUANGSEED in 6 inch and a possibly wider listing, PAULINN in 6 inch and 4 inch widths, WELLUCK at 4 inches and Kohree at 2 inches, all in 50 foot rolls. We researched width, base material, primer claims, UV protection and price. Use the sections below to pick by tear size, edge shape and what you are willing to spend, and always plan to test the adhesion on a small patch.",
   "Safety and sequencing also matter. Working on a slide-out roof means being on a ladder or the main roof, so choose a dry, calm day, wear shoes with grip and avoid stepping on soft or sagging fabric. Fix the repair first, then investigate why the damage happened. A tear usually has a cause, such as a tree branch, a stuck awning arm or UV rot, and tape alone will not stop the same thing from happening again."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jN02v8NNL._SL500_.jpg";
 

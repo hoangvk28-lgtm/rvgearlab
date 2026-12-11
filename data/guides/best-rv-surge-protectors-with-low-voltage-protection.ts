@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Low voltage is the quiet killer at crowded campgrounds, when a pedestal sags on a hot afternoon and every air conditioner strains. Very few plug-in protectors act on it, so this list separates the one that names an automatic power disconnect from the analyzers that only flag a bad pedestal.",
   "Only four listings fit this need closely enough to include. They were compared on whether low voltage is named, how the readout works, the amp rating and the surge joules, and the weather protection each cover provides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

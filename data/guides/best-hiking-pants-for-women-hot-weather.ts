@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women's hot-weather hiking pants are won on airflow: a pair that traps heat behind the knees or along the hips makes a short climb feel long. The six below tackle the problem in different ways, from rear-knee vents and mesh calf panels to roll-up capri legs and a plain, ultra-light cut.",
   "Each pick is judged on what the listing actually describes about ventilation, sun protection and fabric feel. Where a vent is the whole story, the guide says so, and where a listing is silent on UPF, the cons say that too."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

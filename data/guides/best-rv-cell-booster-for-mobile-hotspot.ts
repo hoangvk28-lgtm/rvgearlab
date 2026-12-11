@@ -6,7 +6,7 @@ export const mainKeyword = "best rv cell booster for mobile hotspot";
 export const introParagraphs = [
   "A mobile hotspot is only as fast as the cell signal it can hear, and a booster pulls weak bars up to a usable level. This guide compares five RV cell boosters on band support, antenna design, and price. We evaluated each listing for how well it would feed a hotspot at a campsite."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41aDM0wpzkL._SL500_.jpg";
 

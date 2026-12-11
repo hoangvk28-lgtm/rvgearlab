@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV house battery runs the lights, water pump, furnace fan and fridge control board while the engine is off. The big choice is between sealed AGM and lithium iron phosphate, which trade price and cold tolerance for weight and usable capacity.",
   "Four 12V 100Ah batteries were compared: two AGM and two LiFePO4. Group size, weight, listed temperature limits, BMS protections and charging guidance decided the order, since all four share the same headline capacity."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

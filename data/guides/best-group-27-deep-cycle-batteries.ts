@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Group 27 is a BCI case size, roughly 12 by 6.5 by 8 inches, and it is one of the most common footprints for camper house banks and battery boxes. The same size now comes as flooded lead acid, sealed AGM and drop-in lithium, and the chemistry decides how you charge, vent and wire it.",
   "This list keeps five Group 27 batteries that clearly name the size in the listing. They were compared on listed capacity, terminal type, chemistry, included protection and what kind of camp system each one suits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

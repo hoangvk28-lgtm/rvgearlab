@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three-burner propane stoves are camp-kitchen tools: they cook a pot, a pan and a kettle at once for a crowd. Almost all of them run on a high-pressure regulator and a bulk propane tank, not the small green cylinders.",
   "Five stoves are compared. Four share the same 225,000 BTU cast iron style and differ in regulator, windscreen and shelves, while the Camp Chef Explorer 14 is a lower-output stove with a full accessory system. These are outdoor-only cookers, set on level ground well clear of tents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4500 watt generator is a 3500 to 3800 watt generator for steady loads, and that gap is the whole story for RV owners. A 30 amp RV inlet carries at most 3600 watts at 120 volts, so a 3800W running rating is more than the outlet itself can pass, while a 3500W unit sits just under it. The 4500 figure is a starting burst that matters mostly when an air conditioner compressor kicks on.",
   "We compared six 4500W generators priced from $345 to $850 on running versus starting watts, whether the listing names a 30A TT-30R RV outlet, propane capability, stated noise, runtime, weight, carbon monoxide shutoff and warranty. Prices span a factor of nearly two and a half, and the listings differ more in documentation than in the 4500 headline."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IG6FoWNWL._SL500_.jpg";
 

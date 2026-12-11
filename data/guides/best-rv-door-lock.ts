@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The most important detail is the hole in your door. Replacement locks are sold for specific cutout sizes, usually a rectangle in the 2.7 by 3.6 inch range, and a lock that does not match the cutout will not mount cleanly. Door thickness matters too, because the latch and the screws need to reach through without bottoming out.",
   "The four locks here are ordered by how clearly each states its fit and security features. All are replacement units with a deadbolt or equivalent, and all come with four matching keys, so the decision comes down to the cutout match, the build material and the key system. Where a listing leaves out a weather rating or a deadbolt, the write-up says so plainly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41p5pm2MjGL._SL500_.jpg";
 

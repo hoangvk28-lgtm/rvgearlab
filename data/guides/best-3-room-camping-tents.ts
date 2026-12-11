@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 3-room tent is really a big floor split with curtains, so the useful questions are how the curtains hang, how big the floor is and how many beds fit in each space. Three real rooms is a layout idea, not a wall system.",
   "Three tents are covered, from a 20 x 9 ft family cabin to two 8-person dome and cabin designs. Each is listed as a 3-room tent, and the cons note where the claim is looser than it sounds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

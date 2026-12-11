@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4-season label on a budget bag rarely means winter. This guide covers four low-cost bags sold as 4-season or 3-4 season, and it prints the actual comfort and limit figures from each listing so you can see what the label means.",
   "The stated comfort figures run from 32F up to the mid-60s, which makes these cool-weather and shoulder-season bags more than winter bags. Pick by those numbers, not by the season word."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sway control comes in three different forms, and most shopping mistakes start by comparing them as if they were the same thing. A full weight distribution hitch with sway control, a stand-alone friction bar kit and a loose ball plate all appear under one search term, yet they solve different parts of the problem.",
   "This list is organized so you can see one example of each form. The first two picks are complete hitch systems, the middle two are bolt-on bar kits, and the last two are adapters or parts that only work as add-ons to something you already own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31pQrRly2eL._SL500_.jpg";
 

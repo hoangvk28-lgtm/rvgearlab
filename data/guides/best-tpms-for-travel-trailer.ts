@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A travel trailer changes the TPMS question: the sensors live 20 to 35 feet from the display, the tires run higher pressure than a car, and the tow vehicle may or may not share the same system. This guide ranks six options by how well they cover those realities.",
   "The picks range from a ten-sensor kit that watches the truck and trailer to a phone-based four-sensor system with no dedicated display. Each entry says which trailer it suits and what the listing does not state."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51xe9ZgYu0L._SL500_.jpg";
 

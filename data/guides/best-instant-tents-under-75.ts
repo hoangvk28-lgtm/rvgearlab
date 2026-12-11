@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is where instant tents start to get real. The frames are pre-attached, floors fit three or four people, and a few makers publish waterproof ratings, so the choice becomes which compromise you can live with.",
   "Five tents are ranked from the best all-round value to the cheapest. Each is judged on stated floor, frame design, ventilation and how much weather it is built to handle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

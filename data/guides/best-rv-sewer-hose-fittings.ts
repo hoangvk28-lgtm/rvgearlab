@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sewer hose fittings are small parts that decide whether a dump is clean or messy. A clear swivel elbow lets you see when the tank is empty, a cap with a hose connection lets you drain gray water from a cap-style outlet, and a wrench saves bruised knuckles on a stuck coupler.",
   "This hub covers the four fitting types available here, and routes you toward a full sewer hose kit if you need a whole hose. Match the bayonet and lug style to your RV outlet and any adapter to your dump inlet, and never call a fitting universal without checking the sizes it lists."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/314iXDg4qrL._SL500_.jpg";
 

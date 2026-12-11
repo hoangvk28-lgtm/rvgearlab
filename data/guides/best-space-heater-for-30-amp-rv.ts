@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 30-amp RV service gives you about 3,600 watts at 120V to share between the air conditioner, microwave, water heater and everything else, so a heater has to be judged by what it leaves you. An 11-amp heater takes over a third of the service by itself.",
   "This guide ranks five heaters on that budget, all of which plug into a normal 120V outlet. A thermostat and low settings are what actually let a heater coexist with other loads."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21Izm1Y+gDL._SL500_.jpg";
 

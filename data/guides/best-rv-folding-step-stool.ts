@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The category looks simple but the specs vary widely. Stated weight ratings run from 500 lb to 2,000 lb, platform sizes differ by several inches, and height settings range from a fixed single height to five positions. Those numbers decide how stable the stool feels on gravel and whether it clears the swing of the door when it opens.",
   "This guide ranks five freestanding stools by platform size, locking method and rating, with the stool that feels most like a small fixed step at the top. It treats the stool as an everyday aid, not as a step to stand on while holding a heavy load at height. Each pick below is described only by what its listing states, so you can compare the same numbers side by side before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ARkqMPCPL._SL500_.jpg";
 

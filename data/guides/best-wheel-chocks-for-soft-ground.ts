@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What helps is surface area and bite. A wider, longer body spreads the load so the chock stays on top of the ground, and a ribbed, serrated or textured underside grips the soil instead of skating across it. Material matters too: dense rubber stays put on loose surfaces, while lightweight plastic can slide on wet grass. Retrieval is a third concern, because a chock that has been pressed into mud is hard to pull out by hand.",
   "This shortlist covers four options for soft campsite ground, and we compared them on published dimensions, body material, weight, tire-size limits, rope or strap, and price. The range runs from about $13 to $26, so cost is not the limiting factor. The real decision is how large and heavy your trailer is, and how soft the ground you camp on tends to be."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41U+Cg40-cL._SL500_.jpg";
 

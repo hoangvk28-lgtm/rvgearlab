@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A collapsible water container is the cheapest way to carry a day of water to a campsite, then fold it flat for the drive home. The real differences are capacity, how the spigot seals, and how many jugs come in the box.",
   "These five span 2 gallon to 5.3 gallon jugs and two-packs to four-packs. Capacity is listed in each product title, and the choice mostly comes down to how many people you camp with and how much you carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

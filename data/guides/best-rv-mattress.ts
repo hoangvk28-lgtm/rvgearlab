@@ -6,7 +6,7 @@ export const mainKeyword = "best rv mattress";
 export const introParagraphs = [
   "Factory RV mattresses are often thin and unsupportive, and a replacement has to fit an odd size such as the 60 by 75 inch short queen. This hub roundup covers the main sub-types: a 12 inch hybrid, 10 inch memory foam and 8 inch foam options. We compared thickness, layers, certifications and warranty terms."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OvU3Ch-ML._SL500_.jpg";
 

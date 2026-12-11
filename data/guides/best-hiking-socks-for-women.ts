@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Socks decide how a hike feels by mile five. Fiber, cushion placement and a fit that does not slide are what separate a sock you forget about from one you fight with.",
   "These six pairs include four merino blends, a wool and cotton winter sock and two synthetic everyday styles. They are ordered by how well the listing backs up hiking use, from targeted cushioning to simple moisture control."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

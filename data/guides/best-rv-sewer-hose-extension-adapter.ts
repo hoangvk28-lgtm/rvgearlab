@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Hygiene is part of the buying decision. Sewer hookups are a place where a cheap, poorly fitting part turns into a mess, so wear disposable gloves, keep a dedicated bucket of rinse supplies and store your adapters away from fresh water gear. A clear body helps here because you can see what is happening without opening anything, which cuts down on splash and surprises.",
   "Think also about the connections up and down the line. An extension changes the geometry of the whole hookup: it moves the hose end farther from the outlet, raises or lowers the angle and adds one more joint where a leak could start. A good rule is to use the fewest extensions you can, to keep every joint seated and to support the hose along its run so that its weight does not pull on the adapter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ZrqCHgxGL._SL500_.jpg";
 

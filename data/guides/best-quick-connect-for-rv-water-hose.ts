@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Quick connects let you swap a hose between the spigot, filter and RV inlet without threading, but only if the thread matches and the seal does not leak. This guide sorts six picks by thread size, material and what the kit actually includes.",
   "Four are plain 3/4 inch GHT sets in brass or aluminum, one is an exterior shower kit with 1/2 inch G adapters and one is a coil hose with its own quick connect adapter. A winterizing kit is included because it uses a quick-connect plug."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51hYmzswEVL._SL500_.jpg";
 

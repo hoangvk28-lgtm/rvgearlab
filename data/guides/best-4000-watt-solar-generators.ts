@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4000 watt solar generator is a serious home-backup machine, and the number on the box can mean very different things. Some units offer 4,000W continuously, while others reach it only as a short surge.",
   "Four kits are compared here: two with high rated output and two 2,400W units that surge to 4,000W. They are ordered by how close each comes to a sustained 4000 watts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

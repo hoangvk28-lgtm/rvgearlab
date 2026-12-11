@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The 16 inch picks here are all steel radials built only for trailer use, which means they replace the sidewall-flexing bias tires that many larger towables ship with. Two of the picks drop to 15 inch Load Range E for rigs that do not need the extra capacity, so the list still works if your axles are lighter.",
   "We evaluated each tire by its stated load range, ply rating, construction and listed capacity per tire, then ordered the list from highest capacity to the most affordable way to get a rated radial under a mid-size trailer. Nothing here is rated for passenger use, so every pick is a trailer-only decision that starts with your sticker."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41I9NJBl+kL._SL500_.jpg";
 

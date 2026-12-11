@@ -7,7 +7,7 @@ export const introParagraphs = [
   "String lights make a tent feel like a room, but the right length and power source depend on whether you have a hookup. Only two of these six are tent-scale battery or solar strings, and the other four are plug-in strings better suited to an awning or campsite perimeter.",
   "The set was compared on power source, length, bulb type, remote and timer features and weather rating. The guide splits tent-scale picks from campsite-scale ones so you can choose by where the lights will hang."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

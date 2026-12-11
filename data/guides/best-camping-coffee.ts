@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Good coffee changes a camp morning, and there are two ways to get it: brew it in a pot over a flame, or tear open a packet and add hot water. The right one depends on how many cups you pour and how much gear you will carry.",
   "At RV Gear Lab, we sorted this list by brewing style, comparing capacity, materials, filters and how easy each is to clean at a site. Pots brew for groups while packets win on speed and weight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

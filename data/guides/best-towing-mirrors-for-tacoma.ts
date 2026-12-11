@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Model-year fit decides everything. Tacomas changed mirror mounts and wiring between generations, so a pair made for 2005 to 2015 will not fit a 2016 to 2021 truck, and the plug on the back must match your factory connector. Features such as power adjustment, heating and a turn signal must also match what your truck already has, or the extra wires will not connect to anything. Look at your current mirrors in the cab for a heater switch and a signal indicator.",
   "We compared the six on the model years each lists, whether the glass is power adjustable and heated, whether it has a turn signal, how it folds or flips and what the listing says about installation. Five are for 2005 to 2015 trucks and one is for 2016 to 2021. Where a listing leaves a feature unclear, we say so and recommend matching by OE number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OxWeR-UqL._SL500_.jpg";
 

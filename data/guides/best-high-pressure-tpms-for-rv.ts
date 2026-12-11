@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy RV tires, such as load range E and G tires, often run 80 to 125 psi, so a sensor must read well above the maximum cold pressure. Only two of the four kits here state a range that clears that: Tyona at 188 psi and Flydew at 144 psi.",
   "The two Tymate TM12 kits do not state a psi range in their listing, which is noted rather than assumed. Compare the sidewall maximum with each range before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41bTm9xpOeL._SL500_.jpg";
 

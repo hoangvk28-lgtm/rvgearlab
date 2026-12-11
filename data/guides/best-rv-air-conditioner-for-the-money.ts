@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Noise belongs in the same equation. The cheapest unit states 45 dB, the dearer Arsenda states 50 dB, and the FOGATTI states 59 dB, so the least expensive pick is also the quietest on paper, and the dearest is the loudest. That inversion is the lesson of the value shelf: a higher price does not buy quiet by default. It buys build details, a heat pump or a name on the listing, and a buyer should decide whether those are worth the added cost before opening a wallet. Each listing below is judged on the numbers it prints.",
   "Format is the last variable that moves the ranking. Four of the six picks need both 115V AC and 12V DC, one runs on 24V and one on 12V alone. Two are ducted, which helps a coach that already has ceiling channels and means nothing in one without. The cheapest pick runs from a 12V supply, so its true cost includes the battery bank behind it, and sticker prices alone cannot settle the question. Weighing format before price keeps the dollar comparison honest for every kind of rig, from a van to a large coach."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41VazWzh0UL._SL500_.jpg";
 

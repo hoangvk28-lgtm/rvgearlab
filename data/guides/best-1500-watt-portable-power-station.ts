@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 1500 watt portable power station is the size where a camper can run a kettle, a toaster or a compressor fridge with a laptop and CPAP beside it, all from a box you can still lift by yourself. It is also the size where the battery behind the inverter varies the most: two stations here share the same 1500W rating, yet one stores 1,024Wh and another 2,010Wh, which is nearly twice the runtime for about $130 more. The rated 1500W is continuous AC output. The 3,000W number beside it is a surge that lasts a moment.",
   "We compared five stations from $499 to $999 that list 1500W as rated AC output: two Jackery 1000 v2 variants with different capacity and warranty claims, an Anker SOLIX S2000, and two Jackery solar bundles. We looked at stored watt-hours, weight, UPS switchover, cycle rating, solar input, outlet count and cost per watt-hour, and we say plainly where a listing does not publish a number. None has a TT-30 outlet, so none can replace a 30-amp RV shore connection. If you need that, the 3000 watt guide covers stations that do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg";
 

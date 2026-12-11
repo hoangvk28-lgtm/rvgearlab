@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At under $50, a camping mattress means air: cheap, tall and easy to carry. The trade-off is warmth, since air sleeps cold on a cool night.",
   "These five are four Intex air beds and one foot-pump pad, so the decision is between a tall bed and a pad that packs small. Size and what ships in the box set the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

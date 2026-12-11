@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Iceland rewards hikers who pack for four seasons in a day: wind on exposed ridges, rain that arrives sideways and a chill the moment the sun slips away. No single pair of pants covers all of it, so this list is built as a layering kit with an insulated softshell, a quick-dry trail pant and a waterproof overpant.",
   "The six picks cover women's and men's options, and each is tagged with the job it does in the kit. Comparisons rely on what the listings describe about wind, water and lining, and a thin spec sheet is flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

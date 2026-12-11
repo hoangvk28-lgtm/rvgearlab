@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys a solid pair of FRS radios, and in some cases a four-pack. What changes between sets is channel count, privacy codes, how they charge and whether they are built for adults or kids.",
   "These five are the best fits for camp use, from an adult-style RT22 with an earpiece to rechargeable four-packs for families. Range claims are best-case figures in open ground, so plan on less around trees and tents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

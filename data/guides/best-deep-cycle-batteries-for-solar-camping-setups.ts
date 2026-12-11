@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Pairing a battery with solar panels asks more of it than plain plug-in use: it has to accept a charge controller's profile, cycle every day and ideally grow when you add panels. The right pick depends on whether you want cheap lead acid or a lighter lithium bank that you can expand.",
   "Six batteries were compared here: three AGM, one gel, one lithium 24V and one lithium twin pack. The comparison focused on stated capacity, chemistry, expansion limits, low-temperature handling and how each one pairs with a solar charge controller."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

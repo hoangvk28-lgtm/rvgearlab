@@ -7,7 +7,7 @@ export const introParagraphs = [
   "USB power is the easiest way to run a tent fan, because a power bank, car charger or laptop port will do. The catch is that four fans here use USB differently: three run only while plugged in and one charges a battery over USB.",
   "I compared how each one takes power, how long the cable is and what the fan can do besides spin. The distinction between a corded fan and a rechargeable one is the main line through the picks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

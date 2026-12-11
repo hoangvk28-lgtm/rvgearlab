@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide sorts six budget options by the RV job each can honestly do. Four sit at maintenance and gadget level, one is a fixed rigid panel that is portable only in the sense that it is unattached, and one is a proper 200 watt foldable. Wattage separates them far more than brand or any claimed efficiency.",
   "Our evaluation read each listing for wattage, controller, connectors and build. This entry pick is a bare 10 watt panel, three more small kits sit close together near the bottom on price, and the two 200 watt options mark the top. Price is conveyed by position, and each step is tied to what the extra spend buys."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41g0HFMbYqL._SL500_.jpg";
 

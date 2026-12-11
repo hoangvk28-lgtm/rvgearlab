@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few power banks have a real AC outlet, so this guide leads with the two that do and adds two nearest-fit banks with a built-in wall plug. Two listings run household 110V or 120V appliances up to 65W, and the other two use the plug only to recharge the bank itself.",
   "Four banks were compared on whether the AC feature is an outlet or a plug, the stated wattage, battery capacity, recharge method and extras such as solar input. This is a smaller list than usual because few listings truly deliver AC power."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

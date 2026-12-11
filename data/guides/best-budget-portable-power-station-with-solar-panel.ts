@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That does not make the panel size irrelevant. Put simply, a 30W or 40W panel is a trickle charger beside a 288Wh battery, and a 100W panel can refill it in a long sunny day. The useful comparison is panel watts against battery watt-hours, along with the voltage and connector the panel uses to reach the station, since a mismatch means the sun does no work at all. Match those two numbers first and the rest of the shopping gets simple. A matching plug and a matching voltage window are the quiet requirements that decide whether the panel works at all.",
   "We compared these six by what arrives in the box, how fast that panel can realistically refill the battery, and what the station behind it can run. Price appears only as a band, because bundles shift with sales. The order runs from the most capable kit to the leanest, so you can see exactly where the extra spend buys a larger panel or a bigger battery. So the ranking rewards kits whose panel and battery actually work together. Along the way we flag which kits spell out their chemistry and which leave it unstated, since that affects lifespan."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41PkTOgHWrL._SL500_.jpg";
 

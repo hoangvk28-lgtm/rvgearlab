@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rubber RV roofs need a tape that flexes with the surface and bonds without lifting. EternaBond is the best known system, but several rolls and generic alternatives compete across sizes.",
   "Six tapes are compared, from short EternaBond rolls for spot repairs to a 12 inch FastSeal for wide patches. The listings use rubber roof language rather than EPDM specifically, so confirm your roof type before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+zi-7LuRL._SL500_.jpg";
 

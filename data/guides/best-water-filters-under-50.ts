@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars gets you a proper RV hookup filter system, a large counter dispenser or a sediment pre-filter, and none of them make unsafe water safe to drink. The six here run from about $18 to $50 and cover different jobs: taste at the tap, sediment at the hose, and drinks at the picnic table.",
   "The ranking asks what the extra money over a $25 hose filter buys: a bigger housing, a stated certification, or a larger reservoir. The top spot goes to the best campsite system under the cap, and the others are placed by the job they do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "These testers show wiring faults such as an open ground, an open neutral, an open hot and reversed polarity, through a set of indicator lights or a display. The key choice is the plug: a 50 amp tester fits a 50 amp pedestal outlet, a 30 amp tester fits a 30 amp outlet, and a household tester fits the 15 or 20 amp outlets in shore power setups and inside the rig. The six picks cover all three.",
   "We evaluated each listing by plug type, the faults it says it detects, how results display, GFCI checking, build and warranty. Where a listing is silent on a fault type, we say so rather than assuming it is covered."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41S13LhlqfL._SL500_.jpg";
 

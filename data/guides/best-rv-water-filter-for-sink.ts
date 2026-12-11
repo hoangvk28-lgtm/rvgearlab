@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV sink filter sits at the faucet or under the sink and cleans water just before you drink or cook with it. Space and plumbing decide the choice more than filter media, since a pull-out faucet or a hot and cold mixer limits the options.",
   "The six picks include two under-sink systems, a cartridge kit and three faucet-mount filters. Each listing's contaminant claims are repeated only as the listing states them, and a filter reduces what its testing covers and nothing more."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410j8qTKJpL._SL500_.jpg";
 

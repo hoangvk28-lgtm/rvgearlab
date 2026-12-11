@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few true cabin tents are built for two, so this guide stretches the term to small cabin-style and stove-jack shelters where you get tall walls, a door at each end or a floor you can stand on. That keeps the standing-room question, not the label, at the center of every pick.",
   "Five shelters made the list, and not all are equal fits. The POMOLY and Dandelion are listed for 2 to 3 people, the TOMOUNT is a canvas bivy shelter, and the Outsunny is a cot tent, so each entry says plainly what it is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

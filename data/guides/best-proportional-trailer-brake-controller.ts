@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A proportional controller reads how hard your tow vehicle is slowing and sends the trailer brakes a matching amount of power, which is why heavy trailers and hilly routes feel calmer with one. The details that separate these six are mounting angle rules, axle ratings, and whether a vehicle-specific harness comes in the box.",
   "Order here reflects how plainly each listing explains its sensing and leveling behavior, then how much it includes. Several are replacement-style copies of Tekonsha or other brand models, and those are called out as third-party products so the brand names do not mislead."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51RQ707G7PL._SL500_.jpg";
 

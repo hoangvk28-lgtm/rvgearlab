@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A compact screen house has to do two things at once: leave room on a small patio and disappear into a trunk or closet. That makes packed size and freestanding design matter more than a big person count.",
   "Four mesh shelters were compared here on stated footprint, packed dimensions and weight, and how each anchors itself. Sizes run from a one-person 5.9 ft tent to an 8 ft room for a small table."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2000 watt portable power station crosses a useful line for RV owners: it can run a full-power microwave, a 1,500W space-saving induction burner or a hair dryer without the inverter tripping, which the 1000 and 1500 watt classes cannot. The number on the box is the continuous AC output. The 3,000W to 4,500W figures beside it are surges that last a moment, and several listings stretch the headline further with a boost mode that is not the same thing as continuous power.",
   "We compared five stations from $440 to $750 that list a rated 2000W AC output: the Anker SOLIX C1000 Gen 2, the ABOK Ark2000 and three variants of the OUPES Mega 1. Their batteries are 1,024Wh or 1,536Wh, so the inverter outruns the battery: at a steady 2,000W a 1,024Wh unit lasts around 25 to 30 minutes. That makes recharge speed, expansion and weight the real decision points, and we flag every number a listing leaves out. None has a TT-30 outlet, so none replaces 30-amp shore power. For that, see the 3000 watt guide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RL0I+GqWL._SL500_.jpg";
 

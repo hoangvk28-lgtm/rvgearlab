@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hundred dollars is a lot of pocket knife, and the picks here cost a fraction of it. At this level the question is which steel, handle and lock you want, not whether you can afford a good folder.",
   "The six knives below span from a 2.2 inch Gerber to a 3.54 inch D2 folder. They are ordered by steel, lock type and handle material, with blade length and price as tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

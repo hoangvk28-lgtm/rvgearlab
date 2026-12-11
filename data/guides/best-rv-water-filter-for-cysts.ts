@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cysts such as Giardia and Cryptosporidium are protozoa that a fine physical filter is designed to block, which is why 0.2 to 0.5 micron media dominates this list. Only a few listings name cysts directly, so the ranking separates named claims from simple micron figures.",
   "Products were compared on whether their own text mentions cysts, the micron stages used, the housing build and what ships in the kit, with certification wording read exactly as the listing gives it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-LIR9FL4S._SL500_.jpg";
 

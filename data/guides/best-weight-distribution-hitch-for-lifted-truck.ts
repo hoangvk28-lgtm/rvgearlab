@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lifted truck raises the receiver, so the ball mount needs more drop to bring the trailer level. Only one listing here, CURT's deep drop trunnion, states a deep drop (up to 7 inches); the Shocker kits state 4 inch drop and the Camco kits state none, so measuring ball height matters more than any rating.",
   "Check the truck's tow and receiver ratings, and the owner's manual for whether weight distribution is allowed. The list also includes a lift handle accessory, labeled as such."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31-XFMjWS+L._SL500_.jpg";
 

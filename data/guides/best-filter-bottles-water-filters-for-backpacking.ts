@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Filter bottles fold the filter and the container into one piece, which suits hikers who refill at every stream. The four here split into a press purifier that names viruses and three collapsible squeeze bottles.",
   "We ranked them on what each listing documents: pathogens, micron rating, capacity and cleaning. Only the GRAYL lists virus removal, so it is the one to carry abroad."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

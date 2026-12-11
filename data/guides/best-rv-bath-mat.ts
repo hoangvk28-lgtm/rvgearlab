@@ -10,7 +10,7 @@ export const introParagraphs = [
   "Think about where the mat will live while you drive, too. A bamboo mat rolls into a cupboard, a thick chenille mat needs a shelf, and a themed runner can sit by the entry door all year.",
   "Bath mats are one of the cheapest upgrades in the rig, and they are also one of the first things to start smelling when they stay wet. Choosing a style that dries quickly saves you from washing it every other day."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/511ERNa5qSL._SL500_.jpg";
 

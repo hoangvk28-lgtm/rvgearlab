@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Weight distribution and sway control are separate jobs. Weight distribution levels the truck, while sway control resists the trailer's sideways swing, and a friction bar can do the second job on a plain ball mount without the first.",
   "The picks below are one complete friction bar kit with weight guidance, two adjustable kits with on and off control, and three mounting parts. Each entry says what is included and what you still need to supply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31VB3R1TQYL._SL500_.jpg";
 

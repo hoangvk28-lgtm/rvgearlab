@@ -6,7 +6,7 @@ export const mainKeyword = "best olefin rv cover";
 export const introParagraphs = [
   "Olefin is a polypropylene based cover fabric that reflects sunlight and breathes, which is why it is a popular choice for RVs stored outdoors. Only two covers in our shortlist are actually built from Olefin HD, so this guide stays strict about fabric and compares them by RV type, size range and construction."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21vh-NwcRIL._SL500_.jpg";
 

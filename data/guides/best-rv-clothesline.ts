@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Campground rules matter here. Some parks forbid tying a line to a tree, and many sites have no pole at all, so the best RV clothesline is one you can hang from a ladder, an awning arm, a hitch rack or a shower rod with a hook. That puts anchor method ahead of raw length when you shop.",
   "The five picks below split into two styles. Some use built-in clips or beaded parallel cords so no clothespins are needed, and others use a long nylon rope with separate pins. We compared listings on stated length, grip, anchor hardware and how small each line packs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OWH0e5-vL._SL500_.jpg";
 

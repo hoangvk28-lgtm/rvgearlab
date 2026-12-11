@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar panel kit looks simple: panels, a controller and some cable. The decisions hiding inside it are the ones that matter. A PWM controller wastes a share of what MPPT would harvest, a kit without brackets or battery cables sends you shopping again, and a 400W label can mean four small panels or two large ones, which changes how they fit on a roof and how they behave in shade.",
   "We compared six kits from $126.34 to $549.99 on what each listing states: panel count and size, controller type and amp rating, included cables and brackets, monitoring and warranty. One is a 100W PWM starter, and five are 400W MPPT kits whose prices span $329.99 to $549.99, a $220 range for the same nameplate wattage. The sections below explain what that gap buys and what it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "12 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51c89kKg+XL._SL500_.jpg";
 

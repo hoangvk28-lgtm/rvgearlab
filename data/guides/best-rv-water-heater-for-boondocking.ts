@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Boondocking changes the water heater question, because there is no shore power to fall back on and every amp comes from a battery. Propane makes the heat, but a tankless unit still needs 12 volts, and an electric element does nothing without an inverter or generator.",
   "The five picks cover two tank heaters with propane burners, a propane and electric hybrid and two tankless units. Never trust a headline flow rate without its temperature rise, and treat any 12 volt draw as a battery load."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fDDnrwPNL._SL500_.jpg";
 

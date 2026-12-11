@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 5000W label is used two ways: stations with 5kWh batteries, and stations with a 5,000W surge. No portable unit here gives 5,000W of steady output, so this guide separates the big-battery boxes from the surge-rated ones.",
   "Four stations are compared, from a 5,120Wh P5000 Plus to a 2,500W SolarPlay with a 5,000W peak. Each is labeled by what it actually delivers, so you can match the number on the box to the work you need done."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

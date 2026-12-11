@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing here states a flow rate in gallons per minute, so high flow in practice comes from bore size, fittings and what else sits on the line. This guide ranks hoses, a kit and a filter by the factors that actually change how much water reaches the rig.",
   "A 5/8 inch hose moves more water than a 1/2 inch hose of the same length, and filters, regulators and shower heads all restrict flow. The picks are labeled by bore and role so a buyer can see where flow is gained or lost."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41H7kXlvVZL._SL500_.jpg";
 

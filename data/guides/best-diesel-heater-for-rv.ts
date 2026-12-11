@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A diesel air heater burns fuel outside the living space and blows clean heated air in, which is why it is popular in vans and trailers. It is still a combustion appliance, so the exhaust must vent outdoors, the install must follow the maker's instructions and a carbon monoxide alarm belongs in the cabin.",
   "The list covers four heaters from 2 kW to 8 kW, a 110 volt to 12 or 24 volt adapter and a duct kit, since the accessories decide how useful a heater is. Output figures are the listings' claims, and no listing makes a diesel heater a replacement for a CO alarm."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ypsczmnyL._SL500_.jpg";
 

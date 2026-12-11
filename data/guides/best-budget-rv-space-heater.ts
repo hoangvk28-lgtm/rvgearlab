@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This shortlist runs from a wall-mounted unit built for coaches to a handful of ceramic towers that cost less than a tank of fuel. The cheap end is crowded with near-identical ceramic heaters, so the useful question is which of them adds a control or a stability feature the others skip, and which buyer should pay for a purpose-built RV unit instead.",
   "Comfort heating is the job here: a cabin where people are awake and moving around. Heaters for freezing protection in a parked rig, for a 30 amp budget, or for propane are covered in their own guides linked at the bottom, so this page stays on element type, thermostat behaviour and how steady each heater sits on the floor."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31zOWSRslEL._SL500_.jpg";
 

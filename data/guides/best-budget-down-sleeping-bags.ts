@@ -10,7 +10,7 @@ export const introParagraphs = [
   "The right choice depends on the season and the weight you care about. If you want an ultralight summer bag that disappears in a daypack, the two true down bags fit. If you want a rated 20 degree option for shoulder season or an RV guest bed that sees cool nights, the Kelty is the only one with a stated rating, even though it is not down.",
   "A final point on use. Down loses insulation when it gets wet, so any down bag benefits from a dry bag and a ground pad. Sleeping on bare ground compresses the fill under you and drains warmth quickly, which is why many cold sleepers blame the bag when the pad is the real problem."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

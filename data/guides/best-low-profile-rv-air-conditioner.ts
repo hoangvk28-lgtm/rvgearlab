@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Low profile in RV air conditioners means less roof height, which matters for clearance, wind drag and fuel use. A listing that gives the profile in inches is more useful than one that only says slim.",
   "The TURBRO states a 10.0 inch thickness and the Coleman-Mach 15 a 13.9 inch profile. Four 12V and Furrion units use a low-profile or compact design without giving a height in inches, so their entries focus on weight and power."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ozm2ysTnL._SL500_.jpg";
 

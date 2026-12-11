@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Garmin sells both purpose-built RV navigators and general car units, and the listings blur the line between them. This guide keeps to Garmin and sorts three models by what each one actually adds for an RV driver: custom size and weight routing, a campground directory, or just a bright 5 inch screen.",
   "The comparison is a short fit matrix rather than a long ranking. Each pick lists what is in the box, which interfaces ship with it and what extra parts you may still buy, and no unit here removes the need to read posted road signs and bridge clearances."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517F0UVsNUL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lantern with a power bank earns its place when the power goes out: it lights the room and keeps a phone alive from the same pack. Output speed and capacity decide how useful that second job really is.",
   "Four lanterns with a stated power-bank function made the list. They were sorted by pack capacity, the output the listing names, how bright and how adjustable the light is, and how the lantern hangs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

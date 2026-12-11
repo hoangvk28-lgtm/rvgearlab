@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12-person inflatable has to be huge, and what matters is the floor in square feet and whether the beams and fabric can hold it up in wind. The label counts sleeping bags shoulder to shoulder with no gear.",
   "Four tents made the cut, from an 8-12 canopy tent to a 12-person two-room model. Each listing states a capacity range that reaches 12, and the notes flag where the details run thin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

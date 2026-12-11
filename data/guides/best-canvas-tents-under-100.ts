@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few good canvas tents sit under $100. Real cotton canvas is heavy and costly, and bell tents with stove jacks start well above this cap, so only two canvas-style tents qualify here: a 2 to 4 person cabin dome at about $90 and a cotton teepee at about $73.",
   "That narrow field makes the choice simple, and the page spends its effort on what $100 can and cannot do. The dome suits fair-weather family camping, the teepee suits backyards and dry camps, and anyone needing a four-season canvas tent should look at the higher-priced guides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

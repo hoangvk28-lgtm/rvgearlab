@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two hundred dollars is the point where cabins reach twelve-person floors. The question is no longer whether you can afford space but how much of it you will actually use, so the ranking weighs floor size against weight and pitch time.",
   "Six tents are ordered from the best large-floor value down to compact cabins. Each is judged on stated dimensions, wall height, fly design and what the extra budget buys over a $150 tent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $500 you are shopping for an installed inverter, not a plug-in charger. The five picks here start at 1000W of clean sine power and run up to 4000W, so the real question is how big a load you want to carry and how you plan to wire it.",
   "Few good options sit in this price band beyond the same few big inverters, so the list also shows what the extra money over $300 actually adds. Spend only on the features you will use, such as Bluetooth monitoring or a wired remote."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Titanium stoves split into two camps: tiny canister burners that screw onto a gas cartridge, and collapsible wood stoves that burn twigs. Six listings qualify here, and the right one depends on whether you carry fuel or forage for it.",
   "Picks are ordered by how well each serves a carried-miles trip: stated weight, how the stove packs, and what it needs to run. Use any of them outdoors only, never inside a tent or vehicle, because every one of them produces carbon monoxide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

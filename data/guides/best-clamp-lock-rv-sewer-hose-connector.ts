@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A clamp or lock connector keeps a sewer hose joint from twisting loose or leaking under pressure. Some products here lock onto bayonet tabs while others use hose clamps on a hub end.",
   "Six products are compared by how each one locks and what it connects. Match the fitting type on both ends first, since a hub that needs solvent cement is a different job from a twist-on bayonet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414-bPO1aML._SL500_.jpg";
 

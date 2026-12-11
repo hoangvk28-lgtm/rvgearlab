@@ -9,7 +9,7 @@ export const introParagraphs = [
   "We compared the listings for mount type, stated load capacity, material and what is included in the package. Check the surface first, since adhesive only holds on smooth, clean walls and fails on textured or painted ones.",
   "Before buying, walk through the bathroom and decide what actually lives there. Count the bottles, towels and toothbrushes, then match each group to a location, because an organizer that does not match your items just becomes clutter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51jDqwXaVfL._SL500_.jpg";
 

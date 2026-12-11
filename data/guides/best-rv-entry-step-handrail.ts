@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Handrails come in two broad families. Wall-mounted fold-down handles bolt to the side of the rig next to the door and swing out for use, while step-mounted rails bolt to a specific step assembly, such as a Lippert solid step, and ride with it. Which one fits depends on what is already on your rig, so compatibility is the first filter. Walk around the rig and note what steps and walls you actually have before browsing.",
   "We compared the six by how and where they mount, the brands and generations of step they fit, whether they fold or lock, the material and the grip. The list begins with the wall-mounted fold-down rails and ends with a portable step set that includes its own railing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21S+UpO2hkL._SL500_.jpg";
 

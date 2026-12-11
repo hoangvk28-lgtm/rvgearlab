@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Size is the part buyers get wrong most often. A cover is sold by wheel size, such as 14 or 15 inch, but each label corresponds to a range of overall tire diameters, so measuring the tire and not the rim is what counts. A cover that is too loose flaps in the wind and one that is too tight will not close. Take two measurements with the tire on its mount to avoid ordering twice.",
   "We compared the six covers by material, the diameter ranges stated for each size, how they attach and the design. The order runs from the materials and sizing information that are most specific to the more decorative covers. Where the listing gives a diameter range, we quote it so you can check your own tire."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41cxbeUAX6L._SL500_.jpg";
 

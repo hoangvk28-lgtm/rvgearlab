@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is where camping tents stop being disposable. This is the first tier that brings welded seams, shock-corded poles, queen-bed floors and even aluminum frames, so the real question is which feature you want most.",
   "Six tents are ranked here from the best overall value down to the cheapest entry. The picks run from a 29.99 class two-person dome up to a 7 by 7 ft three-person, and each is judged on design, stated specs and how far it stretches the budget."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

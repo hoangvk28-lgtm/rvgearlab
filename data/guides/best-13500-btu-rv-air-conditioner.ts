@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 13,500 BTU rooftop air conditioner is the standard size for most travel trailers and many fifth wheels. Because it fits the common 14 inch vent opening, the choice is between brand lines, weight, airflow and whether you want a heat element.",
   "The six picks run from about 800 to 1,176 dollars. They include three Coleman-Mach models, a Dometic, a RecPro and a VEVOR."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31CL-L4q20L._SL500_.jpg";
 

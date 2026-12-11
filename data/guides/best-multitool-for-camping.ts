@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here are quite different. Two are hatchet-style multitools with a small axe and hammer head, one is a folding survival tool with a wooden handle and a safety lock, one is a compact pocket tool with pliers and one is a 17-in-1 knife with a fire-starting stick. They suit different parts of a campsite, from firewood and tent stakes to quick repairs.",
   "We evaluated each listing for the tools it names, the blade and handle materials, whether a safety lock is stated and what comes in the box. Blades and axe heads are sharp, so keep them sheathed when not in use, and follow any local rules about carrying edged tools."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51dIxuJ-Q-L._SL500_.jpg";
 

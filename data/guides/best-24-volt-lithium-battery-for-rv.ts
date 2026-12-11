@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Almost every towable and most motorhomes run their house loads at 12 volts, so a 24V lithium battery is a deliberate system choice, not a drop-in swap. It makes sense when you already have a 24V inverter-charger or solar controller, when you are building a big bank where cable size matters, or when a van or coach conversion was designed around 24 volts. The same 2,000 watts is about 83 amps at 24V against roughly 167 amps at 12V, which is why larger builds move up.",
   "We compared six batteries rated at 25.6V nominal (the 24V LiFePO4 standard) priced from $319.99 to $1,199.99. The cost per nominal kilowatt-hour runs from about $118 to $167, but the picks differ more in what surrounds the battery: a 29.2V charge profile, a way to power 12V devices, cold-weather charging, and whether the BMS current can feed the inverter you plan to use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418DLehLZCL._SL500_.jpg";
 

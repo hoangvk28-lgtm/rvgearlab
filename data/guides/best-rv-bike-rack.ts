@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The second big variable is the bikes themselves. A pair of e-bikes can weigh as much as 120 pounds before the rack is counted, which is more than many bumper racks and trailer-rated carriers will allow, and the rack plus the bikes has to stay under the tongue or receiver rating. Many hitch racks also warn against use behind a trailer because the bounce multiplies loads.",
   "The six picks here cover the three mounting styles and are ordered by how clearly each fits an RV setup. Check the stated weight per bike, the receiver size or bumper dimension and any note about trailer use before you buy. Where a listing states a number, such as a 63 inch wheelbase or a 30 lb per bicycle limit, the write-up repeats it so you can compare like with like."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/318Cww16q2L._SL500_.jpg";
 

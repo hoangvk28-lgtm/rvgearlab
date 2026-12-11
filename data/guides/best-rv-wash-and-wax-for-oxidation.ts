@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Oxidation is a chalky layer where UV has broken down the gelcoat, and removing it takes a cleaner with abrasives, not a wash. Most RV wash and wax soaps cannot do that, and a product that makes that claim should state it plainly.",
   "Only the Gel Gloss cleaner wax lists oxidation removal on its listing. The other picks protect a good finish or clean surface dirt, and the guide says which is which so you do not expect a soap to restore chalky gelcoat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41L+SUmbMQL._SL500_.jpg";
 

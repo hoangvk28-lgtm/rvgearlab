@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Spray-on cleaners save scrubbing, but each one is made for a specific surface or problem. A roof cleaner on an awning or a coil cleaner on a sidewall will not do the job, so this guide groups picks by target.",
   "Six picks cover a black streak remover, a rubber roof spray, an AC coil foam, a mold and algae foam, an awning cleaner and a pH-neutral wash and seal concentrate."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51fqHZ5jiaL._SL500_.jpg";
 

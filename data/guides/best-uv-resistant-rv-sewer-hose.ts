@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sewer hose that sits in the sun for a long stay can fade, stiffen and crack, so UV resistance deserves a line on the spec sheet. Five picks are compared here, three of them TPE kits from SheeChung and Eniora, one a UV-stabilized extension and one a small 5 foot kit.",
   "Each listing is read for the words it uses about sun, UV and weather, and for what the wall is made of. A claim of UV stabilization matters most on long seasonal stays."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Lxplhk-DL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sun is the quiet enemy of an RV exterior, fading paint and chalking gelcoat over a few seasons, so a wash product that leaves a UV protectant behind saves a step. The six picks combine cleaning with wax or sealant, and the label wording on UV, decals and surfaces drives the ranking.",
   "Each product is compared on how the listing describes UV protection, what surfaces it names and how it is diluted or applied. Wash-and-wax products add a thin protective layer, not a full wax job, so expect to reapply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41iiSMENSML._SL500_.jpg";
 

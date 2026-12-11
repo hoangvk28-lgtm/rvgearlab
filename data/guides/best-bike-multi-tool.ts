@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bike multi-tool turns a stranded ride into a two-minute fix. The things that matter are hex sizes, a chain tool and how well the tool fits in your hand with gloves on.",
   "At RV Gear Lab, we compared five multi-tools by listed tool count, chain tool compatibility, materials and size. They range from a full-featured Crankbrothers to a 6-tool pocket kit, so match the tool to how far from help you ride."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

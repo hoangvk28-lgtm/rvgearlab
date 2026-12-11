@@ -6,7 +6,7 @@ export const mainKeyword = "best zero gravity chair for camping";
 export const introParagraphs = [
   "A good camping zero gravity chair has to fold flat, lock its recline securely and carry a real load on uneven ground. These five picks span a canopy lounger, a pair of lightweight sets, a bungee-supported chair with a pillow, and a 440 lb heavy-duty recliner. We compared them on weight capacity, how the recline locks, and what you get for trays, cushions and shade."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

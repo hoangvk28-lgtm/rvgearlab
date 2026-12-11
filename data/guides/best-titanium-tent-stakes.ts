@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Titanium stakes weigh a fraction of steel and will not rust, which is why ultralight backpackers swap them in first. They cost more per peg, so the useful question is which weight and length you actually need, from a 6 g hook to a 37 g heavy-duty stake.",
   "Six titanium picks are compared here by weight per stake, length, shape and extras such as reflective cords. Each one is a titanium stake in its own listing, and they cover short wire-style hooks, V-shaped pegs and long nail-style anchors."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

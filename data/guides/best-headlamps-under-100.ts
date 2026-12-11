@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A headlamp budget of $100 is far more than camp tasks need, so the useful question is what the money buys beyond a basic lamp. Here it buys metal housings, sealed waterproofing, long runtimes and extra modes.",
   "Several of these lamps are built for diving, so they are judged here on how they work at a campsite: beam, runtime, headband comfort and weather sealing. The ordering favors lamps that make sense on a trail first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

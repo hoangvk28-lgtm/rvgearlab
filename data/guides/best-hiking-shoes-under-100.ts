@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Low-cut hiking shoes are the sweet spot for day hikers who find boots heavy, and a hundred dollars covers all of them below. Every pair here costs well under that ceiling, so the useful questions are what the upper is made of, whether it is waterproof and how much toe protection you get.",
   "All six listings are men's models, which is worth knowing up front. They range from a dry-weather suede-mesh Columbia to waterproof leather shoes and a budget mesh trainer, and comparisons stay with what each listing describes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

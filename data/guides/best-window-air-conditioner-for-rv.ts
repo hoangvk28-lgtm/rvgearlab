@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true window air conditioner only works in an RV that has a window you can open wide enough, and plenty of rigs do not. This guide covers the window units that make sense for a camper, plus the rooftop and 12V options for coaches where the window route is a dead end.",
   "Each pick is sorted by how it mounts, what power it needs and how loud it is listed. Window units are plug-and-play on 120V, while the 12V and rooftop picks trade ease for a cleaner installation, so the ranking follows those trade-offs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21sRfpjnhGL._SL500_.jpg";
 

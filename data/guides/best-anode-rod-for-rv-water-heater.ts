@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An anode rod is a sacrificial part that corrodes so the steel tank does not, and the right one is a matter of fit before it is a matter of brand. This guide ranks six rods and kits by thread size, rod length, nut style and what else ships in the box.",
   "Every pick here is a 9.25 inch, 3/4 inch NPT magnesium rod listed for Suburban and Mor-Flo style heaters. The differences that matter are the nut type for your water, the quantity, and whether a flush wand or socket is included, so each pick is compared on those points."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31h0+gc8VwL._SL500_.jpg";
 

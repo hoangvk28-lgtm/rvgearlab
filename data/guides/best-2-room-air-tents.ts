@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A two-room air tent splits sleeping from living space, and that division is worth more than the extra floor area. These three tents all pair an inflatable frame with two rooms, so the question is size, footprint and what each adds.",
   "Only three listings qualify, because a true two-room layout is rare in air tents. We compared floor area, center height, window count and heating and cooling ports."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

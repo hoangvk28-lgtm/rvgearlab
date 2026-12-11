@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hiking pants under $30 are mostly stretch nylon or ripstop cargo styles, and the differences are fabric blend, pocket layout and how many inseam lengths are sold. The six men's pairs here run from about $16 to $30, and all of them are made for walking and camping rather than city wear.",
   "Each pair was compared on stretch, sun protection, water resistance and closure details. The top pick is the one that gives the most trail features per dollar, and the heaviest ripstop pair is placed for rugged use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This shortlist covers six low-cost options, from the entry pick at the bottom of the price range to a mid-priced unit with a live LED readout. Four are true 50 amp pass-through protectors. Two are cord adapters that change the plug size while adding some surge absorption, and we call out which owners they actually serve. We evaluated each on listing specs: joule claim, whether power is cut automatically, enclosure sealing, and how the plug seats at a crowded pedestal.",
   "Spending less on a coach does not mean accepting a blind box. Every pick here at least carries a circuit analyzer that flags open ground or reversed polarity before the rig connects, and the better ones disconnect on bad voltage instead of only lighting an LED. Read the sections below for the mechanism behind each step up the price ladder, then use the buying criteria to decide how much protection your coach really warrants."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31uyNmbXyVL._SL500_.jpg";
 

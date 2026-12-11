@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Charging sources matter as much as the battery. A converter charger, a solar controller, an alternator charger from the tow vehicle and a generator all feed the bank, and each must be set to a lithium profile to charge the cells correctly. An old converter built for lead acid batteries may stop short of a full charge or float at a voltage that is wrong for lithium, so checking the charging setup is a required step of any upgrade.",
   "Wiring and safety complete the picture. Use cable gauges rated for the peak current, fuse each battery near the terminal and secure the pack so that it cannot shift on a rough road. A fifth wheel flexes and bounces, and a loose terminal is a common source of trouble. A clean, tight installation protects both the battery and the rest of the electrical system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31JwstCdc5L._SL500_.jpg";
 

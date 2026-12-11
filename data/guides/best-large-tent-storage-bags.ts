@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Large tents are awkward in a plain stuff sack: the poles are long, the fabric is bulky and the whole kit can weigh enough to strain thin handles. A big, purpose-sized bag keeps everything in one place and makes loading the car easier.",
   "Five oversized bags are compared. Three are tent-specific pole and canopy bags, one is a heavy-duty duffle and one is a moving bag for bulky soft gear. The comparison used listed dimensions, fabric, handle design and what each bag is meant to hold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

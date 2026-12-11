@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium battery for fifth wheel";
 export const introParagraphs = [
   "A fifth wheel asks more of a lithium battery than a weekend trailer does, because a residential fridge, slide motors and an inverter can pull hundreds of amps for short bursts. Many rigs ship with two 12V batteries or a pair of 6V batteries in a front tray, so physical size matters as much as amp hours. This guide compares five 12V LiFePO4 options by nominal watt-hours, BMS amp limits, cold charging cutoffs and what the listings leave out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lHwD71PzL._SL500_.jpg";
 

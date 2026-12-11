@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty meters is about 66 feet, and none of the listings here run that long. The nearest outdoor cords sit at 20 and 25 feet, so this guide covers the practical middle length for pitches that sit a few steps from the post, with three of the four offering multiple outlets.",
   "Each cord was compared on printed length, outlet count, gauge, amp and watt rating, jacket and safety listing. Two indoor-only 20 foot cords were left out because the listings state indoor use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

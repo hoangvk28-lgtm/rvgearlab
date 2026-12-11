@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 5-person tent usually sleeps four adults with gear, and the real question is how much floor and headroom you get per person. This list leans on stated dimensions and capacity notes more than the label.",
   "Six tents made the cut. CAMEL CROWN is a 2/3/4/5 size family, and the 4/5, 4-5, 5-6 and 3-5 listings fall within one person of five. Each entry says which kind of fit it is."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

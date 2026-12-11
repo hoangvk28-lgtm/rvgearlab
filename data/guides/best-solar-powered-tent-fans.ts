@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar tent fan only helps if the panel can really refill the battery. That makes the panel wattage, the battery size and whether the panel sits on the fan or on a cable the main differences between these four.",
   "I compared panel output, battery capacity and how each design handles sun and shade, then ranked the picks by what a long weekend of camping needs. Each one is written around where the solar panel will sit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

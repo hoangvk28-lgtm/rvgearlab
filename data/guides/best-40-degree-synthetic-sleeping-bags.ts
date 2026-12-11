@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Synthetic fill is the safer choice when a tent gets damp, and 40F is the classic summer and shoulder-season rating. Few listings state both clearly, so this guide covers three bags: a Kelty Cosmic Synthetic that names its fill, a Kelty Mistral that names Cloudloft, and a Coleman that does not name its fill.",
   "Because the list is short, each entry says plainly what the listing does and does not state. That keeps the choice honest for a first bag or a spare."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

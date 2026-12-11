@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Budget at 1000 watts splits into two kinds of buyer. One wants the cheapest clean power for a van or trailer with a handful of light loads and no changeover wiring. The other wants a unit that also acts as a transfer switch, so shore power passes through and the inverter takes over when the pedestal goes quiet. Both buyers are served below, and we say which pick belongs to which, along with what each step up on price actually adds to a small rig and what you can skip.",
   "Every pick here is a pure sine wave unit, and that is the first filter, not a nicety. We compared listings and product specs, ranking by safety marks, outlet layout, protections and how each handles an idle draw, and we place each pick by band instead of by figure. A good small inverter is a quiet, well-protected box that sips power when idle, and that is the lens we applied. Continuous watts decide the class, so the peak ratings on these listings are read as brief allowances, never as the headline. Read the specs, not the marketing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/414jpbca9vL._SL500_.jpg";
 

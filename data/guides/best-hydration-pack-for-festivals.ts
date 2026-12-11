@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A festival hydration pack has a different brief than a trail pack. You want a light bag that stays put through a long day on your feet, keeps water cool in the sun and holds only essentials like a phone, keys and a layer.",
   "The six packs here are all 2L designs, with several aimed squarely at festival crowds. They are ordered by how well each listing handles insulation, fit and night safety."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

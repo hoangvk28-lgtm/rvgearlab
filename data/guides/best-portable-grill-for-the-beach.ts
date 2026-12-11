@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach grill has to be light, quick to set up and stable on uneven sand. The picks here are all foldable charcoal grills that cost well under what a gas grill does, and most fold flatter than a laptop bag.",
   "We compared folded dimensions, grate area, vents and materials. Sand is hard on legs and wind is hard on coals, so ventilation and sturdy legs mattered most in our comparison."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

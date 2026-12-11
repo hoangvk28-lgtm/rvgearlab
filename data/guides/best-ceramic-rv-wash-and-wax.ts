@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ceramic on an RV wash label usually means SiO2 polymers that add water beading and slickness for weeks or months. It is not a coating in the pro sense, and the label alone does not tell you how long it lasts.",
   "The list covers soap-style washes, a spray sealant and a spray wax. Each is ranked on what its listing says about ceramic content, surfaces and format, and none corrects oxidation by itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BhX7Bv-GL._SL500_.jpg";
 

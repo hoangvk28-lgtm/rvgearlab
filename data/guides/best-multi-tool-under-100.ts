@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $100 you can buy a very good plier multi-tool, and every pick here sits far below that line. The real question is what extra money buys: a known brand, a lock on every tool, or a heavier build.",
   "These five cover that spread, from a Gerber name-brand tool near the top to value kits at the bottom of the range. They are ordered by build confidence, with locks and sheaths settling the ties."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

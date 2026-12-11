@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 6000 watt label usually describes peak output, and the running figure sits lower, around 5000 to 5250 watts on the units here. That is still enough for a 30 amp trailer with an air conditioner or a small home's essentials, but it is a heavy class of machine, often 100 pounds or more.",
   "Each generator was compared on stated peak and running watts, outlet voltage, fuel types, CO protection, weight, noise and start features. One listing is internally inconsistent about its peak figure, and the guide flags it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

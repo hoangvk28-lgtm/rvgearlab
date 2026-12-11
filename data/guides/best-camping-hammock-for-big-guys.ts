@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavier campers should shop a hammock by capacity first and fabric second. A hammock also loads its straps and carabiners with far more than your body weight when it hangs at a shallow angle.",
   "The five picks are ordered by stated capacity and size. Each one is a roomy double or large single, since extra width also helps heavier sleepers stay comfortable."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

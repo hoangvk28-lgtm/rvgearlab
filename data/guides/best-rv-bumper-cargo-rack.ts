@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The bumper itself is the limiting factor. Most of these products are built for a 4 or 4.5 inch square, continuously welded steel bumper, and many trailer bumpers are thinner, tack-welded or aluminum and cannot carry the load. The listed weights, from 200 lb to 350 lb, are for the accessory, and several receivers state plainly that they are not intended for trailer towing.",
   "The six picks are ordered by how clearly each states its bumper fit and its limits. Measure your bumper first, then check whether you want a carrier that includes a tray or a receiver that accepts accessories you already own."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31R4ivQPR1L._SL500_.jpg";
 

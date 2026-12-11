@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Plastic stakes win where metal ones annoy: they never rust, they do not cut hands and bare feet, and they cost very little per piece. They lose in rock and hard clay, so the right buyer knows the ground first.",
   "Five plastic stake sets are compared on plastic type, length, hook design and how many pieces you get. Metal hybrids with plastic caps, and stakes with no stated length, were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

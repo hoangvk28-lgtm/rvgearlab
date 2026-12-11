@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Waterproof is easy to print and hard to verify on a tarp. This list sorts the three main options by how they stay dry: a rated coated nylon fly, a heavy poly sheet and a laminated rip-stop cover.",
   "Three tarps made the cut, each with a waterproof claim backed by material details in its listing. They span ultralight pitch tarp to under-tent cover, so the right one depends on how you camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hot tent is a shelter with a stove jack, and under $300 that means a tipi-style tent with a center pole rather than a heavy canvas cabin. The four below all sit well under the ceiling, so the real question is what each one leaves out at that price.",
   "They were compared on listed floor size, weight, fabric and waterproof rating, and on the kit contents, since a missing inner tent or ground mat changes the true cost. Stove choice, clearance and ventilation are still the buyer's job, so the safety notes below apply to every pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

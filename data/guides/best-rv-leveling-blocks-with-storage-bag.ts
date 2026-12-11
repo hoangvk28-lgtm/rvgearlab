@@ -6,7 +6,7 @@ export const mainKeyword = "best rv leveling blocks with storage bag";
 export const introParagraphs = [
   "Leveling blocks are bulky and dirty, so a bag that keeps them together in the bin is a practical upgrade. These four sets all include a carry or storage bag and use interlocking blocks. Standalone bags and accessories were left out so every pick is an actual set of blocks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/413oMH9vjWL._SL500_.jpg";
 

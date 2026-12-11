@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Raising the ceiling from $20 to $30 does not buy a premium jacket, but it does buy waterproof zippers, a stated millimeter rating and shells that survive more than one wet season. The six jackets here cover men's, women's and unisex cuts and sit between about $20 and $27.",
   "The ranking weighs waterproof claims, pockets, hood design and weight, then asks what the extra $10 over a bargain jacket actually adds. One coach's jacket is included as the lightest option and is flagged for showers only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

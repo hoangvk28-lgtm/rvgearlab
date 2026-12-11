@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 budget covers 200W of rigid panels or a 150W foldable kit with its own controller. The five picks cost from about $60 to $100 and differ in voltage, how they fold and what comes in the box.",
   "At this price the real decision is rigid roof panels against foldable camp panels. The notes below show what each style gives and what the cheapest options leave out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

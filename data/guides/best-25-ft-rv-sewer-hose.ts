@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing in this group is sold at exactly 25 feet, so this guide treats 25 feet as a decision between a 20 foot kit and a 30 foot hose. A 25 foot need usually means the riser is far enough that 20 feet falls short, so the useful question is what to buy at the nearest real sizes.",
   "The five picks include two Camco 20 foot kits, a DUMPMAN 20 foot hose, a SheeChung 15 foot kit and an AVERONR 30 foot hose. Each is described by its stated length, wall and what comes in the box, so you can see which size and build fits a long reach."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51JhNvtlPcL._SL500_.jpg";
 

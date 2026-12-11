@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men tend to ask more of a water shoe than a sock: a firmer fit around a bigger foot, a sole that survives gravel and boat ramps, and a look that works off the water. Under $50, the trade is between sneaker-style cushion and light, packable sock designs.",
   "Six pairs that list men in the title or in the sizing were compared on drainage, midsole or insole cushion, closure and outsole grip. Prices run from single digits to the low twenties, so the real choice is how much structure you want."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

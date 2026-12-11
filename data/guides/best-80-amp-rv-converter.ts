@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Eighty amps is the top of the common residential-sized RV converter range, and it is where listings start to say odd things. At 13.6 volts, 80 amps is 1,088 watts of DC, which means the AC side needs roughly 1,300 watts or about 10.8 amps at 120 volts, and the plug has to be rated for it. Two of the budget listings also describe themselves as suited to 75Ah to 80Ah batteries, which is a strange fit for an 80 amp unit.",
   "We compared six 80 amp converters priced from $89.99 to $189.99, focusing on stated wattage, AC plug, lithium modes, adjustable voltage windows and the Progressive Dynamics replacement claims. Four of them are close cousins sharing the same 13V to 16.5V design, so the picks below separate them by documentation and price rather than pretending they are four different products."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41qXbUPR5WL._SL500_.jpg";
 

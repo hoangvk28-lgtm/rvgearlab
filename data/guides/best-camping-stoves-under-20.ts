@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars buys a working single-burner stove, and the differences are fuel type, ignition and wind protection. Canister stoves are quick and clean, and an alcohol stove is silent and light but slower.",
   "Six stoves clear the cap, from a $10 piezo-ignition model to $20 stoves that take 1 lb propane tanks. Use any of them outdoors only, with the canister clear of the flame and never inside a tent or vehicle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

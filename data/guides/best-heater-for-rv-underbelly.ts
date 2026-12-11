@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Underbelly heating protects tanks, valves and plumbing from freezing, and it is a different job from warming the cabin. The four picks here are a forced-air bay heater, a portable 750 or 1500 watt unit and two 12 volt pipe heater pads.",
   "Each is compared on its stated purpose, wattage and mounting. A heater near tanks and plumbing needs clearances and a safe power source, so read each listing's installation notes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KGH5U8UzL._SL500_.jpg";
 

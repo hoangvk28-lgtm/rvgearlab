@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hood changes what a fleece jacket is for. It turns a mid-layer into something you can wear alone in wind, and it shifts the choice toward how the hood attaches, how it cinches and what the shell does against weather.",
   "Only four hooded men's picks genuinely fit, so the list is short on purpose. They span a snow-ready parka, a waterproof fleece-lined shell, a tactical fleece and a casual heavyweight zip hoodie, and each is judged on hood design, wind protection and warmth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

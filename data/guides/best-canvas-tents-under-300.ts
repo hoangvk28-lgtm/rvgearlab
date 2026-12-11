@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Under $300 you can finally buy a full-size poly-cotton bell tent with a stove jack, from a 10 foot couple's tent up to a 13 foot family model. The gaps between picks show up in fabric weight, pole material and whether the tent ships with a floor.",
   "Five canvas tents made the list, spread from a pyramid built from cotton canvas near the bottom of the range to a 13 foot bell near the cap. They are ranked by how much usable space and cold-weather capability you get for the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

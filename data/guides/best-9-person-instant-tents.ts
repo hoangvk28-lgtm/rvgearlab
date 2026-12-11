@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Nine-person tents sit in the useful middle: bigger than a standard family tent, but small enough to fit most campsite pads. The label still overstates comfort, so this guide reads each listing's floor plan and the air-bed count that goes with it.",
   "Four tents made the cut, three from the CORE line and one Bushnell. They share the same basic promise of pre-attached poles and a fast pitch, so the choice comes down to light, cooling and what the rainfly covers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

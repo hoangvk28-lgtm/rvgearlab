@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Most of the picks here are push latches. You press the door shut until it clicks, and the catch holds against a rated pull force until you press again to release it. That design suits kitchen drawers, bathroom vanities and overhead cabinets, where you want a one-handed release.",
   "One pick is different. The Xinxinlin is a thumb-turn cam lock that replaces the latch on an exterior storage compartment door, and it matters for basement bays that bang open on the highway. We compared listings on stated pull force, pack size, materials and installation style, and the sections below match each latch type to a real job in the rig."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Ky-NR9j+L._SL500_.jpg";
 

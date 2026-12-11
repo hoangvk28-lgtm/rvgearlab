@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A folding stove earns its place by disappearing into a bin or a pack. Five very different designs qualify here: a flat steel solid-fuel stove, a folding butane burner, a wood-burning grid stove and two folding propane two-burners.",
   "They are placed by what they fold to and what they cook. Folded dimensions and weight are in the listings, so the main questions are fuel type, surface area and whether your gear and campsite rules suit the fuel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

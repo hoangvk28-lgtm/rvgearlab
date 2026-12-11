@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three burners let a group cook a main, a side and a pot of coffee at the same time. It is the right class of stove for big families, scout trips and tailgates.",
   "Only four listings in this price range are genuine three-burner stoves, so this is a short list. The Coleman Cascade 3-in-1 sounds similar but is a two-burner stove with grill and griddle plates, so it is left out. Use any propane stove outdoors only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

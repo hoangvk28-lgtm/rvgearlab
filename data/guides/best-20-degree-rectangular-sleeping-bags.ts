@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rectangular 20 degree bag is the easygoing choice for fall and spring car camping: roomy, easy to zip open and cheap to wash. The tradeoff is more air to warm than in a mummy.",
   "Four picks are described as rectangular on their listings, and two Coleman bags with a 20 degree rating are included as nearest fits whose shape the listing does not state. Weights, heights and zip-together options drive the ranking."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That convenience hides a mismatch many buyers miss. A 200 watt panel with a couple of 18 watt ports can only deliver those few watts to a device, and the rest of its capacity waits behind the MC4 jack for a power station. Port wattage and panel wattage are two separate numbers on the same listing.",
   "We compared six options along that split, from a pocket panel to a boxed solar system that mostly leaves USB behind. Prices are described by rank within the group. The cheapest item is a pocket-sized sun charger, mid-pack pieces add laptop-level power delivery, and the top slot is a complete off-grid kit with an inverter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410md6oELbL._SL500_.jpg";
 

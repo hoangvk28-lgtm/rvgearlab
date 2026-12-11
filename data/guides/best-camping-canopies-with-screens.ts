@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A screened canopy turns a campsite from a battle against mosquitoes into a place to eat. The questions are how complete the mesh is, how big the floor is and whether the roof sheds rain.",
   "All six options here have mesh walls or netting, and the list ranges from a 10x9.2 ft budget screen house to a 12x12 ft six-sided gazebo. They were ranked by the quality of the screen and the extras each one includes."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

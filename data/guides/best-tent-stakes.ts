@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Stakes that ship with a tent are often short and thin, and they are the first thing to bend in firm soil. A replacement set is cheap and changes how the tent holds in wind, so the choice is mostly material, length and thickness.",
   "We compared five hook-style stakes by listed metal, length, rod diameter and how many come in the pack. Garden staples and U-shaped landscape pins were left out, since they are made for weed fabric, not for guy lines."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

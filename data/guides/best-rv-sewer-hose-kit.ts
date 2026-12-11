@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sewer hose kit has to include more than a hose: swivel fittings, a clear elbow and a 4-in-1 adapter decide whether it fits the dump station and whether you can see when the tank is empty. This guide counts what each kit actually contains.",
   "Five Camco and DUMPMAN kits sit between 15 and 20 feet, with a 24-mil TPE hose, a 23-mil steel-wire hose and the Rhino Ultimate with its own storage box. A Camco 10 foot extension rounds out the list."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TCrWia1-L._SL500_.jpg";
 

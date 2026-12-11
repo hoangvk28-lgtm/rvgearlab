@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The phrase 1/2 inch RV water hose covers several different parts: a true half inch drinking water hose, short connectors for filters and regulators, and wider fresh water tank fill hoses. Only one listing here is a true 1/2 inch inner diameter drinking hose, so this guide is organized by the job each pick does.",
   "Each product is described by its stated inner diameter, length and material, and nothing is assumed beyond the listing. Bore size shows up as flow and fit: a half inch bore is slower than 5/8 inch, while 1.25 inch fill hoses are for gravity fill ports, not campground hookups."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31WuQpJMJfL._SL500_.jpg";
 

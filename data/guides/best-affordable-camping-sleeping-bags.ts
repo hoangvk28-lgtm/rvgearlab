@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Affordable bags can cover a summer weekend if you match the rating to the night. This guide covers three that cost between roughly 19 and 28 dollars: the PTEROMY with a stated comfort range, the ECOOPRO envelope bag and the OBTANIM, which claims 4-season use.",
   "At this price, the useful questions are how honestly the temperature range is printed and what the shell and lining are made of. The list ranks by documentation, not by a promise of warmth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

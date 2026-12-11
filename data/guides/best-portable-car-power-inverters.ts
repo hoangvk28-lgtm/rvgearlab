@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable usually means one of two things: small enough to leave in the glove box, or independent enough to carry beyond the car. This list covers both, from plug-in inverters to a model that runs on a power-tool battery.",
   "Four inverters were compared on listed weight and size, continuous watts, ports and the power source each one needs. Small does not mean unlimited, so each pick also carries the load warnings its listing prints."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

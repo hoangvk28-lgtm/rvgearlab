@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach tent labelled for four people usually means two adults and two kids sitting with a bag, not four adults stretched out. Open dimensions of about 90 by 55 inches or larger are the real indicator, along with whether the tent pops up or threads poles.",
   "Five tents are compared: two spring pop-ups, one pop-up with a large awning, one pole tent in a multi-size listing and a two-pole tent with a privacy curtain. They were compared on listed size, coating, poles, weight and anchoring."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

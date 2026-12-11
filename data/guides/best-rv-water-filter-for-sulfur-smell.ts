@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rotten-egg smell is hydrogen sulfide gas, which is common in well water and sometimes shows up at campgrounds on private wells. Ordinary carbon only handles small amounts, so what separates these picks is whether the media is built for sulfur at all.",
   "The ranking starts with the products whose listings name hydrogen sulfide or rotten egg smell, then moves to general carbon systems that help with taste but make no sulfur promise."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316v+DtccTL._SL500_.jpg";
 

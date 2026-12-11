@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A truck bed tent turns a pickup bed into a raised, flat sleeping platform, and under $100 you can buy one with a real waterproof coating. The catch is that nearly all of these tents fit only one or two bed lengths, so matching the tent to your bed matters more than any feature.",
   "Four tents made the list, from a $40 short-and-mid bed model to a $95 double-layer tent with spare poles. Few options sit under this price, and they are ranked by fit range, weather coating and extras."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

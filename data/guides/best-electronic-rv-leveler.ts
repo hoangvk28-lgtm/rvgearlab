@@ -6,7 +6,7 @@ export const mainKeyword = "best electronic rv leveler";
 export const introParagraphs = [
   "An electronic RV leveler replaces the bubble level and the walk around the rig with a live readout on your phone or a small remote. This roundup focuses on how each device displays roll and pitch, what powers it and how it handles a solo setup. The picks run from simple LED systems to full app based sensors."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+mVhShJ-L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Search for a 30 amp RV surge protector and nearly every listing leads with a joule number: 12,000, 22,000, 30,000. Joules sound like a scoreboard, but the figure comes from each seller's own testing, and it says nothing about what the box does when campground voltage sags to 100 volts, which is the situation that actually kills air conditioner compressors. The more useful question is how clearly each listing documents what happens in a fault.",
   "We compared six 30 amp protectors from $29.99 to $161.48 on exactly that: stated cutoff voltages, reconnect behavior, fault detection lists, weather rating, monitoring options and warranty. Joule claims range from 1,790 to 30,000 here, and the ranking deliberately does not follow them. Travel-trailer fit and plug-in budget picks are covered in sibling guides, so this one focuses on how protection is documented across the whole 30 amp field."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41czPrZjsGL._SL500_.jpg";
 

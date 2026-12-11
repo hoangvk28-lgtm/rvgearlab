@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Alaska trails mean long days of rain, deep mud, creek crossings and cold snaps, so a boot is judged on how long it keeps water out and whether the tread holds on wet, slick ground. A gusseted tongue and a cuff that rises over the ankle matter as much as the membrane.",
   "No listing mentions Alaska, so the six men's and women's boots were compared on stated waterproof construction, tread, ankle height and protection. One is a fashion-leaning work boot, and its entry says where it falls short for long trail days."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

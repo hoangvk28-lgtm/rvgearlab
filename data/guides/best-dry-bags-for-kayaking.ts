@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a kayak the dry bag is the only thing between your phone, spare layers and the river. A bag with welded seams and a firm roll-top will survive a splash, while a thin, stitched one will not survive a capsize.",
   "These six cover single bags, multi-bag sets and a backpack-style option. They are ordered by how well they protect gear and how easy they make packing a kayak hatch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Four-season rectangular bags are almost all budget synthetics, and the 4 season label stretches further than the printed ratings do. Four distinct listings pass here, and their comfort figures sit between 32 and 60 degrees F.",
   "Each is judged on its printed temperature figures, listed size, weight and extras. One option is a bulk pack of ten bags, included because it fits group camping and emergency kits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rain pants should slide over hiking boots, seal at the ankle and pack small enough to forget until needed. Half-length leg zips and an elastic waist matter more than any logo.",
   "The search returned the same Outdoor Ventures and 33,000ft pants in multiple colors, so this list covers four distinct products. They were compared on seam sealing, leg zips, waist adjustment and breathability."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

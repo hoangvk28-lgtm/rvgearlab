@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hiking is where a base layer earns its keep: you sweat on the climb, cool at the summit and need a layer that handles both. Merino and wicking polyester are the two main answers.",
   "These six picks mix a full merino set, a wool-blend shirt, a plain wicking top and fleece-lined bottoms. They were compared on fiber, weight, sun or odor features and how well each handles an active day."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

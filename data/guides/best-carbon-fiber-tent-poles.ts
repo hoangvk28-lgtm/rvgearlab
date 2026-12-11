@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Carbon fiber is the material ultralight campers reach for when every ounce counts, since it is lighter than aluminum and does not dent or corrode. The trade is a higher price and poles that flex before they fail, so the details of length and segment count matter more than the word carbon on the box.",
   "All six picks here are carbon fiber, ranked by weight per pole, extended height, how many telescoping sections they use and what ships in the box. One is a fixed shelter pole sized for a specific cuben tarp line, and the rest are telescoping tarp poles sold as pairs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A winter boot under $100 can still keep feet warm and dry through commutes, school runs and snowy dog walks, but the spec sheet needs reading. Lining, shell material and outsole traction vary a lot, and a boot priced near the bottom of the range often gives up warmth detail and traction depth.",
   "Six boots, all well under the ceiling, were compared on stated lining, waterproof construction, outsole pattern and closure. One is a men's boot and five are women's, so sizing and style differ; each entry says what the budget buys and what it leaves out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Travelers need a tablet that is light, sealed and clear about what it treats. The four here include a tank kit for boat and RV trips, a small-dose Aquatabs pack, a large-dose Aquatabs bottle and a 100-count generic bottle.",
   "We ordered them by documentation and travel practicality. All need contact time, and tablets do not remove grit, so strain cloudy water."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

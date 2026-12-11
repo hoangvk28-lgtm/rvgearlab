@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Real 10 degree down bags are scarce on Amazon, so this guide centers on the ones that come nearest: a QEZER bag whose listing gives a 10 to 27F range, the ZOOOBELIVES that prints 10 degree, and two other QEZER weights. Each is a duck or goose down mummy aimed at cold-weather camping.",
   "The list is ordered by how closely the stated range matches 10 degrees. We left out synthetic rectangles, since the guide is about down."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

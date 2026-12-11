@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No camping cord listing names 10 meters or 33 feet, so this guide covers the nearest lengths: 25 ft (about 7.6 m) and 50 ft (about 15 m) cords, with a 15 ft and a 10 ft option for short hops. The plug type and wire gauge matter more than a few feet of length, since both decide what the cord can safely power.",
   "Four cord lines were compared on stated gauge, amp and watt rating, plug style, outdoor jacket and length options. Lines sold in several lengths count as one pick, so each entry names the size closest to 10 meters."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

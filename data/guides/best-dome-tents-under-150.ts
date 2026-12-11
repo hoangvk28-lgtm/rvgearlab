@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling is where domes stop being two-person shelters and grow into real family tents. Floors of ten feet or more, tall peaks, gear lofts and vehicle attachments all show up in this tier, so the best pick depends on how you camp.",
   "Six domes are ranked from the best all-round buy to the budget pop-up at the bottom. The list leans on stated floor size, fabric rating and pitching method, with price a tie-breaker only when two tents do the same job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

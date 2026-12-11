@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Men's winter gloves split into insulated gloves for snow and wind, thin touchscreen gloves for driving and cycling, and gift sets that include a hat and scarf. Which category fits depends on how long you are outside and how much weather you face.",
   "Six pairs were compared on stated insulation, outer shell, palm material, closure and sizing. Most listings are unisex gloves sold for men and women, and one is a three-piece hat, scarf and glove set, so each entry notes how it fits a men's winter kit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

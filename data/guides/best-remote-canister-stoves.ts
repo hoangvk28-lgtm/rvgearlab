@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A remote canister stove connects to the fuel through a hose, so the canister sits to one side instead of under the pot. That lowers the center of gravity, lets you use bigger pots and, on some models, allows the canister to be inverted in the cold.",
   "Four stoves here have real remote hoses. The MSR LowDown is an adapter for other stoves and the Odoland 3500W mounts directly on the canister, so neither is ranked."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

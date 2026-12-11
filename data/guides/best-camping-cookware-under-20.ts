@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars buys a camping cookware set for one or two people, and the real differences are piece count, material and pot size. Five sets clear the bar, and none of them is a family kit.",
   "Few good options sit under this price, so the list is short on purpose. The sets run from a 4-piece stainless kit to a 12-piece nonstick set, with the notes showing what you gain by moving toward the cap."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

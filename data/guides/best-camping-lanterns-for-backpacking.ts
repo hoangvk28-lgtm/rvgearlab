@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On the trail every ounce and cubic inch counts, so a backpacking lantern is judged by how small it packs and how long it runs, not by peak lumens. This list covers six lights that collapse, inflate or fit in a palm.",
   "Listings were compared on stated weight or packed size, light output, power source and water rating. Several do not give a weight, so the guide points out where to check before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

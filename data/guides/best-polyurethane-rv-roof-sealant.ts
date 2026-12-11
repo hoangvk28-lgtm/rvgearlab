@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Polyurethane is popular for auto seams and sealing metal, but most RV roof lap sealants are not polyurethane. Many of the products shoppers find under this search are self-leveling lap sealants or coatings that never name the chemistry.",
   "This list says plainly which listings name polyurethane and which do not. Self-leveling products suit flat laps only, so match the sealant to the joint, and never assume a sealant will accept coatings over it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51rYdoPRb-L._SL500_.jpg";
 

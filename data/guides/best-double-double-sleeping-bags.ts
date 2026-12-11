@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true double bag lets two people share one warm space, but the details differ a lot: ratings, size, pillows and whether it splits. Six doubles are compared here, from a feature-rich 20F model to budget flannel bags.",
   "The ranking weighs printed temperature figures, listed size and extras. Several listings print no rating, and that is flagged where it applies."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

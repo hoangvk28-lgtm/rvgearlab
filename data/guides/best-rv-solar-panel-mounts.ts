@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Roof brackets get most of the attention, but a roof is a poor place for a solar panel half the time. It is shaded by trees at the campsite, flat to a sun that sits low in winter, and hot enough to cut output. A panel on a pole, a ground stand or a folding portable stand can be tilted, turned and moved into sun while the RV sits in shade. That is a different purchase from a roof bracket, with its own traps: pole diameters that do not match, panel width limits and wind.",
   "We compared six mounts from $29.77 to $180.19 on what the listings state: the panel size or watt range each accepts, tilt range, pole diameter or ground use, materials, warranty and wind notes. Three are fixed pole or wall mounts, one is a folding ground and roof tilt rail set, and two are portable stands for foldable or flexible panels. The sections below show where each one fits and where it does not."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31VKz1phSdL._SL500_.jpg";
 

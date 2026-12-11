@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Weight is the whole point of this list, yet only two of the five listings print an actual ounce figure. The other three describe themselves as lightweight, so the order leans on stated numbers first and comfort claims second.",
   "Each lamp was compared on stated weight, battery type, band design, brightness and splash rating. Where a listing gives no weight, the guide says so plainly rather than guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

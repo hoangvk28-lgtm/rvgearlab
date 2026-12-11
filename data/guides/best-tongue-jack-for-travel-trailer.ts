@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Capacity is the number to read carefully. A tongue jack lifts the tongue weight, not the whole trailer, and the rating on the box should sit comfortably above the loaded tongue weight, which is typically around 10 to 15 percent of the trailer weight for a bumper pull. A 5000 lb jack on a trailer with a 900 lb tongue leaves plenty of margin, while a 4000 lb jack leaves less on a heavy rig. Check your trailer sticker for tongue weight and note the number before comparing jacks.",
   "We compared the five by capacity, lift range, drop leg adjustment, the motor and safety features and what the listing says about mounting. Four are electric and one is a manual jack that gives a useful reference point for what the motor adds. Where the listing gives two lift ranges, we flag it so you can confirm before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31SyGfny7VL._SL500_.jpg";
 

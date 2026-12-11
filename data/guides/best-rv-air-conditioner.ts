@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An RV air conditioner is first a power decision, then a size decision. A 120V rooftop unit like the Dometic FreshJet needs shore power or a big generator, a 12V DC unit such as the ICECOSMOS runs off the battery bank, and a split system like the Sunster is a different install entirely.",
   "This hub groups six picks into those camps and explains what each trades away. BTU numbers from different brands are not directly comparable, so we sort by power type, roof opening and heating capability first and use BTU as a secondary check."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/316nmm3cvtL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A solar charge controller sits between your panels and your battery and keeps the battery from being overcharged, so choosing one starts with knowing which type you need. This guide is a tour of the main kinds you will meet on RV listings: a high-amp MPPT unit, a waterproof PWM unit, a bundle of two, a lead-acid-only budget unit and a tiny 12V model.",
   "This guide groups five controllers by what kind of buyer each suits instead of ranking them on one scale, because a 100A MPPT and an 8A trickle unit solve different problems. Each description sticks to what the listing states, and where a listing is thin, the gap is flagged along with what to confirm with the seller."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oNd2nkV+L._SL500_.jpg";
 

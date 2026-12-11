@@ -6,7 +6,7 @@ export const mainKeyword = "best rv outdoor rug";
 export const introParagraphs = [
   "An RV outdoor rug earns its spot by covering the dirt under your awning, draining after rain and folding small enough for a basement bay. This roundup covers the main sub-types: oversized 9x18 mats for full awnings, mid-size 9x12 rugs, and compact 5x8 rugs for tight patios. Each pick is a woven polypropylene mat that sheds water and packs into a carry bag."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Hjk56nM2L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ten-person camping tents sell a fantasy of ten sleepers, while the real number is often five with gear. The listing figures for floor size and mattress fit tell you what each tent can actually do.",
   "Five tents are included, from a screen-porch instant model to budget cabin-style tents with room dividers. Each is ranked on how clearly its listing backs up the 10-person label."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

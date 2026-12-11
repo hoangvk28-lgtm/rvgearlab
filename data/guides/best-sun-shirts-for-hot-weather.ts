@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Covering your arms in 95 degree heat sounds backwards, but a light, vented long-sleeve shirt often feels cooler than bare skin in direct sun. The shirt blocks sunlight and holds sweat so evaporation can cool you, as long as the fabric breathes.",
   "Five men's UPF 50+ sun shirts are compared on the details that matter in heat: fabric weight claims, moisture wicking, hood versus crew neck, thumb holes and how fast they dry. Prices run from very low to a bit higher for the multi-pack."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

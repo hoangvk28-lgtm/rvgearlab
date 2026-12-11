@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hot climates stress an RV air conditioner differently from mild ones. Capacity matters, but so does the ambient temperature range a listing states, how quickly it claims to cool, and whether the unit can keep running through a long afternoon at triple-digit highs.",
   "The six picks include 18,000 BTU heat pumps, 13,500 BTU cooling-only units, a 12V DC unit and a fit add-on for Coleman Mach systems. Each is compared on its stated temperature range, cool-down speed claim and noise, and none of these figures is a promise of results at your site."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Poc4+4pPL._SL500_.jpg";
 

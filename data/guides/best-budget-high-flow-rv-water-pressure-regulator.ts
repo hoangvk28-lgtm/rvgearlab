@@ -8,7 +8,7 @@ export const introParagraphs = [
   "High flow designs try to soften that trade by opening up the passage and the inlet screen so the regulator holds its setpoint without choking the supply. At the budget end of the market this is mostly a design claim you compare across listings, since none of these parts ship with a flow chart. What you can compare is the preset range, the screen layout, the brass and the thread format.",
   "This shortlist sticks to fixed, preset regulators because they are the cheapest way into protection and the least likely to be mis-set by a guest. Our ordering rests on listings and product specs rather than flow rigs, and it reflects the six by what each one buys beyond the bare minimum. All six land in the entry band of the category."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41rfceCFGbL._SL500_.jpg";
 

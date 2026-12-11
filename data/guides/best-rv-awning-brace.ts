@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The stabilizer poles here run from a heavy-duty Carefree kit to a pole and tie-down set, and they suit manual and vertical-arm awnings. The repair parts are model specific, so the part number and the awning brand matter more than any feature list. Always read the awning manual, since some makers warn against adding ground supports or tie-downs to a power awning.",
   "Picks are ordered by how broadly they solve a common problem, with the universal pole kits first and the narrow repair parts after. A pole is no replacement for retracting the awning in real wind, which many makers put around 10 to 15 miles per hour."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/2181UI6sjDL._SL500_.jpg";
 

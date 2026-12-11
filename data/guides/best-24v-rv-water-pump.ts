@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Most RV water pumps are 12 volt, and 24 volt models are rare, so a 24 volt search returns a mix of voltages and product types. The first check is the voltage in each title, since a wrong voltage burns the motor or never starts it.",
   "Only three picks state 24 volts. The others are 12 volt pumps, a washdown kit and a pressure switch that fit other systems. Do not run a pump at a pressure your RV plumbing cannot tolerate, and check the maker's limit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IcBb9NVWL._SL500_.jpg";
 

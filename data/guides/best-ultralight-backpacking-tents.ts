@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ultralight in tent shopping means every ounce is traded against something: thinner fabric, smaller floor or fewer doors. The only fair comparison is the weight each listing actually states, ideally the minimum trail weight without stakes and stuff sack.",
   "Five tents were kept because their listed weights land between about 2.2 and 4.5 lb. Listings that use the word ultralight but weigh more than that, such as the Naturehike Mongar at 5.3 lb, were left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

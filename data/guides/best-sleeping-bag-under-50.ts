@@ -9,7 +9,7 @@ export const introParagraphs = [
   "The four bags here are the CORE 50 Degree bag, the NewDoar 1.5 pound ultralight, the MalloMe adult and kids bag and the Amazon Basics adult bag. The CORE adds an accessory pocket and a stated 50F to 70F range. The NewDoar is the lightest at 1.5 pounds and packs to 11.8 by 6.5 inches. The MalloMe fits adults to 6 feet and washes in a machine. The Amazon Basics is the lowest price at $17.41 and unzips into a blanket.",
   "We evaluated each bag on stated temperature range, weight, packed size, shell and lining, extras and price, working from published specs and the comments buyers leave. Every judgement here traces back to the spec sheet and the pattern in owner reports. Treat every rating here as the lowest comfortable limit for a typical sleeper on a mild night, and add a sleeping pad underneath, since the ground usually steals more heat than the air does. A bag is also only as warm as the sleeper is dry and fed, so a hot drink and dry base layers matter as much as the fill."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

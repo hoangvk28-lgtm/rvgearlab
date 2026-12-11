@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty-five feet is the default RV hose length, long enough for most pedestals and short enough to handle. Because the length is standard, the real differences are certification wording, fittings and extras, and this guide ranks six 25 footers on those.",
   "Two Camco hoses and two Kohree hoses cover different price tiers, and OULEME and RVMATE add budget options. Each is compared on what its listing actually states, such as NSF 372, CA65, pressure and temperature ratings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51OOmVRvKXL._SL500_.jpg";
 

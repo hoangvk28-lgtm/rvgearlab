@@ -7,7 +7,7 @@ export const introParagraphs = [
   "EPDM is the black or white rubber membrane found on many travel trailers and fifth wheels, and a coating only holds if the surface is cleaned and, where required, primed for it. The meaningful differences are whether the listing names EPDM, which prep step it demands, and how many square feet a gallon actually covers.",
   "This guide ranks six coatings on those membrane-specific points and leaves general coating chemistry to the parent roof coating guide. A coating cannot fix saturated decking or failed seams, and mixing brands in one system is a gamble, so each entry notes the prep the listing asks for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411LMN-of0L._SL500_.jpg";
 

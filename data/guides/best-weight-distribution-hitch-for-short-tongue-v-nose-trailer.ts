@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Short tongues and V-nose frames can leave little room for spring bar brackets, chains and propane tanks, so bar length and bracket position matter as much as ratings. None of the listings here states V-nose or short-tongue fit, so each description sticks to its own specs.",
   "Three entries are complete kits (an Equal-i-zer, a CURT TruTrack 4P and a Camco Elite) and three are parts. Check the clearance against your own trailer before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31cv2MHxAmL._SL500_.jpg";
 

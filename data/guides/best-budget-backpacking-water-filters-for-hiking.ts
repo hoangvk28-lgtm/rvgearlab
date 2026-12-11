@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Pump-style and powered filters suit that routine well, and they come in two broad families. A classic hand pump pushes water through a glass fiber or ceramic element, and a battery unit uses a small motor and an ultrafiltration membrane. Each has a clear failure mode, and knowing it ahead of time is half the battle: a pump tires your arm and slowly wears its seals and valves, while a battery unit needs charging and a clean membrane. Neither is hard to live with once you plan around it, and both are covered below.",
   "The price spread between these picks is wide, and most of it comes down to how long the filter element lasts. Count cost per liter of filter life, not just the ticket price. A filter that costs several times more can still be the cheaper choice if its element lasts ten times as long, and a cheap filter with an unstated life is a gamble. Read each pick with the miles you actually hike in mind, then choose the rhythm you can sustain over a whole season, not just one trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31JUVa+MtUL._SL500_.jpg";
 

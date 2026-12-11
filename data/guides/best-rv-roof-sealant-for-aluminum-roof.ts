@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Aluminum roofs and aluminum trim are slick, move with heat and carry oxidation, so a sealant for them has to be named for aluminum, not assumed. Of the five here, three listings actually say they adhere to aluminum, and two do not, which changes how you should treat them.",
   "This guide ranks the five on that aluminum claim first, then on working time and cure, and leaves general lap sealant advice to the parent roof sealant guide. Clean and degrease the metal before sealing, and keep self-leveling products off vertical or sloped joints."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ahatSjeML._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sub-zero camping is a different sport: the cost of a wrong bag is frostbite, not discomfort. The five options here cover synthetic mummies labelled -20F and -30F, a goose down bag rated down to -13F, a military-issue down bag and a layered 4-piece system.",
   "Printed ratings at this level are maker labels, so each pick is described with what the listing actually says about fill, weight and structure. Expect to carry a lot of weight, and plan a very warm pad."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Extreme cold punishes thin gloves within minutes, so the useful question is how much insulation sits between your fingers and the air and how well the cuff seals. Brand claims like -30 degrees Fahrenheit sound impressive, yet the layers behind them differ a lot from pair to pair.",
   "These six gloves were sorted by what each listing actually names: insulation type, waterproof membrane, closure at the wrist and palm material. Five carry a cold rating or an extreme-cold claim, and one lighter pair is included as the daily-wear option."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is enough for a tent fan with a 20,000mAh battery, a remote and real oscillation, which is a step beyond the $25 hanging fans. The five here run from about $25 to $75 and differ mainly in battery size, mounting style and how far the air reaches.",
   "The ranking asks what the extra money over a $30 fan buys: more hours, a timer, or a stand that aims air at your cot. The top spot goes to the best all-round fan below the cap, and the others are placed by tent size and sleeping setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

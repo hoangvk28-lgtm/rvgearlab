@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Rectangular bags trade warmth efficiency for room, which is a fair deal when the car is parked next to the tent. They give you space to roll over, bend your knees and stretch out, and they usually unzip into a blanket.",
   "Five rectangular 0 degree bags are compared here, with two near-identical canvas-shell listings collapsed into one. The picks that print a comfort and limit pair are the ones to trust most, since a bare 0 degree label often hides the real range."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A footprint is a cheap second floor that sits under your tent. Waterproofing here means a coating rating you can read, plus sizing that keeps water from pooling.",
   "Six sheets were kept because each one states a waterproof coating or index on its own page. They are sorted by tent size, from a 9.8 oz two-person cloth to a 13.5 ft family sheet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

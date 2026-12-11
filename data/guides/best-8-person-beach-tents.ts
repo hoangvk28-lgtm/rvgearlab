@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 8-person beach tent is a big shade structure, usually around 118 inches square, and the sizing claims need care: listings range from 6 to 8 up to 8 to 10 people. What the dimensions really buy is room for chairs, a cooler and a table under shade.",
   "Five tents are compared. Three are large pole-frame tents in multi-size listings, one is a snap-on design and one is an 8 by 8 foot cabana-style canopy that the listing rates for fewer people. The comparison used listed dimensions, pole thickness, weight and anchoring."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

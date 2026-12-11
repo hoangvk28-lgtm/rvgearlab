@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20 micron filter is a coarse first line of defense that stops sand, rust and grit while leaving water flowing freely. It is a different job from fine 1 or 5 micron filtering, so this list sticks to products whose listings state 20 micron or describe filtering down to it.",
   "Picks were compared on whether the 20 micron figure appears in the product's own text, the housing format, the rated life and capacity, and how easily the filter swaps at a campground spigot."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jlhbTDVFS._SL500_.jpg";
 

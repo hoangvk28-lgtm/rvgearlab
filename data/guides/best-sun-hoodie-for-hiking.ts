@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The catch is that a UPF number is only a starting point. Two shirts rated UPF 50+ can feel completely different in hot weather, depending on fabric weight, weave and fit, and a heavier fabric can leave you sweatier than the sun would have. A loose cut that lets air through often beats a tight, technical one on a humid day.",
   "The six hoodies here cover men's and women's cuts, a three-pack and several pocket and seam layouts. We compared UPF claims, fabric descriptions, hood and cuff design, pockets and fit details, and we treat each UPF figure as a maker claim."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+zOZ2rACL._SL500_.jpg";
 

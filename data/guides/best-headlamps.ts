@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A headlamp keeps both hands free for tent stakes, cooking and night walks. What matters most is a comfortable band, a usable low mode and a power source you can actually refill in the field.",
   "At RV Gear Lab, we compared six headlamps by power type, listed lumens, modes and extras like red light and angle adjustment. Rechargeable lamps suit regular campers, while cheap multi-packs make good spares for the car and the kids."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

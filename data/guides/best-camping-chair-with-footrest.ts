@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks cover that range. One uses a free-standing ottoman, two use footrests that detach from a reclining frame, one is a swinging hammock-style chair, and one has a six-leg base to stay steady while you lean back with your legs up.",
   "We compared how each footrest attaches, how big and supportive it is, and how the chair handles getting in and out with a leg rest in the way. Capacity, padding and carry weight were checked alongside, so the chair that props your feet up is still practical to bring along."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RE4CHFcwL._SL500_.jpg";
 

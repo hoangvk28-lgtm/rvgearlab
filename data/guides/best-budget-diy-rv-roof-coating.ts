@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Everything else follows from that figure. A 5 gallon pail beats a stack of cans on cost per gallon, a roller and brush kit saves a store trip, and a no-primer coating shortens the weekend. The picks below are sorted by what each does to the total job, not by headline price.",
   "We evaluated them on stated coverage, the tools in the box, and whether a primer or second coat is involved. The BEEST 5 gallon pail is the most expensive pick and the SENVEN gallon is the cheapest way in, with larger SENVEN and Gardner pails between them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51iPLYQkkeL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best low amp rv vent fan";
 export const introParagraphs = [
   "For anyone running on batteries or solar, every amp an RV roof fan draws is power you cannot spend on lights or a fridge. A good low-draw fan lets you drop to a few watts overnight and ramp up only when the cabin heats up. These five 12V roof fans are compared on how many speed steps they offer and what their listings say about power use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41pfLaPc5JL._SL500_.jpg";
 

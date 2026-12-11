@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A motorhome usually asks more of its water system than a small camper does: more fixtures, a bigger water heater, and often a longer hose to reach the pedestal. That shifts what matters in a regulator from simple protection toward keeping flow healthy while pressure stays safe.",
   "The six picks below range from a flow-focused fixed unit to five adjustable gauge models. They are ordered by how they suit a larger coach, with the flow claim first and the budget models after."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TuXFs4PRL._SL500_.jpg";
 

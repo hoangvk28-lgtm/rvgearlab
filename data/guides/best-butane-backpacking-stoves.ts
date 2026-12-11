@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Butane canisters are cheap and easy to find in the US, and they carry more heat per ounce than propane, which is why plenty of backpackers use them. The catch is the cold: butane stops vaporizing near freezing, so these stoves are for mild-weather trips.",
   "Five stoves are compared by output, thread and adapter details, and how each deals with wind. Three are near-identical 3,000 W minis, so the ranking rests on the details each listing actually prints."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

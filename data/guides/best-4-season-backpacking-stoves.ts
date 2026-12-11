@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A true 4-season stove keeps working when the fuel is cold, the wind is up and the pot is full of snow melt. Three of the five picks name winter or four-season use outright, and the other two are lighter, simpler stoves that fill the gap on mild trips.",
   "Danny Walker's rule is to match the stove to the coldest night you expect, not the average one. Run every stove outdoors in open air, and never inside a tent or vestibule."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

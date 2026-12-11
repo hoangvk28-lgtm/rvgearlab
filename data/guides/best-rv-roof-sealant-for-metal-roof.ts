@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Metal roofs leak at seams, laps and fastener heads, and the panels move with temperature. The sealant has to grip metal, stay flexible and suit the orientation of the joint.",
   "The five picks include a sealant named for metal roofs, two self-leveling lap sealants, a coating and a protectant spray that is not a sealant at all. Each is ranked by how plainly it states a metal fit, and self-leveling products stay on flat joints only."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/312vkwI78fL._SL500_.jpg";
 

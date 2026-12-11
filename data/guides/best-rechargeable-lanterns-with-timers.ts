@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A timer lantern turns itself on at dusk and off at dawn, so the campsite glows without anyone fiddling with switches. Only one of the two listings here names timers outright, and the other earns its place as the nearest fit with a remote.",
   "They were compared on timer functions, remote control, lighting modes, battery and water protection. Where a listing does not name a timer, the guide says so."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

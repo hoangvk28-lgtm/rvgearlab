@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A bag sold as 0 degree for backpacking has to balance warmth against pack weight, and the label alone rarely tells you the whole story. Several listings here print their comfort and limit ratings in the details, and those numbers sit well above the headline figure.",
   "Six mummy-style bags are ranked on listed weight, fill power, packed size and the temperature figures each listing prints. Treat the 0 degree name as a marketing class and plan around the comfort rating when a listing gives one."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

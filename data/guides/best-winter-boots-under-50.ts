@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars is where winter boots start to name their insulation instead of just promising a warm feel. Six pairs here run from about $20 to $45, with two men's boots, three women's and a duck-style boot that carries 3M Thinsulate.",
   "Each pair was compared on insulation, upper material, closure, shaft height and sole traction. The ranking rewards named insulation and a stable fit, and the ankle styles are placed for short cold trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

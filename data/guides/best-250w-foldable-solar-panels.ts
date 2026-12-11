@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Only one listing offers a true 250W foldable format, a solar blanket that packs into a bag. To give buyers more than one path, this guide adds a rigid 250W panel for fixed installs and a 400W foldable for bigger stations, and says plainly where each one fits.",
   "Three options were compared on stated wattage, form factor, voltage, shade handling and weather rating. Few listings target this exact size, so treat the order as a guide to your camping style rather than a long shortlist."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

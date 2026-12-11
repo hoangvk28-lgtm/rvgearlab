@@ -7,7 +7,7 @@ export const introParagraphs = [
   "International trips change the packing math: longer stays, stricter airline limits abroad and more time carrying the bag between stations and hotels. A backpack for that needs real capacity and a way to shrink to a legal size.",
   "These four are the best-fit listings, ranked by capacity, expansion and how well they handle a long haul. Check your foreign airline limits before you travel, since many publish them in centimeters and kilograms."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

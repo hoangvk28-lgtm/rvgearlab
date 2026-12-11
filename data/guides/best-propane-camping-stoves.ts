@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Propane is the default camp stove fuel because cylinders are sold everywhere and the gas keeps flowing better in cold air than butane. The decision is how much stove you want to carry: a two-burner box, a griddle stove or a compact dual-fuel burner.",
   "Five propane-capable stoves are compared, with output listed from 15,000 to 40,000 BTU. Use them outdoors only, on a stable table, with the fuel connection checked for leaks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-camp-stove-coffee.webp";
 export const heroImageAlt = "Single-burner camp stove brewing coffee on a riverside rock";

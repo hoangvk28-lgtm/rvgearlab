@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 20A controller passes roughly 240W on a 12V battery and about 480W on 24V, which suits a small to mid-size camper roof. At this size the PWM versus MPPT call starts to matter, and all six units here are PWM, so the guide also explains when to step up to a 20A MPPT.",
   "This guide keeps to each listing's stated specs, ranks documented units above bare ones and flags the lead-acid-only model. MPPT options at 20A are covered in the separate MPPT sizing guide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+Hb9lgfBL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv mattress in a box";
 export const introParagraphs = [
   "A boxed mattress is the practical choice for an RV, because a rolled mattress fits through a narrow door and up steps that a rigid one cannot. This guide compares four short queen mattresses that ship in a box, two hybrids and two others. Decide between foam and coil feel before you compare prices."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OvU3Ch-ML._SL500_.jpg";
 

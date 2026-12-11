@@ -6,7 +6,7 @@ export const mainKeyword = "best lithium rv battery for rv solar system";
 export const introParagraphs = [
   "An RV solar bank succeeds or fails on how batteries combine, not on one headline number. Series and parallel limits, BMS current and cold charge cutoffs decide whether panels fill the pack or sit idle. We compared four 12V picks on expansion rules, usable energy, size and price, then ranked them by how cleanly each plugs into a typical RV solar charge controller setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410zMRKjDPL._SL500_.jpg";
 

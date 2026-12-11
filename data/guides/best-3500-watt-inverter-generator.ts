@@ -6,7 +6,7 @@ export const mainKeyword = "best 3500 watt inverter generator";
 export const introParagraphs = [
   "At 3500 watts the question changes from whether a generator can hold a fridge to whether it can handle one RV air conditioner. The three picks here all list 3000 or more running watts and a 30 amp RV outlet, but they separate on runtime and open frame design. Prices span $279 to $399.99, so we checked what each extra dollar buys before ranking them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51Xsjm+woeL._SL500_.jpg";
 

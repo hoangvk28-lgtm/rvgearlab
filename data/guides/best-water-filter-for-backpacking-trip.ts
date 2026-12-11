@@ -7,7 +7,7 @@ export const introParagraphs = [
   "On a backpacking trip you will filter water one to three times a day, and the system you pick decides how much of that time is spent pumping or waiting. Flow rate, packed weight and how easily the filter cleans are the numbers that matter.",
   "Five filters cover the main styles. One note on safety: filters with 0.1 or 0.2 micron membranes are built for bacteria and protozoa, and the listings here do not claim to remove viruses."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

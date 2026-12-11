@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Walls change what a camping canopy is: a roof becomes a room that blocks wind, bugs, and low sun. The wall style you choose matters more than the label on the box.",
   "Four canopies were selected, each with sidewalls or netting named on its own listing. A standalone set of sidewalls was left out, since it lacks the canopy itself, and two colours of one Crown Shades model count once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

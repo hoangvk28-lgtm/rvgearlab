@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Filtering your own water is one of the cheapest ways to cut pack weight, and the budget end of the market is surprisingly strong. A basic inline or squeeze filter costs less than a bag of trail food and does the same core job on the trail.",
   "These five filters are compared on listed micron size, flow, lifespan and format. None of the listings claim virus removal, so they are bacteria and protozoa filters meant for typical North American backcountry water."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

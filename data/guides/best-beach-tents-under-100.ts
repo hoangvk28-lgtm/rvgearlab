@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 ceiling moves you from fiberglass pop-ups to steel-framed canopies, larger Lycra shelters and silver-coated cabanas. That is a real jump in wind resistance and shade area, though it also brings heavier carries and longer pitch times.",
   "Five shelters made the list, spread from a 4 person pop-up cabin up to a large 10 by 10 foot Lycra canopy near the top of the range. They are ranked by how much frame strength and shade area each adds over the cheaper picks, with the best all-round value first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A tank that stands on end trades floor space for height, so the numbers that matter are footprint and clearance above the pump. This list sorts accumulators by the dimensions and precharge values their own listings print.",
   "Each pick was weighed on stated size, factory air charge, port thread and what comes in the box. Mounting direction is the maker's call, so the ranking never assumes a tank can be stood on end unless the instructions allow it."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/311wPVW1CZL._SL500_.jpg";
 

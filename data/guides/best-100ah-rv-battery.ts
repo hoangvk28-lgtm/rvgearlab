@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 100Ah label sounds like one fixed amount of power, but it is only a capacity tier, and the chemistry inside decides how much of it you can actually draw. A 12.8V lithium iron phosphate battery holds about 1,280 watt-hours and can be run down most of the way. A 12V AGM battery holds about 1,200 watt-hours on paper, yet lead-acid wears out fast when drained below half, so a sensible plan treats it as roughly 600 usable watt-hours.",
   "We compared six 100Ah batteries, four lithium and two AGM, priced from $142.99 to $319.59. Instead of ranking them only by sticker price, we compared them by estimated cost per usable kilowatt-hour, the exact temperatures where charging stops, the case size class and how each listing handles the question of starting an engine, which none of these are built for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41yLVdD9T3L._SL500_.jpg";
 

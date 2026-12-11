@@ -6,7 +6,7 @@ export const mainKeyword = "best generator for travel trailer";
 export const introParagraphs = [
   "Most travel trailers run on 30 amp service, so a portable generator with a TT-30R or L5-30R outlet and 3,000W or more of rated output covers one air conditioner and the basics. The real differences are runtime, noise and monitoring. We compared three candidates on rated watts, tank size, outlet type and how well they suit the compartments and bumpers trailers actually offer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51a-T0yBYdL._SL500_.jpg";
 

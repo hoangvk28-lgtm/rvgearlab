@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $200 the question is no longer whether a surge protector will absorb a lightning spike but whether it will cut power when the campground feeds you low voltage, a wiring fault or a hot plug. The five here run from about $52 to $150 and cover both 30 and 50 amp rigs.",
   "The ranking asks what the last $50 over a $100 protector buys: auto shutoff, a live display, thermal protection and an adjustable air conditioner restart delay. The top spot goes to the most protection at the top of the budget, and the simpler analyzers are placed by price and amperage."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

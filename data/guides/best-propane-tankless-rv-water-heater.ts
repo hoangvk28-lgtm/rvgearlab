@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Propane tankless heaters make hot water on demand from a burner and need 12 volts for their fans and controls. The comparison depends on burner size, stated flow with a temperature rise and cutout fit.",
   "Three picks here are true tankless units and two are propane and electric tank heaters that show up in the same search, so the guide flags which is which. Do not trust a flow rate without its inlet and outlet temperatures."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zGYdKy8lL._SL500_.jpg";
 

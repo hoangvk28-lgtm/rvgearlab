@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The set most buyers meet is a four-pack of cast aluminum stands, a threaded T-handle on each and a rubber pad on top. They look alike in photos, so the real differences are the stated capacity per stand, the 11 to 17 inch height range, the wall thickness of the casting and what hardware ships in the box. Those specifics decide how securely a stand holds a frame member and whether it reaches the ground at your site.",
   "The six sets below are ranked by how clearly their listings state capacity and construction, then by included accessories. Treat the capacity numbers as the casting's rating, and always set stands on firm pads or boards on soft ground. Where a listing gives a floor such as over 6,000 lb instead of an exact number, that is noted in the write-up so you can compare like with like."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51FrsWpu7BL._SL500_.jpg";
 

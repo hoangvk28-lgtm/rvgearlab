@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Portable water filters split into two camps: straws you sip from and electric pumps that fill a bottle. The five picks here cover both, and the useful comparison is what the listing says it removes, how fast it moves water and how long the filter lasts.",
   "Claims vary a lot. Some listings name viruses while others stop at bacteria and parasites, so each entry quotes what is printed. Anything not stated is flagged as a buyer tip, not assumed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

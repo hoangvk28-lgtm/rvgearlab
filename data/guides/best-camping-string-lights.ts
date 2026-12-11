@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Camping string lights now come as a 4-in-1 package: a string, a lantern, a work light and a flashlight on a single winding reel. They look alike, so the details that matter are battery size, charge time and what the listing really states.",
   "Six rechargeable reels made the list, mostly two-packs, covering 32.8 ft strings with 8 modes and 2000mAh batteries. Each was read for pack contents, storage speed, charging details and remote or Type-C features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

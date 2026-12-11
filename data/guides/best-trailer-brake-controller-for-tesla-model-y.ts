@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Tesla Model Y is unlikely to have the under-dash brake controller port that vehicle-specific harnesses plug into, so plug-in 7-way units are the practical category to look at. None of the listings below says it fits a Tesla, so treat every one as a starting point to verify, not a confirmed match.",
   "The deciding question is whether your Model Y's tow package provides a powered 7-way socket, or whether you will use an adapter that does. These controllers draw power from that socket, so confirm it supplies active 12V, ground and the brake circuits before you spend anything."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41YaJkNW0VL._SL500_.jpg";
 

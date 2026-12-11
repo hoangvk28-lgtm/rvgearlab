@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three controllers lead the shortlist. A Ketofa 8508211 brings proportional sensing, while a briidea and a Gihdfer Brakeman IV are time-delay designs. Three harness picks follow for Chevrolet and CURT universal, Ford and Chrysler trucks. The Ketofa is the highest priced at the top, the time-delay units sit just below it, and the adapters take the entry spots.",
   "The question for a single-axle owner is not how much controller is enough, it is how little. These picks answer with specifics."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jnhSE-suL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Down at a low price usually means mid-range fill power and thinner documentation, and this guide leaves out the cheap synthetic bags sold under a down keyword. Three listings name their down: a Naturehike goose down bag at 750 fill power, and two 680 fill power duck down bags from HLITMOUT and SYWSKW.",
   "Prices here run from about 77 to 129 dollars, which is cheap for down but not for a first bag. The guide ranks by how much each listing proves about its fill, weight and temperature claim."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here belong to three groups, because the word check valve covers different parts. Two are vacuum breakers for the black tank flush line, two are city water inlets with a built-in check valve and two are inline brass valves for the water heater or general plumbing. Choosing correctly starts with knowing which spot in your plumbing is failing.",
   "We evaluated each listing by installation location, thread type, pressure rating and materials. Because a valve in the wrong place does the wrong job, we describe where each one belongs rather than treating them as interchangeable."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jgVfZLWyL._SL500_.jpg";
 

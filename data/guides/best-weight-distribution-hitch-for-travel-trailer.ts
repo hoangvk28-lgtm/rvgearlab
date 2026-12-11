@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Travel trailers put a lot of weight on the ball in a short distance, which is why a weight distribution hitch is standard equipment for many of them. This shortlist has three complete kits (Blue Ox, Camco and CURT) and three small parts for CURT hitches, so the first job is deciding whether you are buying a hitch or repairing one.",
   "Size the kit to the trailer's loaded tongue weight, which is commonly 10 to 15 percent of the loaded trailer weight, and ask whether the tow vehicle's maker allows weight distribution. The picks are ranked by how clearly their listings state ratings, not by price."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31wGHXdb8DL._SL500_.jpg";
 

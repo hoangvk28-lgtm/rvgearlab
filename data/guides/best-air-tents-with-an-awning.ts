@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An awning turns an air tent into a shaded front porch, which matters in summer camps more than another square foot of floor. The four tents here carry a removable awning, so the difference is how large it is and what comes with the tent.",
   "We compared sleeper range, dimensions, fabric rating and the awning details each listing gives. All four are inflatable beam tents with stove jacks, so cold-weather features are noted too."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

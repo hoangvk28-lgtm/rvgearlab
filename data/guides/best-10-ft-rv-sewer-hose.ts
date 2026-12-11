@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 10 foot hose is the right length when the dump port sits a few steps from the rig and you want a hose that disappears into a bumper tube. Four of these six picks are true 10 foot hoses, one is a two-hose 20 foot kit and one is a longer 15 foot kit.",
   "The picks are ordered by how much of the dump job each one handles: hose material, swivel ends, elbow and caps. Stated wall thickness in mils and collapsed length did most of the sorting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-yTT5IFKL._SL500_.jpg";
 

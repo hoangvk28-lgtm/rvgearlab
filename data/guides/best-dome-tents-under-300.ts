@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Domes rarely cost more than $200, so a $300 ceiling mostly buys larger sizes and instant frames. This is a thin category, and only four domes made the list, each doing a different job.",
   "The four tents are ranked by value for the money, from an instant dome that sleeps ten to a rain-first couple's dome. Each is judged on stated floor, fabric and pitching method."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "There are two routes. Dometic's own SmartStart kit is made by the air conditioner's maker and arrives pre-wired, but the listing names the FreshJet 3 mechanical unit specifically. The universal modules from Spartan Power, Turbro, Wodli, Petchor and Mtsooning are wired into the compressor by hand and promise broad brand coverage. The universal route costs less in some cases and more in others, and it asks you to match a wiring diagram yourself. Both routes work when the numbers match, so the choice comes down to wiring comfort and warranty questions.",
   "Be realistic about what the module achieves. It reduces the surge at startup so a 2,000 to 2,200 watt generator or a shared 30 amp pedestal gets past the first second of compressor work. It leaves the continuous draw unchanged, so a generator that could never carry your air conditioner for an afternoon still cannot, and nobody should buy one expecting a miracle. Used with a source that can already run the unit, it removes the breaker trips and lights flickering that make a hot afternoon miserable. Used as a shortcut around an undersized source, it disappoints."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31nXivUl41L._SL500_.jpg";
 

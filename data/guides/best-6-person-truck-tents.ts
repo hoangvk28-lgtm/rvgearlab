@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No listing here names six sleepers, and a truck bed cannot hold that many. The roomiest truck bed tents are the ones for 8 foot beds and the inflatables that stretch to 8 feet.",
   "So this guide is built on largest available floor and bed range. Measure your bed and check your cab and bed configuration, and plan on a ground tent for the rest of the group."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

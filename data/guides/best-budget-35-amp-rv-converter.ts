@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That pool arithmetic is the key to buying well at this size. A 35 amp unit with 8 amps of lights and fans running leaves roughly 27 amps for recharging, which refills a single group 24 or 27 battery overnight but would crawl on a big lithium bank. If your rig has one or two batteries and modest loads, you are in the right class, and the savings here are real.",
   "Cheap 35 amp converters differ less in output than in how they treat the battery. Some are fixed lead-acid profiles, some have lithium modes or adjustable voltage, and one pick is a full power center rather than a bare converter. Those differences and fit decide the ranking, so the pick matches both your battery and your cutout."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-12";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31RBtSMTBKL._SL500_.jpg";
 

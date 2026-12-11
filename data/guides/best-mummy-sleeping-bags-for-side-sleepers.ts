@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A classic mummy tapers hard from shoulder to foot, which forces a side sleeper to fight the fabric every time a knee bends. The mummy bags below either widen the middle, add a stretchy footbox or simply run a size up, so a bent-leg sleeper has somewhere to put their legs.",
   "Only one listing says outright that it is designed for side sleepers. The other four earn a place through printed width, length or footbox language, and each entry says how close it really gets."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

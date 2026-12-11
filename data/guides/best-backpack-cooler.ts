@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here hold between about 30 and 48 cans and promise cold for 12 to 20 hours. What separates them is the liner, the thickness of the foam, how the compartments split wet and dry items, and how the straps and back panel feel after a mile of walking with a full load. Cold life depends heavily on the ice packs you add, so the hours in each listing are best read as a relative guide.",
   "We evaluated each listing for stated can capacity, interior and exterior dimensions, liner type and seam construction, and carry comfort. We also noted extras like bottle holders, RFID pockets and carry-on friendly sizes, since a pack that does more than hold drinks tends to earn its place in the gear closet."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/4160x5+gGcL._SL500_.jpg";
 

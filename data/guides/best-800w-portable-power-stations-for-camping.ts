@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few portable power stations are sold at exactly 800W, so this size sits in a gap between 600W gadget boxes and 1,000W workhorses. Two units here carry a true 800W rating, and the rest are the nearest fits: a larger 2,400W station, and two compact boxes with an 800W peak.",
   "Each pick is labeled for what it really is, so you can see whether the 800W number is continuous output or only a surge. The comparison weighs watt hours, outlets, recharge speed and weight, since an 800W load drains a small battery in well under an hour."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

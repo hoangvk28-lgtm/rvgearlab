@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A hardwired RV surge protector is installed inside the rig, so it cannot be unplugged or stolen from the pedestal. Five models are covered across 30 amp and 50 amp service, two with wireless monitoring and three Progressive Industries EMS units.",
   "The units were compared on amp rating, joules, fault detection, emergency power off and monitoring options. Installation should be done by a qualified person with power off, because the unit connects to the rig's electrical system."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

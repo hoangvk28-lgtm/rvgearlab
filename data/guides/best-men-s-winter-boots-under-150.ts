@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling is roomy for snow boots, and the best options here cost far less. The difference shows up in construction details: seam-sealed shells, named insulation and straps that keep snow out.",
   "These six were compared on waterproofing language, insulation, fit adjustment and outsole traction. Notes flag where a boot is built more for walking and hiking than for deep cold."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

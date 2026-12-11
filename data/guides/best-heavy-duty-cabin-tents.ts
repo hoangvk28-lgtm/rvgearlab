@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy-duty in a cabin tent comes down to three things: fabric that survives sun and wind, a frame that holds a tall wall, and enough anchors to keep it down. A glossy label means little without those numbers.",
   "Five tents are ranked here, from a canvas inflatable glamping cabin to a light-duty instant family cabin. The listings with the strongest fabric and frame details come first, and the weaker fits are called out in the cons."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

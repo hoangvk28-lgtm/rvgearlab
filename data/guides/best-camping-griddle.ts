@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The category splits in two. Propane tabletop griddles bring their own burners and a big steel top, and cast iron plates sit on a stove or burner you already own. Both are valid, but they suit different campers, so this guide ranks them by how much real cooking they handle rather than by price alone. A small family usually does fine with either kind, but a group that cooks for six or more will outgrow a single plate quickly.",
   "Cooking area in square inches is the comparable spec, along with the number of burners and how the grease drains. Three propane units and two cast iron plates are covered here, with the all-in-one tabletop first and the lightest plate last."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31yx5kssJUL._SL500_.jpg";
 

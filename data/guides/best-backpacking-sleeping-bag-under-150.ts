@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling opens the door to real cold-weather and mummy-style bags, not just summer envelopes. The question becomes how much warmth you need and how much weight you will carry for it.",
   "These five span the range, from warm-weather bags to a 0F big-and-tall mummy. They are ordered by how well they serve the widest set of three-season backpackers within the cap."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

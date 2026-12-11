@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Solar string lights charge while you hike or fish and light the site after dark, which only works when the panel, battery and length are matched. A long string on a small panel can leave you with a dim glow by midnight.",
   "Five solar strings made the list, ranging from a 33 ft crank-reel set to a 100 ft patio string. Each was read for charging time, stated runtime, weather rating and how it stows."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

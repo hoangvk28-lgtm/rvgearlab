@@ -6,7 +6,7 @@ export const mainKeyword = "best group 27 rv battery";
 export const introParagraphs = [
   "Group 27 is the classic RV house battery size, around 12 inches long, and it now comes in two very different forms. Lithium models give 125Ah or 150Ah that you can actually use, while 27M dual purpose AGM batteries add cranking power but only half their rated capacity is safe to draw. This list keeps starting numbers separate from house capacity so you buy the right type for the job."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41nFGl70ufL._SL500_.jpg";
 

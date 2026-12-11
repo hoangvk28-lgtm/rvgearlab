@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A sewer fitting with a cap is the part that keeps the outlet sealed between dumps, so the useful question is not which cap looks toughest but which one actually seats on your valve or hose lug. These six cover 3 inch waste valve caps, a hose-end storage cap and a clear cap.",
   "The ranking leans on what each listing states about cap diameter, bayonet hooks, gaskets and tethers. Caps that carry a stated 3 inch size and a seal ranked above ones that list only a generic fit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OzqToFQ-L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty feet is a gap size: most drinking hoses are sold at 25 or 35 feet, and the only near-30 pick is a 28 footer. This guide compares the closest options so a buyer with a medium reach can pick the length that fits without overpaying.",
   "Titles were checked for true length, so a 15 ft hose and a 25 ft hose appear only as alternates. Weight, certification wording and fittings decide the ranking among the 28 and 35 ft picks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510TWVZyCoL._SL500_.jpg";
 

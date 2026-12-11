@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Packable down means two things: low weight and a small stuff size. On Amazon, the clearest down bags that print both numbers are a pair of QEZER semi-rectangular models, and this guide compares them side by side.",
   "Few other down listings give real weight and packed dimensions, so the list is short on purpose. Choose between a warmer 2.16 lb version and a lighter 1.59 lb version, and decide how much cold you actually expect."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

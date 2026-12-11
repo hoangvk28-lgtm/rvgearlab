@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Kids at play do not sit still, so a glove has to survive snowball fights, sled ropes and playground bars. What matters is staying dry, staying on, and being easy for little hands to pull on alone.",
   "These five picks cover waterproof insulated gloves, touchscreen fleece gloves, a knit multipack and two budget ski gloves. They are ordered by how well the listing backs up cold, wet play."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

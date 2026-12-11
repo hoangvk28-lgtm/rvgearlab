@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Auto shutoff is the feature that disconnects your rig when campground power goes out of range, and the better units reset themselves when power returns. Five models are covered, three 30 amp and two 50 amp, each naming a cutoff of some kind.",
   "The units were compared on joules, cutoff behavior, auto reset, circuit analyzers, displays and ingress ratings. Shutoff voltage ranges differ, so the stated thresholds matter as much as the joule figure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

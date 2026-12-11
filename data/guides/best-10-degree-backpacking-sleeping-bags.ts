@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Few listings on Amazon pair a 10 degree label with a backpacking cut, so this guide covers the two that come closest: a down mummy printed 10 degree and a synthetic-class mummy sold as 0 degree. Both are tapered, hooded bags that fit a pack, which is the point of the niche.",
   "We left out bulk packs of emergency bags and heavy cotton rectangles, since neither belongs on a trail. What remains is a short list, so the guide spends its words on how to read a 10F label and which bag suits which kind of trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

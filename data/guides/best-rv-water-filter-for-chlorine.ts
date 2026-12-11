@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Chlorine is the reason campground water tastes like a swimming pool, and it is also the one thing a carbon filter is genuinely good at. The catch is that carbon exhausts quietly, so capacity and replacement timing matter more here than in any other filter job.",
   "This list is ordered by how directly each listing speaks to chlorine, from a stated percentage and test claim down to general taste claims. It mixes inline hose filters with one three-stage canister system for heavier use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41k-Ktv32XL._SL500_.jpg";
 

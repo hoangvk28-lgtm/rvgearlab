@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No SUV tent listing here claims a flat three adults, and the closest wording is 2 to 3 people. That makes the third sleeper a question of floor size, mattress width and how much gear you carry in with you.",
   "Four listings qualify, two roof-mounted hardshell and inflatable tents and a tailgate tent that can stand alone. They are ordered by how much usable sleeping area each one gives a small family, with price and setup effort as tie-breakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

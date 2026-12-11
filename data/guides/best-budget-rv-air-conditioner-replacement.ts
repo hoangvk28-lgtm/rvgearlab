@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide is built around that decision. It places a fan blade and two vented shrouds at the low end and two 18K heat pump units at the high end, so you can see what each path buys. The parts are model-specific, which means the right pick depends on the data plate on your current unit, not on a general ranking.",
   "We evaluated each option from its listing specs: stated compatibility, dimensions, included hardware and power needs. Nothing here is ranked by feel. If your unit still cools but looks rough or sounds rough, start with the parts. If the compressor has failed, start with the whole-unit picks."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ipJ-NzHmL._SL500_.jpg";
 

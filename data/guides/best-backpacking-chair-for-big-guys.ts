@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Larger campers need a different checklist. Maximum weight capacity matters, but so do seat width, a high back and how the frame behaves under sustained load, and the lightest ultralight chairs often fall short on all three.",
   "This list mixes true backpacking-weight chairs with two wider padded options that trade weight for support. Every entry is read for its stated capacity first, then for how much seat it gives."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

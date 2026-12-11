@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 to 55 psi regulator keeps showers stronger than the common 40 to 50 psi band while still protecting RV plumbing. This shortlist compares six regulators that state a 50 psi output or an adjustable range that includes it.",
   "Each product was read for output range, flow claims, thread type, material and extras like elbows or screens. Your RV maker's plumbing limit comes first, so use a gauge before settling on 50 psi."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415a3t0O+7L._SL500_.jpg";
 

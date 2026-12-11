@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A reflective white coating can cut the heat soaking into an RV roof, but the claim only helps if the product also sticks to your roof type. This guide treats reflectivity as a decision filter and checks it against coverage, film build and substrate.",
   "Six white coatings are compared, from a named 88 percent reflectivity figure to cool-core pigment systems. Read the substrate and coat count notes before you pick, since a coating is not a repair for soaked decking or failed seams."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51hiM9wB1OL._SL500_.jpg";
 

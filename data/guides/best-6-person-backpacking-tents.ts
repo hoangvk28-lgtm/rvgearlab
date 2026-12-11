@@ -7,7 +7,7 @@ export const introParagraphs = [
   "True six-person backpacking tents barely exist, so this list is about the lightest and most packable six-person tents you can realistically carry from a trailhead or a short walk-in site. Only one listing even uses the word backpacking.",
   "Four picks made the list. Each was compared on listed weight or pack size, pole type, rainfly design and how much real floor six sleepers get."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

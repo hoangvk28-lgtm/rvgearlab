@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A water bottle under $100 is a low bar, and the five picks here are all far below it. The better question is what size and lid you need for camp, car or trail, since extra money past about $30 mostly buys a brand name.",
   "The picks run from a 32 oz wide-mouth bottle to a 64 oz insulated jug and a 128 oz drink-tracking jug. They are ordered by how useful each is outdoors, with insulation and lids as tiebreakers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

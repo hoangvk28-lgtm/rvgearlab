@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 50 amp RV is wired as two 120 volt legs on a 14-50 plug, so an EMS has to watch both legs and cope with a 240 volt mistake at the pedestal. This guide ranks six 50 amp units by the protections each listing actually names.",
   "Two of the picks are the same Progressive EMS sold with different bundled accessories, and two are GEARGO units that sit closer to surge protectors. The entries say which is which, and what to confirm when a listing is silent."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31WQpYZg24L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An air tent swaps metal or fiberglass poles for inflatable beams, so one person with a pump can raise the whole frame. That changes the camp-setup routine more than any spec on the label, which is why this list starts with how each frame inflates.",
   "Five inflatable tents made the cut, sorted by sleeping capacity, fabric weight and the extras each listing names, such as stove jacks, awnings and AC ports. A children's play fort was left out because it is a living-room toy, not a shelter."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

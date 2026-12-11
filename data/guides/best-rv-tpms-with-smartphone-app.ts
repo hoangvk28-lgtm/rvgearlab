@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An app-based TPMS lives or dies on its app: alerts, adjustable thresholds, unit switching and how many wheels it handles. This shortlist covers five app-driven products and compares them on those features rather than on hardware alone.",
   "One entry is a motorcycle TPMS that does not suit an RV, and it is flagged. App features are quoted from each listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31l-ZjSepNL._SL500_.jpg";
 

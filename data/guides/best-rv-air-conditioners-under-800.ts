@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That $300 also buys features that were scarce below $500. The 15,000 BTU 115V combo and the Gidrox 12V both use inverter technology that varies compressor speed. The Arsenda lists an operating range of 23 to 115 degrees F, a number that speaks to shoulder-season use. The Gidrox adds app, remote and panel control. What the budget does not buy is a famous name. Most units here come from newer brands, so the printed detail on each listing is the best evidence of quality, and the gap between a thorough listing and a sparse one is worth weighing carefully.",
   "Stopping at $800 is right for owners of mid-size travel trailers, fifth wheels and compact motorhomes who want one rooftop unit that can carry the whole interior on shore power, where capacity is the main goal. Replacing a failed standard unit is another good reason to stop here, for a buyer who wants a like-for-like swap without spending $1,000. Buyers who want a heat pump from a recognized brand, a documented warranty and the lowest noise figures should look at the $1,000 guide linked below, because that shelf is where those features begin to appear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41hObg9Wm3L._SL500_.jpg";
 

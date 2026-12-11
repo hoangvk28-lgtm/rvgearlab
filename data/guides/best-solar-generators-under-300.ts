@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Three hundred dollars is where a solar generator stops being a toy. Under this cap you can buy a full kilowatt-hour of storage with no panel, or a small station that ships with its own panel and works the day it arrives.",
   "Five units made the cut, spanning about $171 to $300. The notes below explain what each step up in price buys and which corners get cut near the bottom."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Youth mummy bags sit between toddler sizes and full adult bags, and a good one has to fit a child who is still growing. This guide compares four, from an expandable 20 degree down bag to a bargain adult-kid mummy that costs a fraction as much.",
   "Check the fit height on each listing before ordering, since a bag that is too big loses heat and one that is too small cuts into sleep. Temperature figures are the makers' own, so lean toward the warmer end for a child."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

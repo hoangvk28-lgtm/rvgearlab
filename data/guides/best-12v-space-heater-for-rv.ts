@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 12 volt heater runs from a cigarette lighter or battery circuit, and the wattage is small. A 200 watt car heater can defrost a windshield or take the chill off a seat, but it cannot heat an RV cabin, so this guide treats 12 volt heaters as spot tools.",
   "Five picks are small 12 volt heaters or heater parts, and one is a 120 volt ceramic heater included as the practical alternative for cabin warmth. Each is described by its stated voltage, wattage and use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vOzYvZgcL._SL500_.jpg";
 

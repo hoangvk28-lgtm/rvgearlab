@@ -12,7 +12,7 @@ export const introParagraphs = [
   "Think about sanitation too. Wear disposable gloves, wash hands afterward and store sewer parts in a dedicated bin away from drinking water hoses and food. A clear elbow makes this easier, since you can see what is flowing and when to stop, which cuts down on splashes and spills.",
   "Compatibility with the rest of your kit counts too. Bayonet lugs, hose diameters and adapter steps need to line up, so lay your hose end, elbow and any extension side by side before the trip and check that everything seats without force."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41c7bWsLP3L._SL500_.jpg";
 

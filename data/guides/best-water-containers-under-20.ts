@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Twenty dollars covers a lot of water storage, and the six picks here run from about $10 to $20 in sizes from 1 gallon to a pair of 5.3 gallon jugs. The real choices are collapsible or rigid, single or two-pack and how much weight you will carry when full.",
   "At the bottom of the range you get small, thin-walled bags, and near the cap you get two-packs and thicker material. The notes explain what each step up adds and which corners are cut at the cheapest end."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

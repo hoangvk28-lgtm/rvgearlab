@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 75 foot heated hose is a specialist length for sites where the water source is a long way from the rig. All six are titled 75FT, so the choice is about rating, thermostat design and what you pay.",
   "Prices run from about 90 to 170 dollars. The guide shows what the extra money buys and where the cheapest hose is enough."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51ETQwbzSYL._SL500_.jpg";
 

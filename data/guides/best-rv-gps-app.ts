@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Phone apps are the first thing most RVers try, yet an app is software on a device you also use for calls, texts and photos. This page treats the question as 'phone app or dedicated RV GPS', because apps are not sold as Amazon products and their features and pricing change with every release.",
   "The five picks below are dedicated navigators, so you can compare what a purpose-built screen offers against whatever app you already run. Each is judged on RV profile routing, preloaded campground data, map update policy and screen readability, and none of them replaces posted road signs, bridge clearances or legal restrictions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WEtc8c5jL._SL500_.jpg";
 

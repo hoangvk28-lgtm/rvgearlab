@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A car awning attaches to the vehicle and gives you a shaded zone for a table, chairs and cooking. It is not a bedroom, so what matters is how it attaches, how big the shade is and how it handles wind and rain.",
   "Five awnings were compared on listed shaded area, fabric and waterproof rating, attachment method and the vehicles each listing names. A flat camping tarp that appears in the same search results was left out because it does not attach to a car."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

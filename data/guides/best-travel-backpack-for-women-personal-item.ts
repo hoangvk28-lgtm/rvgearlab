@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Budget airlines enforce their personal item limits strictly, so a bag that is half an inch too deep can turn into a fee. The best option stays inside the free-bag size while still carrying a laptop and a change of clothes.",
   "These six are listed with their published dimensions and are sorted by how well they balance size with usable pockets. Most are unisex designs that are marketed to women, so judge fit by the strap and torso details."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

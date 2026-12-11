@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Couples have two choices: one wide double cot or two single cots side by side. A double gives a shared surface, while two singles give each sleeper their own space and a gap in the middle.",
   "The five picks cover a queen airbed cot, a zip-together double, a two-pack, a wide single and a mattress single. Width, capacity and setup decided the order."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

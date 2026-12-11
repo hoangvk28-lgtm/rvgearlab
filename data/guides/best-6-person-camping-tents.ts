@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A six-person camping tent is the family workhorse, large enough for two queen air beds and a corner of gear. The choices split between instant tents that pitch in a minute and classic domes that cost less and take a few minutes longer.",
   "Six tents are included, from a Coleman instant model to a budget Amazon Basics dome. They were ranked by how plainly each listing backs its capacity with a floor size, a center height or an air-bed count."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

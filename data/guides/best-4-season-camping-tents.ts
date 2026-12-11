@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 4 season tent is built to shed snow and shrug off wind, which usually means a snow skirt, sturdier poles and less mesh than a summer tent. The label gets stretched on listings, so the details underneath it matter.",
   "Five tents are compared here by the cold-weather features each listing names, their listed weight and floor size, and the rain rating where one is given. A tent that only says all-season in the title, with nothing to back it up, was left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 55 PSI shut-off is the modern standard for 4008-series RV pumps, rated at 3.0 GPM on the classic A65 and E65 models. Five 12V pumps here carry that pressure, from 3.0 to 4.0 GPM.",
   "Picks were ordered by what each listing documents on part-number fit, strainers, noise and adjustment. Flow and PSI are separate ratings, so a bigger GPM does not outrank a cleaner replacement."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418eSJBRPuL._SL500_.jpg";
 

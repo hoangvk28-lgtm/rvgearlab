@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Between $30 and $50 camp axes stop being interchangeable. This is where a branded hatchet with a lifetime warranty sits beside a hand-forged hickory splitter and a folding survival axe, and the price spread runs from about $19 to $38.",
   "Each tool was compared on head design, handle material, warranty, packed size and sheath. The ranking favors the pick that splits wood most reliably, then sorts the folding and multi-tool designs by what they give up for portability."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

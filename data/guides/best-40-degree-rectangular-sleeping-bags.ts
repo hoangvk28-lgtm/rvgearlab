@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rectangular bag is the roomy, blanket-style cut most car campers picture, and 40F is the sweet spot for summer and shoulder-season trips. Several listings here do not use the word rectangular, so the list keeps to roomy, open-cut camping bags and says so where the shape is unnamed.",
   "Each bag was picked for a clear 40F-class rating or range, a stated size and a stuff sack for storage. The Coleman trio anchors the list, with XXL flannel bags for tall or restless sleepers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

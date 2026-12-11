@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Aluminum is the rare material in this category. Most sewer hose supports are plastic, and only one product on this list names aluminum, so the real question is how that metal build compares with the plastic ones.",
   "The ranking covers one aluminum 10 foot support and four plastic supports from 15 to 30 feet. Nominal support length is not the same as usable run once bends, elevation changes and end connections are included, so size up for real setups."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41XeA+sAERL._SL500_.jpg";
 

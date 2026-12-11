@@ -6,7 +6,7 @@ export const mainKeyword = "best mesh camping chairs";
 export const introParagraphs = [
   "A mesh back lets air move behind you, which matters on hot campsites where canvas and padding trap heat. This list compares five mesh camping chairs on back height, recline, rated capacity and folded size. Each is judged on how it sits and packs for a real campsite."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

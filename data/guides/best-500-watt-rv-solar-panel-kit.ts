@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 500 watt kit is easy to mislabel. Some listings sell a 500W panel as a pair of 250W units, some sell five 100W panels, and some sell a controller bundle that quietly covers only part of the array. Before comparing anything else, we required the included panels to add up to 500 watts, either five 100W panels or two 250W panels, and we set aside listings whose panel count we could not confirm.",
   "All six kits that passed are flexible-panel sets, priced from $249.99 to $599. That is a real constraint worth knowing: flexible panels bend to curved roofs and weigh far less than glass, but they usually run hotter and are glued down, so tilting them is impractical. The controller matters just as much, because a 500W array on a PWM controller delivers noticeably less than the same array on MPPT. The sections below show which kits fit which roof."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/516DkwnJeFS._SL500_.jpg";
 

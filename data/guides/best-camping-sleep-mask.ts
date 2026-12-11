@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Masks fall into two groups. Contoured designs use molded eye cups that float above the eyelids, which keeps pressure off and leaves room for blinking, while flat fabric masks rely on thickness and a snug strap. Both can work, but contoured and nose-sealed models do better in bright mornings. The right choice also depends on how you sleep, so the guide notes which designs suit side sleepers and which pack smallest.",
   "The five masks here were evaluated by stated light blocking, nose and cheek seal, eye pressure, strap fit for side sleepers and how easily they pack. Washability and storage pouches were counted because a mask lives in a bag between trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lF6C8SGVL._SL500_.jpg";
 

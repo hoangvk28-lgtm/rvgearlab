@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Spray application speeds up a big roof, but not every coating is meant to go through a sprayer or even to be sprayed at all. This list sorts products by how the listing describes application, from a true aerosol to rollable pails.",
   "Six products are covered. Read the application notes carefully, because an aerosol can seals small leaks while a pail coating builds a membrane over a whole roof."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vgg-EP8XL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lantern with a zapper grid lights the table and draws flying insects to a UV-lit grid at the same time. Four distinct models are compared, from a 180 lumen combo to a flame-effect lantern.",
   "Each was compared on light output, zapper claims, runtime on each function and weather rating. Bug zapper claims depend on insect type and distance, so treat coverage figures as a ceiling."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A filter straw is the lightest water treatment you can carry, which is why it rides in the hip pocket of so many day hikers. The trade-off is that you drink right at the source, so flow, length and what the listing says about filtering matter more than the brand name.",
   "The five straws here run from a single-purpose Peak design to multi-packs for groups. They are placed by how well each one suits a trail day: speed to sip, filter life, certification detail and how many straws you get."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

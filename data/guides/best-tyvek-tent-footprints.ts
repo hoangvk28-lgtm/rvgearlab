@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tyvek is the paper-like material used in many ultralight ground sheets, and it comes in soft and hard-structure types. This guide compares the Tyvek footprints by listed size, weight and structure, so you can match the sheet to a tent floor.",
   "Four Tyvek footprints are compared here, because only these listings clearly name Tyvek as the material. Weights run from 4.5 oz to 7 oz."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Tri fuel generators run on gasoline, propane or natural gas, which makes them backup machines at home first and power sources for big rigs second. At the campsite, the gas and propane modes matter most, since natural gas lines are rare.",
   "Six tri fuel units are compared here, all in the 9,500 to 20,000 running-watt range. They were weighed on listed watts per fuel, outlet panel, tank size and CO protection, and the guide is honest that these suit large rigs and base camps rather than tents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

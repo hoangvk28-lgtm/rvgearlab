@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rig with separate black and gray tanks usually dumps through one outlet, black first and gray second, so the hose has to carry both and still be clean enough to store. What matters is a tough wall, tight fittings and a clear view of the flow.",
   "Four gravity hose kits made the list, from 15 to 20 feet quoted as one piece or as combined sections. None is a macerator hose, so check your system type before buying."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51oxxXzHvsL._SL500_.jpg";
 

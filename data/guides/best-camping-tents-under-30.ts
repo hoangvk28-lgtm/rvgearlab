@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty dollars buys a simple shelter, not a storm tent. At this price the tradeoffs are thin fabric, fiberglass poles and light waterproof coatings, so the goal is picking the tent whose corners are cut in the least harmful places.",
   "Five tents made the cut, from a 3 lb solo shelter to a roomy 86.6 inch dome and a pop-up with metal brackets. Each is compared on floor size, packed weight, door and vent design, and what the spec sheet says about rain protection, with the best value ranked first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

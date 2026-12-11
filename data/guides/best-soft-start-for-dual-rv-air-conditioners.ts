@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A rig with two rooftop air conditioners is the hardest case for a small generator or a 30 amp supply, because two compressors can start in quick succession. A soft start per AC is the usual answer, and only a few listings address dual-AC use directly.",
   "This shortlist is short on purpose: it covers the pair pack, a single unit that lists two ACs on 30 amp, a budget unit that does the same with two kits and one premium kit for comparison."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41tpKjscFUL._SL500_.jpg";
 

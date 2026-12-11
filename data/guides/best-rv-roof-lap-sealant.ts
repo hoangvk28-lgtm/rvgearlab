@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A lap sealant is a flexible secondary seal along roof edges, vents and termination rails, and the key choice is whether it self-levels for flat surfaces or holds its shape. Pack size matters too, because a roof detail job uses several tubes.",
   "Five self-leveling tubes and one Dicor non-leveling tube cover the list, with colors, pack counts, membrane lists and cure times taken from each listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/410A5QMAQmL._SL500_.jpg";
 

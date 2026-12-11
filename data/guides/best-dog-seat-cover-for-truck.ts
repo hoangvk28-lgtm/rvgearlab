@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here are all 600D Oxford style covers with waterproof layers, and they split into two shapes. A hammock cover hangs between the front seat headrests and the rear bench and wraps up the sides to catch hair and stop a dog sliding into the footwell, while a bench cover lies flat across the seat. Stated widths run from 51 inches for a compact car to about 60 inches for a full-size truck. A cover that is made for a truck bench is wider than one for a compact car, and that single difference decides most fit problems.",
   "We evaluated each listing for stated width and the vehicles it is meant for, the number of waterproof layers, the nonslip backing and seat anchors, the side flaps and the seat belt access. A cover that does not fit a truck bench slides, so fit was the most heavily weighted detail."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51H7hhDZXWL._SL500_.jpg";
 

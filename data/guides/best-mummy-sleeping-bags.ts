@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A mummy bag tapers from the shoulders to the feet, which cuts the air your body has to heat and lets you cinch the hood around your head. The trade is room: you give up the sprawl of a rectangular bag for warmth and packability.",
   "Four mummies are compared here at budget prices, from a 25F bag with a printed weight to a wearable mummy with arm zippers. Duplicate Wakeman and Sportneer listings were counted once, and the notes flag where a title and a bullet disagree on temperature."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

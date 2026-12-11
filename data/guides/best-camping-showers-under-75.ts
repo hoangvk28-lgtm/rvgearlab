@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $75 budget is where hot water and privacy both come into reach. The five picks run from about $27 to $70 and include a heated kit with a 6.6 gallon bucket, two plain pump showers and two pop-up tent kits with solar bags.",
   "They were compared on whether they heat water, how long the battery lasts, what comes in the box and how private the setup is. The ranking rewards the kit that solves the most problems in one box, and the notes explain what the last $25 over the $50 tier adds."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

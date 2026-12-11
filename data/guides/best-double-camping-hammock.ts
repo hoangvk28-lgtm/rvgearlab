@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four picks here all use 210T parachute nylon and share a similar kit of tree straps and carabiners. They differ in stated capacity, from 500 to 772 lbs, in size, from about 114 by 55 inches to 125 by 79 inches, and in the strap setups that come in the box. Weights run from about 1.8 to 2.4 lbs, so each one packs to something close to a loaf of bread. None of the four lists a down-filled or insulated option, so every pick assumes you will add an underquilt or a pad when nights turn cool.",
   "We evaluated each listing for unfolded size, stated capacity, fabric and stitching, strap length and loop count, packed size and weight. Because a rating is a manufacturer figure, we note both the number and the way it is stated, and we favor straps that are rated as well as the fabric. That approach keeps the focus on features that stay true when the weather and trees change."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51vS5om1XtL._SL500_.jpg";
 

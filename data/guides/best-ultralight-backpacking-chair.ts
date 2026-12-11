@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What separates them is how they handle the ground. A chair on four narrow legs sinks into sand, mud and soft forest floor, and a low-profile chair avoids the problem by sitting only inches off the ground. Frames are mostly 7075 aluminum, so the real choices are weight, pack size, seat height and foot design. Capacity ratings reach 350 lbs in this group, which is unusual for chairs this light.",
   "We evaluated each listing for weight, packed dimensions, stated capacity and whether the feet resist sinking. We also noted setup style, since a shock-corded frame is quick while a frame with separate parts takes more care."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41FEC1ME1LL._SL500_.jpg";
 

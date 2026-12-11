@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The designs run from lightweight insulated bags with compression sacks to fleece-lined bags with zippers and a drawstring hood. Size decides whether a dog actually uses the bag, since many dogs refuse a bag that is too snug to turn around in. Weight is stated on a few listings and matters if you are carrying it on a hike. A dog that has never used a bag may need a few nights at home before it will settle in at camp.",
   "Picks are ordered by how well they combine insulation, a waterproof outer and packability, with size charts noted. All four zip or drawstring closed so a dog can burrow in, and none lists a temperature rating, so treat them as cool-night bags."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41MH47HNAZS._SL500_.jpg";
 

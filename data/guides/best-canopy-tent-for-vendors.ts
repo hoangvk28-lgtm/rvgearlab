@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A vendor canopy works every weekend, so frame strength, sidewalls and wind anchoring matter more than a low price. A tent that flexes in a gust can wreck a table of goods.",
   "These five are 10 by 10 foot pop-ups. They are ordered by how many market-ready extras each listing includes, such as sidewalls, weight bags and roof vents."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

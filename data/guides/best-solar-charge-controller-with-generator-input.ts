@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Generator input on a solar controller usually means one thing: an AC charger built into an inverter-charger. Plain solar controllers have no AC input at all, so this guide separates AC-capable hybrid units from solar-only ones and one wind-turbine controller.",
   "This guide favors listings that state AC or mains charging and flags output voltage, since several are 230V products. Solar-only units are included as the solar half of a build that adds a separate charger."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31KVl8uvTML._SL500_.jpg";
 

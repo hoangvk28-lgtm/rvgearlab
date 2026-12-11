@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That is the logic behind this shortlist. It mixes a gravity system, a pocket pump-style filter, a powered purifier and a pack of chemical tablets, because each solves a different part of the trip, and each carries a different weight, effort and failure profile. A fifth pick, an RV-style inline hose filter, earns a slot as the tap filter you use at the trailhead or car camp before the miles begin, which is a job a lightweight trail filter does less well because campground taps are chlorinated rather than silty.",
   "Read each pick for what it does to the water. A hollow fiber filter physically screens bacteria and protozoa, while tablets chemically treat water that has been strained of particles, and a carbon hose filter improves taste but is no wilderness barrier at all. Matching the method to the water is the single most useful habit on a trip, and it costs nothing to learn before you leave home. Write the plan on a card if you like: source, filter, backup, and how many liters you expect to carry between stops."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Xgw50jHNL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Wall and door racks come in two families. Metal racks with a rail or guardrail hold each jar in a cradle, while adhesive clips grip the jar body and can be cut to length. Both work, and the better choice depends on your jar size and whether you are willing to drill into the cabinet.",
   "The five picks cover the range from a four-pack of metal racks to a strip of cut-to-fit clips. We compared listings on stated jar diameter, install method, rail design and how many jars each pack holds, with the cabinet door swinging open and shut thousands of times in mind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51SeOStArZL._SL500_.jpg";
 

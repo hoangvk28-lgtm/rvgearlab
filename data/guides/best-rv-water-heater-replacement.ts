@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Replacing an RV water heater starts with what actually failed. A dead tank needs a whole unit that fits the cutout, a heater that will not light may only need an igniter and gas valve, and a leaking drain plug is a cheap valve swap.",
   "This guide ranks six picks across those cases, from a 10 gallon hybrid to a drain valve. Measure the cutout and check the gas and electrical hookups before ordering, and note that the kit and valve are parts, not heaters, so they are ranked on how well they fit a repair."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41HeRtQZGZL._SL500_.jpg";
 

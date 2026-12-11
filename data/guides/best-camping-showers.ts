@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A camp shower is one of those upgrades that quietly changes a trip, especially after a dusty day on the trail or a swim in a cold lake. The right one depends on whether you want hot water on demand or a simple sun-warmed rinse.",
   "At RV Gear Lab, we sorted this list by how each setup actually delivers water: rechargeable pump kits with heaters, a standalone privacy tent, and low-cost solar bags. We compared listed capacity, power source, heating and setup so you can match the system to your site."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

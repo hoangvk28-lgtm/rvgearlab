@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Fifty dollars buys more solar than most campers expect. The five picks here run from about $37 to $50 and range from 50W rigid panels for a 12V battery to a 100W panel and a foldable panel with its own USB ports.",
   "These are bare panels, so you add a charge controller or a power station. The notes explain what that means, where the cheapest corners are cut and which pick gives the most watts for the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

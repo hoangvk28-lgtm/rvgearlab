@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The F-150 is sold with several bed lengths, so a good truck tent either states a range or comes in sizes. Each tent here names Ford F150 or F-150 in its listing, and they split into pole tents and inflatables that sleep on an air mattress.",
   "Four tents are compared on stated bed range, design, waterproof rating and extras. Vehicle fit was taken only from listings that name the F150, and every buyer should still measure their bed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

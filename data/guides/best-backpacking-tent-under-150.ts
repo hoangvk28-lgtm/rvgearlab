@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $150 ceiling lets a backpacking tent move from basic to genuinely trail-ready, with stated waterproof numbers, aluminum poles and weights near 4 pounds. It is the sweet spot for first serious backpacking trips.",
   "The six picks are mostly solo and two-person freestanding designs. They are ordered by how well the listing backs up weight, waterproofing and ventilation."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

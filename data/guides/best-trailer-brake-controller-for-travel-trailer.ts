@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A travel trailer with electric brakes is a controller job plus a wiring job, and buyers often discover the second half only after the box arrives. This list mixes two actual controllers with four harnesses and adapters, because the plug between your truck and the controller decides whether install takes ten minutes or an afternoon.",
   "The order below puts the controllers first, then the harnesses ranked by how broadly they apply. Always count your trailer's brakes, find your truck's under-dash connector, and then match the controller and harness to each other."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+zI1WcsLL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heavy-duty canvas means three things working together: thick cotton or poly-cotton fabric, a steel frame and a floor that survives a season of use. Brand names and bold titles matter less than those stated numbers.",
   "Four tents are covered, from a stove-ready lodge with a 1 inch galvanized steel frame to a lighter poly-cotton bell. They are ordered by how much structural detail each listing names, and the cons say where a tent is only partly heavy-duty."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

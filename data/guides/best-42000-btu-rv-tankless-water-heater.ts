@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 42,000 BTU tankless heater is the entry rung of propane on-demand hot water, so the buying question is less about raw output and more about how each unit protects itself, how it fits your door and how low a flow it will light at. This shortlist compares four 42,000 BTU models on those points.",
   "Each heater was read for what its own listing states: BTU, door sizes, temperature range, minimum flow and safety features. Headline flow numbers depend on inlet and outlet temperatures, so none are quoted as promises here."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BKWxxQd0L._SL500_.jpg";
 

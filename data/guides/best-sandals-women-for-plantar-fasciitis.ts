@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Women searching for sandals for plantar fasciitis are usually after the same three things: a contoured arch, a cushioned footbed and a heel that does not slide around. The listings on these pairs make claims about easing foot discomfort, and this guide reports them as listing claims, not medical advice.",
   "Six pairs of arch-support thongs and slides were compared on footbed shape, heel cup, cushioning and traction. Anyone with persistent heel pain should see a clinician rather than rely on footwear alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Foldables are not one product, though. Some surfaces are tempered glass with hinges, some are ETFE on canvas, and some listings are rigid kits with a folding label stuck on. Controller type, cable length and the power station input cap all change what a 100 or 200 watt rating is worth on the day.",
   "We looked at six budget options and ranked them by what the listing tells a buyer about surface, regulation and wiring. Our entry pick is a 100 watt panel with a basic controller, the top of the list is a 200 watt panel with wide connector support, and each jump in price is explained by a named feature rather than a number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51qFGApIH+L._SL500_.jpg";
 

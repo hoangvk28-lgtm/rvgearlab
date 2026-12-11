@@ -6,7 +6,7 @@ export const mainKeyword = "best 5000 watt inverter generator";
 export const introParagraphs = [
   "Four generators at 5000 watts all rate 4000 running, which makes the label honest but hides big differences in tank size, noise and power quality. One lists THD under 2%, another under 5%, and tank runtimes range from 6 to 10 hours at half load. We ranked the four by what each listing actually documents, with prices from $329.99 to $569.99."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QTo3OoZkL._SL500_.jpg";
 

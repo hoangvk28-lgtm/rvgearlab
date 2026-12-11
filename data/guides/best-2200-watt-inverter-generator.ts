@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 2200 watt label can mean two very different things. Westinghouse lists its iGen2800 models as 2,800W peak and 2,200W running, while some budget listings quote 2200 as a starting figure only. For a travel trailer the running number is what you should buy against, because a start-up surge lasts only a moment and cannot carry a microwave or a fridge.",
   "Many 13,500 BTU RV air conditioners need more than 2,200 running watts to start unless a soft start device is fitted, so this size suits lights, a fridge, a TV and a microwave, or one small AC with help. We kept four generators whose listings state a real 2200 class rating or carry Honda's 2200i name, and we flag every place where a listing leaves outlets, weight or noise unstated."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/5179lXUlWKL._SL500_.jpg";
 

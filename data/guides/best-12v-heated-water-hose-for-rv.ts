@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Heated RV water hoses are made for 120 volt household power, and none of the listings here describes a 12 volt version, so a 12V setup means running the hose from an inverter. That makes watts per foot and thermostat control the numbers that decide how hard the battery bank works.",
   "The five picks below are compared on stated heating output, thermostat design and length, so you can size the inverter and the run realistically. A short hose with a thermostat is the easiest load for a battery system to carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51S-zdH3uRL._SL500_.jpg";
 

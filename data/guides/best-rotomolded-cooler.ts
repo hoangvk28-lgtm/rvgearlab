@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The five picks here span the whole spectrum, from a certified bear-resistant 55 quart chest to a 12 quart personal cooler and an ultra-light design that deliberately trades some insulation for carry weight. Retention claims range from about 3 days to well over 5, and they depend heavily on how you pack, so the numbers are best read as relative guides.",
   "We evaluated each listing for how the shell is built, how thick and what type the insulation is, how the lid seals and latches, and what the maker states about ice life. Drain plugs, feet, handles and carry weight were weighed as well, since a chest that is miserable to move tends to get left home. Where a maker states an ice-life figure, the packing ratio behind it is noted too."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31kHPvvWfqL._SL500_.jpg";
 

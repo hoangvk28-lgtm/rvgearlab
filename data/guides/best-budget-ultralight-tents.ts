@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Ultralight gear is usually expensive, but a few tents name the word and still stay near the low end of the price range. The trade-off is almost always fabric, pole style or included extras, so this list is about which compromise suits your trips.",
   "Three tents state ultralight in their listings: a 15D nylon freestanding tent, a freestanding two-person tent with a pole repair kit and a one-person trekking pole tent. They were compared on listed weight, fabric, poles and the setup each one asks of the buyer."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

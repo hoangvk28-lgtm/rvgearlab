@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars adds a couple of brand names and a three-year warranty to the cheap plug-in units. Four of the six picks are 30A or 50A units with a circuit analyzer, and two are Progressive smart protectors with fault warnings.",
   "The list ranks each unit on features per dollar and on how clearly it reports a bad pedestal. The extra money over $50 buys a recognized brand and a better warranty more than it buys more protection."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

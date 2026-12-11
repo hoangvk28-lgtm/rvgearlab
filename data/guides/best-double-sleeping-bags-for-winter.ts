@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Winter doubles are mostly car-camping beds, and the number on the label rarely tells the whole story. Several bags here print a 0 degree name next to a much warmer comfort figure, so this guide reads the fine print for you.",
   "The five picks span a heavy canvas hunting bag down to a soft flannel bag with no temperature claim. Each is judged on printed ratings, size, fill and who it suits, so couples can match a bag to a real night rather than a headline number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

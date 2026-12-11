@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seven hundred fifty dollars buys a serious array: nearly 1000W of bifacial panels at the top, or 400W of portable panels for a station. Few good options sit under this price that are not already in the $500 tier, so this guide has four picks.",
   "The notes explain what the extra money over the last tier buys: more watts, better certification and bifacial gain, not necessarily better panels."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

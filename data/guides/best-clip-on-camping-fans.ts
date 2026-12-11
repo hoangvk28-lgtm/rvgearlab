@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A clip-on camping fan grips a cot frame, a chair arm or a tent pole and points air straight at you. The clamp width and the battery decide where it can go and how long it lasts.",
   "Five fans made the list, from a 2000mAh mini to a 40,000mAh unit with a screw clamp. They were sorted by clamp opening, listed runtime, battery size, light and size."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

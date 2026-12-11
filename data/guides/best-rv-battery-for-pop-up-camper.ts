@@ -6,7 +6,7 @@ export const mainKeyword = "best rv battery for pop up camper";
 export const introParagraphs = [
   "A pop-up camper asks less of a battery than a big trailer does, but it punishes the wrong choice in two ways: a tongue box with limited room, and a tow weight you feel on every grade. Lights, a water pump, a fan and phone charging rarely need more than 100Ah. So the real decision is lithium weight savings against cheaper AGM that you can charge in freezing weather, and these four picks split on exactly that."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41wHJq+TbjL._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hard water is a mineral problem, not a particle problem. Calcium and magnesium leave scale in water heaters, faucets and lines, and a carbon or sediment filter alone does not remove them, so a buyer shopping for a filter has to separate scale control from everything else.",
   "That is why this list leads with a portable softener, follows with a salt-free scale inline filter, then covers premium filters and plain taste filters, each labeled for what it actually claims. It ranks by how directly the listing addresses hardness."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GMYl3O0WL._SL500_.jpg";
 

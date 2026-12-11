@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four picks here stay compact but differ in how they spend that footprint. Two are 22 inch models with two heat zones, one is a briefcase-style 12 by 14 inch unit that adds a side burner, and one is a two-burner value model with a larger cooking area than its price suggests. The question is whether you want the biggest plate, the most portable case, or the lowest cost.",
   "Cooking area in square inches is the comparable spec. A 22 inch plate feeds a family, and a 12 by 14 inch plate suits two people. Each pick is placed by who it suits, and the grease system, ignition and carry design are compared along the way."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31XcbSCuPvL._SL500_.jpg";
 

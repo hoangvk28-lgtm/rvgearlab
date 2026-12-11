@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A $100 ceiling opens up magnetic doors, perimeter floors, wind panels and 12 foot pop-up canopies with screens. The extras matter most if you eat outdoors or camp in wind, so match the features to how you camp.",
   "Three screen rooms made the list, from a 4 person pole tent to a 12 foot pop-up gazebo. Few options sit near the cap, so ranks favor features per dollar."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

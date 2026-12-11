@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Seventy-five dollars is where a real filter system becomes possible, and the five picks here run from about $36 to $59. One is a large RV hose-end system, and four are under-sink units that connect to a cold water line.",
   "These suit a camper's home base, a cabin, a tiny home or a van with pressurized cold water rather than a backcountry trip. The notes explain what each one filters, how long it lasts and what it takes to install."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

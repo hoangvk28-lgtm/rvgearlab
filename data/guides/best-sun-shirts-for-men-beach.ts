@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A beach day is mostly sitting, walking and wading, not racing. That makes comfort, fit and how the shirt looks once you leave the sand count as much as the UPF number.",
   "Six men's UPF 50+ sun shirts were set side by side on fabric blend, hood or crew neck, extra details like reflective dots, and how closely the listing matches a beach day. A couple lean toward fishing graphics, which are flagged where they apply."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

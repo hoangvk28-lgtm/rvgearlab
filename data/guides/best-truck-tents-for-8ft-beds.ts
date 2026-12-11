@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A long bed gives you about 8 ft to work with, which most truck tents cannot cover because they are cut for 5.5 to 6.5 ft boxes. The right tent for you either lists 8 ft explicitly or states a range that tops out at 8 ft.",
   "Five tents are ranked here: three pole models that name 8 ft beds and two inflatables rated for 5.5 to 8 ft. I compared them on listed bed fit, interior size, pole material and ventilation, and I left out tents that never mention a long bed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

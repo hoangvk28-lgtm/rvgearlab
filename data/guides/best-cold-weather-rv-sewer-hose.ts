@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Frozen waste in a sewer hose is a real winter problem, and the fix is rarely a hose alone. Most cold-weather solutions are heated sleeves that wrap a hose you already own, while a few hoses are simply rated to stay flexible in the cold.",
   "This list separates heated sleeves, a complete hose kit and a flexible extension. It states clearly which products include a hose and which do not, and it keeps gravity sewer hoses separate from macerator discharge hoses."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51swamtruDL._SL500_.jpg";
 

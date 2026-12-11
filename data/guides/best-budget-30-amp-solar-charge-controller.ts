@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks divide into two camps that decide everything else. Three are MPPT boards that convert extra panel voltage into extra current, and three are PWM boards that regulate simply and cheaply. Within each camp, the real difference is which batteries the firmware accepts, because two of the cheapest boards are strictly for lead-acid.",
   "Treat the amp rating as settled and spend your attention on battery type, input voltage and size. The Renogy Wanderer Li is small enough to bolt behind a trim panel, while the PowMr accepts a 100V input for longer strings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-11";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41I-Q4YSrFL._SL500_.jpg";
 

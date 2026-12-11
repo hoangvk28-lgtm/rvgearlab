@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cold-weather hiking in leggings comes down to three things: a lining thick enough to hold heat, an outer that sheds snow and drizzle, and a waistband that keeps the cold from creeping in at the middle. A good pair replaces a bulky base layer under pants.",
   "These five picks were compared on lining description, stated temperature range, weather resistance and pocket layout. Two duplicate color listings of one baleaf model were folded into a single entry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/clothing-rain-jacket-mountain.webp";
 export const heroImageAlt = "Hiker in a yellow insulated jacket with mountains behind";

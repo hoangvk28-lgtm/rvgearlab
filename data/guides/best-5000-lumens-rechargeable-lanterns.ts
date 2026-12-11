@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Very few camping lanterns state a true 5000 lumen output, and only one listing here does. The other three are the nearest brighter lanterns, at 3000 to 4000 lumens, so this is a short guide.",
   "Each was compared on stated output, charging and backup power, dimming and modes. Lumens in this range drain a battery fast, so runtime matters as much as the headline number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/gear-lit-tent-night.webp";
 export const heroImageAlt = "Tent lit from inside in the middle of a forest at night";

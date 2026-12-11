@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two batteries both labelled 12V 200Ah can differ by more than 20 pounds and by more than 1,000 watt-hours of energy you can really use. In lithium, 200Ah at 12.8 volts is 2,560 watt-hours and most of it is available. In lead-acid, the rating is usually quoted at a slow 20-hour discharge and drops sharply at heavier loads, and only about half is safe to use. So the amp-hour number is the start of the comparison, not the end of it.",
   "We compared six 200Ah options priced from $269.99 to $316.59: five LiFePO4 batteries and one AGM lead-acid as the cross-chemistry yardstick. Each is judged on usable watt-hours, listed weight and dimensions, the current the battery management system allows, and what the listing leaves unsaid. The aim is to show what 200Ah really means in a travel trailer, and which listings back the number with data."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "11 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41R4CrmVBbL._SL500_.jpg";
 

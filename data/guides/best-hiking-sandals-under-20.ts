@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hiking sandals under $20 are really light-duty sport sandals, fine for summer trails, creek crossings and camp use but short on the support of a true trail sandal. Only four women's pairs clear the bar here, between about $18 and $20, so the choice comes down to strap design and heel padding.",
   "Each pair was compared on strap adjustment, heel cushioning, insole material, arch support and outsole tread. The ranking rewards the pair that guards against blisters, because a sandal that rubs ends a hike sooner than one that is slightly less supportive."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/footwear-boots-rocky-trail.webp";
 export const heroImageAlt = "Hiking boots on a rocky mountain trail";

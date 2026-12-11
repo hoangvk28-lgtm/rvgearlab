@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A heat pump rooftop unit gives an RV electric heating from the same box that cools, which saves propane and furnace noise on mild nights. What separates one from another is the heating output, the lowest outdoor temperature it works in, and the way it is powered.",
   "This list starts with the TOSOT, the only listing here that gives a heat pump BTU figure and a 43 dB noise level, then moves through three 18,000 BTU units and two COOLIGO 15,000 BTU models."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41j77g6xV+L._SL500_.jpg";
 

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A LiFePO4 battery wants a very specific charge: an absorption voltage around 14.2 to 14.6V, a float near 13.5V, no equalization and no lead-acid-style temperature compensation. This guide looks at six controllers whose listings name LiFePO4 and checks how they let you set that profile, from a preset LFP mode to a fully custom one.",
   "This guide ranks units that offer a dedicated LFP preset or editable voltages above those that just list LiFePO4 on the box, since a label tells you little about the actual charge behavior. This guide also notes where PWM design limits what a lithium bank can get out of your panels."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31zCTCkWRVL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best rv surge protector with auto shutoff";
 export const introParagraphs = [
   "Auto shutoff sounds simple, but the useful question is what trips it and how it comes back. Some models cut power on voltage faults only, while others also react to heat or a ground fault, and reset timing decides whether your AC restarts safely. We compared five models on trigger type, joules and price, with a clear winner for each kind of camper."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517d9nX2JbL._SL500_.jpg";
 

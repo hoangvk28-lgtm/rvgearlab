@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks here cover three jobs. One is a trail boot with a ripstop upper and a rubber outsole sold in pairs, one is a fleece-lined waterproof winter boot, and four are all-season boots marketed for hot pavement and snow. Fit systems differ, from hook-and-loop straps to an elastic sleeve with a drawstring, and sizing charts vary from number sizes to a stated paw width in inches.",
   "We evaluated each listing for the fit method, sole material and grip, stated waterproofing, sizing information and what weather it targets. Because makers state sizes differently, we flagged which listings give a width or weight range, and we recommend measuring your dog standing on paper before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-19";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31qAUAgwtBL._SL500_.jpg";
 

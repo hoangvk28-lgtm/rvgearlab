@@ -11,7 +11,7 @@ export const introParagraphs = [
   "Know your roof before you buy. The membrane under the tape might be EPDM rubber, TPO, fiberglass or aluminum, and each takes adhesives differently. A glance at the paperwork from your RV maker or a call to the dealer usually tells you the material. That small bit of homework decides whether a tape bonds for years or peels in a season, and it is far cheaper than a trial and error approach.",
   "Timing and weather matter as well. Most adhesives want a dry surface and moderate temperatures, and applying tape on a hot roof makes it gummy while cold weather makes it stiff. Choose a mild morning, keep a rag and alcohol handy and avoid working right before rain. These habits matter more than the logo on the roll."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41jtqxS8GuL._SL500_.jpg";
 

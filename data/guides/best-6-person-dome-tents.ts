@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Six people in a dome is a squeeze unless the roof is tall and the floor is wide. That is why this guide leans on the footprint, the center height and what each listing says about people with and without gear.",
   "Six domes made the list: three from Coleman, two from CORE and one budget Wenzel. They range from a plain dome to dark-room and porch models, and they are ordered by how well each handles a real family of five or six."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

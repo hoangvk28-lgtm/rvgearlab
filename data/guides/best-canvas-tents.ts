@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Canvas tents trade pack weight for breathability, insulation and a feel that synthetic tents struggle to match. The real questions are how much the tent weighs and how it handles rain, and whether it needs a stove or a seasoning step.",
   "Six canvas tents were kept, from a Kodiak cabin lodge to a budget bell tent. They are ranked by fabric type, floor design and how plainly each listing states its limits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

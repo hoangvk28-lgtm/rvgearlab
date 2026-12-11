@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A snapped tent pole does not have to retire the tent, and a replacement is far cheaper than a new shelter. The trick is the fit: diameter, length and section count must match the pole that broke.",
   "I compared six replacement options for what they match, from one named tent model to universal rods, and for what they are made of. Each pick is written around which broken pole it can stand in for."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

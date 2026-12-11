@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Red light keeps your eyes dark-adapted for stargazing and avoids waking tent mates when you leave at night. A lantern with a red mode gives you a white light for the table and a dim red light for everything else.",
   "Four lanterns qualify, each naming a red mode. They were sorted by how the red mode works, listed lumens, battery size and runtime, size and weather rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

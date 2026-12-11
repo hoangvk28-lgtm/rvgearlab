@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Standard queen doubles run out of room for big and tall couples, and an XL cut adds the length and width that fix it. This guide compares five XL doubles on the fit heights, temperature figures and extras their listings print, so you can match the bag to the tallest sleeper.",
   "Most XL doubles are mild-weather bags, and only some print any temperature number. Read each verdict for the stated range, and treat cold figures as limits rather than comfort numbers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

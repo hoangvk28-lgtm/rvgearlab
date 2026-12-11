@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Five truck tents list the Sierra 1500 or GMC Sierra among their fits. They span 5.5 to 6.7 foot bed ranges, from cheap pole tents to ones with awnings and tunnels.",
   "Measure your bed and check your cab and bed configuration. The Sierra is sold with more than one box, so the stated range matters more than the truck name."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

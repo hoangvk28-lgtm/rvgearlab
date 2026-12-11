@@ -6,7 +6,7 @@ export const mainKeyword = "best recycled plastic rv rug";
 export const introParagraphs = [
   "Recycled plastic rugs weave post-consumer plastic tubes into a waterproof, fade-resistant mat that hoses clean. The four picks here state recycled plastic in their own listings, and they range from a 5x8 to a 9x18. The real differences are certification, size and how compactly each folds or rolls."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/610HsHoNxCL._SL500_.jpg";
 

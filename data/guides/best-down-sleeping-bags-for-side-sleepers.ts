@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Side sleepers fight a standard mummy bag because bent knees and an elbow-forward pose press against a tight cut. Few down bags on Amazon address that directly, so this short list focuses on those that do.",
   "Three listings name down fill and a shape that leaves room to bend. They are compared on cut, printed ratings, fill power and what each one says about weight, so a side sleeper can pick for comfort first."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

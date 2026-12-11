@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Good failover has three parts that a plain travel router does not combine. It needs a Gigabit Ethernet WAN port so the Starlink dish feeds it directly, its own cellular modem with SIM slots so the backup does not depend on your phone, and automatic switching, so you never touch a setting while a call is live. How quickly and how cleanly those pieces work together is what separates a real failover router from a Wi-Fi extender.",
   "Two routers in the current lineup are genuine RV failover units: the Winegard Basestation 5G and the Winegard Basestation 4G. Both accept Starlink over Ethernet and switch automatically, so this guide is about choosing between them: how much cellular speed you need as backup, what sensor features matter, and how each fits a full-time or part-time Starlink setup."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Op-1WfPTL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best leveling blocks for triple axle rv";
 export const introParagraphs = [
   "A triple axle trailer or fifth wheel needs many blocks, because you often level one wheel group at a time and stack several layers. This guide compares five block sets by pack count, footprint and interlocking design to help you size the kit before you buy."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41tR6q4fXNL._SL500_.jpg";
 

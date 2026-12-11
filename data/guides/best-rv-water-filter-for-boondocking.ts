@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Boondocking means you fill the tank from whatever spigot, hydrant or hose you can find, then live off that water for days. The filter's job is to clean that fill water on the way in, because there is no campground supply to lean on afterward. Most picks here are hose filters or compact canisters that you can pack away quickly.",
   "Choices are ordered by how well each suits tank-fill filtering: fit with a garden hose, certification, how easy it is to carry a spare, and how clearly the listing describes what it does and does not remove."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41IIax7ZYAL._SL500_.jpg";
 

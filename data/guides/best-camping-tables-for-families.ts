@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Family camping needs a table that holds plates, snacks and game boards for several people, then folds away fast. Size and sturdiness count for more than gadgets.",
   "These four tables cover a full-size 6 foot table, a canvas table with shelves, and a pair of small side tables. We compared dimensions, stated weights and load capacity, since those decide how well each works around a fire pit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-campfire-night.webp";
 export const heroImageAlt = "Two people in folding chairs around a campfire in autumn woods";

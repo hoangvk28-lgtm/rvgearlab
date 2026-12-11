@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Two people can share one small stove if the pot is big enough and the stove is steady. The real question is whether you want a single-burner canister stove, a compact two-burner or a full cook set.",
   "Five options are compared, from a 2.6 oz canister stove to a two-burner folding stove that fits two 10 inch pans. Cook only outdoors, and match your fuel to each stove."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

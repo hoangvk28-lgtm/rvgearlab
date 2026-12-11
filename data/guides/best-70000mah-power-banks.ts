@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 70000mAh bank is a shared charging station, not a pocket accessory. At this size the real questions are how many watt-hours the cell holds, how fast the ports run and how long a refill takes.",
   "Five 70000mAh models were compared on the watt figures each listing names, the port mix, built-in cable setups and extras such as a light or a pass-through function. The ranking leans toward banks that serve several campers at once."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";

@@ -7,7 +7,7 @@ export const introParagraphs = [
   "At $75 hammock campers can buy complete sleeping systems: a hammock, bug net, rain fly and underquilt in one bag. Two sets sit near the cap, and the cheaper picks show what you can leave out if you already own a tarp or a quilt.",
   "Five hammocks clear the bar. The list runs from a $15 single to a $74 four-piece set, and moving up the price ladder adds weather protection rather than a better hammock."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-camper-by-tent.webp";
 export const heroImageAlt = "Camper standing next to a tent at a campsite";

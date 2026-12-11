@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Clear sealant is common for trim, windows and doors but less common for roofs, because most roof lap sealants are white. This list sorts the tubes by color, leveling type and use so you do not buy the wrong product.",
   "Six tubes are compared. Three are labeled clear, two do not state color in the lead text, and one is white, so verify color before ordering."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41urfPryK+L._SL500_.jpg";
 

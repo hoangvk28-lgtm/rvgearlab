@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A 15,000 BTU rooftop AC is the unit that most often trips a 2200W generator, and a soft start is the usual fix. Most kits here name a 15,000 BTU AC in their listing, so the choice comes down to how much inrush reduction they claim, how weatherproof they are and what they cost.",
   "The shortlist runs from about 50 to 560 dollars. It includes one Coleman-Mach branded kit, a pair for two ACs and four generic kits at very different price points."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41co8oT6++L._SL500_.jpg";
 

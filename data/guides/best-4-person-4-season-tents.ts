@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Very few four-person tents are labeled 4-season, and only two listings here say so. One is a freestanding family tent with aluminum poles, and the other is a hot tent with a stove jack and a snow skirt.",
   "Because only two genuine picks qualify, the guide says so up front and compares them on the numbers each listing gives, with the closest alternatives left to the 3-season guide."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

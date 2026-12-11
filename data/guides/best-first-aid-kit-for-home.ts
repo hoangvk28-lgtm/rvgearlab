@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A home kit does not need to be tiny, which frees it to be better stocked than a car kit. It does need to be easy to find, easy to read and organized so anyone in the house can use it.",
   "The six kits here run from a simple 180-piece box to a refillable 500-piece bag. They are ordered by how well each serves a family setting."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/home-golden-hour-campsite.webp";
 export const heroImageAlt = "Dome tent and hammock at a forest campsite at golden hour";

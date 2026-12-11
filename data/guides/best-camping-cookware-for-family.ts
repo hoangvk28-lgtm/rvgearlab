@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Cooking for a family means bigger pots, more plates and a set that does not fall apart after a few trips. A solo mess kit runs out of everything by dinner.",
   "These six cover stainless steel and aluminum sets for 4 to 8 people. We compared pot volume, included tableware and packed size, and noted where a set is really aimed at one or two campers."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/kitchen-campfire-skillet.webp";
 export const heroImageAlt = "Breakfast cooking in a cast iron skillet over a campfire";

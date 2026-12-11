@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Sixty PSI is a firm shut-off, and only one listing here states it as a fixed value. The others bracket it with a 45 to 60 PSI range, a 60 PSI low-flow pump and a 50 PSI plug-in.",
   "Picks were ordered by how clearly each listing states shut-off pressure, power and protection, then by flow. A higher PSI is not a better score, so the ranking watches plumbing limits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OqMlUk6jL._SL500_.jpg";
 

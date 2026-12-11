@@ -6,7 +6,7 @@ export const mainKeyword = "best rv inverter for travel trailer";
 export const introParagraphs = [
   "Travel trailers are the tightest installs in RV life. The battery usually sits on the tongue, the inverter has to fit in a small front compartment or under a bed, and most trailers have 30 amp shore service with a 12V converter already built in. That changes what a good inverter looks like: modest wattage, short cable runs and no need for its own charger. These three picks stay small and honest about what they can run."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41xOH7epGGL._SL500_.jpg";
 

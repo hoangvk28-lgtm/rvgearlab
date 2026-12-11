@@ -6,7 +6,7 @@ export const mainKeyword = "best rv solar generator";
 export const introParagraphs = [
   "A solar generator is a battery with an inverter and panels, so it has no engine, no fuel and no noise, but it also has a finite capacity. A 1,000 Wh unit runs a 12V fridge for a day or two, but a 13,500 BTU AC would drain it in about an hour. A 200W panel yields at most about 1,000 Wh on a perfect day and closer to 600 to 800 Wh in practice. Size capacity first, then panels."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zMCcqZTFL._SL500_.jpg";
 

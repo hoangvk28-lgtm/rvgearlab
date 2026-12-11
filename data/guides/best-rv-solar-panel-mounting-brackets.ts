@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The bracket decides how many holes go into your roof, how well the panel survives highway wind, and whether you can ever tilt it toward the sun. There are three families, and they are not interchangeable: Z brackets screw through the roof, tilt mounts lift one edge on legs, and ABS corner mounts grip the frame with adhesive and fewer screws. Each choice carries a different sealant job and a different failure mode.",
   "We compared six kits from $20.49 to $49.39 on the mount type, what hardware is in the box, the frame thickness or panel width they accept, the material and how each affects roof penetration. The picks note what the listings leave out, such as a stated wind rating or a hole count, so you can decide what to verify before drilling a roof that has to stay watertight."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41fFB-0+scL._SL500_.jpg";
 

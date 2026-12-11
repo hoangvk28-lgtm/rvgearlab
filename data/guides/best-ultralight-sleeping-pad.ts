@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Weight and packed size are the first numbers to compare. The pads here run from under a pound for an air pad that folds smaller than a water bottle to a closed-cell foam pad that weighs little and never deflates. Warmth is the other side of the trade, and insulation numbers are thin, so this guide cites an R-value only where the listing states one.",
   "Inflation is the third factor. Mouth-blown pads need no extra gear but take minutes and add moisture to the pad, while foot-press and inflation-bag designs are quicker. Picks are ordered by how well each balances weight, packed size and comfort for the money."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-18";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41M6cQLBMlL._SL500_.jpg";
 

@@ -6,7 +6,7 @@ export const mainKeyword = "best 3600 watt inverter generator";
 export const introParagraphs = [
   "Four generators wear the 3600 label, yet their continuous ratings run from 2900 to 3600 watts. That is the whole story at this size: a 3600 surge unit and a 3600 running unit are different machines, and the price gap is smaller than you would guess. We ranked these on what each listing says about running output, then on propane behavior, weight and tank size, with prices from $337.83 to $594.60."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Z9KoltmdL._SL500_.jpg";
 

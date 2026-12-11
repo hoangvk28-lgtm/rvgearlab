@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Whether a weight distribution hitch suits a Jeep Gladiator depends on the specific truck's tow rating, receiver class and the maker's rules, so those must be checked in the owner's manual first. Neither listing here states Gladiator fit, so each description sticks to its own specs.",
   "Only two items qualify, and one is a replacement part, so this is a short list written as one kit and one spare. The kit states 10,000 lb and 1,000 lb tongue weight, ratings that should be compared with the truck's own limits."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uKUTDbFFL._SL500_.jpg";
 

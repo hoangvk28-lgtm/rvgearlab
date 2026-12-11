@@ -7,7 +7,7 @@ export const introParagraphs = [
   "No rectangular bag on Amazon prints a 10 degree label, so this guide gathers roomy cold-weather bags labeled 0F or colder. Only the PO PO BEAR listing uses the word rectangular, and the other two are picked for their wide, non-tapered dimensions and hood design.",
   "Few listings target this exact need, which is why the list has three picks. We compared size, insulation and what each listing says about warmth, so you can see the difference between a budget bag and a canvas workhorse."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/sleep-tent-sleeping-bag.webp";
 export const heroImageAlt = "Camper sitting inside a tent next to an unrolled sleeping bag";

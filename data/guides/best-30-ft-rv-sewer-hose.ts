@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Thirty feet of sewer hose is a long reach, and only one hose here is sold at that length. The other three picks are 20 foot kits made of two 10 foot sections, which show what a shorter build offers and what you give up in distance.",
   "Each pick is judged on the stated length, wall material and kit contents. A single 30 foot run has the fewest joints, while 20 foot kits bring an elbow and caps but need extending."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51dpznMgdLL._SL500_.jpg";
 

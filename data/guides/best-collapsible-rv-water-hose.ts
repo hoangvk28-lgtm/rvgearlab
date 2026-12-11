@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Collapsible usually means an expandable fabric hose, but the listings in this guide describe compact coiling and bag storage instead. So the picks here are hoses that pack down small: tight coil, light weight, bag included or a short length.",
   "Each pick is judged on how it stores and handles, plus its drinking-water wording. One pick is a tank fill hose with a ribbed section, included because ribbed hose collapses and bends in tight places."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/510UhufmTFL._SL500_.jpg";
 

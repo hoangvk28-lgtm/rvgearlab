@@ -7,7 +7,7 @@ export const introParagraphs = [
   "The 4500 watt inverter generator is the sweet spot for towable RVs: enough running watts for a rooftop air conditioner and a few small appliances, still light enough for two people to load. The number to watch is the 3500 to 3800 running watts, not the 4500 starting figure.",
   "Four 4500 watt generators made the list, including a dual fuel model and one with a named CO shutdown sensor. They were compared on running watts, outlet type, fuel flexibility, noise and safety features."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/furniture-chairs-by-tent.webp";
 export const heroImageAlt = "Two folding camping chairs beside a tent in a redwood forest";

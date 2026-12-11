@@ -7,7 +7,7 @@ export const introParagraphs = [
   "An 800 lb tongue weight typically belongs to a loaded trailer of roughly 5,300 to 8,000 lb (10 to 15 percent). Fastway's e2 94-00-0800, Camco's TR3 800 lb and Camco's Elite Round Bar state an 800 lb rating, and the remaining three are rated 1,000 to 1,400 lb.",
   "The ranking follows how closely stated ratings match 800 lb, with premium and wide-range listings below."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31PqLRXdIOL._SL500_.jpg";
 

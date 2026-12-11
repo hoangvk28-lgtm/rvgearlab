@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A backpacking heater has to justify its weight in warmth and, more important, in safety. Anything that burns fuel inside a small tent needs ventilation and careful placement.",
   "Five options made this guide because their listings name backpacking or hiking. Three are fuel heaters, and two are stainless covers that need a stove. Only one lists a weight, so that detail is flagged."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

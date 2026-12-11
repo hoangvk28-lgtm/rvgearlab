@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A propane heater is the strongest portable heat source for a tent, and also the one that demands the most care. Heat output, safety shut-offs and fuel type vary widely across these six, from a 9000 BTU dual-fuel unit to a 30000 BTU double-head model.",
   "I compared BTU output, safety features, fuel connection and portability. Every pick burns fuel, so each one is written around ventilation and distance from tent fabric, not just warmth."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/tents-lakeside-campsite.webp";
 export const heroImageAlt = "Colorful tents pitched beside a misty mountain lake";

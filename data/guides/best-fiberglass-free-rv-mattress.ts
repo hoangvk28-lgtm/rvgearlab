@@ -6,7 +6,7 @@ export const mainKeyword = "best fiberglass free rv mattress";
 export const introParagraphs = [
   "Many bed-in-a-box mattresses use fiberglass in the fire barrier, which can shed fibers if the cover is opened. These five RV mattresses state a fiberglass-free build, mostly in short queen and king sizes, plus one made-to-order option. We kept only RV-sized mattresses and dropped a residential twin."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41TDM66AeNL._SL500_.jpg";
 

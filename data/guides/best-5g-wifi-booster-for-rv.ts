@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A cellular signal booster and a 5G Wi-Fi router are different tools. Boosters amplify phone signal inside the rig, while a 5G router creates a Wi-Fi network from a data plan. This list covers three boosters, one multi-band antenna and one 5G router.",
   "Picks were ordered by how clearly each listing says what band and device it serves, and by what extra service it depends on. A booster needs an outside signal, and a router needs a data plan."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31MqhBeoyfL._SL500_.jpg";
 

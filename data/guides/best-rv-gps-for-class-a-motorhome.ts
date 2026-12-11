@@ -7,7 +7,7 @@ export const introParagraphs = [
   "A Class A coach is tall, long and heavy, so a navigator has to do more than find the fastest road. It needs to take your height, weight and length, then keep you off the roads that a car GPS would cheerfully suggest.",
   "Only four units made the shortlist here, three Garmin RV models and one budget 9 inch unit with vehicle-size entry. Screen size sits high on the list for a cockpit mounted far from the driver, and no unit can promise a route is safe, so posted signs always win."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517F0UVsNUL._SL500_.jpg";
 

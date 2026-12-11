@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Hikers have three basic choices, a pump, an inline filter or a straw, and this guide has all three. The five here run from a 2 oz inline filter to a complete pump kit that serves a group.",
   "We ordered them by how well each page documents flow, lifespan and testing. All five target bacteria and protozoa, and none states virus removal, so tablets are a good backup for international trips."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/hiking-backpacker-mountain.webp";
 export const heroImageAlt = "Hiker with a loaded backpack climbing a mountain trail";

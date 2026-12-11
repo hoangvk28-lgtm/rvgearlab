@@ -6,7 +6,7 @@ export const mainKeyword = "best 9000 watt inverter generator";
 export const introParagraphs = [
   "Nine thousand watts is a peak number: all three models here list 9000 peak and 7600 rated watts from a 458cc engine, which is the figure that matters for a 50A RV. The real differences are fuel, certification, and price, with a $185.00 spread between them. We ranked them on those, plus parallel capability and the noise rating."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41EbCbJFMoL._SL500_.jpg";
 

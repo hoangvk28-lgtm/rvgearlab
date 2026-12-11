@@ -7,7 +7,7 @@ export const introParagraphs = [
   "For an older traveler, a good pack is mostly about what it adds to the shoulders and how easily it opens. Low empty weight, wide zippers you can reach without twisting and a size that fits under a seat matter more than looks.",
   "None of these listings is aimed at a particular age, so the picks lean on weight, strap padding and organization. They run from a 0.64 pound foldable to a 28L bag with USB and wide compartments."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/lighting-headlamp-tent.webp";
 export const heroImageAlt = "Camper wearing a headlamp in front of a tent at night";

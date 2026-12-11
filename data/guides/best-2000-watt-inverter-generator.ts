@@ -6,7 +6,7 @@ export const mainKeyword = "best 2000 watt inverter generator";
 export const introParagraphs = [
   "A 2000 watt label can mean 2000 running watts or 2000 surge watts that last seconds, and that gap decides whether your RV fridge, converter and a fan stay on together. We sorted three small inverter generators by what each listing actually states for continuous output, then by weight, noise and runtime. This size suits a small camper or van with no rooftop air conditioner. If you want to start a 13,500 BTU unit, skip ahead to the larger wattage guides."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41foXvygQkL._SL500_.jpg";
 

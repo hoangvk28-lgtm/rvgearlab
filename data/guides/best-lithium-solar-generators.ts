@@ -7,7 +7,7 @@ export const introParagraphs = [
   "Every portable solar generator uses a lithium battery these days, but the listings differ on how much they say about it. Some name a battery type, others only say lithium, and the capacity range runs from 230Wh to over 1,000Wh.",
   "Four models are compared by what their listings state: capacity, output, weight and solar recharge. One lists no cell chemistry at all, so it sits last on the chemistry question and high on power."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-11-10";
 export const readTime = "10 min";
 export const heroImage = "/images/editorial/power-station-campsite.webp";
 export const heroImageAlt = "Jeep camp with a tent, solar panels and a portable power station at a pine forest campsite";
