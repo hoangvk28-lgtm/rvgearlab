@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks split into three styles: instant cabin tents with pre-attached frames, classic dome tents with shock-corded poles, and a lightweight freestanding model with aluminum poles. Instant and cabin styles give the most standing room and the quickest setup, while domes and aluminum-pole designs handle wind better and pack smaller. The right choice depends on whether your trips are fair-weather car-camping weekends or exposed campgrounds with changeable skies.",
   "We evaluated each listing for floor dimensions, center height, waterproof specification, seam construction, ventilation, door design and how long setup takes. The ranking favors tents that state real numbers for those items over tents that lean on the six-person label."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31w3dnjC5pL._SL500_.jpg";
 

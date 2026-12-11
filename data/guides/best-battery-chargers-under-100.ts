@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The choice between these three comes down to amperage and chemistry. A 1 or 2 amp maintainer is perfect for keeping a motorcycle, generator or golf cart battery fresh, but it will take a day or more to refill a deeply drained RV house battery. A 10 amp charger fills a large battery in a few hours and also suits the occasional dead-battery rescue, though it is bigger and meant for 12V systems only.",
   "We evaluated the chargers on output amperage, supported voltages and chemistries, how they handle a very low battery, temperature compensation, protections and how easily they connect. Laptop and USB chargers that appeared in the same search were left out because they do not charge 12V batteries."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ZnnO9ICuL._SL500_.jpg";
 

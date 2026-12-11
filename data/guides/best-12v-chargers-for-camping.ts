@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The three picks cover three different jobs. One taps directly into a 12V battery with a quick-disconnect lead, one is a bulk pack of small dual-port plugs for every outlet in the rig and one is a pair of higher-wattage chargers that spread fast USB-C and USB-A output over two ports. Output speed is where they differ most, with 12 watts on one end and a 36 watt USB-C port on the other.",
   "We evaluated each charger on rated USB output, port types, how it connects to 12V, how it handles heat, size and what ships in the box. Chargers that convert mains power to 12V and 12V battery chargers that appeared in the same search were left out because they do different jobs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OMGQVhSiL._SL500_.jpg";
 

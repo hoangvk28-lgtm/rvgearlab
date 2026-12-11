@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The three picks cover three different riders. A 2 liter bladder in a light 12 liter pack suits adult hikers, runners and cyclists, while a smaller 50 ounce reservoir in a kid-sized frame fits young adventurers on the trail. The bite valve, the bladder opening and the strap fit separate a pack you forget you are wearing from one you fight with.",
   "We evaluated the packs on reservoir capacity, pack volume, weight, bladder material, valve and opening design, strap adjustability, ventilation and storage layout. Electrolyte mixes that appeared in the same search were left out because they are drink additives, not packs. Fit and valve design were weighed above pocket counts, since those two decide whether the pack gets used."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uMCEVsfbL._SL500_.jpg";
 

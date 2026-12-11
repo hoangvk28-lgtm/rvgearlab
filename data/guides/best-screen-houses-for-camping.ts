@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The category splits into two designs. Hub-style pop-ups open like an umbrella and set up in a few minutes with one or two people, while frame-and-pole models take longer but often include sun walls or heavier fabric. Size is quoted as a footprint, so the real question is how much of it you can use once a table, chairs and a cooler are inside.",
   "We evaluated six screen houses on footprint, stated center height, roof fabric and UV protection, mesh coverage, setup method, packed weight and the hardware that keeps them down in wind. Picks that state their dimensions, weight and stake count outrank listings that only promise a spacious interior."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31yVaDjAT6L._SL500_.jpg";
 

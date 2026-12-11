@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five sets on stated fabric blends, weight where the listing gives it, lining, seam construction, stretch and the activities each is aimed at. Three are men's sets and two are women's, and all are fleece-lined, so they sit toward the warm end of the weight range. The fabric weight benchmarks are about 150 g per square meter for light, 200 to 250 for mid and above 250 for heavy, and only one listing states a gsm figure, which is a reminder to read for the specifics instead of the word thermal.",
   "Because fleece-lined thermals hold heat well but breathe less than a thin merino or synthetic layer, they suit cold, low-effort days best, and you should size down your outer layers on active ones. A useful way to shop is to decide first whether the set is for standing still or for moving, then pick the construction that matches, and only then compare fit and extras like a second set."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Mt90cS0YL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared six pairs on stated voltage, milliamp-hour rating, runtime, heat settings, heating coverage, waterproofing and touchscreen design. Most use 7.4V lithium packs, which heat faster than the 5V designs common in cheaper heated gloves, and the capacity ranges from 2200mAh to two 4000mAh packs. The liners suit hunting and photography where dexterity matters, while the waterproof outer gloves suit snow and wet work.",
   "Runtime claims almost always describe the lowest setting, and high heat can drain a pack in a couple of hours. Plan around medium, and charge the packs before every trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/514AUqa2NsL._SL500_.jpg";
 

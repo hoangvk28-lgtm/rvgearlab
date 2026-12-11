@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Canopies at this price are shade tools first and rain shelters second. Water-resistant coated polyester sheds a short shower, but the seams are not taped, so plan on shade and light rain only. Wind is the real danger, because a canopy is a large sail, so the stakes, sandbags and straight-leg frames each help but none makes a canopy storm-proof.",
   "We evaluated each canopy on top fabric and UV rating, frame material and leg design, height adjustment, included anchoring, folded dimensions and carry bag. Cube tent attachments from the same search were left out because they are inner tents and not canopies. The rating that matters most is how the canopy is held to the ground, since the top and frame cannot protect you if the whole thing lifts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oiSL8ZoRL._SL500_.jpg";
 

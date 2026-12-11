@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared four coolers on stated capacity, ice retention claims, insulation, wheels, handles, hinges and lid strength. Three are 100 quart models with similar five-day claims, but they differ in wheels, UV protection and cup holders, and one is a compact 16 quart cooler with a 36-hour claim. Ice retention figures are quoted under ideal conditions, so treat them as a ceiling and expect fewer days in real use. Ask yourself how much ice you will really carry, because ice takes up a large share of the volume.",
   "How you pack matters as much as the cooler. Pre-chill the cooler, start with cold food, use about two parts ice to one part contents and keep the lid closed as much as you can. A cooler that is too big for the trip wastes ice and space, so match the quart rating to the days you will be out rather than the most you might need."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/318qfEcFmJL._SL500_.jpg";
 

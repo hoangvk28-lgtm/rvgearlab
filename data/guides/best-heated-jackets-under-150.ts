@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five jackets on stated battery capacity, zone count, heat settings, outer fabric, lining and the safety features each listing names. They range from a 15 zone and a 26 zone unisex hoodie, to a women's jacket with a 20000mAh battery, a denim jacket with a fur lining and a work-style hoodie that runs on a DEWALT tool battery you may already own. Battery milliamp-hour figures are not directly comparable across voltages, so we note the watt-hour figure wherever a listing gives it.",
   "Heat settings matter more than the top setting. Most heated apparel is run on low or medium for hours and on high only for a few minutes to warm up, so judge runtime at the lower settings."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/412jEjwMndL._SL500_.jpg";
 

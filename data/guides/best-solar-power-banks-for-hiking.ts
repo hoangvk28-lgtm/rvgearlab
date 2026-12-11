@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Panel design is the biggest difference among the six picks. Some carry a small panel on the back of the bank, some fold out into four or five panels that catch more light, and some add a hand crank for true emergencies. More panel area helps, but it also adds bulk, and a bank with a large hinged panel is awkward to hang from a pack in thick forest.",
   "We evaluated each listing for capacity, panel size and layout, weather rating, wireless and wired output, lights and the clipping or lanyard system. The ranking favors banks that help a hiker recover a bit of charge in the field and describe their solar claims in terms that match what a small panel can do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51hz4vj+sTL._SL500_.jpg";
 

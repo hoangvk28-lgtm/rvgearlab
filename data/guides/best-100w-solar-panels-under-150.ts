@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Rated wattage is a laboratory figure, and real output in good sun is usually 60 to 80 percent of it, which turns a 100W panel into something closer to 60 to 80 watts at the plug. That is plenty to refill a small station over a day of sun, and far more useful than it sounds when the alternative is a generator or a campground hookup. The bigger risk is a mismatch between the panel and the device, since voltage, current and connector type all need to line up with the station or controller.",
   "We evaluated these panels for stated efficiency, connector kits, port options, waterproof rating, certifications and warranty, then looked at which use cases each one fits. The ranking favors panels whose listings state the electrical details a buyer needs, because those are the ones you can pair with a power station without guessing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41+1qsQwnoL._SL500_.jpg";
 

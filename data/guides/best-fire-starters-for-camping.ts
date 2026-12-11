@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The numbers worth comparing are burn time per cube, how many pieces you get, whether the material stays usable when damp and how the starter smells, since some petroleum-based products taint food cooked over the fire. Wax-and-wood cubes that are odorless and food-safe are the right choice if you cook over your fire, a point several of the listings here make directly.",
   "We evaluated six starters on stated burn time, material, count, weather claims and what each is meant to light. Four are wax-based cubes or shavings in different counts and sizes, one is a log-style wax-and-biomass block set and one is a 4 inch ferro rod with a striker and paracord. Keep a lighter or matches regardless, because every starter here still needs a spark or a flame to begin. A good rule is one cube per fire in dry weather and two when everything is damp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/519LvqL1wFL._SL500_.jpg";
 

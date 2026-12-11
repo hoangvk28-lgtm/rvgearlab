@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared four grills on cooking area, fuel type, grate material, packed size, weight and how each is moved or set up. Two run on charcoal or wood, one cooks over a campfire on folding legs and one burns butane or LPG. Because fire restrictions vary by campground and season, the gas option is a useful fallback when open flames are banned, and the folding grate is the pick when you already have a fire ring.",
   "A grill is only as good as its fuel plan. Check the fire rules for your site before you pack, and carry a bucket of water and a shovel for cold ashes. If you are choosing between two styles, think about the last three trips you took and which fire rules applied, since that usually settles the question."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uXe-kZRVL._SL500_.jpg";
 

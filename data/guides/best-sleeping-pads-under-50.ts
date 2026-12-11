@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The list covers three kinds of pad: closed-cell foam that cannot go flat, foot-pump inflatables with a built-in pillow, and a plush cot or floor mat. We compared them on thickness, packed weight, material, inflation method and what you get in the box, such as repair patches or connecting buttons. Treat the thicker air pads as comfort upgrades for summer and shoulder season, and plan on extra insulation underneath if nights drop near freezing.",
   "If you sleep cold, the single most useful thing you can do with a budget pad is stack it on a foam layer. The Stansport foam pad in this list is cheap enough to serve exactly that purpose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41svZQqs7BL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Integrated systems like the Jetboil, Bestfire and CAMPEAK use a heat-exchanger pot that wraps the flame, so they boil quickly and resist wind, at the price of a heavier pot you cannot easily replace. A bare titanium burner like the BRS 3000T weighs only grams but needs your own pot and is more sensitive to wind. An alcohol stove is tiny and simple, and a wood stove burns twigs so you do not carry fuel, but both boil slowly.",
   "We evaluated six stoves on stated boil times, weight, fuel type, ignition, windproofing and packing. Three are integrated canister systems, one is an ultralight titanium burner, one is a brass alcohol stove and one is a fan-assisted wood stove. Isobutane canisters lose pressure in cold weather, so in freezing temperatures an alcohol or wood stove can be more dependable than a canister model."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51hNuvUbZQL._SL500_.jpg";
 

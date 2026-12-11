@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three design details decide rain performance. A bathtub floor wraps several inches up the walls so water on the ground cannot reach a seam at floor level, taped or welded seams remove the stitched holes where water enters, and a full-coverage rainfly keeps vents and windows from becoming entry points. Hydrostatic head numbers help, but how those features are built matters just as much as the rating on the label. Fabric ratings are useful for comparing like with like, but only seam and floor construction explain why one tent stays dry in a storm.",
   "We evaluated three tents with real rain-focused construction on seam sealing, floor design, rainfly coverage, frame strength, ventilation and setup. Tents that only listed generic water resistance, a low PU number or no rain details were left out, so the shortlist is short on purpose."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31538ah3O4L._SL500_.jpg";
 

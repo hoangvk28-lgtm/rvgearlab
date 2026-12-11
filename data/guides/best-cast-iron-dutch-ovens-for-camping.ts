@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Capacity, weight and accessories separate the picks. A 2 quart pot suits one or two people and a 4 or 5 quart pot feeds a family, while a 7 quart pot is a big-batch kitchen pot that weighs more than most campers want to carry. The extras matter too, since a lid lifter, a stand and a storage bag turn a bare pot into a working campfire kit.",
   "We evaluated five cast iron ovens on stated capacity, lid and handle design, pre-seasoning, included accessories and heat uses. Two are Lodge Deep Camp ovens in 4 and 5 quarts, one is an accessory-rich 5 quart set, one is a large 7 quart kitchen-style pot and one is a 2 quart flat-bottom oven. Cast iron is heavy, so plan the load and choose the smallest oven that feeds your group. None of these needs special fuel, so whether you use wood coals or charcoal briquettes is a matter of convenience."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31QiKcZuY8L._SL500_.jpg";
 

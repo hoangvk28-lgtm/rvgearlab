@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The numbers on the label need a careful read. Amp-hours multiplied by voltage gives watt-hours, so a 24V 100Ah battery stores 2,560Wh, twice the energy of a 12V 100Ah unit, which matters if you compare prices on amp-hours alone. Cycle life is quoted at a depth of discharge, and the ratings here reach 4,000 cycles at 100 percent and thousands more at lower depths, all manufacturer figures. Cold behavior matters too, since LiFePO4 should not be charged below freezing without protection.",
   "We evaluated each battery on voltage and watt-hours, size and weight, battery management system, cold-charging protection, monitoring, stated cycle life and expansion options. The ranking favors batteries that suit common camping systems and state the protections and dimensions a buyer needs to plan an install. Cell chemistry, protection circuitry and terminal hardware were weighed alongside the headline capacity."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41zvZSU8Z4L._SL500_.jpg";
 

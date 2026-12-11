@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Two numbers get confused on these listings: starting (peak) watts and running (rated) watts. Peak watts are a short surge that lets a motor or compressor start, while running watts are what the unit can supply continuously, and a generator described as a 4,000W model may deliver only 3,200 running watts. A typical RV roof air conditioner draws roughly 1,500 to 1,800 running watts and needs a much larger startup surge unless it has a soft starter, which is why running capacity is the number to size against.",
   "We evaluated each listing for running and peak watts, outlet types, THD for sensitive electronics, stated noise at a measured distance, runtime per tank, weight and parallel capability. The ranking favors generators that give a clear running-watt figure and the RV-ready outlet a trailer actually needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41QOKH0ETDL._SL500_.jpg";
 

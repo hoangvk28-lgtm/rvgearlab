@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Organization and packaging matter in the field. A kit with labeled compartments lets you find a gauze pad in the dark, a waterproof or water-resistant case keeps supplies dry on a rainy trip, and MOLLE straps let you mount the pouch on a pack. Weight and size decide whether the kit rides in your pack or stays in the car.",
   "We compared four kits that match camping use: a family-size kit with labeled pockets and zip wound closures, a tactical IFAK with a tourniquet and chest seal, a 250 piece survival kit in a MOLLE pouch and a compact 150 piece hard-shell kit. Other listings in this category were broader survival kits with tools such as axes and shovels, which are a different product. No kit replaces first aid training, so consider a short course before a remote trip."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418x-QLtYYL._SL500_.jpg";
 

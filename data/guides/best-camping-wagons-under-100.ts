@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared six wagons on stated load capacity, volume in liters, frame material, fabric weight, folded dimensions and weight, and wheel and handle design. The set ranges from an extra-long 130 liter hauler with a 360 lb rating to a nine pound 80 liter wagon that stands on its own when folded. None of these replaces a heavy-duty garden cart, and none is built for big loads of firewood on soft sand, but they cover the typical campsite haul well.",
   "A load rating is a maximum, and the practical limit is lower because small wheels sink into soft ground under weight. Keep that in mind when a spec sheet looks generous. The sensible habit is to load the heaviest items low and over the axle, which keeps the wagon from tipping on slopes and takes strain off the handle."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51SsRxeW+AL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The numbers that matter are BTU output, hose length, weight and the safety shutoff. Output in the 58,000 to 60,000 BTU range is typical for a camping pit and heats a small circle of chairs. A longer hose lets you keep the tank away from the flame and tucked beside a chair, and a flameout or emergency stop feature adds a layer of safety if the wind blows the burner out.",
   "We compared five models, all in the 19 to 20 inch size, on stated BTU, hose length, ignition, cover and carry features, grates and lava rocks, and weight. Always read the manufacturer's safety instructions, keep the pit on a level, non-flammable surface and use it only where propane fires are allowed. Test every connection with soapy water before use."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51c+0WqZmWL._SL500_.jpg";
 

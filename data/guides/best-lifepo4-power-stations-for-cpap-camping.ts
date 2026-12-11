@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Chemistry matters here because a CPAP is a nightly load, so the battery gets cycled constantly. LiFePO4 cells are typically rated for 3,000 or more cycles to 80 percent, several times the life of common NMC cells, which means a station bought for CPAP use keeps its capacity for years of weekend trips. Plan on about 85 percent of the rated watt-hours being usable once inverter losses are counted, so a 256Wh station delivers closer to 215Wh at the plug.",
   "We evaluated each station for capacity, AC output type, port mix, weight, recharge speed and stated cycle life, then worked through what each means for a typical CPAP night. The ranking favors stations that give a camper a clear margin over one night of use, and that recharge fast enough to be ready the next day."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41GQUocy9rL._SL500_.jpg";
 

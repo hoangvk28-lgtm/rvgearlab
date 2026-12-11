@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The six picks split into two camps. The first is a pair of 20,000mAh banks that carry roughly four phone charges and one of which pushes 45W, and the second is a set of slim 10,000mAh banks, three of them sold as two-packs, that suit light trips or two hikers sharing. Capacity labels describe cells at about 3.7V, so about two thirds of the rating reaches a phone, which means a 10,000mAh bank gives about two charges and a 20,000mAh bank about four.",
   "We evaluated each listing on stated capacity, weight and dimensions, output wattage, cable design, safety certification and how it handles several devices at once. The ranking favors banks that publish real weights and certifications, because those are the numbers a backpacker can plan around."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31UXENhZUWL._SL500_.jpg";
 

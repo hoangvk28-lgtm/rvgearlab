@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Features that matter are the lining, whether it is fleece or faux fur, the ear coverage, the size range in inches and the way it fits, since a hat that rides up leaves ears bare. A wind-blocking shell helps in open conditions, a detachable face mask adds options in storms and a stretchy fabric avoids the headache of a tight band. Look at the listed head circumference before you order.",
   "We evaluated five hats on stated materials, lining, ear and neck coverage, fit ranges and extras. Two are trapper hats with faux fur ear flaps, one is a fleece-lined beanie with extended earflaps, one is a double-layer cuffed beanie and one is a hat, scarf and face cover set. None is a technical waterproof hat, so pair them with a hood in wet weather. Spare hats are cheap insurance, because a wet or lost hat is a quick path to a cold camp."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41U24viaMaL._SL500_.jpg";
 

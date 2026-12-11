@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Pile styles differ in feel and warmth. Polar fleece is a flat, brushed knit and suits layering, sherpa and coral fleece are plusher and trap more air, and a hooded fleece with cuff and hem adjustments seals in warmth better on a windy night. Pockets matter more than you expect, because a deep zippered pocket is where your phone, keys and a lighter live.",
   "We evaluated five fleece jackets on stated fabric, lining, collar and hood design, pockets, cuffs and hem, wind features and fit. Three are men's, one is women's and one is a men's hooded tactical style, with two jackets from Pioneer Camp for comparison. A fleece jacket is a mid layer, so pair it with a shell in wind or rain. Fleece is bulky to pack, so check the packed size if you are short of room."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41MSDx1RlYL._SL500_.jpg";
 

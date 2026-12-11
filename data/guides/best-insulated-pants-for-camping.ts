@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The key specs are how waterproof the outer is, what insulates the pant and how it is cut. A seam-sealed waterproof pant keeps wet snow out for hours, while a stretch softshell with a fleece lining moves more easily and dries faster but only sheds light rain and snow. Knee shaping, an adjustable waist and leg openings that fit over boots matter on the trail, and pocket count matters more than you expect when gloves are on.",
   "We compared four pants on stated outer fabric, insulation, lining, seam sealing, knee design and pockets. One is a Columbia women's snow pant with named waterproof and heat-reflective technologies, two are MAGCOMSEN softshell pants for women and men, and one is a Toomett men's softshell. Fleece sweatpants and joggers also appear in this category, but they are not outerwear, so they are left out. Check the length and rise on the size chart, since pants that ride up at the ankle let snow in."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/313h55lhfLL._SL500_.jpg";
 

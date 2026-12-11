@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared each cot on rated capacity, frame material and tube thickness, fabric denier, sleeping surface dimensions, weight, folded size and setup method. Width is a quiet factor for larger sleepers, since a 32 inch cot gives noticeably more room than a standard 25 to 28 inch one, and height off the ground affects both getting up and the pressure on your joints. Two of the four lean on steel frames at 17 lb or more, while the double cot uses aluminum to bring weight down.",
   "None of these is a backpacking cot. They are car-camping, RV and guest-bed cots, and the heavy ratings come with weight and folded bulk that you should plan trunk space for. If you are close to a limit on any listing, step up to the next rating, because a higher-rated cot costs little more and removes the doubt."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41UuYO-kYEL._SL500_.jpg";
 

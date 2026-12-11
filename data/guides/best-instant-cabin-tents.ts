@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The speed has a price in packed size and weight, because the pre-attached frame is a fixed, bulky bundle. Instant tents also tend to ship with moderate waterproofing, so the difference between a 1200mm taped fly and a 2000mm fly on an untaped body matters. Size claims are the other trap, since a 12-person label usually means a floor that fits six with gear.",
   "We evaluated five tents on stated setup time, floor dimensions, center height, fabric and rainfly protection, ventilation, dividers and included hardware. Capacity numbers were converted to realistic sleeping layouts where the listing gave air-bed counts."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41K7jXz6G1L._SL500_.jpg";
 

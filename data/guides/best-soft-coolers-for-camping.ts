@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The category lives on two numbers, ice retention and capacity. Retention claims are measured in ideal conditions, with a pre-chilled cooler, ice at a favorable ratio and a lid kept shut, and soft coolers usually hold ice for one to three days at best. The research rule of thumb is to pre-chill the cooler, keep the lid closed and use about two parts ice to one part contents.",
   "Only three genuine soft coolers surfaced in this tier, so this is a short list. We compared them on stated ice retention, zipper type, liner, insulation, capacity and carry. One is a waterproof, floating roll-top-style cooler with a zipper and two are Titan zipperless coolers in 30 and 16 can sizes. If you need more than two or three days of cold, a 12V compressor fridge or a hard cooler is the better tool."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41vx1MSWEGL._SL500_.jpg";
 

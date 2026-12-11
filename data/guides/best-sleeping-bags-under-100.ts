@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared four bags on size, stated temperature figures, lining material, zipper design and how each describes its fill. Two are bags aimed at cooler weather, one is a four-bag pack and one is a waterproof general-purpose bag. None of these is a backpacking bag in the ounce-counting sense, so they suit car camping, cabins, RV guests and group trips better than long hikes.",
   "Read the temperature claims carefully. Several of these bags quote a comfort, a limit and an extreme figure, and the comfort number is the one to plan around. A cold sleeper should also remember that the ground steals heat faster than the air, so a pad matters as much as the bag itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KeBZJkCgL._SL500_.jpg";
 

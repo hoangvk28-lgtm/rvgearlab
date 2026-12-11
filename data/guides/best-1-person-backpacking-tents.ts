@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Most solo tents are double-wall, with a mesh inner for airflow and a fly for weather, and they split into freestanding designs that pitch anywhere and single-pole tunnels that need stakes. Floor length matters more than the person rating, since a 6 foot camper needs roughly 86 inches inside to avoid pressing against the walls. Pole material is the other quiet divider, with aluminum alloy outlasting fiberglass over repeated trips.",
   "We evaluated each tent on stated weight, packed size, floor and peak dimensions, waterproof coating, pole material, whether it is freestanding and what ships in the box. Season ratings were read as a description of venting and snow skirts, not a guarantee of storm survival."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RKpRfcJsL._SL500_.jpg";
 

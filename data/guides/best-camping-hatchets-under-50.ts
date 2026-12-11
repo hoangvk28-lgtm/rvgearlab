@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared six hatchets on overall length, blade length, weight, steel type, handle material and what comes in the box, such as a sheath or sharpening stone. The list includes a leading name in ultralight hiking axes, two forged steel bushcraft hatchets, a stake-puller camp axe, a multitool and a compact 10 inch survival hatchet. They are tools for kindling and camp chores, not for felling trees, and the right one depends on whether you carry it or drive to camp.",
   "Safety belongs in the buying decision. A good sheath, a handle that absorbs shock and an edge that stays sharp all reduce the odds of a slip, so we weighed them heavily. Always chop with a clear swing path, keep your free hand and legs out of the arc, and use a chopping block instead of the ground, because a missed swing into dirt dulls the edge and can glance off."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Koo5JlPUL._SL500_.jpg";
 

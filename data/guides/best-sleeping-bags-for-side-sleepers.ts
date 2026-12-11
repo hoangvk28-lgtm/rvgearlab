@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared each bag on stated interior dimensions, zipper design, temperature rating, weight, fill and what else the listing says about the cut. Width and length matter most for side sleepers, but so does where the heat goes: a wide bag has more air to warm, and a hood that cinches well matters when you curl up. Weights range from about 2 lb for a three-season synthetic mummy to 7.7 lb for a cold-weather flannel bag.",
   "Because side sleepers press the lower hip and shoulder into the ground, the sleeping pad under the bag matters as much as the bag, and a thin pad will undo any bag's roominess. Closed-cell foam under an air pad is a cheap way to add insulation under the hip, which is where a side sleeper loses the most heat."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31t0fg+Kx+L._SL500_.jpg";
 

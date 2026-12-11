@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The numbers that separate them are battery capacity, how long the strand runs after a full charge, the waterproof rating and whether the panel can be separated from the lights so it sits in the sun while the strand hangs in the shade. Length matters too, but more is not always better: a 100-foot strand is a chore to wrap up on a camping trip, while a retractable 33-foot reel packs away in a minute.",
   "We evaluated six strings on their stated battery size, charge times, modes, ingress rating and how they attach. Two are true camping strings with a built-in battery and USB-C charging, one is a premium patio set with Edison-style bulbs, and three are long auto-on strands that suit a base camp, a long-term RV site or a gazebo. The right pick depends on whether you pack it in a bin or leave it up all season."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51bJr6f6VAL._SL500_.jpg";
 

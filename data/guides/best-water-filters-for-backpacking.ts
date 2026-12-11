@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four picks here cover the two practical formats. GRAYL's press bottles purify and filter in one push with no pumping, while a hand pump and a filter straw use hollow fiber membranes to strain water. The deciding factors are speed, how much water you can treat at once, whether the system handles viruses and chemicals, and how much it weighs in your pack. Any system also depends on pre-treating silty water, since sediment slows flow and shortens cartridge life regardless of brand.",
   "We evaluated four true backpacking treatment systems on stated pathogen removal, chemical reduction, speed, capacity per cartridge, material and ease of use. Refrigerator and pitcher filters that appeared in the search results were excluded, since they are household products and not trail gear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31CQZJAL+BL._SL500_.jpg";
 

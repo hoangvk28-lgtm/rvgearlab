@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Wool content, dimensions and whether the fabric is treated with fire retardant are the three details that separate these listings. A 66 x 90 inch blanket covers a tall sleeper, a 60 x 80 inch one suits a single camper who wants to share, and the stated percentage tells you how much of the warmth and spark resistance you are getting. Care is the other real divider, since some listings say machine washable and others say nothing.",
   "We compared six wool blankets, from the military-style 80 percent wool picks to a 100 percent merino throw with no fire retardants. They are heavier and bulkier than a down or synthetic quilt, so they suit car camping, base camps, RV trips and emergency kits more than ultralight backpacking."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WSE52NCdL._SL500_.jpg";
 

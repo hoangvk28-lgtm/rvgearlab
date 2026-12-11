@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fit under a hat or helmet matters more than thickness for many users. A slim, stretchy balaclava adds no bulk under a ski, bike or motorcycle helmet, and a wide stretch range accommodates different head shapes. Glasses clearance, a breathable nose area and a neck length that tucks into a jacket collar are small features that decide whether you wear the mask all day or pull it off in an hour.",
   "We compared six balaclavas on stated fabric, lining, adjustable face coverage, breathing vents, glasses features, helmet fit and sizing. Two have adjustable or movable face panels, one lists a dedicated glasses port, two are simple fleece-lined pull-ons and one converts to a neck gaiter, hat or hooded scarf. They are mid layers for the face, so pair them with goggles or glasses in snow. Whichever you choose, carry a spare because a damp mask is a cold mask."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41yO4ZgelWL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The three picks here split into two sizes of job. A 12V 100Ah Group 24 battery is a drop-in house battery for an RV, van or off-grid cabin, with roughly 1,280 Wh of energy, while the GOLDENMATE 12V 10Ah packs are small, waterproof units for power wheels, fish finders, lighting and small solar rigs. Matching the capacity to the load matters more than any other spec.",
   "We evaluated the batteries on capacity and energy, stated cycle life, BMS current rating, size and weight, terminal type, low-temperature behavior and waterproofing. Portable power stations that appeared in the same search were left out, since they are complete appliances and not bare batteries."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41LrX9sBSgL._SL500_.jpg";
 

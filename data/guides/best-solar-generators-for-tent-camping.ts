@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Tent campers rarely need big wattage. A phone, a headlamp, a camera battery and a laptop might add up to 100 to 150 watt-hours a day, while a small fridge or fan lifts that quickly. With about 85 percent of a station's rated watt-hours usable once inverter losses are counted, a 280Wh unit covers a light weekend and a 1,024Wh unit covers a family week with a cooler fan and lights.",
   "We evaluated each kit on what is in the box, including the panel wattage, then on capacity, AC output type, weight, recharge time and chemistry. The ranking favors bundles that give a tent camper a complete, working setup out of the box and state their specs clearly."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/318axJyN-lL._SL500_.jpg";
 

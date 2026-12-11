@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Even a station that starts the AC will not run it for long. A 1,000 Wh battery feeding a 1,200 watt load lasts well under an hour once conversion losses are counted, so these stations are really for short cooling windows, running a small 5,000 to 8,000 BTU unit or bridging a gap until shore power or a generator returns. Expansion batteries, fast recharging and solar input decide how useful that window is.",
   "We evaluated four 1,500 to 2,000 watt LiFePO4 stations on rated AC output, surge, battery capacity, recharge speed, solar input, expandability and weight. The 288 and 296 Wh stations in the same search results were left out because a 300 watt ceiling cannot start an RV air conditioner. Where a listing named a surge or boost figure, we treated it as a ceiling that the air conditioner's own start current has to fit under."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg";
 

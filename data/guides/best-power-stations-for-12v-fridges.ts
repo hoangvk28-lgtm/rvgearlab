@@ -8,7 +8,7 @@ export const introParagraphs = [
   "How a fridge draws power is the key to sizing. A compressor fridge reaches its set temperature and then cycles off, so its average draw is a fraction of its rated wattage, while a thermoelectric cooler runs continuously and cools only about 35 to 40 degrees Fahrenheit below ambient. Many compressor fridges average somewhere in the range of 150 to 400Wh a day depending on the heat and how often the lid opens, so a 200 to 300Wh station often covers a day rather than a weekend.",
   "We evaluated these four stations on watt-hours, the presence and rating of a 12V output, any stated fit with specific fridges, runtime claims, recharge routes and chemistry. The ranking favors stations that connect directly to a 12V fridge without an inverter and that say clearly which fridges they suit. Where a listing is silent on cell chemistry or cycle life, that is flagged so buyers know to ask before purchase."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/415+gmPhTCL._SL500_.jpg";
 

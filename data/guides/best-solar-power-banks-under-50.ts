@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Capacity numbers on these listings range from 10,000mAh up to 49,800mAh, and the spread tells you less than it seems to. The mAh figure is measured at the cell voltage, so after conversion to 5V and charging losses you can expect roughly two thirds of it to reach your phone. That is why a 20,000mAh unit that says it charges a phone three to four times is being realistic, while a bigger claim deserves a closer look at the port list and cable situation.",
   "We evaluated each listing for stated capacity, output ports, whether cables are built in, wireless charging, flashlight and carry features, and how honestly the listing describes solar recharging. The ranking favors the banks that make the plug-in charging excellent and treat the solar panel as a bonus, because that is how these products actually get used at a campsite."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41u4RDfSLGL._SL500_.jpg";
 

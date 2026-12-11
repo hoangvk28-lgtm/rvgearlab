@@ -8,7 +8,7 @@ export const introParagraphs = [
   "What separates the good ones is how they handle weather and privacy. Some add a room divider so parents and kids sleep apart, others add an electrical cord port, a screen porch or even a stove jack for shoulder-season trips. Fabric ratings range from about 800mm taffeta up to PU3000mm Oxford, and that spread decides how a tent behaves in a real storm.",
   "We evaluated each tent on stated floor dimensions, center height, sleeping capacity with gear, waterproof ratings, ventilation, setup effort and extras like dividers, pockets and power ports. Capacity claims were treated with caution, since the number of people a tent sleeps with gear is lower than the headline figure."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41Zj-W5I+ZL._SL500_.jpg";
 

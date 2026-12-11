@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five jackets on stated waterproof and breathability ratings, seam treatment, zipper quality, hood and hem adjustment, pockets and packability. Two lead with numbers, a 10,000 mm rated shell with sealed seams and a fleece-lined 10,000 mm softshell, while three are lighter polyester rain jackets for showers and travel. Fit and gender cut vary, so check the size chart on any listing before ordering.",
   "Remember that a waterproof rating does not settle everything. Hard rain, wind and a heavy pack all push water through fabric and seams, and a jacket that is waterproof but does not breathe leaves you wet from sweat. Treat any jacket as part of a system: a hat with a brim, a light fleece and dry socks do as much for comfort as the shell does."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41-i7KtxcZL._SL500_.jpg";
 

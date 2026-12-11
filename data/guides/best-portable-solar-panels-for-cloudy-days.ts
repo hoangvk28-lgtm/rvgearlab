@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That reframes the question from which panel is best in clouds to which panel gives the most usable power when the light is poor. Larger panels such as the 200W and 220W models turn a weak 15 percent into a meaningful 30 to 40 watts, while a 21W or 25W panel is a phone-topping tool whatever the weather. Newer N-type cells, with manufacturers claiming better low-light behavior, add a modest edge, and tilt, shade control and clean connectors protect the rest.",
   "We evaluated each listing on rated wattage, cell type and efficiency, connector kits, folded size and weight, waterproof rating and what the listing says about low light. The ranking favors panels that give a buyer real headroom for overcast days and state the electrical details needed to pair them with a power station."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41UpYSugKaL._SL500_.jpg";
 

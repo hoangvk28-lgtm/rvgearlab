@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared four soft coolers on stated capacity in cans and liters, dimensions, weight, insulation, liner and zipper design, pockets and carry method. Two are backpacks with 35 and 50 can capacities, one is a collapsible tote with a classic wide opening and one is a structured pop-up cooler with a snap hinge. Ice retention claims are the weakest numbers in this category, so we weigh them lightly and focus on how each cooler is built and carried. A bag that is easy to wipe down after a messy beach day will outlast one that traps sand and spilled drinks.",
   "Packing technique matters as much as the bag. Pre-chill the cooler, use frozen bottles or block ice and keep the soft cooler out of direct sun, because dark fabric heats quickly. If you often camp for more than a weekend, pair a soft cooler for day outings with a hard cooler for the main supply, since each does a different job well."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51KEsNpbBXL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five fridges on stated capacity, temperature range, cooling speed, noise level, power inputs, battery protection and app or panel controls. All five run on 12 or 24 volts DC and on household AC, which matters if you want to pre-chill at home before a trip. The smaller units fit behind a seat or in a trunk corner, while the 28 quart model is a better match for a weekend for a family.",
   "A 12V fridge is a battery load, so low-voltage protection is not optional. A fridge without it can leave you with a vehicle that will not start, and every model here lists a battery guard. Where you mount it matters too, because a fridge strapped in the back of a hot, closed vehicle works harder than one in shade or airflow."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41RBYIPPZIL._SL500_.jpg";
 

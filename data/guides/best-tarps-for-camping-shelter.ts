@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Camping tarps are not the same as hardware-store poly utility tarps. Shelter tarps use coated nylon or polyester, quote a waterproof rating in millimeters of hydrostatic head and add reinforced loops so you can pitch them tight. A 3,000mm coated fabric handles sustained rain, while a 2,000mm fabric suits lighter weather and short stays. Edge reinforcement matters as much as the number: tarps tear at the corners first, so look for stitched or taped loops rather than grommets punched into bare fabric.",
   "We evaluated four true camping tarps on size, waterproof rating, fabric weight, number of tie-out points, included stakes and lines, and packed size. Poly utility tarps were left out because they lack the stated coatings and attachment points a shelter needs."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41kyeOQ8h7L._SL500_.jpg";
 

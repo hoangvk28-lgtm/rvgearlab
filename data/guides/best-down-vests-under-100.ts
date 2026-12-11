@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Only two listings in this price tier are genuine down vests, and both are women's. Others that surface for this search are polyester or down-alternative fill, which are fine garments but not down. Every pick here lands under $100, and the difference between them is length and hood on one side and a stated fill weight on the other. That is why the guide is short: a narrow list of vests that are clearly down is more useful than a long list that mixes fills.",
   "We evaluated the two on stated fill, cut, length, hood, pockets and care. Neither carries a fill power rating or an outdoor insulation standard, so judge them as casual to light-outdoor layers, not alpine insulation. Keep down dry, since it loses warmth when wet and takes a long time to dry. Think of these as one layer in a system, with a base layer beneath and a shell above."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41yU0XInjbL._SL500_.jpg";
 

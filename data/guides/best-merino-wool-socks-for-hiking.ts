@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Cushion weight is the other variable. Lightweight socks with thin cushion run cooler and suit summer trail shoes, while midweight cushion pads the heel and ball of the foot for boots and cold weather. Height matters too: a micro crew peeks just above a low boot, while a full crew gives protection against brush and a snug fit under pants.",
   "We evaluated six sock options on stated fiber composition, cushion level, height, seam construction, pack count and guarantee. Two are Darn Tough women's pairs with a lifetime guarantee and two are 5-pair women's multipacks with 70 percent merino. One is a men's multipack with compression zones and one is a unisex thermal pair. Fit matters more than any spec, so check the size chart against your actual shoe size. The Niorasen listing does not state a merino percentage, so treat it as a comfort sock rather than a spec-driven pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41KfENML-yL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Width is only half of the comfort story. Thickness decides whether your hip bottoms out on a hard surface, the fabric denier and TPU coating decide durability, and the inflation method decides how long setup takes at the end of a drive. A foam pad never goes flat, while an air pad packs smaller but depends on the valve and seams. For couples, the pad is also a heat-sharing surface, which is a modest warmth benefit on cold nights.",
   "We compared four pads that fit the idea of wide: a 79 x 55 inch self-inflating double, a 78 x 54 inch double, a 32.7 inch extra-wide single that links to a second pad, and an XXL open-cell foam pad built for cots. A pad that sells as narrow or as a pad accessory was left out."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/517QEwxxgoL._SL500_.jpg";
 

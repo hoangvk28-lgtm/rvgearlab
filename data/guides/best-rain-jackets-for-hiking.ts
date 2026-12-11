@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Packability is the third axis. A jacket that folds into its own pocket or a small pouch stays in your pack until the sky turns, while a heavier shell tends to stay at home. Fit matters as well, because a shell has to go over a mid layer without binding at the shoulders, and a hem and cuffs that cinch down keep rain from running up your sleeves.",
   "We compared six jackets on stated waterproof ratings, construction, fabric, venting, packing, hood design and cuts for men and women. Two are Columbia nylon shells, one is a seam-sealed The North Face 2-layer, one carries a stated 10,000 mm rating, one a stated 5,000 mm rating and one is a polyester shell with a snap-on hood. A waterproof jacket does not replace layers, so pair it with a fleece or insulation for cold days. None of these needs special care beyond washing and drying per the label."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41WF9NeJtYL._SL500_.jpg";
 

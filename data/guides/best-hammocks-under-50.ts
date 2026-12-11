@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A hammock is a shelter-less piece of gear, so it sleeps cold in cool weather unless you add insulation underneath. The air beneath you pulls heat from your back, which sleeping bags cannot stop because the fill is compressed under your weight. Underquilts and pads solve that, and they are a separate purchase, so these two picks are best for warm to mild nights unless you plan the insulation.",
   "We evaluated two hammocks that are real camping hammocks on stated dimensions, weight, capacity, straps, stitching and fabric. A third group of listings in this price range were hammock underquilts, which are accessories, so they are not part of this ranking. The decision comes down to length, weight and how adjustable the straps are. Wise Owl and Kootek both state a 400 lb capacity, so that figure does not separate them, but weight and strap design do."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51rnxq1ktbL._SL500_.jpg";
 

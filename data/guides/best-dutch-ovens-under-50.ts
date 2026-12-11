@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five pots on stated capacity from 4.3 to 6.4 quarts, material, lid fit, handle design, stovetop compatibility and what ships in the box. Four are enameled cast iron and one is nonstick aluminum, which weighs far less. Weight matters more in an RV than at home, because a 6 quart cast iron pot is heavy to lift from a low cabinet and heavier still to wash in a small sink.",
   "These are cookware for a galley, stovetop or oven, so check the stated cooktop compatibility. Enamel is a glass coating, and it can chip if banged, so treat it gently. Think about where you will store the pot, too, since a heavy pot in a high cabinet is a hazard on rough roads."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51+BctYZGNL._SL500_.jpg";
 

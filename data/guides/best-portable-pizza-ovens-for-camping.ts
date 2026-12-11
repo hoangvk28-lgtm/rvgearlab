@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Fuel is the first decision. Wood pellet ovens give a smoky flavor and burn cleanly from a hopper or tray, propane ovens heat quickly and hold a steady temperature, and multi-fuel ovens let you switch. Size is the second: a 12 inch stone cooks one pizza at a time and a 16 inch stone fits a larger pie, but the oven grows in weight and in the space it takes in the trunk.",
   "We evaluated five portable ovens on fuel options, stated top temperature, preheat time, stone dimensions, build material and the accessories in the listing. Two are 12 inch multi-fuel models from the same brand with different finishes, one is a 14 inch propane and pellet oven, one is a 16 inch gas and pellet oven and one is a 13 inch pellet oven with an insulated body. All need a flat, heat-safe surface and a clear space away from tents and dry grass."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31h2AtpwDqL._SL500_.jpg";
 

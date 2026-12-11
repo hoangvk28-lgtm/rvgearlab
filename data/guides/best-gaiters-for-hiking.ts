@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Four details separate the pairs here: the fabric, the closure, the instep strap and the height. Fabric ranges from 600D Oxford cloth to a 1000D build with a Taslon upper, closures include a waterproof zipper, a hook-and-loop front and a drawstring, and instep straps are mostly TPU. Taller gaiters add protection in deep snow but also trap more heat on a summer hike.",
   "We compared five gaiters sold for hiking, snow and general trail use: a 1000D snow pair, a lightweight Oxford pair, a zippered pair, a 600D pair with a drawstring and TPU instep belt and a 17.7 inch pair with a snap hook. They are best for day hikes, backpacking in wet or snowy conditions and mud-season walks, not for mountaineering with crampons. Check your boot height and pant cut before choosing, since gaiters over a wide hem need a looser top."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41uscR1ivgL._SL500_.jpg";
 

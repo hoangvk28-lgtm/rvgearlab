@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That reframes the shopping list. Capacity matters more than usual because a cold battery delivers less, output matters because heated gear such as a blanket, a boot dryer or a foot warmer draws steadily, and recharge speed matters because winter sun is weak and days are short. A station that refills from a wall or car quickly gives you a plan for the days when solar will not.",
   "We evaluated each of these six on capacity, chemistry where stated, continuous and surge output, recharge speed, weight and the way each listing handles protection and temperature behavior. None of the listings states a cold-weather operating range, so the ranking favors LiFePO4 chemistry, generous output and fast recharging, and the advice on keeping a station warm applies to every pick."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg";
 

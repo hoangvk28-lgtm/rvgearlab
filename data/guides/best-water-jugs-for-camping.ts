@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Capacity is the main number. A 5 gallon jug holds about 19 liters of water and weighs more than 40 pounds when full, which is heavy for one person to lift, while a 10 liter container is easy to carry and pour. Plan on roughly a gallon per person per day for drinking, cooking and basic cleanup, and more if you wash dishes or shower at camp. A collapsible bag with a spigot is ideal for a wash station, since gravity does the pouring.",
   "We evaluated five containers on stated capacity, material, handle design, closure and spigot, and weight. Two are 5 gallon rigid jugs, one is a 4-pack of rigid 5 gallon jugs, one is a set of three 5.3 gallon collapsible containers with faucets and one is a 10 liter collapsible container with a spigot. Always fill with potable water and clean the container before first use. Think about whether you will refill at camp or carry everything from home."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/516FsO6U9UL._SL500_.jpg";
 

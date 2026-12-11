@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Two numbers matter on a trail tent: packed weight and trail weight. Packed weight includes stakes, stuff sacks and every extra, while trail weight is the minimum you carry, and the gap between them can be a pound. Waterproofing is stated in millimeters of hydrostatic head, where roughly 1,500 to 2,000mm suits sustained rain on the fly, and fully taped seams and a bathtub floor matter as much as that number.",
   "We evaluated each listing on weight, packed size, floor dimensions, fabric and coating, seam taping, ventilation and the pole system. The ranking favors tents that state real weights and ratings over tents that lean on general claims like ultralight. Because a trail tent is a system, we also considered how each one pitches on sloped, rocky or wet ground, since a shelter that cannot be set up quickly after a long day on foot loses much of its value."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ocCbO6QCL._SL500_.jpg";
 

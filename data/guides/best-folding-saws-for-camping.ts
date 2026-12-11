@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The three spec lines that matter are blade length, which sets how large a limb you can cut, tooth pattern and TPI, which decide whether the saw pulls fast through green wood or clean through dry, and the locking mechanism, which keeps the blade from folding onto your fingers. Weight and handle shape come next, since a heavier saw tires the wrist but a flimsy handle twists in wet or gloved hands.",
   "We evaluated five saws on blade length, steel and teeth, lock type, handle materials, weight and what the listing says about replacement blades or warranty. Three are curved pruning-style folders, one is a 24 inch bow-style frame saw and one is a tiny pack saw built for a pocket. Firewood in many parks has to be dead and down and often has to be bought locally, so check local rules before you cut anything."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/21NSG9Ayk1L._SL500_.jpg";
 

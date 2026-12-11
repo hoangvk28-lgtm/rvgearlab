@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Two things decide how useful one is on a trip. The first is the weather band, because an AM and FM only radio cannot receive NOAA alerts, and a radio that tunes the weather band with a decent antenna and digital tuning is far more useful than one that does not. The second is the power system, where battery capacity, solar panel size and how much work the crank returns together set how many hours you get when nothing else is working.",
   "We evaluated each radio on reception bands, antenna and tuning, battery size, charging routes, lights, phone-charging ability, weather resistance and weight. The ranking favors radios that state the NOAA band and a real battery capacity, and that pair a bright light with a signaling feature."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51buaBm7R0L._SL500_.jpg";
 

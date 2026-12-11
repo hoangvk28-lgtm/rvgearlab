@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Battery type and mode logic matter as much as color. A rechargeable lamp saves buying cells but cannot be swapped on a long trip, while an AAA lamp keeps working as long as you carry spares. Look for a lock or a memory function so the lamp does not turn on inside your pack, and check how many clicks it takes to reach red from off.",
   "We compared six headlamps with a red light mode: a single-color red hunting lamp, an aluminum 77outdoor with a 660 nm LED, two rechargeable lamps with red and green modes, and two AAA two-packs. They suit camping, night hiking, astronomy, fishing and hunting, and none claims to replace a high-output primary light for fast technical terrain."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51xuyj1gRSL._SL500_.jpg";
 

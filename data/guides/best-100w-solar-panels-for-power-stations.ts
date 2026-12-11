@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A 100W rating is an ideal-conditions figure, and in good sun you should expect something like 60 to 80 watts at the plug. That is enough to refill a 300Wh class station over a long sunny day, and enough to trickle-charge a larger unit when paired with a second panel. Because output depends so much on angle, the best panels here also help you aim them with kickstands, angle guides or mounting holes.",
   "We evaluated each panel on connector coverage, stated voltage and amperage, cell efficiency, built-in ports, weight and folded size, weatherproofing and expandability. The ranking favors panels that tell a buyer clearly which stations they suit, because a clear spec sheet is the best defense against a mismatch."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41BjMTbwfRL._SL500_.jpg";
 

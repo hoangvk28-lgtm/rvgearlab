@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Most of these toilets work the same way: a collapsible frame holds a seat over a waste bag, and a gel or absorbent packet turns liquid into a solid for easier disposal. That means the frame and the consumables are two separate decisions, so the list below compares four complete folding toilets. We compared each on the numbers a buyer can actually check, namely height, stated weight capacity, packed dimensions and kit contents.",
   "None of these replaces an RV or cassette toilet for long stays, and none of them is plumbed. They are for camp, car, trailhead and emergency use, where the priority is a stable seat that folds flat and does not leak. Think about where you will set the toilet up, too, since a screened corner of the site and a stable patch of ground matter as much as the frame itself."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51b9SkSf-5L._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide covers six down bags that span the whole temperature range, from a 17.5 oz summer layer to a bag aimed at zero degree nights. We compared each one on fill power, stated fill weight, shell fabric, shape, packed size and how clearly the maker describes its temperature figures. Every pick here lands under $200, and each one earns its slot for a different kind of sleeper rather than being a near copy of the others.",
   "If you only remember one thing, make it this: temperature numbers on budget bags are not all measured the same way. A bag that quotes an ISO limit and extreme rating is telling you something different from one that quotes a single marketing number, and the picks below are written up with that difference in mind."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Ypf-hGnNL._SL500_.jpg";
 

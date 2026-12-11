@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The four tents take four different approaches. The Coleman Skydome 4 is a tall-wall dome with pre-attached poles, the Amazon Basics 4-Person is a conventional shock-corded dome, the Clostnature 4 is a freestanding aluminum-pole tent with two vestibules, and the Ada&Rick is a pop-up that skips pole threading altogether. Each trades something different for the budget, whether that is weight, headroom, wind resistance or speed.",
   "We evaluated each listing on stated floor dimensions, center height, waterproof coating, seam construction, vestibule space, ventilation and setup time. The ranking favors tents that publish real numbers and a clear weather design over tents that rely on the four-person label alone."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31rKGtdi9mL._SL500_.jpg";
 

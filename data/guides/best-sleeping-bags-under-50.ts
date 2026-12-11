@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five bags on the numbers a listing actually gives: temperature range, length and width, packed weight, fill and shell material, and the features that help at night, such as draft tubes and hoods. The set covers a big-and-tall cut, a family-friendly rectangular bag, a lightweight hot-weather bag, a recycled-material bag with a hood and a three-season bag that doubles as a quilt. They are written for car campers, kids' sleepovers, summer festivals and cabin trips more than for cold backpacking.",
   "Read the temperature figures as a guide to when the bag is comfortable, not when you will merely survive. Where a bag lists a range, we point to the warm end as the sensible target, and suggest layering for anything cooler. If you camp in shoulder season, plan on pairing any of these with a foam or insulated pad, because the ground steals more heat than the air does."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/314R7RamDJL._SL500_.jpg";
 

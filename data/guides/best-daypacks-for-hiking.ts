@@ -8,7 +8,7 @@ export const introParagraphs = [
   "This guide covers two kinds of daypack. Packable models fold into their own pocket and weigh a few ounces, so they ride in a larger bag until you need them, while a structured pack like the 40 liter INOXTO adds a ventilated back panel, a rain cover and room for a full day's layers. The trade is a simple one: foldable packs win on weight and storage, structured packs win on comfort under real loads.",
   "We evaluated five packs on capacity, weight, fabric, back panel and strap design, rain protection, pocket layout and how each carries water. The ranking favors packs that state real dimensions and weights, with extra credit for a chest strap or ventilated back. Where a listing gave only a capacity range, such as 35 or 40 liters, we treated the smaller figure as the safe planning number."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51L+gxAUCUL._SL500_.jpg";
 

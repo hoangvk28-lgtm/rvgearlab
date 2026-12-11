@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared six mattresses on height, listed dimensions, internal construction, pump type and packed size. The set includes a tall full-size bed with a built-in pump, two queen-size models with built-in pumps, an Intex Dura-Beam with an AC pump, a kids' airbed and an Intex full-size bed that needs a separate pump. Every pick here lands under $100, and the right one depends mostly on whether you have power, how many people are sleeping and how much floor you have.",
   "Whatever you pick, plan for a night of settling. Vinyl stretches the first time it is filled, and a bed that feels a little soft in the morning is usually stretching, not leaking, which is worth knowing before you ask for a refund."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Fd7v0IwXL._SL500_.jpg";
 

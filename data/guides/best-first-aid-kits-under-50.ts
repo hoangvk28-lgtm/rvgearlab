@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five kits on case design, waterproofing, carry weight and the specific contents each listing names. The result is a set that answers different situations: a family campsite, a workplace-style wall mount, a dry-bag kit for the water, a compact hiking kit and an expedition-style pouch with survival extras. None of them replaces first aid training, and none includes prescription medicine, so add your own and check expiry dates once a year.",
   "A practical way to read this list is to decide first where the kit will live. Cars and RVs can hold a larger hard case, while a hiking pack rewards a small soft kit, and the right size changes the pick completely."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51KFCWP9U6L._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The differences are the merino share, the thickness of the cushion and how the sock is sized. A 70 percent merino blend is warm and wicks moisture. A thick full cushion sock is warmer but takes longer to dry and can feel tight in a snug boot. Size ranges are wide on budget packs, so a sock described as fitting a broad span of shoe sizes will not fit everyone equally well.",
   "We evaluated three five-pair multipacks on stated fiber content, cushion, reinforcement, sizes and use. Other listings in this price range were fashion cabin socks, gift socks with printed lettering and wool-cotton blends, which are not suited to hiking, so they are left out. Treat every pack as a rotation set, and keep a pair dry for the evening. Our group comparison is deliberately small, because many cheaper listings are not hiking socks at all."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51WlyPQWgvL._SL500_.jpg";
 

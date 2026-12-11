@@ -140,7 +140,7 @@ export const metaTitle = ${JSON.stringify(m.metaTitle)};
 export const metaDescription = ${JSON.stringify(m.metaDescription)};
 export const mainKeyword = ${JSON.stringify(m.keyword)};
 export const introParagraphs = ${JSON.stringify(m.intro, null, 2)};
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "${new Date().toISOString().slice(0, 10)}";
 export const readTime = ${JSON.stringify(m.readTime ?? "11 min")};
 export const heroImage = ${JSON.stringify(heroImage)};
 
@@ -180,7 +180,7 @@ export const relatedGuides: { href: string; title: string }[] = ${JSON.stringify
     mainKeyword: ${JSON.stringify(m.keyword)},
     subKeywords: [${JSON.stringify(m.keyword)}],
     heroImage: ${JSON.stringify(heroImage)},
-    lastUpdated: "2026-10-02",
+    lastUpdated: "${new Date().toISOString().slice(0, 10)}",
     author: ${JSON.stringify(authorOf(m.silo))},
     readTime: ${JSON.stringify(m.readTime ?? "11 min")},
     recommendedProductIds: [],

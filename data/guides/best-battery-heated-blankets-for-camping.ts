@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Battery capacity sets how long the heat lasts, and the heat level sets how fast the battery empties. A 20,000mAh pack stores roughly 74Wh of energy at the cell voltage, so a blanket drawing 20 to 30 watts on a high setting uses the pack in a few hours, while a low setting stretches it. None of the listings promises a specific runtime in hours for each setting, so plan on high for warm-up and low for the rest of the evening.",
   "We evaluated each blanket on included battery size, heating zones, temperature settings, timers, size and wearability, outer fabric and washability, and how it is powered. The ranking favors blankets that include a power bank and describe real heating features rather than only softness. Where a listing omits a spec such as heating zones or a weather rating, that is noted as a buyer tip rather than assumed."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41dY5FvFr7L._SL500_.jpg";
 

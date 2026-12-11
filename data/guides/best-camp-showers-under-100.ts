@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five showers on stated capacity, heating claims, weight, hose and valve design and what comes in the kit. The set has an ultralight 10 liter pocket shower for backpackers, a rechargeable pump kit that works with any water source, and three 5 gallon solar bags that differ in hose length, controls and extras. Solar bags are slow in cool or cloudy weather, so the guide is honest about where each design shines and where a pump is the better call.",
   "Water temperature deserves care. Solar bags can get hot in strong sun, so test the water with your hand before you step under it. Privacy and drainage count too: pick a spot well away from streams and lakes, and use biodegradable soap sparingly, because even mild soap harms water life."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41SKkITKY9L._SL500_.jpg";
 

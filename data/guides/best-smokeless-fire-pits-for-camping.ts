@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The spread here runs from a 7.5 inch tabletop pit that fits in a daypack to 25 to 27 inch pits that seat a group. Size drives almost everything: heat radius, how much wood you burn, how much a pit weighs and whether it fits in a trunk beside a cooler. A larger pit also needs more clearance from the tent, the awning and any low branches.",
   "We evaluated five pits on stated diameter, material and gauge, airflow design, fuel options, ash handling and what ships in the box. Three are tool-free folding or tote-carried designs, one adds a grill grate and stand, and one is a tabletop pit for s'mores. Always check local fire restrictions before lighting any of them, because many campgrounds restrict open flames regardless of the pit."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31-DTWHhoVL._SL500_.jpg";
 

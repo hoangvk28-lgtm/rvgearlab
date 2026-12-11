@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared five pillows on the details each listing gives: dimensions, fill or air system, cover material, washability and packed size. The set covers a firm foam option, a soft washable pillow, a ready-made two-pack of large air pillows, a can-sized inflatable with an ergonomic shape and a pair of A4-size pillows for lumbar and small-space use. Each earns its place for a different kind of sleeper, from side sleepers who want something supportive to ultralight campers who count every ounce.",
   "If you are weighing air against foam, the honest trade is this: air packs far smaller, foam sleeps quieter and more steadily. We note which is which for each pick. Whichever you choose, side sleepers should aim for a pillow thick enough to fill the gap between shoulder and ear, since a flat pillow is the usual cause of a stiff neck at camp. Stuffing a spare fleece or jacket into a pillowcase is also a cheap way to raise the loft of any pillow here."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41ruAKpHpBL._SL500_.jpg";
 

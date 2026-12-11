@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Noise ratings are only comparable when they state the same distance and load. A figure measured at 7 meters and 25 percent load reads very differently from one measured at 23 feet at half load, and some listings give no distance at all. Every 10 dBA step sounds roughly twice as loud, so a range between the mid 50s and the high 50s matters less than whether the number comes with a condition you can check.",
   "We evaluated each of these four generators on stated noise and the conditions behind it, running watts, weight, tank size and runtime, safety devices and the outlets a tent camper needs. The ranking favors units that tell a buyer how loud they are in terms that can be compared, and that include a carbon monoxide safeguard. With only four true quiet inverter units in range, each pick is described in more detail so the differences are clear."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41dlV5ggY1L._SL500_.jpg";
 

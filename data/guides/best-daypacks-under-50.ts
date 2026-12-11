@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The differences that matter are capacity, weight and strap comfort. Capacity ranges from 15 to 20 liters, enough for a half-day hike but not for overnight gear, and weights run from an almost weightless 2.3 oz to a more structured 0.6 lb. Fabric changes how long the bag lasts, with ripstop polyester and 30D nylon resisting tears better than thin lightweight cloth. Most also state a rated carry that is well below a framed pack, so treat 8 to 10 lb as a practical ceiling.",
   "We evaluated six packs on stated capacity, folded dimensions, weight, fabric, pocket layout, strap and chest-strap design, and water resistance. Hip belts and padded straps earned credit for comfort, while ultralight weight earned credit for carry."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41T4gXWvnfL._SL500_.jpg";
 

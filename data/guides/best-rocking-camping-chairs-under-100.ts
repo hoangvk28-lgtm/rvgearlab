@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Rocking changes the engineering of a chair. A normal folding chair only has to hold a static load, while a rocker has to survive a moving one, which is why the listings spell out the mechanism: spring-action shocks, leaf springs or a curved base. Stability on soft ground matters more too, because a rocking chair that sinks into sand or grass tips more easily, so wide bases, foot designs and groundsheet carry bags earn credit. Fabric weight matters too, because a thin seat can sag over a long evening while a heavier weave holds its shape.",
   "We evaluated each chair on rocking mechanism, frame material, stated weight capacity, seat size, armrests, extras like cup holders and pockets, packed size and carry method. The ranking favors chairs that state real capacities and dimensions and describe a stable rock rather than a vague promise of comfort."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NRQ9vjQOL._SL500_.jpg";
 

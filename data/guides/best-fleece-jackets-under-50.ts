@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared four jackets on stated fabric and weight class, collar design, pockets, cuff and hem finishing, fit and care. Two are Amazon Essentials polar fleeces, one in a women's cut and one in a men's cut with 100% recycled polyester, one is a Columbia Steens Mountain full zip and one is a five-pocket lightweight men's fleece. Fleece is not windproof, so plan on a shell over it in a breeze, and remember that thin fleece suits mild days while a midweight one handles real cold.",
   "A fleece also doubles as camp pajamas and a pillow cover, which is part of why one cheap one stays in the gear bin all year."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41OJKy0rVqL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared each bag on length and width in inches, the maker's stated height fit, weight, temperature rating, fill and lining, and zipper design. A useful check is to add four to six inches to your height to find the minimum bag length, because feet, a hood and a little slack all use up space. Width matters nearly as much, since a 33 inch bag is cut very differently from a 39 inch one for a six-foot-four sleeper with broad shoulders.",
   "All four are car-camping and cabin bags in weight terms, between 4.6 and 5.3 lb, so treat them as truck-bed and campsite gear rather than backpacking bags. Between the four, the decision usually comes down to height and season: the TANSTRIDER XXL and PALLYGO 0 Degree for the tallest sleepers, the oaskys XXL for warm weather, and the KingCamp Flannel for sleepers just under 6 ft 6."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/418AzNDUkXL._SL500_.jpg";
 

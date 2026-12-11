@@ -8,7 +8,7 @@ export const introParagraphs = [
   "We compared each bag on stated dimensions in inches or centimeters, temperature rating, fill and lining, how it splits into singles, included pillows and weight. Width is the first number to check: a true double should give around 60 inches or more of shared width, which is the width of a queen mattress, and length of 84 inches or more for tall partners. Temperature claims differ widely, so we note which bags state a rating and which only say all seasons.",
   "These are car-camping bags. At 7 lb and up they are heavy and bulky, but they are the right answer for a couple that wants one big warm sleeping space at the campsite."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41UBS1hLyUL._SL500_.jpg";
 

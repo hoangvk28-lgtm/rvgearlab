@@ -8,7 +8,7 @@ export const introParagraphs = [
   "The tents here are sold as 2 to 4 person models, and it is worth reading that claim carefully. A 4 person label on a hot tent usually means four sleepers on pads with minimal gear, because the stove, wood and wet clothing take space. Two people can live comfortably in all four tents, while four will be a snug, close-quarters night. Fuel matters too, because dry hardwood in small splits burns cleaner and hotter than wet softwood and leaves less creosote in the pipe.",
   "We evaluated four tents on floor area and layout, weight and packed size, fabric rating and flame resistance, stove jack placement and size, snow skirt, ventilation and pole material. Stoves, pipe and fireproof mats are sold separately for every tent in this guide. Fabric ratings and aluminum poles were weighed alongside the stove details, since a tent that fails in snow is not safe to heat. Each tent was read against its own listing."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31-BwjhsNZL._SL500_.jpg";
 

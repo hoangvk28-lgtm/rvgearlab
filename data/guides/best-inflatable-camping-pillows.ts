@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Construction matters for durability. Most inflatable pillows use a TPU air bladder, and a thicker bladder resists the slow leaks that leave you flat by 3 a.m. Removable covers make washing easy, and a strap or silicone dots keep the pillow from walking off your pad. Weight is small across the category, so the choice usually turns on comfort and features.",
   "We compared four pillows: the Exped Mega with a 3D shape and near-vertical sides, a CAMPNREST with a thick TPU bladder, a Hikenture with a cotton cover and a Crisonky with a strap and silicone dots. They suit backpacking, car camping and travel, and none replaces a full pillow if you have the space. If you share a tent, each person will want their own pillow, so consider the packed size multiplied by two."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31ngKoZ736L._SL500_.jpg";
 

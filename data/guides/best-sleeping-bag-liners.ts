@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Size and zippers matter more than most buyers expect. A liner that is too short bunches at the feet, one that is too narrow binds your hips inside a mummy bag, and a liner without a zipper is harder to get in and out of. Weight and packed size range from about 196 grams to a full pound, which changes whether you carry it on the trail or keep it in the car.",
   "We compared five liners: a polyester travel liner with a full-length zip, a fleece liner with drawstrings, an ultralight sheet in three sizes, an extra-long liner with a double option and a microfiber liner with a two-way zipper. The goal is to match each to a trip, from backpacking to car camping to hostel travel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41NA15qCfxL._SL500_.jpg";
 

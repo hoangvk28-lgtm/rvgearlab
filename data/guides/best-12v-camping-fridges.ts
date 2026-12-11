@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Capacity is the first number to settle, since fridges here run from 10 to 85 quarts, a wide spread. The second is power management: a three-level low-voltage cutoff protects your car battery from being drained flat, and AC and DC adapters let you pre-cool at home on mains power. Noise, app control and stated cooling speed fill out the rest of the picture.",
   "We evaluated five 12V compressor fridges on capacity, temperature range, stated cool-down, battery protection, controls and noise. Four are compact units from 10 to 22 quarts that fit a trunk or back seat, and one is an 85 quart dual-zone fridge freezer on wheels. All are rated to freeze, with a range of about -4 F to 68 F in the listings. Wiring and fuse size matter too, so use a socket that can handle the fridge's current."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51L9ukSZM3L._SL500_.jpg";
 

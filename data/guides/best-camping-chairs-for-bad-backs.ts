@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Look for four things. A tall, padded backrest supports the whole spine instead of a narrow strip, lumbar contouring or an adjustable lumbar pad fills the curve of the lower back, and a seat height near knee level keeps your hips above your knees. Firm armrests matter too, because they give you something to push on when you stand, which is the move a bad back dreads most.",
   "We evaluated six chairs on backrest height, padding, lumbar features, seat height and dimensions, weight capacity, armrest type, weight and carry. Nothing here is medical equipment, and anyone with a diagnosed spine condition should check with their clinician, but the design features that reduce strain are easy to compare."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41lD2Dr98bL._SL500_.jpg";
 

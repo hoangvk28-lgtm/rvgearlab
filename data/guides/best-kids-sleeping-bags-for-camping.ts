@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Temperature rating is the number parents get wrong most often. Ratings on budget kids bags are usually the lowest temperature that a sleeper survives, not the temperature at which they sleep comfortably, so plan on the comfort figure and add a margin of 10 to 15 F. A child on a decent sleeping pad in a 60 F night is comfortable in a 40 to 77 F rated bag, but a 40 F night is stretching it.",
   "Only two genuine kids camping bags surfaced in this search, so this guide is short. Other listings were an indoor slumber mat with a character theme and adult sleeping bags marketed to adults and kids, none of which are built for a child camper. We compared the two real kids bags on rating, dimensions, weight, fabrics and carry features. If your child is tall enough to reach 70 inches, a lightweight adult bag may be a better long-term purchase."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41t4kaF1BcL._SL500_.jpg";
 

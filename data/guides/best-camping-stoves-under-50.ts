@@ -8,7 +8,7 @@ export const introParagraphs = [
   "A bare burner is more flexible than an integrated pot system, since it works with any pot and can simmer, but it is more sensitive to wind and needs a stable base. The three stoves here are all folding burners with pot supports, from a 470 g backpacking-style unit to a copper-burner model that accepts several fuel types. All run on gas, so the right canister and a windscreen matter more than the stove brand.",
   "We evaluated the three stoves on stated power and boil time, fuel adapters, ignition, wind protection, weight and carry cases. A mess kit with a stove and a tablet-style emergency stove also showed up in this price range, but they are different products, so they are not ranked here. Never run any stove inside a tent or closed vehicle. The SYIPO and Odoland both fold, and the SVNVIOZ includes adapters, so the choice is mostly about fuel."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/411VWwmPDJL._SL500_.jpg";
 

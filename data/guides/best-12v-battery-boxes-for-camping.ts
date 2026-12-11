@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Size is the first fit check and the one most often botched. Batteries are sold by BCI group number, and a Group 24 battery will not fit a Group U1 box or a box built only for Group 27 and 31, so the listed interior dimensions matter more than the title. Safety comes next: a fuse or circuit breaker protects the wiring, a strap or secure fit keeps the battery from moving, and a lid keeps metal tools off the terminals.",
   "We evaluated each box on the group sizes it takes, the outlets and protection built in, how it holds the battery down, the shell material and temperature rating, and how it carries. The ranking favors boxes that state exact interior dimensions or group compatibility and name the protection that comes with them."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41L-TO6MLpL._SL500_.jpg";
 

@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three numbers help you compare them: fabric weight in grams per square meter, the blend, and how many sets come in the box. Research on base layers puts roughly 150 gsm as light, 200 to 250 as mid and 250 and above as heavy, but only one listing here states a weight, so the lining description and the activity it is aimed at have to fill in the rest. Fit matters as much, since thermal underwear works best snug but never tight.",
   "We evaluated three sets that are clearly women's cut, written for camping, skiing and cold-weather wear. Other listings in the search were unisex, family-size or had too little information to judge, so they are not ranked. Pair any of these with a windproof outer layer, because thermals insulate but do not block wind. Treat the gsm and blend figures as the only hard numbers, and the rest as the seller's description."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31Mt90cS0YL._SL500_.jpg";
 

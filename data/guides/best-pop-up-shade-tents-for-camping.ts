@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Three details separate a shade tent that lasts from one that bends in its first gust: the fabric weight, the frame's construction and the way the legs lock. Fabric is measured in denier, and a 300D silver-coated top blocks more sun and tolerates more abuse than a 150D one. A pop-up canopy with a steel truss and hardened bolts holds up better than thin tubing, and a center-lock hub makes setup a one-person job.",
   "We evaluated each listing on footprint, fabric and UV protection, frame construction, setup design, storage and wheeled carry, and extras such as sidewalls, netting and sandbags. The ranking favors shelters that state real materials and dimensions, because those are the details that predict performance in wind and sun. Where a listing is silent on a detail such as wind rating, we treated that as something to plan around with extra anchoring rather than something to assume."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/31qigEp8+7L._SL500_.jpg";
 

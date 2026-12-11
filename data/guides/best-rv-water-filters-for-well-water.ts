@@ -8,7 +8,7 @@ export const introParagraphs = [
   "That changes how you shop. A carbon filter helps with taste, odor and many chemicals, but it does little against dissolved iron and hardness, and it will clog quickly on silty water if nothing catches the sediment first. A good well-water setup usually puts a sediment stage upstream, an iron or media stage where iron is the problem and a carbon stage last for taste.",
   "We evaluated three RV-ready filters on what they claim to remove, filter media, connection type, expected life and how they fit into a hose-based hookup. The household cartridges in the same search were left out because they need a housing that an RV does not carry. Where a listing named a certification, we treated it as a useful signal and not a guarantee for well-water conditions."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/51uQfsGXRxL._SL500_.jpg";
 

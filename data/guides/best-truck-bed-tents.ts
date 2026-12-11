@@ -8,7 +8,7 @@ export const introParagraphs = [
   "Beyond fit, these tents differ in waterproof coating, how much headroom the shell allows and whether they add an awning, a rainfly or a tunnel for power cables. Coatings run from PU2000mm to PU5000mm, and every one here is polyester Oxford, so the number and the seams do the work. Most sleep two comfortably, with the usual caveat that gear shares the same floor.",
   "We evaluated six truck tents on stated bed-length compatibility, interior dimensions, waterproof rating, window and door layout, included parts and extras. Compatibility lists name truck models, which we treated as guidance and not a guarantee, since bed lengths vary by cab style."
 ];
-export const lastUpdated = "2026-10-02";
+export const lastUpdated = "2026-12-11";
 export const readTime = "10 min";
 export const heroImage = "https://m.media-amazon.com/images/I/41A64jTP5bL._SL500_.jpg";
 
