@@ -322,8 +322,8 @@ export default {
       "href": "/campsite-gear/best-portable-camping-toilets-under-50"
     },
     {
-      "title": "Best First Aid Kits Under 50",
-      "href": "/campsite-gear/best-first-aid-kits-under-50"
+      "title": "Best First Aid Kits Under 45",
+      "href": "/campsite-gear/best-first-aid-kits-under-45"
     },
     {
       "title": "Best Camping Wagons Under 100",

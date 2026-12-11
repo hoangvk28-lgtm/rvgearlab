@@ -393,8 +393,20 @@ export const faq = [
 
 export const relatedGuides: { href: string; title: string }[] = [
   {
-    "title": "Best Camping Chairs for Bad Backs",
-    "href": "/camp-furniture/best-camping-chairs-for-bad-backs"
+    "title": "Best Camping Chairs for Bad Backs Under 100",
+    "href": "/camp-furniture/best-camping-chairs-for-bad-backs-under-100"
+  },
+  {
+    "title": "Best Backpacking Chair for Big Guys",
+    "href": "/camp-furniture/best-backpacking-chair-for-big-guys"
+  },
+  {
+    "title": "Best Backpacking Chair Under 50",
+    "href": "/camp-furniture/best-backpacking-chair-under-50"
+  },
+  {
+    "title": "Best Camping Chair for Bad Back",
+    "href": "/camp-furniture/best-camping-chair-for-bad-back"
   },
   {
     "title": "Best Camping Wagons Under 100",

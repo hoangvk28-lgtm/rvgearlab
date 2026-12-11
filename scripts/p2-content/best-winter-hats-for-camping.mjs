@@ -354,8 +354,8 @@ export default {
   ],
   "related": [
     {
-      "title": "Best Rain Jackets Under 100",
-      "href": "/clothing-footwear/best-rain-jackets-under-100"
+      "title": "Best Rain Jackets Under 60",
+      "href": "/clothing-footwear/best-rain-jackets-under-60"
     },
     {
       "title": "Best Hiking Socks Under 25",

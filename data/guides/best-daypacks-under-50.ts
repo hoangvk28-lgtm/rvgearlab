@@ -398,19 +398,19 @@ export const faq = [
 
 export const relatedGuides: { href: string; title: string }[] = [
   {
-    "title": "Best Hydration Packs Under 50",
-    "href": "/packs-hiking/best-hydration-packs-under-50"
+    "title": "Best Hydration Packs Under 45",
+    "href": "/packs-hiking/best-hydration-packs-under-45"
   },
   {
-    "title": "Best Water Filters for Backpacking",
-    "href": "/packs-hiking/best-water-filters-for-backpacking"
+    "title": "Best Water Filters for Backpacking Under 120",
+    "href": "/packs-hiking/best-water-filters-for-backpacking-under-120"
   },
   {
     "title": "Best Daypacks for Hiking",
     "href": "/packs-hiking/best-daypacks-for-hiking"
   },
   {
-    "title": "Best Backpacking Sleeping Bags for Tall Campers",
-    "href": "/sleep-gear/best-backpacking-sleeping-bags-for-tall-campers"
+    "title": "Best 0 Degree Backpacking Sleeping Bags",
+    "href": "/sleep-gear/best-0-degree-backpacking-sleeping-bags"
   }
 ];

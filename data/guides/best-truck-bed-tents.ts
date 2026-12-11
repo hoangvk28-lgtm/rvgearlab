@@ -410,7 +410,7 @@ export const relatedGuides: { href: string; title: string }[] = [
     "href": "/tents-shelter/best-canopy-tents-under-100"
   },
   {
-    "title": "Best Backpacking Tents Under 150",
-    "href": "/tents-shelter/best-backpacking-tents-under-150"
+    "title": "Best Backpacking Tents Under 200",
+    "href": "/tents-shelter/best-backpacking-tents-under-200"
   }
 ];

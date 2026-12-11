@@ -318,8 +318,8 @@ export default {
   ],
   "related": [
     {
-      "title": "Best First Aid Kits Under 50",
-      "href": "/campsite-gear/best-first-aid-kits-under-50"
+      "title": "Best First Aid Kits Under 45",
+      "href": "/campsite-gear/best-first-aid-kits-under-45"
     },
     {
       "title": "Best Camping Wagons Under 100",
@@ -330,8 +330,8 @@ export default {
       "href": "/campsite-gear/best-camping-hatchets-under-50"
     },
     {
-      "title": "Best Camp Showers Under 100",
-      "href": "/campsite-gear/best-camp-showers-under-100"
+      "title": "Best Camp Showers Under 40",
+      "href": "/campsite-gear/best-camp-showers-under-40"
     }
   ]
 };

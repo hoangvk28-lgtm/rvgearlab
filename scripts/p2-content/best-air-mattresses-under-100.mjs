@@ -385,16 +385,16 @@ export default {
       "href": "/sleep-gear/best-down-sleeping-bags-under-200"
     },
     {
-      "title": "Best Sleeping Pads Under 50",
-      "href": "/sleep-gear/best-sleeping-pads-under-50"
+      "title": "Best Sleeping Pads Under 40",
+      "href": "/sleep-gear/best-sleeping-pads-under-40"
     },
     {
-      "title": "Best Sleeping Bags Under 50",
-      "href": "/sleep-gear/best-sleeping-bags-under-50"
+      "title": "Best Sleeping Bags Under 45",
+      "href": "/sleep-gear/best-sleeping-bags-under-45"
     },
     {
-      "title": "Best Sleeping Bags Under 100",
-      "href": "/sleep-gear/best-sleeping-bags-under-100"
+      "title": "Best Sleeping Bags Under 80",
+      "href": "/sleep-gear/best-sleeping-bags-under-80"
     }
   ]
 };

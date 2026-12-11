@@ -306,8 +306,8 @@ export default {
   ],
   "related": [
     {
-      "title": "Best RV Water Filters for Well Water",
-      "href": "/power-electrical/best-rv-water-filters-for-well-water"
+      "title": "Best RV Water Filters for Well Water Under 120",
+      "href": "/power-electrical/best-rv-water-filters-for-well-water-under-120"
     },
     {
       "title": "Best 1000w Portable Power Stations with Solar Panel",

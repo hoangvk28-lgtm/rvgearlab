@@ -377,12 +377,12 @@ export const faq = [
 
 export const relatedGuides: { href: string; title: string }[] = [
   {
-    "title": "Best Soft Coolers Under 50",
-    "href": "/camp-kitchen/best-soft-coolers-under-50"
+    "title": "Best Soft Coolers Under 45",
+    "href": "/camp-kitchen/best-soft-coolers-under-45"
   },
   {
-    "title": "Best Camping Stoves Under 50",
-    "href": "/camp-kitchen/best-camping-stoves-under-50"
+    "title": "Best Camping Stoves Under 45",
+    "href": "/camp-kitchen/best-camping-stoves-under-45"
   },
   {
     "title": "Best Camping Grills Under 100",
