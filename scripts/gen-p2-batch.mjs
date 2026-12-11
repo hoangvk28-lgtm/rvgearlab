@@ -81,7 +81,7 @@ for (const m of mods) {
     };
     walk(editorial, (t) => {
       for (const fig of t.match(/\$[0-9][0-9,]*(?:\.[0-9]{2})?/g) || []) {
-        if (allowed && allowed.test(fig)) continue;
+        if (allowed && allowed.test(fig.replace(/,$/, ""))) continue;
         err(s, `exact price "${fig}" in copy (use a band or relative wording): ${t.slice(0, 70)}`);
       }
     });
