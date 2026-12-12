@@ -1,0 +1,43 @@
+{
+ "slug": "best-squeeze-water-filter",
+ "cluster": "LT Auto packs-hiking",
+ "keyword": "best squeeze water filter",
+ "numericClaim": [],
+ "status": "THIN",
+ "candidatesAfterFilter": 2,
+ "availableUnused": 2,
+ "gap": "",
+ "clusterFinding": "",
+ "picks": [
+  {
+   "asin": "B075X5R67T",
+   "brand": "Katadyn",
+   "price": 49.95,
+   "title": "Katadyn BeFree 1.0L Ultralight Collapsible Water Filter Bottle for Hiking, Camping, Backpacking",
+   "features": [
+    "CLEAN WATER WHEREVER THE TRAIL TAKES YOU: A collapsible filtered water bottle with a 0.1 micron hollow fiber membrane that filters out sediment and fine particles. 2 L/min flow, up to 1,000L capacity.",
+    "Ultralight and Packable: Collapses flat to fit in running shorts, cycling jerseys, vests, and packs. A collapsible water bottle designed for backpacking, hiking, travel, and everyday carry.",
+    "No Pump, No Waiting: Fill from streams, lakes, or springs and drink immediately. Simple squeeze water filter design with no setup, no tablets, and nothing extra to carry. BPA-free throughout.",
+    "Easy to Use and Clean: Fill, squeeze, and drink. Clean by shaking or swishing in water to restore flow. No backflushing, tools, or disassembly required. Fast, field-ready maintenance in seconds.",
+    "Trusted Since 1928: Katadyn has been delivering clean water solutions for nearly a century. Used by hikers, travelers, and outdoor professionals worldwide for reliable performance wherever you go."
+   ],
+   "prior": {
+    "guide": "best-affordable-backpacking-water-filters",
+    "text": "The Katadyn BeFree AC is a 1 liter collapsible bottle that combines 0.1 micron hollow fibers with an activated carbon stage. It is rated at 2 liters per minute with up to 1,000 liters of capacity, and it cleans by shaking or swishing.\n\nIt lists a 2 liter per minute flow and needs no backflushing tools, which makes it the easiest to maintain of the five. The carbon stage in the AC version is aimed at taste.\n\nIt suits backpackers who want a fill-and-squeeze system that rides flat in a pack. The no-tools cleaning is ideal for long trips. The shake-clean routine takes seconds."
+   }
+  },
+  {
+   "asin": "B0DSFY356X",
+   "brand": "Lormandy",
+   "price": 22.88,
+   "title": "Lormandy Straw Water Filter 1 PackBlue,Outdoor Camping Hiking Survival Gear | Portable Physical Water Filtration Straw, Reusable Outdoor Gear for Hiking, Camping, Backpac",
+   "features": [
+    "[1-Pack for Group Outdoor Activities] A1-pack designed for group travel — everyone gets their own straw for camping, road trips, or family emergency kits.",
+    "[Food-Grade Materials] Made with BPA-free, food-grade ABS and a hollow fiber UF membrane, ensuring safe contact with drinking water.",
+    "[Effortless Sip While Moving] The low-effort sipping design lets you drink directly from water sources without stopping, keeping you hydrated on the trail.",
+    "[Pocket-Sized and Portable] Ultra-light and compact, it fits into pockets, hydration bladders, or daypacks without adding weight. No setup required.",
+    "[Mechanical Filtration for Outdoor Water] The 0.1-micron hollow fiber membrane physically filters sediment and particles from outdoor water sources. A reliable tool for hiking, backpacking, and emerge"
+   ]
+  }
+ ]
+}

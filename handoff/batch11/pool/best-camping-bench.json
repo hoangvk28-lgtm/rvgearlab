@@ -1,0 +1,39 @@
+{
+ "slug": "best-camping-bench",
+ "cluster": "LT Auto camp-furniture",
+ "keyword": "best camping bench",
+ "numericClaim": [],
+ "status": "THIN",
+ "candidatesAfterFilter": 2,
+ "availableUnused": 2,
+ "gap": "",
+ "clusterFinding": "",
+ "picks": [
+  {
+   "asin": "B08YKH7Q46",
+   "brand": "Coleman",
+   "price": 164.99,
+   "title": "Coleman Living Collection Premium Outdoor Bench | Lightweight Folding Bench Seats 2 People, Supports up to 450lbs, Great for Patio, Yard, Deck, Campsite, Tailgate, & More",
+   "features": [
+    "LIGHTWEIGHT: Aluminum frame; bench weighs 8.4 lbs.",
+    "STURDY: Supports up to 450 lbs.",
+    "ROOMY: Can seat 2 people",
+    "ELEVATED DESIGN: Natural wood armrests are both functional and attractive",
+    "HIGH-QUALITY: Polyester seat material"
+   ]
+  },
+  {
+   "asin": "B0DKX5JWH2",
+   "brand": "Amazon Basics",
+   "price": 48.3,
+   "title": "Amazon Basics 6-Foot Portable Folding Bench with Carrying Handle, Safety Lock, Space-Saving Storage, for Indoor & Outdoor Use, Black",
+   "features": [
+    "PORTABLE FOLDING BENCH: 6-foot foldable bench in Black for indoor or outdoor use; ideal for picnics, barbecues, extra seating for dinner parties or holidays",
+    "BUILT-IN CARRYING HANDLE: Sturdy utility bench offers portable convenience with integrated handle for easy transport from storage to event location",
+    "SPACE-SAVING STORAGE: Foldable bench design collapses flat for compact storage in garage, closet, or vehicle when not in use",
+    "SECURE LOCKING MECHANISM: Safety lock at middle bench leg keeps your seating secured in place during use, preventing accidental collapse",
+    "VERSATILE SEATING SOLUTION: Great for outdoor gatherings, additional holiday seating, or temporary dining arrangements"
+   ]
+  }
+ ]
+}
