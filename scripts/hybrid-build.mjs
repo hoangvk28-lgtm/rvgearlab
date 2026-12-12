@@ -13,7 +13,7 @@ const guides = new Set(readdirSync("data/guides").filter((f) => !readFileSync("d
 const content = new Set(readdirSync("scripts/p2-content").map((f) => f.replace(/\.mjs$/, "")));
 // Small words stay lowercase mid-title ("Composting Toilet for RV", not "For RV").
 const titleCase = (s) => _titleCase(s).replace(/(?<=\S) (For|With|And|Or|Of|In|On|To|A|An|The|Vs) (?=\S)/g, (m) => m.toLowerCase());
-const _titleCase = (s) => s.replace(/\b(rv|ac|dc|ems|ups|psi|tpms|mppt|pwm|cpap|bms|usb|lifepo4|wfco|tt)\b/gi, (m) => m.toUpperCase()).replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/(\d+)Ah\b/i, "$1Ah").replace(/(\d+)wh\b/i, "$1Wh");
+const _titleCase = (s) => s.replace(/\b(rv|ac|dc|ems|ups|psi|tpms|mppt|pwm|cpap|bms|usb|lifepo4|wfco|tt|suv|led|st)\b/gi, (m) => m.toUpperCase()).replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/(\d+)Ah\b/i, "$1Ah").replace(/(\d+)wh\b/i, "$1Wh");
 const wc = (s) => s.trim().split(/\s+/).length;
 // slug -> silo for guides already in the registry (subcategorySlug is the silo for RV guides)
 const REG_SILO = {};
